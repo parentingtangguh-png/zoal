@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-01-02-01-05</title>
+  <desc id="deskripsi">Sedotan merah, sedotan biru, sedotan hijau, dan sedotan kuning terletak mendatar, dan ujung kirinya sejajar.</desc>
+  <rect x="0" y="0" width="520" height="420" fill="#FFFFFF" stroke="none" />
+  <line x1="29" y1="14" x2="29" y2="406" stroke="#616161" stroke-width="2" stroke-linecap="round" />
+  <text x="40" y="44" text-anchor="start" font-size="24" fill="#212121">Sedotan merah</text>
+  <rect x="30" y="74" width="420" height="16" fill="#C62828" stroke="#212121" stroke-width="2" /><g transform="translate(30 82)"><rect x="2" y="-5" width="408" height="2.5" fill="#EF9A9A" stroke="none"/><ellipse cx="414.5" cy="0" rx="3.2" ry="5" fill="#8E1717" stroke="#212121" stroke-width="1"/></g>
+  <text x="40" y="144" text-anchor="start" font-size="24" fill="#212121">Sedotan biru</text>
+  <rect x="30" y="174" width="448" height="16" fill="#1E88E5" stroke="#212121" stroke-width="2" /><g transform="translate(30 182)"><rect x="2" y="-5" width="436" height="2.5" fill="#90CAF9" stroke="none"/><ellipse cx="442.5" cy="0" rx="3.2" ry="5" fill="#1059A0" stroke="#212121" stroke-width="1"/></g>
+  <text x="40" y="244" text-anchor="start" font-size="24" fill="#212121">Sedotan hijau</text>
+  <rect x="30" y="274" width="364" height="16" fill="#43A047" stroke="#212121" stroke-width="2" /><g transform="translate(30 282)"><rect x="2" y="-5" width="352" height="2.5" fill="#A5D6A7" stroke="none"/><ellipse cx="358.5" cy="0" rx="3.2" ry="5" fill="#216D30" stroke="#212121" stroke-width="1"/></g>
+  <text x="40" y="344" text-anchor="start" font-size="24" fill="#212121">Sedotan kuning</text>
+  <rect x="30" y="374" width="392" height="16" fill="#FDD835" stroke="#212121" stroke-width="2" /><g transform="translate(30 382)"><rect x="2" y="-5" width="380" height="2.5" fill="#FFF59D" stroke="none"/><ellipse cx="386.5" cy="0" rx="3.2" ry="5" fill="#A67C00" stroke="#212121" stroke-width="1"/></g>
+</svg>

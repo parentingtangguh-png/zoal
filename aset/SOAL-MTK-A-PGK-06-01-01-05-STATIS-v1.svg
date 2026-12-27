@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 190" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
-  <title id="judul">SOAL-MTK-A-PGK-06-01-01-05</title>
-  <desc id="deskripsi">Selembar kain, dan satu sedotan di bawah ujung kirinya.</desc>
-  <rect x="0" y="0" width="616" height="190" fill="#FFFFFF" stroke="none" />
-  <text x="20" y="30" text-anchor="start" font-size="24" fill="#212121">Kain</text>
-  <rect x="20" y="50" width="576" height="40" fill="#43A047" stroke="#212121" stroke-width="2" />
-  <rect x="20" y="120" width="48" height="16" fill="#FB8C00" stroke="#212121" stroke-width="2" />
-  <text x="20" y="172" text-anchor="start" font-size="24" fill="#212121">1 sedotan</text>
-</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 190" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-06-01-01-05</title>
+  <desc id="deskripsi">Selembar kain, dan satu sedotan di bawah ujung kirinya.</desc>
+  <rect x="0" y="0" width="616" height="190" fill="#FFFFFF" stroke="none" />
+  <text x="20" y="30" text-anchor="start" font-size="24" fill="#212121">Kain</text>
+  <rect x="20" y="50" width="576" height="40" fill="#43A047" stroke="#212121" stroke-width="2" /><g transform="translate(20 70)"><rect x="4" y="-16" width="568" height="32" fill="none" stroke="#A5D6A7" stroke-width="1.5"/><path d="M 16 -5 Q 34 -11 46 -3 Q 59 5 77 -1" fill="none" stroke="#A5D6A7" stroke-width="1.5"/><path d="M 123 7 Q 137 1 151 8 Q 164 13 183 6" transform="translate(376 0)" fill="none" stroke="#A5D6A7" stroke-width="1.5"/></g>
+  <rect x="20" y="120" width="48" height="16" fill="#FB8C00" stroke="#212121" stroke-width="2" /><g transform="translate(20 128)"><rect x="2" y="-5" width="36" height="2.5" fill="#FFCC80" stroke="none"/><ellipse cx="42.5" cy="0" rx="3.2" ry="5" fill="#A85800" stroke="#212121" stroke-width="1"/></g>
+  <text x="20" y="172" text-anchor="start" font-size="24" fill="#212121">1 sedotan</text>
+</svg>

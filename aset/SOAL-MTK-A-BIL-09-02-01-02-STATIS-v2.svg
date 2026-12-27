@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 144" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-09-02-01-02</title>
+  <desc id="deskripsi">Dua kotak berisi kancing, yaitu kotak Kiri dan kotak Kanan. Isi kedua kotak tersusun berbaris.</desc>
+  <rect x="0" y="0" width="640" height="144" fill="#FFFFFF"/>
+  <rect x="20" y="56" width="290" height="68" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="165" y="32" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Kiri</text>
+  <g id="kelompok-1" fill="#C62828" stroke="#212121" stroke-width="2">
+    <circle cx="53" cy="90" r="20"/><g transform="translate(53 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="109" cy="90" r="20"/><g transform="translate(109 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="165" cy="90" r="20"/><g transform="translate(165 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="221" cy="90" r="20"/><g transform="translate(221 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="277" cy="90" r="20"/><g transform="translate(277 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+  </g>
+  <rect x="330" y="56" width="290" height="68" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="475" y="32" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Kanan</text>
+  <g id="kelompok-2" fill="#C62828" stroke="#212121" stroke-width="2">
+    <circle cx="363" cy="90" r="20"/><g transform="translate(363 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="419" cy="90" r="20"/><g transform="translate(419 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="475" cy="90" r="20"/><g transform="translate(475 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+    <circle cx="531" cy="90" r="20"/><g transform="translate(531 90) scale(1)" stroke="none"><circle cx="0" cy="0" r="16.5" fill="none" stroke="#8E1717" stroke-width="1.6"/><g fill="#FFFFFF" stroke="#212121" stroke-width="1.4"><circle cx="-6.3" cy="-6.3" r="4"/><circle cx="6.3" cy="-6.3" r="4"/><circle cx="-6.3" cy="6.3" r="4"/><circle cx="6.3" cy="6.3" r="4"/></g></g>
+  </g>
+</svg>

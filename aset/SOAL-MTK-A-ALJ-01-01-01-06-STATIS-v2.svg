@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330">
+  <title>SOAL-MTK-A-ALJ-01-01-01-06</title>
+  <desc>Kotak kiri berisi 6 kelereng merah dan 5 kelereng kuning. Kotak kanan berisi 14 kelereng biru, dan 4 di antaranya dicoret.</desc>
+  <rect x="0" y="0" width="640" height="330" fill="#FFFFFF"/>
+  <rect x="10" y="50" width="300" height="270" rx="12" fill="#FFFFFF" stroke="#212121" stroke-width="3"/>
+  <rect x="330" y="50" width="300" height="270" rx="12" fill="#FFFFFF" stroke="#212121" stroke-width="3"/>
+  <g font-family="sans-serif" font-size="26" fill="#212121" text-anchor="middle" dominant-baseline="central">
+    <text x="160" y="28">Kiri</text>
+    <text x="480" y="28">Kanan</text>
+  </g>
+  <g fill="#C62828" stroke="#212121" stroke-width="2">
+    <circle cx="56" cy="86" r="20"/><g transform="translate(56 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="108" cy="86" r="20"/><g transform="translate(108 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="160" cy="86" r="20"/><g transform="translate(160 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="212" cy="86" r="20"/><g transform="translate(212 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="264" cy="86" r="20"/><g transform="translate(264 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="56" cy="138" r="20"/><g transform="translate(56 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#8E1717"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#EF9A9A"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+  </g>
+  <g fill="#FDD835" stroke="#212121" stroke-width="2">
+    <circle cx="56" cy="210" r="20"/><g transform="translate(56 210) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#A67C00"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#FFF59D"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="108" cy="210" r="20"/><g transform="translate(108 210) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#A67C00"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#FFF59D"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="160" cy="210" r="20"/><g transform="translate(160 210) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#A67C00"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#FFF59D"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="212" cy="210" r="20"/><g transform="translate(212 210) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#A67C00"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#FFF59D"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="264" cy="210" r="20"/><g transform="translate(264 210) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#A67C00"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#FFF59D"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+  </g>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="376" cy="86" r="20"/><g transform="translate(376 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="428" cy="86" r="20"/><g transform="translate(428 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="480" cy="86" r="20"/><g transform="translate(480 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="532" cy="86" r="20"/><g transform="translate(532 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="584" cy="86" r="20"/><g transform="translate(584 86) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="376" cy="138" r="20"/><g transform="translate(376 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="428" cy="138" r="20"/><g transform="translate(428 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="480" cy="138" r="20"/><g transform="translate(480 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="532" cy="138" r="20"/><g transform="translate(532 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="584" cy="138" r="20"/><g transform="translate(584 138) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="376" cy="190" r="20"/><g transform="translate(376 190) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="428" cy="190" r="20"/><g transform="translate(428 190) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="480" cy="190" r="20"/><g transform="translate(480 190) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+    <circle cx="532" cy="190" r="20"/><g transform="translate(532 190) scale(1)" stroke="none"><path d="M -15 7 C -7 13 8 4 13 -13 C 17 -8 15 1 11 8 C 4 17 -7 18 -14 12 Z" fill="#1059A0"/><path d="M -16 5 C -9 8 5 -1 12 -13 C 15 -10 14 -6 12 -3 C 6 9 -8 15 -15 10 Z" fill="#90CAF9"/><ellipse cx="-8" cy="-11" rx="4.5" ry="2.8" fill="#FFFFFF"/></g>
+  </g>
+  <g id="coretan" stroke="#212121" stroke-width="5">
+    <g transform="translate(376 190)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+    <g transform="translate(428 190)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+    <g transform="translate(480 190)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+    <g transform="translate(532 190)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+  </g>
+</svg>
