@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-03-01-02</title>
+  <desc id="deskripsi">Selembar kertas berbentuk persegi yang terbagi oleh garis. Ada bagian yang diberi warna.</desc>
+  <rect x="0" y="0" width="240" height="200" fill="#FFFFFF"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="40,20 200,20 200,60 40,60"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="40,60 200,60 200,100 40,100"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="40,100 200,100 200,140 40,140"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="40,140 200,140 200,180 40,180"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100">
+  <title>SOAL-MTK-A-ALJ-02-01-01-01</title>
+  <desc>Dari kiri ke kanan: merah, merah, kuning, merah, kuning, kuning.</desc>
+  <rect x="0" y="0" width="480" height="100" fill="#FFFFFF"/>
+  <g stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28" fill="#C62828"/>
+    <circle cx="120" cy="50" r="28" fill="#C62828"/>
+    <circle cx="200" cy="50" r="28" fill="#FDD835"/>
+    <circle cx="280" cy="50" r="28" fill="#C62828"/>
+    <circle cx="360" cy="50" r="28" fill="#FDD835"/>
+    <circle cx="440" cy="50" r="28" fill="#FDD835"/>
+  </g>
+</svg>

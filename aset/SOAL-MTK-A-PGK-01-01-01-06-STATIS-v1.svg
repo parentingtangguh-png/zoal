@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 220" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-01-01-01-06</title>
+  <desc id="deskripsi">Dua benda mendatar yang ujung kirinya sejajar, yaitu sendok dan sikat gigi.</desc>
+  <rect x="0" y="0" width="520" height="220" fill="#FFFFFF" stroke="none" />
+  <line x1="29" y1="14" x2="29" y2="206" stroke="#616161" stroke-width="2" stroke-linecap="round" />
+  <text x="40" y="44" text-anchor="start" font-size="24" fill="#212121">Sendok</text>
+  <rect x="94" y="76" width="336" height="12" rx="5" ry="5" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <ellipse cx="66" cy="82" rx="36" ry="20" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <text x="40" y="144" text-anchor="start" font-size="24" fill="#212121">Sikat gigi</text>
+  <rect x="30" y="179" width="360" height="14" rx="6" ry="6" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="330" y="161" width="50" height="18" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="340" y1="162" x2="340" y2="178" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="350" y1="162" x2="350" y2="178" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="360" y1="162" x2="360" y2="178" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="370" y1="162" x2="370" y2="178" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+</svg>

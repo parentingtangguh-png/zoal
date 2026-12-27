@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-04-02-01-01</title>
+  <desc id="deskripsi">Sebuah sendok dan balok yang disusun rapat di bawahnya, dari ujung ke ujung.</desc>
+  <rect x="0" y="0" width="520" height="150" fill="#FFFFFF" stroke="none" />
+  <rect x="80" y="40" width="296" height="12" rx="5" ry="5" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <ellipse cx="404" cy="46" rx="36" ry="20" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="80" y="95" width="120" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="200" y="95" width="120" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="320" y="95" width="120" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+</svg>

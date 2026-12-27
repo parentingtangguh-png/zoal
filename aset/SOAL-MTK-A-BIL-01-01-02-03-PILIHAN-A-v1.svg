@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 400" font-family="sans-serif">
+  <title>SOAL-MTK-A-BIL-01-01-02-03</title>
+  <desc>Kumpulan kancing yang tersusun acak.</desc>
+  <rect x="0" y="0" width="340" height="400" fill="#FFFFFF"/>
+  <g fill="#C62828" stroke="#212121" stroke-width="2">
+    <circle cx="44" cy="57" r="18"/>
+    <circle cx="110" cy="53" r="18"/>
+    <circle cx="228" cy="49" r="18"/>
+    <circle cx="51" cy="115" r="18"/>
+    <circle cx="236" cy="116" r="18"/>
+    <circle cx="296" cy="113" r="18"/>
+    <circle cx="45" cy="163" r="18"/>
+    <circle cx="168" cy="176" r="18"/>
+    <circle cx="225" cy="168" r="18"/>
+    <circle cx="291" cy="173" r="18"/>
+    <circle cx="52" cy="235" r="18"/>
+    <circle cx="111" cy="226" r="18"/>
+    <circle cx="164" cy="232" r="18"/>
+    <circle cx="234" cy="227" r="18"/>
+    <circle cx="111" cy="295" r="18"/>
+    <circle cx="292" cy="294" r="18"/>
+    <circle cx="106" cy="352" r="18"/>
+    <circle cx="167" cy="352" r="18"/>
+    <circle cx="227" cy="353" r="18"/>
+    <circle cx="291" cy="345" r="18"/>
+  </g>
+</svg>

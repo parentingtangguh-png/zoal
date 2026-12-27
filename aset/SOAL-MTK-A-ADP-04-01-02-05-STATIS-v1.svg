@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-ADP-04-01-02-05</title>
+  <desc id="deskripsi">Piktogram berjudul "Pakaian di Lemari" dengan 4 kategori: Topi, Baju, Celana, dan Rok. Satu gambar mewakili 1 pakaian.</desc>
+  <rect x="0" y="0" width="320" height="258" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Pakaian di Lemari</text>
+  <rect x="4" y="34" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Topi</text>
+  <ellipse cx="105" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="100,62 100,56 103,52 107,52 110,56 110,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="127" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="122,62 122,56 125,52 129,52 132,56 132,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="149" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="144,62 144,56 147,52 151,52 154,56 154,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="171" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="166,62 166,56 169,52 173,52 176,56 176,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="193" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="188,62 188,56 191,52 195,52 198,56 198,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="215" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="210,62 210,56 213,52 217,52 220,56 220,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <ellipse cx="237" cy="62" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="232,62 232,56 235,52 239,52 242,56 242,62" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Baju</text>
+  <polygon points="102,98 108,98 114,102 111,106 109,105 109,114 101,114 101,105 99,106 96,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="124,98 130,98 136,102 133,106 131,105 131,114 123,114 123,105 121,106 118,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="146,98 152,98 158,102 155,106 153,105 153,114 145,114 145,105 143,106 140,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="168,98 174,98 180,102 177,106 175,105 175,114 167,114 167,105 165,106 162,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="190,98 196,98 202,102 199,106 197,105 197,114 189,114 189,105 187,106 184,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="212,98 218,98 224,102 221,106 219,105 219,114 211,114 211,105 209,106 206,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="234,98 240,98 246,102 243,106 241,105 241,114 233,114 233,105 231,106 228,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="256,98 262,98 268,102 265,106 263,105 263,114 255,114 255,105 253,106 250,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="278,98 284,98 290,102 287,106 285,105 285,114 277,114 277,105 275,106 272,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <polygon points="300,98 306,98 312,102 309,106 307,105 307,114 299,114 299,105 297,106 294,102" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Celana</text>
+  <polygon points="100,146 110,146 111,162 106,162 105,152 104,162 99,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="122,146 132,146 133,162 128,162 127,152 126,162 121,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="144,146 154,146 155,162 150,162 149,152 148,162 143,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="166,146 176,146 177,162 172,162 171,152 170,162 165,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="188,146 198,146 199,162 194,162 193,152 192,162 187,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="210,146 220,146 221,162 216,162 215,152 214,162 209,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="232,146 242,146 243,162 238,162 237,152 236,162 231,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="254,146 264,146 265,162 260,162 259,152 258,162 253,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="276,146 286,146 287,162 282,162 281,152 280,162 275,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <text x="12" y="208" font-size="16" fill="#212121" text-anchor="start">Rok</text>
+  <polygon points="101,198 109,198 113,209 97,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="101" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="123,198 131,198 135,209 119,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="123" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="145,198 153,198 157,209 141,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="145" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="167,198 175,198 179,209 163,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="167" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="189,198 197,198 201,209 185,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="189" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="211,198 219,198 223,209 207,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="211" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="233,198 241,198 245,209 229,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="233" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="255,198 263,198 267,209 251,209" fill="#8E24AA" stroke="#212121" stroke-width="1" />
+  <rect x="255" y="195" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <text x="160" y="248" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 1 pakaian</text>
+</svg>

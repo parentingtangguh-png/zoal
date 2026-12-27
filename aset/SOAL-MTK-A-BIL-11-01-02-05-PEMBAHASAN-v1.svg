@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 312" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-01-02-05</title>
+  <desc id="deskripsi">Sebuah layang-layang yang terbagi menjadi 2 bagian sama besar. Satu bagian ditandai, yaitu bagian kiri. Ini salah satu jawaban yang benar.</desc>
+  <rect x="0" y="0" width="320" height="312" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,20 160,220 80,90"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,20 240,90 160,220"/>
+  <polygon points="160,20 160,220 80,90" fill="#90CAF9" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="119,110 129,122 149,98" fill="none" stroke="#212121" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="258" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">Salah satu jawaban</text>
+  <text x="160" y="288" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">yang benar</text>
+</svg>

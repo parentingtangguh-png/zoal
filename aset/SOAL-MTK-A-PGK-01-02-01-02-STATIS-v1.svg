@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 330" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-01-02-01-02</title>
+  <desc id="deskripsi">Tiga lilin yang berdiri di meja yang sama, yaitu lilin biru, lilin merah, dan lilin hijau.</desc>
+  <rect x="0" y="0" width="520" height="330" fill="#FFFFFF" stroke="none" />
+  <rect x="20" y="270" width="480" height="12" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <rect x="78" y="113" width="44" height="156" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="100" y1="112" x2="100" y2="99" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="100" y="312" text-anchor="middle" font-size="24" fill="#212121">Lilin biru</text>
+  <rect x="238" y="43" width="44" height="226" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="260" y1="42" x2="260" y2="29" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="260" y="312" text-anchor="middle" font-size="24" fill="#212121">Lilin merah</text>
+  <rect x="398" y="187" width="44" height="82" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="420" y1="186" x2="420" y2="173" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="420" y="312" text-anchor="middle" font-size="24" fill="#212121">Lilin hijau</text>
+</svg>

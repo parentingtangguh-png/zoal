@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 100" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-02-01-01-06</title>
+  <desc>Dari kiri ke kanan: lingkaran, persegi, segitiga, bintang, persegi, lingkaran, bintang, segitiga.</desc>
+  <rect x="0" y="0" width="640" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28"/>
+    <rect x="94" y="24" width="52" height="52"/>
+    <polygon points="200,24 171,76 229,76"/>
+    <polygon transform="translate(280 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="334" y="24" width="52" height="52"/>
+    <circle cx="440" cy="50" r="28"/>
+    <polygon transform="translate(520 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <polygon points="600,24 571,76 629,76"/>
+  </g>
+</svg>

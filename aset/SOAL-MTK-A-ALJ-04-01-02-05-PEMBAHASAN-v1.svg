@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 172" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-04-01-02-05</title>
+  <desc>Pola pada gambar diteruskan dengan 4 gambar di dalam kotak, dari kiri ke kanan: persegi, lingkaran, segitiga, bintang. Garis kurung di bawahnya menandai setiap bagian yang berulang: persegi, lingkaran, segitiga, bintang.</desc>
+  <rect x="0" y="0" width="960" height="172" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="640" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="14" y="24" width="52" height="52"/>
+    <circle cx="120" cy="50" r="28"/>
+    <polygon points="200,24 171,76 229,76"/>
+    <polygon transform="translate(280 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="334" y="24" width="52" height="52"/>
+    <circle cx="440" cy="50" r="28"/>
+    <polygon points="520,24 491,76 549,76"/>
+    <polygon transform="translate(600 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+  </g>
+  <text x="800" y="140" font-size="40" fill="#212121" text-anchor="middle" dominant-baseline="central">Berikutnya</text>
+  <g fill="#FFFFFF" stroke="#212121" stroke-width="4">
+    <rect x="644" y="14" width="72" height="72"/>
+    <rect x="724" y="14" width="72" height="72"/>
+    <rect x="804" y="14" width="72" height="72"/>
+    <rect x="884" y="14" width="72" height="72"/>
+  </g>
+  <g stroke="#212121" stroke-width="2">
+    <rect x="654" y="24" width="52" height="52" fill="#1E88E5"/>
+    <circle cx="760" cy="50" r="28" fill="#1E88E5"/>
+    <polygon points="840,24 811,76 869,76" fill="#1E88E5"/>
+    <polygon transform="translate(920 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927" fill="#1E88E5"/>
+  </g>
+  <g fill="none" stroke="#212121" stroke-width="4">
+    <path d="M 8 96 V 106 H 312 V 96"/>
+    <path d="M 328 96 V 106 H 632 V 96"/>
+    <path d="M 648 96 V 106 H 952 V 96"/>
+  </g>
+</svg>

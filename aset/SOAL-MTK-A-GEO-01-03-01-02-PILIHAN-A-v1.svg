@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-01-03-01-02</title>
+  <desc id="deskripsi">Sebuah rambu.</desc>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <polygon points="36,26 204,26 120,164" fill="#C62828" stroke="#212121" stroke-width="4" />
+  <polygon points="70,46 170,46 120,128" fill="#FFFFFF" stroke="#212121" stroke-width="3" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Rambu</text>
+</svg>

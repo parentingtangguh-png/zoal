@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 544" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-03-02-01-06</title>
+  <desc id="deskripsi">Empat baris gambar berurutan dari kiri ke kanan. Setiap baris menunjukkan satu kejadian: ember biru diisi, ember hijau diisi, ember merah diisi, dan ember kuning diisi.</desc>
+  <rect x="0" y="0" width="500" height="544" fill="#FFFFFF" stroke="none" />
+  <text x="66" y="32" text-anchor="middle" font-size="24" fill="#212121">1</text>
+  <text x="158" y="32" text-anchor="middle" font-size="24" fill="#212121">2</text>
+  <text x="250" y="32" text-anchor="middle" font-size="24" fill="#212121">3</text>
+  <text x="342" y="32" text-anchor="middle" font-size="24" fill="#212121">4</text>
+  <text x="434" y="32" text-anchor="middle" font-size="24" fill="#212121">5</text>
+  <text x="22" y="68" text-anchor="start" font-size="24" fill="#212121">Ember biru diisi</text>
+  <rect x="22" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="89" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="141" width="48" height="8" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="42" y1="89" x2="66" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="66" y1="82" x2="90" y2="89" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="114" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="89" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="125" width="48" height="16" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="141" width="48" height="8" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="134" y1="89" x2="158" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="158" y1="82" x2="182" y2="89" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="206" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="89" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="109" width="48" height="32" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="141" width="48" height="8" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="226" y1="89" x2="250" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="250" y1="82" x2="274" y2="89" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="298" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="89" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="93" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="141" width="48" height="8" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="318" y1="89" x2="342" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="342" y1="82" x2="366" y2="89" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="390" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="89" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="93" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="141" width="48" height="8" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="410" y1="89" x2="434" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="434" y1="82" x2="458" y2="89" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <text x="22" y="192" text-anchor="start" font-size="24" fill="#212121">Ember hijau diisi</text>
+  <rect x="22" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="213" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="265" width="48" height="8" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="42" y1="213" x2="66" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="66" y1="206" x2="90" y2="213" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="114" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="213" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="253" width="48" height="12" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="265" width="48" height="8" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="134" y1="213" x2="158" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="158" y1="206" x2="182" y2="213" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="206" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="213" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="241" width="48" height="24" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="265" width="48" height="8" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="226" y1="213" x2="250" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="250" y1="206" x2="274" y2="213" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="298" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="213" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="229" width="48" height="36" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="265" width="48" height="8" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="318" y1="213" x2="342" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="342" y1="206" x2="366" y2="213" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="390" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="213" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="217" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="265" width="48" height="8" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="410" y1="213" x2="434" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="434" y1="206" x2="458" y2="213" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <text x="22" y="316" text-anchor="start" font-size="24" fill="#212121">Ember merah diisi</text>
+  <rect x="22" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="337" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="389" width="48" height="8" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="42" y1="337" x2="66" y2="330" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="66" y1="330" x2="90" y2="337" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="114" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="337" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="341" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="389" width="48" height="8" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="134" y1="337" x2="158" y2="330" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="158" y1="330" x2="182" y2="337" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="206" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="337" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="341" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="389" width="48" height="8" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="226" y1="337" x2="250" y2="330" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="250" y1="330" x2="274" y2="337" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="298" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="337" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="341" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="389" width="48" height="8" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="318" y1="337" x2="342" y2="330" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="342" y1="330" x2="366" y2="337" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="390" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="337" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="341" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="389" width="48" height="8" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="410" y1="337" x2="434" y2="330" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="434" y1="330" x2="458" y2="337" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <text x="22" y="440" text-anchor="start" font-size="24" fill="#212121">Ember kuning diisi</text>
+  <rect x="22" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="461" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="42" y="513" width="48" height="8" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="42" y1="461" x2="66" y2="454" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="66" y1="454" x2="90" y2="461" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="114" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="461" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="489" width="48" height="24" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="513" width="48" height="8" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="134" y1="461" x2="158" y2="454" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="158" y1="454" x2="182" y2="461" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="206" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="461" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="465" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="226" y="513" width="48" height="8" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="226" y1="461" x2="250" y2="454" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="250" y1="454" x2="274" y2="461" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="298" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="461" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="465" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="318" y="513" width="48" height="8" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="318" y1="461" x2="342" y2="454" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="342" y1="454" x2="366" y2="461" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <rect x="390" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="461" width="48" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="465" width="48" height="48" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="410" y="513" width="48" height="8" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="410" y1="461" x2="434" y2="454" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="434" y1="454" x2="458" y2="461" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+</svg>

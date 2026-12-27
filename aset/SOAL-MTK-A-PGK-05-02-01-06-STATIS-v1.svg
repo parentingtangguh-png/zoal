@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-05-02-01-06</title>
+  <desc id="deskripsi">Timbangan dua sisi yang seimbang. Di sisi kiri ada semangka, dan di sisi kanan ada balok kecil yang sama besar.</desc>
+  <rect x="0" y="0" width="440" height="210" fill="#FFFFFF" stroke="none" />
+  <polygon points="220,144 192,194 248,194" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="194" x2="280" y2="194" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="144" x2="330" y2="144" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="144" x2="110" y2="124" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="116" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="144" x2="330" y2="124" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="116" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="82" rx="42" ry="33" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="82" rx="12" ry="33" fill="none" stroke="#212121" stroke-width="3" />
+  <ellipse cx="110" cy="82" rx="29" ry="33" fill="none" stroke="#212121" stroke-width="3" />
+  <rect x="274" y="97" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="303" y="97" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="332" y="97" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="361" y="97" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="274" y="76" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="303" y="76" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="332" y="76" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="361" y="76" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="274" y="55" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="303" y="55" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="332" y="55" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="361" y="55" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="274" y="34" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="303" y="34" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="332" y="34" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="361" y="34" width="26" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+</svg>

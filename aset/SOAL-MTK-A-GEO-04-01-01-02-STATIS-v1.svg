@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-04-01-01-02</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna kuning dengan satu garis di dalamnya.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF" stroke="none" />
+  <polygon points="80,40 240,40 240,200 80,200" fill="#FDD835" stroke="#212121" stroke-width="4" />
+  <line x1="80" y1="40" x2="240" y2="200" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+</svg>

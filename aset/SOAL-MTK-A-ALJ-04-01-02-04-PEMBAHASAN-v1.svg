@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 160" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-04-01-02-04</title>
+  <desc>Pola pada gambar diteruskan dengan 3 gambar di dalam kotak, dari kiri ke kanan: bintang, segitiga, lingkaran. Garis kurung di bawahnya menandai setiap bagian yang berulang: bintang, segitiga, lingkaran.</desc>
+  <rect x="0" y="0" width="720" height="160" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="480" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <polygon transform="translate(40 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <polygon points="120,24 91,76 149,76"/>
+    <circle cx="200" cy="50" r="28"/>
+    <polygon transform="translate(280 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <polygon points="360,24 331,76 389,76"/>
+    <circle cx="440" cy="50" r="28"/>
+  </g>
+  <text x="600" y="134" font-size="36" fill="#212121" text-anchor="middle" dominant-baseline="central">Berikutnya</text>
+  <g fill="#FFFFFF" stroke="#212121" stroke-width="4">
+    <rect x="484" y="14" width="72" height="72"/>
+    <rect x="564" y="14" width="72" height="72"/>
+    <rect x="644" y="14" width="72" height="72"/>
+  </g>
+  <g stroke="#212121" stroke-width="2">
+    <polygon transform="translate(520 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927" fill="#1E88E5"/>
+    <polygon points="600,24 571,76 629,76" fill="#1E88E5"/>
+    <circle cx="680" cy="50" r="28" fill="#1E88E5"/>
+  </g>
+  <g fill="none" stroke="#212121" stroke-width="4">
+    <path d="M 8 96 V 106 H 232 V 96"/>
+    <path d="M 248 96 V 106 H 472 V 96"/>
+    <path d="M 488 96 V 106 H 712 V 96"/>
+  </g>
+</svg>

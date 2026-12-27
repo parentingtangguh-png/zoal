@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-06-01-02-01</title>
+  <desc id="deskripsi">Sebuah kuas, dan satu klip di bawah ujung kirinya.</desc>
+  <rect x="0" y="0" width="520" height="190" fill="#FFFFFF" stroke="none" />
+  <text x="26" y="30" text-anchor="start" font-size="24" fill="#212121">Kuas</text>
+  <rect x="26" y="63" width="402" height="14" rx="6" ry="6" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="428" y="58" width="26" height="24" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <polygon points="454,58 478,56 494,70 478,84 454,82" fill="#424242" stroke="#212121" stroke-width="2" />
+  <rect x="26" y="119" width="78" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="39" y="124" width="52" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <text x="26" y="172" text-anchor="start" font-size="24" fill="#212121">1 klip</text>
+</svg>

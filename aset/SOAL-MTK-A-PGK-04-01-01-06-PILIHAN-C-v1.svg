@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-04-01-01-06</title>
+  <desc id="deskripsi">Sebuah kuas dan klip yang disusun mendatar di bawahnya.</desc>
+  <rect x="0" y="0" width="520" height="150" fill="#FFFFFF" stroke="none" />
+  <rect x="80" y="39" width="294" height="14" rx="6" ry="6" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="374" y="34" width="26" height="24" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <polygon points="400,34 424,32 440,46 424,60 400,58" fill="#424242" stroke="#212121" stroke-width="2" />
+  <rect x="62" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="74" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="134" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="146" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="218" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="278" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="290" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="350" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="362" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 500" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-03-02-01-02</title>
+  <desc id="deskripsi">Tiga gambar kegiatan: belajar di sekolah, makan siang, dan mencuci tangan.</desc>
+  <rect x="0" y="0" width="480" height="500" fill="#FFFFFF" stroke="none" />
+  <rect x="20" y="20" width="180" height="136" rx="8" ry="8" fill="none" stroke="#212121" stroke-width="2" />
+  <line x1="110" y1="41" x2="110" y2="27" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <rect x="111" y="26" width="22" height="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="111" y="32" width="22" height="6" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <polygon points="40,79 110,41 180,79" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <rect x="50" y="79" width="120" height="60" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <rect x="100" y="101" width="20" height="38" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <rect x="64" y="95" width="24" height="20" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="132" y="95" width="24" height="20" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <text x="216" y="96" text-anchor="start" font-size="24" fill="#212121">Belajar di sekolah</text>
+  <rect x="20" y="180" width="180" height="136" rx="8" ry="8" fill="none" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="253" rx="58" ry="40" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="253" rx="38" ry="24" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <line x1="38" y1="217" x2="38" y2="291" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <ellipse cx="38" cy="217" rx="8" ry="14" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <text x="216" y="256" text-anchor="start" font-size="24" fill="#212121">Makan siang</text>
+  <rect x="20" y="340" width="180" height="136" rx="8" ry="8" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="40" y="367" width="64" height="14" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="90" y="381" width="14" height="16" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="92" y1="403" x2="92" y2="423" stroke="#1E88E5" stroke-width="4" stroke-linecap="round" />
+  <line x1="102" y1="403" x2="102" y2="423" stroke="#1E88E5" stroke-width="4" stroke-linecap="round" />
+  <rect x="50" y="431" width="96" height="28" rx="10" ry="10" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="154" y="413" width="30" height="18" rx="6" ry="6" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <text x="216" y="416" text-anchor="start" font-size="24" fill="#212121">Mencuci tangan</text>
+</svg>

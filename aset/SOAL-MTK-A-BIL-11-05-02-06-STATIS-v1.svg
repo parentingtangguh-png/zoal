@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-05-02-06</title>
+  <desc id="deskripsi">Selembar kertas berbentuk segi enam yang terbagi oleh garis menjadi bagian yang sama besar. Ada bagian yang diberi warna.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="100,30 160,30 160,120 50,120"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,30 220,30 270,120 160,120"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="50,120 160,120 160,210 100,210"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,120 270,120 220,210 160,210"/>
+</svg>

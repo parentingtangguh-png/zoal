@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-A-ALJ-04-01-02-01</title>
+<style>
+*{box-sizing:border-box}
+html{background:#FFFFFF;color:#212121;font-family:sans-serif}
+body{margin:0;padding:8px}
+main{max-width:480px;margin:0 auto}
+p{margin:0 0 12px;line-height:1.5}
+.model{margin-bottom:12px}
+.model>svg{display:block;width:100%;height:auto}
+.slots{display:grid;grid-template-columns:repeat(2,max(44px,calc((100% - 20px)/6)));justify-content:center;gap:4px}
+.bank{display:flex;justify-content:center;gap:4px;margin:12px 0}
+.slot,.item{position:relative;min-width:44px;min-height:44px;aspect-ratio:1/1;padding:0;border:0;background:#FFFFFF;color:#212121;display:grid;place-items:center;cursor:pointer}
+.slot::after{content:"";position:absolute;inset:0;border:2px dashed #616161;pointer-events:none}
+.item{flex:0 0 max(44px,calc((100% - 20px)/6));touch-action:none;user-select:none;-webkit-user-select:none}
+.piece{position:absolute;width:calc(100% + 3.333333px);height:auto;pointer-events:none;display:block}
+.item[aria-pressed="true"]{outline:3px solid #212121;outline-offset:0}
+button:focus-visible{outline:3px solid #212121;outline-offset:2px;z-index:1}
+.item[aria-pressed="true"]:focus-visible{outline-offset:2px;box-shadow:0 0 0 3px #212121}
+.controls{display:flex;justify-content:center;gap:8px}
+.controls button{min-width:44px;min-height:44px;padding:8px 16px;background:#FFFFFF;color:#212121;border:2px solid #212121;border-radius:4px;font:inherit;cursor:pointer}
+button:disabled{opacity:1;cursor:default}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#warning{margin:0 0 8px;line-height:1.5}
+#warning:empty{margin:0}
+.drag-ghost{position:fixed;z-index:10;pointer-events:none;transform:translate(-50%,-50%);display:block}
+</style>
+</head>
+<body>
+<main aria-describedby="description">
+<p>Pasang satu per satu pada tempat yang kosong, mulai dari kiri. Setelah semua terisi, ketuk Selesai.</p>
+<div id="description" class="sr-only">Gambar utama: Dari kiri ke kanan: putih, merah, putih, merah, putih, merah. Alat interaktif: 2 tempat kosong dari kiri ke kanan. Benda yang tersedia: biru, merah, putih.</div>
+<div class="model" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 100" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-04-01-02-01</title>
+  <desc>Dari kiri ke kanan: putih, merah, putih, merah, putih, merah.</desc>
+  <rect x="0" y="0" width="480" height="100" fill="#FFFFFF"/>
+  <g stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="120" cy="50" r="28" fill="#C62828"/>
+    <circle cx="200" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="280" cy="50" r="28" fill="#C62828"/>
+    <circle cx="360" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="440" cy="50" r="28" fill="#C62828"/>
+  </g>
+</svg>
+</div>
+<div class="slots" id="slots">
+  <button type="button" class="slot" data-place="T1" aria-label="Tempat 1 kosong"></button>
+  <button type="button" class="slot" data-place="T2" aria-label="Tempat 2 kosong"></button>
+</div>
+<div class="bank" id="bank">
+  <button type="button" class="item" data-piece="B64" aria-label="biru" aria-pressed="false"></button>
+  <button type="button" class="item" data-piece="B29" aria-label="merah" aria-pressed="false"></button>
+  <button type="button" class="item" data-piece="B80" aria-label="putih" aria-pressed="false"></button>
+</div>
+<div id="warning" role="status" aria-live="polite"></div>
+<div class="controls">
+  <button type="button" id="reset">Ulangi</button>
+  <button type="button" id="finish">Selesai</button>
+</div>
+</main>
+<script>
+"use strict";
+(() => {
+  const pieces = {B64:{name:"biru",color:"#1E88E5"},B29:{name:"merah",color:"#C62828"},B80:{name:"putih",color:"#FFFFFF"}};
+  const slots = [...document.querySelectorAll(".slot")];
+  const items = [...document.querySelectorAll(".item")];
+  const reset = document.getElementById("reset");
+  const finish = document.getElementById("finish");
+  const warning = document.getElementById("warning");
+  const placed = new Map();
+  let selected = null, locked = false, gesture = null, suppressClick = false;
+  const ns = "http://www.w3.org/2000/svg";
+  function piece(code) {
+    const svg = document.createElementNS(ns,"svg");
+    svg.setAttribute("class","piece");
+    svg.setAttribute("viewBox","0 0 80 80");
+    svg.setAttribute("aria-hidden","true");
+    svg.setAttribute("focusable","false");
+    const circle = document.createElementNS(ns,"circle");
+    Object.entries({cx:40,cy:40,r:28,fill:pieces[code].color,stroke:"#212121","stroke-width":2}).forEach(([key,val])=>circle.setAttribute(key,String(val)));
+    svg.append(circle);
+    return svg;
+  }
+  function select(code) {
+    selected = code;
+    items.forEach(item=>item.setAttribute("aria-pressed",String(item.dataset.piece===selected)));
+  }
+  function draw(slot) {
+    const place = slot.dataset.place;
+    const code = placed.get(place);
+    slot.replaceChildren();
+    if(code) slot.append(piece(code));
+    slot.setAttribute("aria-label","Tempat "+place.slice(1)+(code?" berisi "+pieces[code].name:" kosong"));
+  }
+  function install(code,slot) {
+    if(locked) return;
+    placed.set(slot.dataset.place,code);
+    draw(slot);
+    select(null);
+    warning.textContent="";
+  }
+  slots.forEach(slot=>slot.addEventListener("click",()=>{
+    if(locked) return;
+    if(selected) install(selected,slot);
+    else if(placed.delete(slot.dataset.place)) draw(slot);
+  }));
+  function clearGesture() {
+    if(!gesture) return;
+    if(gesture.ghost) gesture.ghost.remove();
+    const {item,id} = gesture;
+    gesture = null;
+    if(item.hasPointerCapture(id)) item.releasePointerCapture(id);
+  }
+  items.forEach(item=>{
+    const code = item.dataset.piece;
+    item.append(piece(code));
+    item.addEventListener("click",e=>{
+      if(locked) return;
+      if(suppressClick && e.detail!==0) {suppressClick=false;return;}
+      select(selected===code?null:code);
+    });
+    item.addEventListener("pointerdown",e=>{
+      if(locked || gesture || !e.isPrimary || e.button!==0) return;
+      suppressClick=false;
+      gesture={item,id:e.pointerId,x:e.clientX,y:e.clientY,ghost:null};
+      item.setPointerCapture(e.pointerId);
+    });
+    item.addEventListener("pointermove",e=>{
+      if(locked || !gesture || gesture.id!==e.pointerId) return;
+      if(!gesture.ghost && Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)>=6) {
+        const ghost=piece(code);
+        ghost.setAttribute("class","drag-ghost");
+        ghost.style.width=item.querySelector("svg").getBoundingClientRect().width+"px";
+        document.body.append(ghost);
+        gesture.ghost=ghost;
+      }
+      if(gesture.ghost) {
+        gesture.ghost.style.left=e.clientX+"px";
+        gesture.ghost.style.top=e.clientY+"px";
+      }
+    });
+    item.addEventListener("pointerup",e=>{
+      if(!gesture || gesture.id!==e.pointerId) return;
+      const moved=!!gesture.ghost || Math.hypot(e.clientX-gesture.x,e.clientY-gesture.y)>=6;
+      if(moved) {
+        suppressClick=true;
+        const target=document.elementFromPoint(e.clientX,e.clientY)?.closest(".slot");
+        if(target && slots.includes(target)) install(code,target);
+      }
+      clearGesture();
+    });
+    item.addEventListener("pointercancel",e=>{
+      if(gesture && gesture.id===e.pointerId) clearGesture();
+    });
+    item.addEventListener("lostpointercapture",e=>{
+      if(gesture && gesture.id===e.pointerId) clearGesture();
+    });
+  });
+  reset.addEventListener("click",()=>{
+    if(locked) return;
+    clearGesture();
+    suppressClick=false;
+    placed.clear();
+    slots.forEach(draw);
+    select(null);
+    warning.textContent="";
+  });
+  finish.addEventListener("click",()=>{
+    if(locked) return;
+    if(placed.size===0) {
+      warning.textContent="Jawabanmu belum diisi.";
+      return;
+    }
+    const jawaban=[...placed.keys()].sort().map(tempat=>({benda:placed.get(tempat),tempat,putaran:0}));
+    locked=true;
+    clearGesture();
+    select(null);
+    [...slots,...items,reset,finish].forEach(button=>button.disabled=true);
+    window.parent.postMessage({jenis:"jawaban_soal",id_soal:"SOAL-MTK-A-ALJ-04-01-02-01",versi:1,jawaban},"*");
+  });
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-A-ALJ-04-01-02-01",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

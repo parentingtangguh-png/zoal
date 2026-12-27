@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 758" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-02-02-01-05</title>
+  <desc id="deskripsi">Tiga timbangan dua sisi. Timbangan atas: tomat di kiri dan kentang di kanan. Timbangan tengah: kentang di kiri dan jeruk di kanan. Timbangan bawah: apel di kiri dan kentang di kanan.</desc>
+  <rect x="0" y="0" width="440" height="758" fill="#FFFFFF" stroke="none" />
+  <polygon points="220,148 192,198 248,198" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="198" x2="280" y2="198" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="139" x2="330" y2="157" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="139" x2="110" y2="119" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="111" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="157" x2="330" y2="137" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="129" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <circle cx="110" cy="88" r="22" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="98,67 110,59 122,67 110,74" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <ellipse cx="330" cy="107" rx="29" ry="21" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="318" cy="100" r="2" fill="#424242" stroke="none" />
+  <circle cx="338" cy="111" r="2" fill="#424242" stroke="none" />
+  <circle cx="347" cy="98" r="2" fill="#424242" stroke="none" />
+  <text x="110" y="230" text-anchor="middle" font-size="24" fill="#212121">Tomat</text>
+  <text x="330" y="230" text-anchor="middle" font-size="24" fill="#212121">Kentang</text>
+  <polygon points="220,394 192,444 248,444" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="444" x2="280" y2="444" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="403" x2="330" y2="385" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="403" x2="110" y2="383" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="375" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="385" x2="330" y2="365" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="357" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="353" rx="29" ry="21" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="98" cy="346" r="2" fill="#424242" stroke="none" />
+  <circle cx="118" cy="357" r="2" fill="#424242" stroke="none" />
+  <circle cx="127" cy="344" r="2" fill="#424242" stroke="none" />
+  <circle cx="330" cy="334" r="22" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <circle cx="330" cy="317" r="3" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <text x="110" y="476" text-anchor="middle" font-size="24" fill="#212121">Kentang</text>
+  <text x="330" y="476" text-anchor="middle" font-size="24" fill="#212121">Jeruk</text>
+  <polygon points="220,640 192,690 248,690" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="690" x2="280" y2="690" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="631" x2="330" y2="649" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="631" x2="110" y2="611" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="603" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="649" x2="330" y2="629" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="621" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <circle cx="110" cy="580" r="22" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="110" y1="558" x2="113" y2="549" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <polygon points="113,554 125,547 127,556" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <ellipse cx="330" cy="599" rx="29" ry="21" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="318" cy="592" r="2" fill="#424242" stroke="none" />
+  <circle cx="338" cy="603" r="2" fill="#424242" stroke="none" />
+  <circle cx="347" cy="590" r="2" fill="#424242" stroke="none" />
+  <text x="110" y="722" text-anchor="middle" font-size="24" fill="#212121">Apel</text>
+  <text x="330" y="722" text-anchor="middle" font-size="24" fill="#212121">Kentang</text>
+</svg>

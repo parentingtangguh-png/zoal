@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 580" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-05-01-01-04</title>
+  <desc id="deskripsi">Dua kotak berisi kartu, yaitu kotak Atas dan kotak Bawah. Isi kedua kotak tersusun berbaris.</desc>
+  <rect x="0" y="0" width="640" height="580" fill="#FFFFFF"/>
+  <rect x="10" y="50" width="620" height="140" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="320" y="28" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Atas</text>
+  <g id="kelompok-atas" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="31" y="71" width="38" height="38"/>
+    <rect x="91" y="71" width="38" height="38"/>
+    <rect x="151" y="71" width="38" height="38"/>
+    <rect x="211" y="71" width="38" height="38"/>
+    <rect x="271" y="71" width="38" height="38"/>
+    <rect x="331" y="71" width="38" height="38"/>
+    <rect x="391" y="71" width="38" height="38"/>
+    <rect x="451" y="71" width="38" height="38"/>
+    <rect x="511" y="71" width="38" height="38"/>
+    <rect x="571" y="71" width="38" height="38"/>
+    <rect x="31" y="131" width="38" height="38"/>
+    <rect x="91" y="131" width="38" height="38"/>
+    <rect x="151" y="131" width="38" height="38"/>
+    <rect x="211" y="131" width="38" height="38"/>
+    <rect x="271" y="131" width="38" height="38"/>
+    <rect x="331" y="131" width="38" height="38"/>
+    <rect x="391" y="131" width="38" height="38"/>
+    <rect x="451" y="131" width="38" height="38"/>
+    <rect x="511" y="131" width="38" height="38"/>
+    <rect x="571" y="131" width="38" height="38"/>
+  </g>
+  <rect x="10" y="250" width="620" height="320" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="320" y="228" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Bawah</text>
+  <g id="kelompok-bawah" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="31" y="271" width="38" height="38"/>
+    <rect x="91" y="271" width="38" height="38"/>
+    <rect x="151" y="271" width="38" height="38"/>
+    <rect x="211" y="271" width="38" height="38"/>
+    <rect x="271" y="271" width="38" height="38"/>
+    <rect x="331" y="271" width="38" height="38"/>
+    <rect x="391" y="271" width="38" height="38"/>
+    <rect x="451" y="271" width="38" height="38"/>
+    <rect x="511" y="271" width="38" height="38"/>
+    <rect x="571" y="271" width="38" height="38"/>
+    <rect x="31" y="331" width="38" height="38"/>
+    <rect x="91" y="331" width="38" height="38"/>
+    <rect x="151" y="331" width="38" height="38"/>
+    <rect x="211" y="331" width="38" height="38"/>
+    <rect x="271" y="331" width="38" height="38"/>
+    <rect x="331" y="331" width="38" height="38"/>
+    <rect x="391" y="331" width="38" height="38"/>
+    <rect x="451" y="331" width="38" height="38"/>
+    <rect x="511" y="331" width="38" height="38"/>
+    <rect x="571" y="331" width="38" height="38"/>
+    <rect x="31" y="391" width="38" height="38"/>
+    <rect x="91" y="391" width="38" height="38"/>
+    <rect x="151" y="391" width="38" height="38"/>
+    <rect x="211" y="391" width="38" height="38"/>
+    <rect x="271" y="391" width="38" height="38"/>
+    <rect x="331" y="391" width="38" height="38"/>
+    <rect x="391" y="391" width="38" height="38"/>
+    <rect x="451" y="391" width="38" height="38"/>
+    <rect x="511" y="391" width="38" height="38"/>
+    <rect x="571" y="391" width="38" height="38"/>
+    <rect x="31" y="451" width="38" height="38"/>
+    <rect x="91" y="451" width="38" height="38"/>
+    <rect x="151" y="451" width="38" height="38"/>
+    <rect x="211" y="451" width="38" height="38"/>
+    <rect x="271" y="451" width="38" height="38"/>
+    <rect x="331" y="451" width="38" height="38"/>
+    <rect x="391" y="451" width="38" height="38"/>
+    <rect x="451" y="451" width="38" height="38"/>
+    <rect x="511" y="451" width="38" height="38"/>
+    <rect x="571" y="451" width="38" height="38"/>
+    <rect x="31" y="511" width="38" height="38"/>
+    <rect x="91" y="511" width="38" height="38"/>
+  </g>
+</svg>

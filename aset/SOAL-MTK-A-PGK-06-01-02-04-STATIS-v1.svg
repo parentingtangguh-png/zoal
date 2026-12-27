@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 544 190" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-06-01-02-04</title>
+  <desc id="deskripsi">Selembar karpet, dan satu telapak kaki di bawah ujung kirinya.</desc>
+  <rect x="0" y="0" width="544" height="190" fill="#FFFFFF" stroke="none" />
+  <text x="20" y="30" text-anchor="start" font-size="24" fill="#212121">Karpet</text>
+  <rect x="20" y="44" width="504" height="52" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <rect x="30" y="54" width="484" height="32" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <polygon points="20,124 24,120 37,120 48,122 59,116 70,117 76,124 76,132 72,137 59,138 48,133 37,136 24,136 20,132" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <text x="20" y="172" text-anchor="start" font-size="24" fill="#212121">1 telapak kaki</text>
+</svg>

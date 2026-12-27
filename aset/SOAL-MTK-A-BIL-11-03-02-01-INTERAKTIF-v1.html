@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-A-BIL-11-03-02-01</title>
+<style>
+*{box-sizing:border-box}
+body{margin:8px;color:#212121;background:#FFFFFF;font:16px sans-serif}
+main{max-width:480px;margin:0 auto}
+p{margin:0 0 12px;line-height:1.5}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.picture{position:relative;width:100%;aspect-ratio:320/240}
+.base,.touch{position:absolute;inset:0;width:100%;height:100%}
+.base,.base svg{pointer-events:none}
+.base svg,.touch{display:block;width:100%;height:100%}
+.touch{touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none}
+.part{fill:transparent;stroke:none;pointer-events:fill;cursor:pointer;outline:none;-webkit-tap-highlight-color:transparent}
+.part[aria-pressed="true"]{fill:#90CAF9;stroke:#212121;stroke-width:3;stroke-linejoin:round}
+.part[aria-disabled="true"]{cursor:default;pointer-events:none}
+.check{visibility:hidden;fill:none;stroke:#212121;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.check.marked{visibility:visible}
+.focus-ring{visibility:hidden;fill:none;stroke:#1565C0;stroke-width:6;stroke-dasharray:10 6;stroke-linejoin:round;pointer-events:none}
+#part-1:focus-visible:not(.pointer-focus) ~ #focus-1,#part-2:focus-visible:not(.pointer-focus) ~ #focus-2,#part-3:focus-visible:not(.pointer-focus) ~ #focus-3,#part-4:focus-visible:not(.pointer-focus) ~ #focus-4{visibility:visible}
+.touch.locked .focus-ring{visibility:hidden!important}
+#message{min-height:24px;margin:8px 0 6px;line-height:24px}
+.actions{display:flex;justify-content:center;gap:8px}
+button{position:relative;min-width:100px;min-height:44px;border:2px solid #616161;border-radius:8px;background:#FFFFFF;color:#212121;padding:0 12px;font:inherit;cursor:pointer}
+button:focus-visible{outline:none}
+button:focus-visible::after{content:"";position:absolute;inset:4px;border:2px dashed #212121;border-radius:4px;pointer-events:none}
+button:disabled{cursor:default}
+</style>
+</head>
+<body>
+<main aria-describedby="alat-description">
+<p id="alat-description" class="sr-only">Alat interaktif: selembar kertas berbentuk persegi yang terbagi oleh garis. Setiap bagian dapat ditandai.</p>
+<p>Ketuk bagian yang ingin kamu tandai. Ketuk lagi untuk membatalkan. Jika sudah, ketuk Selesai.</p>
+<div class="picture">
+<div class="base" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-03-02-01</title>
+  <desc id="deskripsi">Selembar kertas berbentuk persegi yang terbagi oleh garis.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="70,30 160,30 160,120 70,120"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,30 250,30 250,120 160,120"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="70,120 160,120 160,210 70,210"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round" points="160,120 250,120 250,210 160,210"/>
+</svg>
+</div>
+<svg class="touch" id="touch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="group">
+  <polygon id="part-1" class="part" points="70,30 160,30 160,120 70,120" role="button" tabindex="0" aria-label="Bagian kiri atas" aria-pressed="false" data-code="G44" data-check="check-1"/>
+  <polygon id="part-2" class="part" points="160,30 250,30 250,120 160,120" role="button" tabindex="0" aria-label="Bagian kanan atas" aria-pressed="false" data-code="G51" data-check="check-2"/>
+  <polygon id="part-3" class="part" points="70,120 160,120 160,210 70,210" role="button" tabindex="0" aria-label="Bagian kiri bawah" aria-pressed="false" data-code="G19" data-check="check-3"/>
+  <polygon id="part-4" class="part" points="160,120 250,120 250,210 160,210" role="button" tabindex="0" aria-label="Bagian kanan bawah" aria-pressed="false" data-code="G98" data-check="check-4"/>
+  <polyline id="check-1" class="check" points="101,75 111,87 131,63" aria-hidden="true"/>
+  <polyline id="check-2" class="check" points="191,75 201,87 221,63" aria-hidden="true"/>
+  <polyline id="check-3" class="check" points="101,165 111,177 131,153" aria-hidden="true"/>
+  <polyline id="check-4" class="check" points="191,165 201,177 221,153" aria-hidden="true"/>
+  <polygon id="focus-1" class="focus-ring" points="70,30 160,30 160,120 70,120" aria-hidden="true"/>
+  <polygon id="focus-2" class="focus-ring" points="160,30 250,30 250,120 160,120" aria-hidden="true"/>
+  <polygon id="focus-3" class="focus-ring" points="70,120 160,120 160,210 70,210" aria-hidden="true"/>
+  <polygon id="focus-4" class="focus-ring" points="160,120 250,120 250,210 160,210" aria-hidden="true"/>
+</svg>
+</div>
+<div id="message" role="status" aria-live="polite"></div>
+<div class="actions">
+<button type="button" id="reset">Ulangi</button>
+<button type="button" id="finish">Selesai</button>
+</div>
+</main>
+<script>
+"use strict";
+const layer=document.getElementById("touch");
+const parts=Array.from(layer.querySelectorAll(".part"));
+const reset=document.getElementById("reset");
+const finish=document.getElementById("finish");
+const message=document.getElementById("message");
+let locked=false;
+let gesture=null;
+let spacePart=null;
+document.addEventListener("keydown",()=>{
+  parts.forEach(p=>p.classList.remove("pointer-focus"));
+},true);
+document.addEventListener("pointerdown",event=>{
+  parts.forEach(p=>{
+    if(p===document.activeElement || p===event.target) p.classList.add("pointer-focus");
+  });
+},true);
+window.addEventListener("scroll",()=>{
+  if(gesture) gesture.scrolled=true;
+},{capture:true,passive:true});
+function mark(part,value){
+  part.setAttribute("aria-pressed",String(value));
+  document.getElementById(part.dataset.check).classList.toggle("marked",value);
+}
+function toggle(part){
+  if(locked) return;
+  const value=part.getAttribute("aria-pressed")!=="true";
+  mark(part,value);
+  if(value) message.textContent="";
+}
+function clearGesture(){
+  const g=gesture;
+  gesture=null;
+  if(g && g.part.hasPointerCapture(g.id)) g.part.releasePointerCapture(g.id);
+}
+parts.forEach(part=>{
+  part.addEventListener("pointerdown",event=>{
+    if(locked || gesture || !event.isPrimary || event.button!==0) return;
+    gesture={part,id:event.pointerId,scrollX:window.scrollX,scrollY:window.scrollY,scrolled:false};
+    part.setPointerCapture(event.pointerId);
+  });
+  part.addEventListener("pointerup",event=>{
+    const g=gesture;
+    if(!g || g.id!==event.pointerId || g.part!==part) return;
+    const hit=document.elementFromPoint(event.clientX,event.clientY);
+    const valid=!g.scrolled && window.scrollX===g.scrollX
+      && window.scrollY===g.scrollY && hit===part;
+    clearGesture();
+    if(valid){part.classList.add("pointer-focus");part.focus({preventScroll:true});toggle(part);}
+  });
+  part.addEventListener("pointercancel",event=>{
+    if(gesture && gesture.id===event.pointerId) clearGesture();
+  });
+  part.addEventListener("lostpointercapture",event=>{
+    if(gesture && gesture.id===event.pointerId) clearGesture();
+  });
+  part.addEventListener("click",event=>{
+    if(event.detail===0 && !event.pointerType && !(event.sourceCapabilities && event.sourceCapabilities.firesTouchEvents)) toggle(part);
+  });
+  part.addEventListener("keydown",event=>{
+    if(locked) return;
+    if(event.key==="Enter"){
+      event.preventDefault();
+      if(!event.repeat) toggle(part);
+    }else if(event.key===" " || event.key==="Spacebar"){
+      event.preventDefault();
+      if(!event.repeat) spacePart=part;
+    }
+  });
+  part.addEventListener("keyup",event=>{
+    if(event.key===" " || event.key==="Spacebar"){
+      event.preventDefault();
+      if(spacePart===part){spacePart=null;toggle(part);}
+    }
+  });
+  part.addEventListener("blur",()=>{
+    part.classList.remove("pointer-focus");
+    if(spacePart===part) spacePart=null;
+  });
+});
+reset.addEventListener("click",()=>{
+  if(locked) return;
+  clearGesture();spacePart=null;
+  parts.forEach(p=>mark(p,false));
+  message.textContent="";
+});
+finish.addEventListener("click",()=>{
+  if(locked) return;
+  const answer=parts.filter(p=>p.getAttribute("aria-pressed")==="true").map(p=>p.dataset.code).sort();
+  if(answer.length===0){message.textContent="Jawabanmu belum diisi.";return;}
+  clearGesture();spacePart=null;
+  locked=true;
+  layer.classList.add("locked");
+  parts.forEach(p=>{
+    p.setAttribute("aria-disabled","true");
+    p.setAttribute("tabindex","-1");
+  });
+  reset.disabled=true;
+  finish.disabled=true;
+  window.parent.postMessage({jenis:"jawaban_soal",id_soal:"SOAL-MTK-A-BIL-11-03-02-01",versi:1,jawaban:answer},"*");
+});
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-A-BIL-11-03-02-01",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

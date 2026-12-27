@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 460" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-ADP-05-01-01-05</title>
+  <desc id="deskripsi">Turus berjudul &quot;Stiker Kumpulan Sari&quot; di bawah datanya. Bintang 7, Bunga 5, Daun 8, Topi 6.</desc>
+  <rect x="0" y="0" width="320" height="460" fill="#FFFFFF" stroke="none" />
+  <rect x="0" y="0" width="320" height="224" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Stiker Kumpulan Sari</text>
+  <polygon points="12,57 21,49 33,49 44,57 33,65 21,65" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="16" y1="57" x2="40" y2="57" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <polygon points="72,42 76,53 87,53 79,60 81,71 72,65 63,71 65,60 57,53 68,53" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="100,57 109,49 121,49 132,57 121,65 109,65" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="104" y1="57" x2="128" y2="57" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <polygon points="144,57 153,49 165,49 176,57 165,65 153,65" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="148" y1="57" x2="172" y2="57" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <polygon points="204,42 208,53 219,53 211,60 213,71 204,65 195,71 197,60 189,53 200,53" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <ellipse cx="248" cy="65" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="238,65 239,53 244,46 252,46 257,53 258,65" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="276,57 285,49 297,49 308,57 297,65 285,65" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="280" y1="57" x2="304" y2="57" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="28" cy="111" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="18,111 19,99 24,92 32,92 37,99 38,111" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="72,88 76,99 87,99 79,106 81,117 72,111 63,117 65,106 57,99 68,99" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="116,88 120,99 131,99 123,106 125,117 116,111 107,117 109,106 101,99 112,99" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <ellipse cx="160" cy="111" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="150,111 151,99 156,92 164,92 169,99 170,111" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="95" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="212" cy="103" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="111" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="196" cy="103" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="103" r="5" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <circle cx="248" cy="95" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="256" cy="103" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="248" cy="111" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="240" cy="103" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="248" cy="103" r="5" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <ellipse cx="292" cy="111" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="282,111 283,99 288,92 296,92 301,99 302,111" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="12,149 21,141 33,141 44,149 33,157 21,157" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="16" y1="149" x2="40" y2="149" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <circle cx="72" cy="141" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="80" cy="149" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="157" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="64" cy="149" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="149" r="5" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="100,149 109,141 121,141 132,149 121,157 109,157" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="104" y1="149" x2="128" y2="149" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <polygon points="160,134 164,145 175,145 167,152 169,163 160,157 151,163 153,152 145,145 156,145" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <ellipse cx="204" cy="157" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="194,157 195,145 200,138 208,138 213,145 214,157" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="248,134 252,145 263,145 255,152 257,163 248,157 239,163 241,152 233,145 244,145" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <ellipse cx="292" cy="157" rx="16" ry="5" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="282,157 283,145 288,138 296,138 301,145 302,157" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="12,195 21,187 33,187 44,195 33,203 21,203" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="16" y1="195" x2="40" y2="195" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <polygon points="56,195 65,187 77,187 88,195 77,203 65,203" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <line x1="60" y1="195" x2="84" y2="195" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <circle cx="116" cy="187" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="124" cy="195" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="116" cy="203" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="108" cy="195" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="116" cy="195" r="5" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <circle cx="160" cy="187" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="168" cy="195" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="160" cy="203" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="152" cy="195" r="7" fill="#8E24AA" stroke="#212121" stroke-width="2" />
+  <circle cx="160" cy="195" r="5" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="204,180 208,191 219,191 211,198 213,209 204,203 195,209 197,198 189,191 200,191" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <text x="160" y="247" font-size="18" fill="#212121" text-anchor="middle">Stiker Kumpulan Sari</text>
+  <rect x="4" y="258" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="306" x2="316" y2="306" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="354" x2="316" y2="354" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="402" x2="316" y2="402" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="258" x2="88" y2="450" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="288" font-size="16" fill="#212121" text-anchor="start">Bintang</text>
+  <line x1="104" y1="268" x2="104" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="268" x2="113" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="268" x2="122" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="268" x2="131" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="292" x2="137" y2="272" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="268" x2="156" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="268" x2="165" y2="296" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="336" font-size="16" fill="#212121" text-anchor="start">Bunga</text>
+  <line x1="104" y1="316" x2="104" y2="344" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="316" x2="113" y2="344" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="316" x2="122" y2="344" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="316" x2="131" y2="344" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="340" x2="137" y2="320" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="384" font-size="16" fill="#212121" text-anchor="start">Daun</text>
+  <line x1="104" y1="364" x2="104" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="364" x2="113" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="364" x2="122" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="364" x2="131" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="388" x2="137" y2="368" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="364" x2="156" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="364" x2="165" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="174" y1="364" x2="174" y2="392" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="432" font-size="16" fill="#212121" text-anchor="start">Topi</text>
+  <line x1="104" y1="412" x2="104" y2="440" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="412" x2="113" y2="440" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="412" x2="122" y2="440" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="412" x2="131" y2="440" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="436" x2="137" y2="416" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="412" x2="156" y2="440" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+</svg>

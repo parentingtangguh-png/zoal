@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 296" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-03-01-01-04</title>
+  <desc id="deskripsi">Dua baris gambar berurutan dari kiri ke kanan. Setiap baris menunjukkan satu kejadian: lilin merah menyala dan lilin biru menyala.</desc>
+  <rect x="0" y="0" width="408" height="296" fill="#FFFFFF" stroke="none" />
+  <text x="66" y="32" text-anchor="middle" font-size="24" fill="#212121">1</text>
+  <text x="158" y="32" text-anchor="middle" font-size="24" fill="#212121">2</text>
+  <text x="250" y="32" text-anchor="middle" font-size="24" fill="#212121">3</text>
+  <text x="342" y="32" text-anchor="middle" font-size="24" fill="#212121">4</text>
+  <text x="22" y="68" text-anchor="start" font-size="24" fill="#212121">Lilin merah menyala</text>
+  <rect x="22" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="44" y="147" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="56" y="99" width="20" height="48" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="66" y1="98" x2="66" y2="94" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="66" cy="87" rx="4" ry="7" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="136" y="147" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="148" y="115" width="20" height="32" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="158" y1="114" x2="158" y2="110" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="158" cy="103" rx="4" ry="7" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="228" y="147" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="240" y="131" width="20" height="16" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="250" y1="130" x2="250" y2="126" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="250" cy="119" rx="4" ry="7" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="320" y="147" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <text x="22" y="192" text-anchor="start" font-size="24" fill="#212121">Lilin biru menyala</text>
+  <rect x="22" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="44" y="271" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="56" y="223" width="20" height="48" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <line x1="66" y1="222" x2="66" y2="218" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <ellipse cx="66" cy="211" rx="4" ry="7" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="136" y="271" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="228" y="271" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="320" y="271" width="44" height="6" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 236" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-03-01-01-06</title>
+  <desc>Baris atas adalah pola pada gambar. Baris bawah adalah susunan yang benar, dari kiri ke kanan: lingkaran, segitiga, persegi, bintang, lingkaran, segitiga, persegi, bintang.</desc>
+  <rect x="0" y="0" width="640" height="236" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="640" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28"/>
+    <polygon points="120,24 91,76 149,76"/>
+    <rect x="174" y="24" width="52" height="52"/>
+    <polygon transform="translate(280 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <circle cx="360" cy="50" r="28"/>
+    <polygon points="440,24 411,76 469,76"/>
+    <rect x="494" y="24" width="52" height="52"/>
+    <polygon transform="translate(600 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+  </g>
+  <text x="320" y="124" font-size="28" fill="#212121" text-anchor="middle" dominant-baseline="central">Susunan yang benar</text>
+  <g fill="#FFFFFF" stroke="#212121" stroke-width="4">
+    <rect x="4" y="150" width="72" height="72"/>
+    <rect x="84" y="150" width="72" height="72"/>
+    <rect x="164" y="150" width="72" height="72"/>
+    <rect x="244" y="150" width="72" height="72"/>
+    <rect x="324" y="150" width="72" height="72"/>
+    <rect x="404" y="150" width="72" height="72"/>
+    <rect x="484" y="150" width="72" height="72"/>
+    <rect x="564" y="150" width="72" height="72"/>
+  </g>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="186" r="28"/>
+    <polygon points="120,160 91,212 149,212"/>
+    <rect x="174" y="160" width="52" height="52"/>
+    <polygon transform="translate(280 186)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <circle cx="360" cy="186" r="28"/>
+    <polygon points="440,160 411,212 469,212"/>
+    <rect x="494" y="160" width="52" height="52"/>
+    <polygon transform="translate(600 186)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+  </g>
+</svg>

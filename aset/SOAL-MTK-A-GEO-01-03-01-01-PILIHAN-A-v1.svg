@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-01-03-01-01</title>
+  <desc id="deskripsi">Sebuah buku.</desc>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <rect x="65" y="20" width="110" height="144" fill="#1E88E5" stroke="#212121" stroke-width="4" />
+  <rect x="85" y="44" width="70" height="34" fill="#FFFFFF" stroke="#212121" stroke-width="3" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Buku</text>
+</svg>

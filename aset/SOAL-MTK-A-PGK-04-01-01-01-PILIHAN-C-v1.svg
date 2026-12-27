@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 150" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-04-01-01-01</title>
+  <desc id="deskripsi">Sebuah pensil dan klip yang disusun mendatar di bawahnya.</desc>
+  <rect x="0" y="0" width="520" height="150" fill="#FFFFFF" stroke="none" />
+  <rect x="80" y="34" width="15" height="24" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <rect x="95" y="34" width="311" height="24" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <polygon points="406,34 440,46 406,58" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <polygon points="429,42 440,46 429,50" fill="#424242" stroke="#212121" stroke-width="2" />
+  <rect x="80" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="92" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="152" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="164" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="296" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="308" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="368" y="95" width="72" height="18" rx="9" ry="9" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <rect x="380" y="100" width="48" height="8" rx="4" ry="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 188" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-ADP-04-01-01-03</title>
+  <desc id="deskripsi">Turus berjudul "Kendaraan di Parkiran" dengan 3 kategori: Sepeda, Motor, dan Mobil.</desc>
+  <rect x="0" y="0" width="320" height="188" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Kendaraan di Parkiran</text>
+  <rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Sepeda</text>
+  <line x1="104" y1="44" x2="104" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="44" x2="113" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="44" x2="122" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="44" x2="131" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="68" x2="137" y2="48" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="44" x2="156" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Motor</text>
+  <line x1="104" y1="92" x2="104" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="92" x2="113" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="92" x2="122" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="92" x2="131" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="116" x2="137" y2="96" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="92" x2="156" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="92" x2="165" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="174" y1="92" x2="174" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Mobil</text>
+  <line x1="104" y1="140" x2="104" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="140" x2="113" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="140" x2="122" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="140" x2="131" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="164" x2="137" y2="144" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="140" x2="156" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="140" x2="165" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="174" y1="140" x2="174" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="183" y1="140" x2="183" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="150" y1="164" x2="189" y2="144" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-02-02-01-02</title>
+  <desc>Dari kiri ke kanan: bintang, lingkaran.</desc>
+  <rect x="0" y="0" width="240" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <polygon transform="translate(80 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <circle cx="160" cy="50" r="28"/>
+  </g>
+</svg>

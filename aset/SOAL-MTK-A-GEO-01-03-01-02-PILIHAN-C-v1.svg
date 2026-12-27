@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-01-03-01-02</title>
+  <desc id="deskripsi">Sebuah pintu.</desc>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <rect x="75" y="14" width="90" height="154" fill="#8D6E63" stroke="#212121" stroke-width="4" />
+  <rect x="146" y="86" width="8" height="22" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Pintu</text>
+</svg>

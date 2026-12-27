@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 190" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-06-01-02-02</title>
+  <desc id="deskripsi">Sebuah sumpit, dan satu balok di bawah ujung kirinya.</desc>
+  <rect x="0" y="0" width="520" height="190" fill="#FFFFFF" stroke="none" />
+  <text x="32" y="30" text-anchor="start" font-size="24" fill="#212121">Sumpit</text>
+  <polygon points="32,62 488,67 488,73 32,78" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <rect x="32" y="119" width="114" height="18" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <text x="32" y="172" text-anchor="start" font-size="24" fill="#212121">1 balok</text>
+</svg>

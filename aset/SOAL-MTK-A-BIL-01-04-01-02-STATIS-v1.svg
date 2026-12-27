@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="sans-serif">
+  <title>SOAL-MTK-A-BIL-01-04-01-02</title>
+  <desc>Kumpulan kancing yang tersusun agak acak.</desc>
+  <rect x="0" y="0" width="340" height="220" fill="#FFFFFF"/>
+  <g fill="#C62828" stroke="#212121" stroke-width="2">
+    <circle cx="172" cy="53" r="18"/>
+    <circle cx="235" cy="52" r="18"/>
+    <circle cx="47" cy="106" r="18"/>
+    <circle cx="173" cy="112" r="18"/>
+    <circle cx="235" cy="106" r="18"/>
+    <circle cx="295" cy="106" r="18"/>
+    <circle cx="106" cy="176" r="18"/>
+    <circle cx="176" cy="174" r="18"/>
+    <circle cx="233" cy="164" r="18"/>
+    <circle cx="296" cy="174" r="18"/>
+  </g>
+</svg>

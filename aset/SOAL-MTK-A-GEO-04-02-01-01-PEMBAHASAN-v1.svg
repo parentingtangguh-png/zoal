@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 332" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-04-02-01-01</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna biru muda dengan tiga garis bernomor di dalamnya. Yang ditandai adalah garis 2, sehingga bangun itu terbagi menjadi 2 segitiga.</desc>
+  <rect x="0" y="0" width="320" height="332" fill="#FFFFFF" stroke="none" />
+  <rect x="0" y="0" width="320" height="260" fill="#FFFFFF" stroke="none" />
+  <polygon points="60,34 260,34 260,234 60,234" fill="#90CAF9" stroke="#212121" stroke-width="4" />
+  <line x1="160" y1="34" x2="260" y2="134" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="60" y1="34" x2="260" y2="234" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="60" y1="134" x2="160" y2="234" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <text x="160" y="26" text-anchor="middle" font-size="24" fill="#212121">1</text>
+  <text x="46" y="38" text-anchor="middle" font-size="24" fill="#212121">2</text>
+  <text x="44" y="142" text-anchor="middle" font-size="24" fill="#212121">3</text>
+  <line x1="60" y1="34" x2="260" y2="234" stroke="#212121" stroke-width="12" stroke-linecap="round" />
+  <line x1="60" y1="34" x2="260" y2="234" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+  <circle cx="160" cy="134" r="15" fill="#FFFFFF" stroke="#212121" stroke-width="3" />
+  <polyline points="152,134 158,140 168,128" fill="none" stroke="#212121" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="160" y="278" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">Yang ditandai:</text>
+  <text x="160" y="308" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">garis 2</text>
+</svg>

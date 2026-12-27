@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 100" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-04-01-01</title>
+  <desc id="deskripsi">Kumpulan kartu yang tersusun berbaris.</desc>
+  <rect x="0" y="0" width="280" height="100" fill="#FFFFFF"/>
+  <g id="benda" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="31" y="31" width="38" height="38"/>
+    <rect x="91" y="31" width="38" height="38"/>
+    <rect x="151" y="31" width="38" height="38"/>
+    <rect x="211" y="31" width="38" height="38"/>
+  </g>
+</svg>

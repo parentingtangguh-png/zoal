@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-05-01-01-06</title>
+  <desc id="deskripsi">Sebuah bebek, sebuah telur, dan sebuah ember. Bagian depan bebek terlihat jelas.</desc>
+  <rect x="0" y="0" width="480" height="290" fill="#FFFFFF" stroke="none" />
+  <line x1="16" y1="240" x2="464" y2="240" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <ellipse cx="70" cy="209" rx="21" ry="28" fill="#FFE0B2" stroke="#212121" stroke-width="3" />
+  <text x="70" y="272" text-anchor="middle" font-size="24" fill="#212121">Telur</text>
+  <polygon points="196,181 158,155 178,203" fill="#FDD835" stroke="#212121" stroke-width="3" />
+  <line x1="230" y1="223" x2="230" y2="235" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="252" y1="223" x2="252" y2="235" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="230" y1="235" x2="242" y2="235" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="252" y1="235" x2="264" y2="235" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <ellipse cx="240" cy="191" rx="60" ry="34" fill="#FDD835" stroke="#212121" stroke-width="3" />
+  <circle cx="288" cy="145" r="28" fill="#FDD835" stroke="#212121" stroke-width="3" />
+  <polygon points="313,137 340,149 313,157" fill="#FB8C00" stroke="#212121" stroke-width="3" />
+  <circle cx="296" cy="139" r="4" fill="#424242" stroke="none" />
+  <text x="240" y="272" text-anchor="middle" font-size="24" fill="#212121">Bebek</text>
+  <polygon points="378,179 442,179 432,237 388,237" fill="#1E88E5" stroke="#212121" stroke-width="3" />
+  <rect x="374" y="171" width="72" height="10" rx="4" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="3" />
+  <text x="410" y="272" text-anchor="middle" font-size="24" fill="#212121">Ember</text>
+</svg>

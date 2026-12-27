@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 312" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-01-02-02</title>
+  <desc id="deskripsi">Sebuah kue bundar yang terbagi menjadi 2 bagian sama besar. Satu bagian ditandai, yaitu bagian bawah. Ini salah satu jawaban yang benar.</desc>
+  <rect x="0" y="0" width="320" height="312" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF"/>
+  <path d="M 61 120 A 99 99 0 0 1 259 120 Z" fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 259 120 A 99 99 0 0 1 61 120 Z" fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 259 120 A 99 99 0 0 1 61 120 Z" fill="#90CAF9" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <polyline points="146,170 156,182 176,158" fill="none" stroke="#212121" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="258" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">Salah satu jawaban</text>
+  <text x="160" y="288" text-anchor="middle" dominant-baseline="central" font-size="24" fill="#212121">yang benar</text>
+</svg>

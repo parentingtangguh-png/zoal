@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-05-01-02-02</title>
+  <desc id="deskripsi">Dua kotak berisi kartu, yaitu kotak Kiri dan kotak Kanan. Isi kedua kotak tersusun berbaris.</desc>
+  <rect x="0" y="0" width="640" height="256" fill="#FFFFFF"/>
+  <rect x="20" y="56" width="290" height="180" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="165" y="32" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Kiri</text>
+  <g id="kelompok-kiri" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="34" y="71" width="38" height="38"/>
+    <rect x="90" y="71" width="38" height="38"/>
+    <rect x="146" y="71" width="38" height="38"/>
+    <rect x="202" y="71" width="38" height="38"/>
+    <rect x="258" y="71" width="38" height="38"/>
+    <rect x="34" y="127" width="38" height="38"/>
+    <rect x="90" y="127" width="38" height="38"/>
+    <rect x="146" y="127" width="38" height="38"/>
+    <rect x="202" y="127" width="38" height="38"/>
+    <rect x="258" y="127" width="38" height="38"/>
+    <rect x="34" y="183" width="38" height="38"/>
+    <rect x="90" y="183" width="38" height="38"/>
+    <rect x="146" y="183" width="38" height="38"/>
+  </g>
+  <rect x="330" y="56" width="290" height="180" rx="12" ry="12" fill="none" stroke="#616161" stroke-width="3"/>
+  <text x="475" y="32" text-anchor="middle" dominant-baseline="central" font-size="28" fill="#212121">Kanan</text>
+  <g id="kelompok-kanan" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <rect x="344" y="71" width="38" height="38"/>
+    <rect x="400" y="71" width="38" height="38"/>
+    <rect x="456" y="71" width="38" height="38"/>
+    <rect x="512" y="71" width="38" height="38"/>
+    <rect x="568" y="71" width="38" height="38"/>
+    <rect x="344" y="127" width="38" height="38"/>
+    <rect x="400" y="127" width="38" height="38"/>
+    <rect x="456" y="127" width="38" height="38"/>
+    <rect x="512" y="127" width="38" height="38"/>
+  </g>
+</svg>

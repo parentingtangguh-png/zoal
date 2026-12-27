@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-03-01-01-04</title>
+  <desc>Baris atas adalah pola pada gambar. Baris bawah adalah susunan yang benar, dari kiri ke kanan: lingkaran, bintang, persegi, lingkaran, bintang, persegi.</desc>
+  <rect x="0" y="0" width="480" height="236" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="480" height="100" fill="#FFFFFF"/>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28"/>
+    <polygon transform="translate(120 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="174" y="24" width="52" height="52"/>
+    <circle cx="280" cy="50" r="28"/>
+    <polygon transform="translate(360 50)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="414" y="24" width="52" height="52"/>
+  </g>
+  <text x="240" y="124" font-size="28" fill="#212121" text-anchor="middle" dominant-baseline="central">Susunan yang benar</text>
+  <g fill="#FFFFFF" stroke="#212121" stroke-width="4">
+    <rect x="4" y="150" width="72" height="72"/>
+    <rect x="84" y="150" width="72" height="72"/>
+    <rect x="164" y="150" width="72" height="72"/>
+    <rect x="244" y="150" width="72" height="72"/>
+    <rect x="324" y="150" width="72" height="72"/>
+    <rect x="404" y="150" width="72" height="72"/>
+  </g>
+  <g fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="186" r="28"/>
+    <polygon transform="translate(120 186)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="174" y="160" width="52" height="52"/>
+    <circle cx="280" cy="186" r="28"/>
+    <polygon transform="translate(360 186)" points="0,-30 7.64120828,-10.517220927 28.531695489,-9.270509831 12.363734712,4.017220927 17.633557569,24.270509831 0,13 -17.633557569,24.270509831 -12.363734712,4.017220927 -28.531695489,-9.270509831 -7.64120828,-10.517220927"/>
+    <rect x="414" y="160" width="52" height="52"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-05-01-01-01</title>
+  <desc id="deskripsi">Timbangan dua sisi. Di sisi kiri ada apel, dan di sisi kanan ada kubus.</desc>
+  <rect x="0" y="0" width="440" height="210" fill="#FFFFFF" stroke="none" />
+  <polygon points="220,144 192,194 248,194" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="194" x2="280" y2="194" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="116" x2="330" y2="172" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="116" x2="110" y2="96" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="88" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="172" x2="330" y2="152" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="144" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <circle cx="110" cy="64" r="23" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <line x1="110" y1="41" x2="113" y2="32" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <polygon points="113,37 125,30 127,39" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="274" y="123" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="297" y="123" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="320" y="123" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="343" y="123" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="366" y="123" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="320" y="100" width="20" height="20" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+</svg>

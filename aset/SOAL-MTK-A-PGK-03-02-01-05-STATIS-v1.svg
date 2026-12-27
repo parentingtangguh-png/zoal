@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 544" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-03-02-01-05</title>
+  <desc id="deskripsi">Empat baris gambar berurutan dari kiri ke kanan. Setiap baris menunjukkan satu kejadian: Bayu minum, Sari minum, Budi minum, dan Wati minum.</desc>
+  <rect x="0" y="0" width="500" height="544" fill="#FFFFFF" stroke="none" />
+  <text x="66" y="32" text-anchor="middle" font-size="24" fill="#212121">1</text>
+  <text x="158" y="32" text-anchor="middle" font-size="24" fill="#212121">2</text>
+  <text x="250" y="32" text-anchor="middle" font-size="24" fill="#212121">3</text>
+  <text x="342" y="32" text-anchor="middle" font-size="24" fill="#212121">4</text>
+  <text x="434" y="32" text-anchor="middle" font-size="24" fill="#212121">5</text>
+  <text x="22" y="68" text-anchor="start" font-size="24" fill="#212121">Bayu minum</text>
+  <rect x="22" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="89" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="101" width="40" height="48" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="89" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="117" width="40" height="32" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="89" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="133" width="40" height="16" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="322" y="89" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="390" y="78" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="414" y="89" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <text x="22" y="192" text-anchor="start" font-size="24" fill="#212121">Sari minum</text>
+  <rect x="22" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="213" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="225" width="40" height="48" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="213" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="249" width="40" height="24" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="213" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="322" y="213" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="390" y="202" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="414" y="213" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <text x="22" y="316" text-anchor="start" font-size="24" fill="#212121">Budi minum</text>
+  <rect x="22" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="337" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="349" width="40" height="48" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="337" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="337" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="322" y="337" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="390" y="326" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="414" y="337" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <text x="22" y="440" text-anchor="start" font-size="24" fill="#212121">Wati minum</text>
+  <rect x="22" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="461" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="46" y="473" width="40" height="48" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="114" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="461" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="138" y="485" width="40" height="36" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="206" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="461" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="230" y="497" width="40" height="24" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="298" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="322" y="461" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="322" y="509" width="40" height="12" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <rect x="390" y="450" width="88" height="82" fill="none" stroke="#212121" stroke-width="2" />
+  <rect x="414" y="461" width="40" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+</svg>

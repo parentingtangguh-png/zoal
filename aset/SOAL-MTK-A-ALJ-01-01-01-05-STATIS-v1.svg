@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330">
+  <title>SOAL-MTK-A-ALJ-01-01-01-05</title>
+  <desc>Kotak kiri berisi 4 stiker merah dan 3 stiker kuning. Kotak kanan berisi 9 stiker biru, dan 2 di antaranya dicoret.</desc>
+  <defs>
+    <polygon id="bintang" points="0,-22 5.877852523,-8.090169944 20.923243358,-6.798373876 9.510565163,3.090169944 12.93127555,17.798373876 0,10 -12.93127555,17.798373876 -9.510565163,3.090169944 -20.923243358,-6.798373876 -5.877852523,-8.090169944"/>
+  </defs>
+  <rect x="0" y="0" width="640" height="330" fill="#FFFFFF"/>
+  <rect x="10" y="50" width="300" height="270" rx="12" fill="#FFFFFF" stroke="#212121" stroke-width="3"/>
+  <rect x="330" y="50" width="300" height="270" rx="12" fill="#FFFFFF" stroke="#212121" stroke-width="3"/>
+  <g font-family="sans-serif" font-size="26" fill="#212121" text-anchor="middle" dominant-baseline="central">
+    <text x="160" y="28">Kiri</text>
+    <text x="480" y="28">Kanan</text>
+  </g>
+  <g id="stiker-merah" fill="#C62828" stroke="#212121" stroke-width="2">
+    <use href="#bintang" x="56" y="86"/>
+    <use href="#bintang" x="108" y="86"/>
+    <use href="#bintang" x="160" y="86"/>
+    <use href="#bintang" x="212" y="86"/>
+  </g>
+  <g id="stiker-kuning" fill="#FDD835" stroke="#212121" stroke-width="2">
+    <use href="#bintang" x="56" y="158"/>
+    <use href="#bintang" x="108" y="158"/>
+    <use href="#bintang" x="160" y="158"/>
+  </g>
+  <g id="stiker-biru" fill="#1E88E5" stroke="#212121" stroke-width="2">
+    <use href="#bintang" x="376" y="86"/>
+    <use href="#bintang" x="428" y="86"/>
+    <use href="#bintang" x="480" y="86"/>
+    <use href="#bintang" x="532" y="86"/>
+    <use href="#bintang" x="584" y="86"/>
+    <use href="#bintang" x="376" y="138"/>
+    <use href="#bintang" x="428" y="138"/>
+    <use href="#bintang" x="480" y="138"/>
+    <use href="#bintang" x="532" y="138"/>
+  </g>
+  <g id="coretan" stroke="#212121" stroke-width="5">
+    <g transform="translate(480 138)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+    <g transform="translate(532 138)">
+      <line x1="-22" y1="-22" x2="22" y2="22"/>
+      <line x1="-22" y1="22" x2="22" y2="-22"/>
+    </g>
+  </g>
+</svg>

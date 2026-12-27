@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-02-02-01-06</title>
+  <desc>Dari kiri ke kanan: merah, biru, kuning, putih.</desc>
+  <rect x="0" y="0" width="320" height="100" fill="#FFFFFF"/>
+  <g stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28" fill="#C62828"/>
+    <circle cx="120" cy="50" r="28" fill="#1E88E5"/>
+    <circle cx="200" cy="50" r="28" fill="#FDD835"/>
+    <circle cx="280" cy="50" r="28" fill="#FFFFFF"/>
+  </g>
+</svg>

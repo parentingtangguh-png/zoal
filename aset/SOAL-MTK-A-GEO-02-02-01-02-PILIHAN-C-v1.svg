@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-02-02-01-02</title>
+  <desc id="deskripsi">Sebuah bangun ruang berwarna biru.</desc>
+  <rect x="0" y="0" width="240" height="200" fill="#FFFFFF" stroke="none" />
+  <rect x="23" y="90" width="150" height="64" fill="#1E88E5" stroke="#212121" stroke-width="3" />
+  <polygon points="23,90 67,46 217,46 173,90" fill="#1E88E5" stroke="#212121" stroke-width="3" />
+  <polygon points="173,90 217,46 217,110 173,154" fill="#1E88E5" stroke="#212121" stroke-width="3" />
+</svg>

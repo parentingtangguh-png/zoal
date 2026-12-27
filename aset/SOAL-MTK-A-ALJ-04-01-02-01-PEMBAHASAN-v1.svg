@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" font-family="sans-serif">
+  <title>SOAL-MTK-A-ALJ-04-01-02-01</title>
+  <desc>Pola pada gambar diteruskan dengan 2 warna di dalam kotak, dari kiri ke kanan: putih, merah. Garis kurung di bawahnya menandai setiap bagian yang berulang: putih, merah.</desc>
+  <rect x="0" y="0" width="640" height="160" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="480" height="100" fill="#FFFFFF"/>
+  <g stroke="#212121" stroke-width="2">
+    <circle cx="40" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="120" cy="50" r="28" fill="#C62828"/>
+    <circle cx="200" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="280" cy="50" r="28" fill="#C62828"/>
+    <circle cx="360" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="440" cy="50" r="28" fill="#C62828"/>
+  </g>
+  <text x="560" y="134" font-size="28" fill="#212121" text-anchor="middle" dominant-baseline="central">Berikutnya</text>
+  <g fill="#FFFFFF" stroke="#212121" stroke-width="4">
+    <rect x="484" y="14" width="72" height="72"/>
+    <rect x="564" y="14" width="72" height="72"/>
+  </g>
+  <g stroke="#212121" stroke-width="2">
+    <circle cx="520" cy="50" r="28" fill="#FFFFFF"/>
+    <circle cx="600" cy="50" r="28" fill="#C62828"/>
+  </g>
+  <g fill="none" stroke="#212121" stroke-width="4">
+    <path d="M 8 96 V 106 H 152 V 96"/>
+    <path d="M 168 96 V 106 H 312 V 96"/>
+    <path d="M 328 96 V 106 H 472 V 96"/>
+    <path d="M 488 96 V 106 H 632 V 96"/>
+  </g>
+</svg>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Latihan Matematika SD</title>
+  <meta name="description" content="Latihan Matematika untuk anak sekolah dasar bersama orang tua.">
+  <meta name="theme-color" content="#1456A0">
+  <link rel="manifest" href="situs.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="ikon/ikon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="ikon/ikon-180.png">
+  <link rel="stylesheet" href="gaya.css">
+  <script type="module" src="js/utama.js"></script>
+</head>
+<body>
+  <a class="lewati" href="#isi">Langsung ke isi</a>
+  <header class="kepala">
+    <div class="kepala-dalam">
+      <a class="nama-situs" href="#/">Latihan Matematika SD</a>
+      <nav aria-label="Menu utama">
+        <a href="#/">Beranda</a>
+        <a href="#/orang-tua">Orang tua</a>
+      </nav>
+    </div>
+  </header>
+  <div id="pemberitahuan" role="status" hidden></div>
+  <main id="isi" tabindex="-1"><p class="memuat">Sedang memuat... Jika tulisan ini tidak hilang, muat ulang halaman.</p></main>
+  <noscript>Situs ini memerlukan JavaScript. Nyalakan JavaScript di peramban, lalu muat ulang halaman.</noscript>
+  <footer>Kemajuan latihan disimpan di perangkat ini saja.</footer>
+
+  <template id="tpl-memuat">
+    <p class="memuat" role="status">Sedang memuat...</p>
+  </template>
+
+  <template id="tpl-galat">
+    <section class="galat" role="alert">
+      <h1 data-isi="judul"></h1>
+      <p data-isi="pesan"></p>
+      <div class="baris-aksi">
+        <button type="button" data-aksi="ulang">Coba lagi</button>
+        <a class="tombol-sekunder" href="#/" data-aksi="beranda">Ke beranda</a>
+      </div>
+    </section>
+  </template>
+
+  <template id="tpl-beranda">
+    <section class="beranda">
+      <h1>Pilih latihan</h1>
+      <a class="tombol-utama lanjut" data-aksi="lanjut" hidden>Lanjutkan soal terakhir</a>
+      <fieldset class="kelas" data-wadah="kelas">
+        <legend>Kelas</legend>
+        <div class="pilihan-kelas">
+          <label><input type="radio" name="kelas" value="" checked> Semua</label>
+          <label><input type="radio" name="kelas" value="I"> Kelas I</label>
+          <label><input type="radio" name="kelas" value="II"> Kelas II</label>
+        </div>
+      </fieldset>
+      <h2>Materi</h2>
+      <ul class="daftar-elemen" data-wadah="elemen"></ul>
+    </section>
+  </template>
+
+  <template id="tpl-elemen">
+    <li class="elemen">
+      <a data-aksi="buka">
+        <span class="nama-elemen" data-isi="nama"></span>
+        <span class="jumlah-elemen" data-isi="jumlah"></span>
+        <span class="kemajuan-elemen" data-isi="kemajuan"></span>
+        <progress data-isi="batang" value="0" max="1" aria-label="Kemajuan materi"></progress>
+      </a>
+    </li>
+  </template>
+
+  <template id="tpl-daftar">
+    <section class="daftar-soal">
+      <a class="kembali" href="#/" data-aksi="kembali">Semua materi</a>
+      <h1 data-isi="nama"></h1>
+      <form class="saringan">
+        <label>Kelas
+          <select data-aksi="kelas">
+            <option value="">Semua kelas</option>
+            <option value="I">Kelas I</option>
+            <option value="II">Kelas II</option>
+          </select>
+        </label>
+        <label>Tingkat kesulitan
+          <select data-aksi="kesulitan">
+            <option value="">Semua tingkat</option>
+            <option value="Mudah">Mudah</option>
+            <option value="Sedang">Sedang</option>
+            <option value="Sulit">Sulit</option>
+          </select>
+        </label>
+        <label>Status
+          <select data-aksi="status">
+            <option value="">Semua soal</option>
+            <option value="belum">Belum dikerjakan</option>
+            <option value="benar">Benar</option>
+            <option value="salah">Belum tepat</option>
+          </select>
+        </label>
+      </form>
+      <p class="keterangan" role="status" data-isi="jumlah"></p>
+      <div class="daftar-tp" data-wadah="tp"></div>
+      <p data-isi="kosong" hidden>Tidak ada soal yang sesuai. Ubah saringannya.</p>
+    </section>
+  </template>
+
+  <template id="tpl-tp">
+    <section class="tp">
+      <h2 data-isi="rumusan"></h2>
+      <ol class="daftar-butir" data-wadah="soal"></ol>
+    </section>
+  </template>
+
+  <template id="tpl-butir">
+    <li class="butir">
+      <a data-aksi="buka">
+        <span class="nomor-butir" data-isi="nomor"></span>
+        <span class="keterangan-butir" data-isi="keterangan"></span>
+        <span class="status-butir" data-isi="status"></span>
+      </a>
+    </li>
+  </template>
+
+  <template id="tpl-soal">
+    <article class="soal">
+      <a class="kembali" data-aksi="kembali">Daftar soal</a>
+      <p class="posisi" data-isi="posisi"></p>
+      <p class="keterangan" data-isi="keterangan"></p>
+      <p class="konteks" data-isi="konteks"></p>
+      <h1 class="pertanyaan" data-isi="pertanyaan"></h1>
+      <p class="petunjuk" data-isi="petunjuk"></p>
+      <div class="media" data-wadah="media"></div>
+      <form class="form-jawab" data-aksi="jawab" novalidate>
+        <div class="jawaban" data-wadah="jawaban"></div>
+        <p class="pesan-isian" role="alert" data-isi="pesan"></p>
+        <button type="submit" data-aksi="periksa">Periksa jawaban</button>
+      </form>
+      <div data-wadah="hasil"></div>
+      <details class="panduan">
+        <summary>Panduan untuk orang tua</summary>
+        <p data-isi="panduan"></p>
+        <ul data-wadah="pendampingan"></ul>
+      </details>
+      <nav class="soal-lain" aria-label="Soal lain">
+        <a class="tombol-sekunder" data-aksi="sebelumnya">Soal sebelumnya</a>
+        <a class="tombol-sekunder" data-aksi="berikutnya">Soal berikutnya</a>
+      </nav>
+    </article>
+  </template>
+
+  <template id="tpl-gambar">
+    <figure class="gambar">
+      <img data-isi="gambar" decoding="async" alt="">
+      <div class="kegagalan" data-isi="gagal" hidden>
+        <p>Gambar belum dapat dimuat. Jawaban belum dinilai.</p>
+        <button type="button" data-aksi="ulang">Muat ulang gambar</button>
+      </div>
+    </figure>
+  </template>
+
+  <template id="tpl-pilihan">
+    <label class="pilihan">
+      <input data-aksi="pilih">
+      <span class="kode-pilihan" data-isi="kode"></span>
+      <span class="teks-pilihan" data-isi="teks"></span>
+      <span class="gambar-pilihan" data-wadah="gambar"></span>
+    </label>
+  </template>
+
+  <template id="tpl-isian-bilangan">
+    <label class="isian">Jawabanmu
+      <input type="text" data-aksi="bilangan" inputmode="numeric" autocomplete="off" maxlength="4">
+    </label>
+  </template>
+
+  <template id="tpl-isian-lambang">
+    <div class="isian-lambang">
+      <label class="isian">Tanda yang tepat
+        <input type="text" data-aksi="lambang" autocomplete="off" maxlength="1">
+      </label>
+      <div class="tombol-lambang" data-wadah="tombol">
+        <button type="button" data-lambang="=" aria-label="=">=</button>
+        <button type="button" data-lambang="&lt;" aria-label="&lt;">&lt;</button>
+        <button type="button" data-lambang="&gt;" aria-label="&gt;">&gt;</button>
+        <button type="button" data-lambang="+" aria-label="+">+</button>
+        <button type="button" data-lambang="−" aria-label="−">−</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-isian-operasi">
+    <div class="isian-operasi">
+      <label class="isian">Tulis penjumlahan atau pengurangannya
+        <input type="text" data-aksi="operasi" inputmode="numeric" autocomplete="off" maxlength="11">
+      </label>
+      <div class="tombol-lambang" data-wadah="tombol">
+        <button type="button" data-lambang="+" aria-label="+">+</button>
+        <button type="button" data-lambang="−" aria-label="−">−</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-isian-puluhan-satuan">
+    <div class="isian-berpasangan">
+      <label class="isian">Puluhan
+        <input type="text" data-aksi="puluhan" inputmode="numeric" autocomplete="off" maxlength="4">
+      </label>
+      <label class="isian">Satuan
+        <input type="text" data-aksi="satuan" inputmode="numeric" autocomplete="off" maxlength="4">
+      </label>
+    </div>
+  </template>
+
+  <template id="tpl-isian-dua-susunan">
+    <div class="dua-susunan">
+      <fieldset>
+        <legend>Susunan pertama</legend>
+        <div class="isian-berpasangan">
+          <label class="isian">Puluhan
+            <input type="text" data-aksi="puluhan-1" inputmode="numeric" autocomplete="off" maxlength="4">
+          </label>
+          <label class="isian">Satuan
+            <input type="text" data-aksi="satuan-1" inputmode="numeric" autocomplete="off" maxlength="4">
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Susunan kedua</legend>
+        <div class="isian-berpasangan">
+          <label class="isian">Puluhan
+            <input type="text" data-aksi="puluhan-2" inputmode="numeric" autocomplete="off" maxlength="4">
+          </label>
+          <label class="isian">Satuan
+            <input type="text" data-aksi="satuan-2" inputmode="numeric" autocomplete="off" maxlength="4">
+          </label>
+        </div>
+      </fieldset>
+    </div>
+  </template>
+
+  <template id="tpl-alat">
+    <div class="alat">
+      <p role="status" data-isi="memuat">Alat sedang dimuat...</p>
+      <iframe data-isi="bingkai" referrerpolicy="no-referrer" title=""></iframe>
+      <div class="kegagalan" data-isi="gagal" hidden>
+        <p>Alat belum dapat dimuat. Jawaban belum dinilai.</p>
+        <button type="button" data-aksi="ulang">Muat ulang alat</button>
+      </div>
+    </div>
+  </template>
+
+  <template id="tpl-hasil">
+    <section class="hasil" tabindex="-1">
+      <h2 data-isi="judul"></h2>
+      <p class="kunci">Kunci: <span data-isi="kunci"></span></p>
+      <h3>Pembahasan</h3>
+      <p data-isi="pembahasan"></p>
+      <div data-wadah="gambar"></div>
+      <h3>Coba pikirkan</h3>
+      <p data-isi="refleksi"></p>
+      <p>Ceritakan jawabanmu kepada orang tua. Bagian ini tidak dinilai.</p>
+      <button type="button" data-aksi="lagi">Kerjakan lagi</button>
+    </section>
+  </template>
+
+  <template id="tpl-orang-tua">
+    <section class="orang-tua">
+      <h1>Untuk orang tua</h1>
+      <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban diperiksa.</p>
+      <h2>Kemajuan</h2>
+      <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
+      <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
+      <h2>Kode pendampingan</h2>
+      <dl class="kode-pendampingan">
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan soal dan menjelaskan maksudnya, tetapi tidak memberi tahu jawaban atau langkah sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
+        <dt>P1</dt>
+        <dd>Nama bilangan dan lambang bilangan yang ditanyakan tidak dibacakan, karena kemampuan membacanya yang diukur.</dd>
+        <dt>P2</dt>
+        <dd>Nama atau arti lambang dan tanda yang ditanyakan tidak disebutkan.</dd>
+        <dt>P3</dt>
+        <dd>Orang tua tidak membilang, menghitung, atau mengukur lebih dahulu bersama anak.</dd>
+        <dt>P4</dt>
+        <dd>Orang tua boleh membacakan judul dan nama kategori, tetapi tidak membacakan banyak data, nilai data, atau hasil ukurnya.</dd>
+      </dl>
+      <h2>Hapus kemajuan</h2>
+      <p>Semua catatan latihan di perangkat ini akan hilang.</p>
+      <button type="button" class="tombol-peringatan" data-aksi="hapus">Hapus semua kemajuan</button>
+      <p role="status" data-isi="pesan-hapus"></p>
+      <dialog data-isi="dialog" aria-label="Hapus semua kemajuan?">
+        <h2>Hapus semua kemajuan?</h2>
+        <p>Catatan yang sudah dihapus tidak dapat dikembalikan.</p>
+        <div class="baris-aksi">
+          <button type="button" class="tombol-sekunder" data-aksi="batal">Batal</button>
+          <button type="button" class="tombol-peringatan" data-aksi="ya-hapus">Hapus</button>
+        </div>
+      </dialog>
+    </section>
+  </template>
+
+  <template id="tpl-kemajuan">
+    <li class="kemajuan">
+      <span class="nama-elemen" data-isi="nama"></span>
+      <span class="keterangan" data-isi="keterangan"></span>
+      <progress data-isi="batang" value="0" max="1" aria-label="Kemajuan materi"></progress>
+    </li>
+  </template>
+
+  <template id="tpl-pecahan">
+    <span class="pecahan"><span class="pecahan-visual" aria-hidden="true"><span class="pembilang" data-isi="pembilang"></span><span class="penyebut" data-isi="penyebut"></span></span><span class="pembaca-layar" data-isi="baca"></span></span>
+  </template>
+</body>
+</html>

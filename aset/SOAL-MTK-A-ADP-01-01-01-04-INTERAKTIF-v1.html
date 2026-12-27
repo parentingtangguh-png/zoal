@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-A-ADP-01-01-01-04</title>
+<style>
+*{box-sizing:border-box}
+html{background:#FFFFFF}
+body{margin:8px;color:#212121;background:#FFFFFF;font:16px sans-serif}
+main{max-width:480px;margin:auto}
+p{margin:0 0 12px;line-height:1.5}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.base svg{display:block;width:100%;height:auto}
+button{position:relative;color:#212121;background:#FFFFFF;font:inherit;cursor:pointer;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+button:focus{outline:none}
+button:focus-visible:not(.pointer-focus)::after{content:"";position:absolute;inset:3px;border:2px dashed #212121;border-radius:3px;pointer-events:none}
+button:disabled{cursor:default}
+#message{min-height:24px;margin:8px 0 6px;line-height:24px}
+.actions{display:flex;justify-content:center;gap:8px}
+.actions button,.row-controls button{min-width:96px;min-height:44px;border:2px solid #616161;border-radius:8px;padding:0 12px}
+.drag-ghost{position:fixed;z-index:10;pointer-events:none;transform:translate(-50%,-50%);margin:0}
+
+.slots,.cards{display:grid;grid-template-columns:repeat(3,92px);gap:8px;justify-content:center}
+.slots{margin-top:12px}.slot-cell{text-align:center}.number{margin-bottom:4px}
+.slot,.card,.card-look{width:92px;height:48px;border:2px solid #1565C0;border-radius:8px;background:#FFFFFF;color:#212121;display:flex;align-items:center;justify-content:center;padding:0;font:16px sans-serif}
+.slot:not(.filled){background:#F5F5F5;border:2px dashed #616161}
+.card{touch-action:none}
+.card[aria-pressed="true"]{outline:3px solid #212121;outline-offset:0}
+.card.gone{visibility:hidden}.card.drag-origin{color:transparent;border-color:transparent;outline:none;background:transparent}
+.direction{display:flex;justify-content:space-between;width:292px;margin:5px auto 12px;font-size:14px}
+</style>
+</head>
+<body>
+<main aria-describedby="alat-description">
+<p class="sr-only" id="alat-description">Gambar utama: Turus berjudul &quot;Mainan di Kelas&quot; dengan 3 kategori: Bola, Balok, dan Boneka. Alat interaktif: 3 kartu nama, yaitu Bola, Balok, dan Boneka, dan 3 tempat bernomor 1 sampai 3 yang masih kosong. Tempat 1 untuk yang paling sedikit, dan tempat 3 untuk yang paling banyak.</p>
+<p>Ketuk satu kartu nama, lalu ketuk tempat bernomor untuk meletakkannya. Kartu juga boleh digeser. Jika semua tempat sudah terisi, ketuk Selesai.</p>
+<div class="base" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 188" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-ADP-01-01-01-04</title>
+  <desc id="deskripsi">Turus berjudul "Mainan di Kelas" dengan 3 kategori: Bola, Balok, dan Boneka.</desc>
+  <rect x="0" y="0" width="320" height="188" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Mainan di Kelas</text>
+  <rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Bola</text>
+  <line x1="104" y1="44" x2="104" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="44" x2="113" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="44" x2="122" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="44" x2="131" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="68" x2="137" y2="48" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="44" x2="156" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="44" x2="165" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="174" y1="44" x2="174" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="183" y1="44" x2="183" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="150" y1="68" x2="189" y2="48" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="208" y1="44" x2="208" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="217" y1="44" x2="217" y2="72" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Balok</text>
+  <line x1="104" y1="92" x2="104" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="92" x2="113" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="92" x2="122" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="92" x2="131" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="116" x2="137" y2="96" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="92" x2="156" y2="120" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Boneka</text>
+  <line x1="104" y1="140" x2="104" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="113" y1="140" x2="113" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="122" y1="140" x2="122" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="131" y1="140" x2="131" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="98" y1="164" x2="137" y2="144" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="156" y1="140" x2="156" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="165" y1="140" x2="165" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="174" y1="140" x2="174" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="183" y1="140" x2="183" y2="168" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+</svg>
+</div>
+<div class="slots"><div class="slot-cell"><div class="number" aria-hidden="true">1</div><button type="button" class="slot" id="slot-1" aria-label="Tempat 1 kosong"></button></div><div class="slot-cell"><div class="number" aria-hidden="true">2</div><button type="button" class="slot" id="slot-2" aria-label="Tempat 2 kosong"></button></div><div class="slot-cell"><div class="number" aria-hidden="true">3</div><button type="button" class="slot" id="slot-3" aria-label="Tempat 3 kosong"></button></div></div>
+<div class="direction"><span>Paling sedikit</span><span>Paling banyak</span></div>
+<div class="cards"><button type="button" class="card" id="card-1" aria-label="Kartu Bola" aria-pressed="false">Bola</button><button type="button" class="card" id="card-2" aria-label="Kartu Balok" aria-pressed="false">Balok</button><button type="button" class="card" id="card-3" aria-label="Kartu Boneka" aria-pressed="false">Boneka</button></div>
+<div id="message" role="status" aria-live="polite"></div>
+<div class="actions"><button type="button" id="reset">Ulangi</button><button type="button" id="finish">Selesai</button></div>
+</main>
+<script>
+"use strict";
+const SOAL_ID="SOAL-MTK-A-ADP-01-01-01-04";
+
+const controls=Array.from(document.querySelectorAll('button'));
+const reset=document.getElementById('reset'),finish=document.getElementById('finish'),message=document.getElementById('message');
+let locked=false,gesture=null,ghost=null;
+const warn=()=>message.textContent='Jawabanmu belum diisi.';
+const clearMessage=()=>message.textContent='';
+function submit(answer){
+ if(locked)return;
+ locked=true;stopGesture();
+ controls.forEach(b=>b.disabled=true);
+ window.parent.postMessage({jenis:"jawaban_soal",id_soal:SOAL_ID,versi:1,jawaban:answer},"*");
+}
+document.addEventListener('keydown',()=>controls.forEach(b=>b.classList.remove('pointer-focus')),true);
+document.addEventListener('pointerdown',e=>{
+ for(const b of controls)if(b===document.activeElement || b===e.target.closest('button'))b.classList.add('pointer-focus');
+},true);
+function stopGesture(){
+ const g=gesture;gesture=null;
+ if(ghost){ghost.remove();ghost=null;}
+ if(g){g.button.classList.remove('drag-origin');if(g.button.hasPointerCapture(g.id))g.button.releasePointerCapture(g.id);}
+}
+function targetAt(e){return document.elementFromPoint(e.clientX,e.clientY)?.closest('button')||null;}
+window.addEventListener('scroll',()=>{if(gesture)gesture.scrolled=true;},{capture:true,passive:true});
+function wire(button,activate,drag){
+ button.addEventListener('pointerdown',e=>{
+  if(locked||button.disabled||gesture||!e.isPrimary||e.button!==0)return;
+  gesture={button,id:e.pointerId,x:e.clientX,y:e.clientY,sx:window.scrollX,sy:window.scrollY,scrolled:false,canDrag:!!drag&&drag.allowed()};
+  button.setPointerCapture(e.pointerId);
+ });
+ button.addEventListener('pointermove',e=>{
+  const g=gesture;if(!g||g.id!==e.pointerId||g.button!==button||!g.canDrag)return;
+  if(e.clientX===g.x&&e.clientY===g.y&&!ghost)return;
+  if(!ghost){ghost=drag.create();ghost.classList.add('drag-ghost');document.body.append(ghost);if(drag.hideOrigin)button.classList.add('drag-origin');}
+  ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';
+ });
+ button.addEventListener('pointerup',e=>{
+  const g=gesture;if(!g||g.id!==e.pointerId||g.button!==button)return;
+  const hit=targetAt(e),same=hit===button,valid=!g.scrolled&&window.scrollX===g.sx&&window.scrollY===g.sy;
+  const canDrag=g.canDrag;
+  stopGesture();
+  if(locked||!valid)return;
+  if(same){button.classList.add('pointer-focus');button.focus({preventScroll:true});activate(false);}
+  else if(canDrag&&hit&&!hit.disabled&&drag.isTarget(hit))drag.drop(hit);
+ });
+ button.addEventListener('pointercancel',e=>{if(gesture&&gesture.id===e.pointerId)stopGesture();});
+ button.addEventListener('lostpointercapture',e=>{if(gesture&&gesture.id===e.pointerId)stopGesture();});
+ button.addEventListener('click',e=>{
+  // Keyboard and assistive technology activation; pointer activation already handled above.
+  if(!locked&&!button.disabled&&e.detail===0&&!e.pointerType&&!(e.sourceCapabilities&&e.sourceCapabilities.firesTouchEvents))activate(true);
+ });
+ button.addEventListener('blur',()=>button.classList.remove('pointer-focus'));
+}
+const cards=[{"code":"K97","label":"Bola"},{"code":"K47","label":"Balok"},{"code":"K90","label":"Boneka"}];
+
+const slots=Array.from(document.querySelectorAll('.slot')),cardButtons=Array.from(document.querySelectorAll('.card'));
+let placed=Array(3).fill(null),selected=null;
+function render(){
+ slots.forEach((s,i)=>{
+  const k=placed[i];s.textContent=k===null?'':cards[k].label;s.classList.toggle('filled',k!==null);
+  s.setAttribute('aria-label','Tempat '+(i+1)+(k===null?' kosong':' berisi '+cards[k].label));
+ });
+ cardButtons.forEach((b,i)=>{
+  const gone=placed.includes(i);
+  b.classList.toggle('gone',gone);b.disabled=locked||gone;b.setAttribute('aria-pressed',String(selected===i));
+ });
+}
+function select(i){selected=selected===i?null:i;render();}
+function place(i,slot,keyboard){
+ if(placed.includes(i))return;
+ placed[slot]=i;selected=null;clearMessage();render();
+ if(keyboard)slots[slot].focus({preventScroll:true});
+}
+slots.forEach((s,i)=>wire(s,keyboard=>{
+ if(selected!==null)place(selected,i,keyboard);
+ else if(placed[i]!==null){placed[i]=null;clearMessage();render();}
+}));
+cardButtons.forEach((b,i)=>wire(b,()=>select(i),{
+ allowed:()=>!placed.includes(i),hideOrigin:true,
+ create:()=>{const el=document.createElement('div');el.className='card-look';el.textContent=cards[i].label;el.setAttribute('aria-hidden','true');return el;},
+ isTarget:hit=>slots.includes(hit),drop:hit=>place(i,slots.indexOf(hit),false)
+}));
+wire(reset,()=>{placed.fill(null);selected=null;clearMessage();render();});
+wire(finish,()=>{if(placed.includes(null)){warn();return;}submit(placed.map(i=>cards[i].code));});
+render();
+
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-A-ADP-01-01-01-04",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 266" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-PGK-02-01-01-04</title>
+  <desc id="deskripsi">Timbangan dua sisi. Di sisi kiri ada kentang, dan di sisi kanan ada tomat.</desc>
+  <rect x="0" y="0" width="440" height="266" fill="#FFFFFF" stroke="none" />
+  <polygon points="220,160 192,210 248,210" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="160" y1="210" x2="280" y2="210" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <line x1="110" y1="169" x2="330" y2="151" stroke="#212121" stroke-width="8" stroke-linecap="round" />
+  <line x1="110" y1="169" x2="110" y2="149" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="45" y="141" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="330" y1="151" x2="330" y2="131" stroke="#212121" stroke-width="5" stroke-linecap="round" />
+  <rect x="265" y="123" width="130" height="8" rx="4" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <ellipse cx="110" cy="119" rx="29" ry="21" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="98" cy="112" r="2" fill="#424242" stroke="none" />
+  <circle cx="118" cy="123" r="2" fill="#424242" stroke="none" />
+  <circle cx="127" cy="110" r="2" fill="#424242" stroke="none" />
+  <circle cx="330" cy="101" r="21" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="318,81 330,73 342,81 330,88" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <text x="110" y="242" text-anchor="middle" font-size="24" fill="#212121">Kentang</text>
+  <text x="330" y="242" text-anchor="middle" font-size="24" fill="#212121">Tomat</text>
+</svg>

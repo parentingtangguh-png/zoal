@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-BIL-11-05-02-03</title>
+  <desc id="deskripsi">Selembar kertas berbentuk lingkaran yang terbagi oleh garis menjadi bagian yang sama besar. Ada bagian yang diberi warna.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF"/>
+  <path d="M 160 120 L 90 50 A 98.99495 98.99495 0 0 1 230 50 Z" fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 160 120 L 230 50 A 98.99495 98.99495 0 0 1 230 190 Z" fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 160 120 L 230 190 A 98.99495 98.99495 0 0 1 90 190 Z" fill="#1E88E5" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 160 120 L 90 190 A 98.99495 98.99495 0 0 1 90 50 Z" fill="#FFFFFF" stroke="#212121" stroke-width="3" stroke-linejoin="round"/>
+</svg>
