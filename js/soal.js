@@ -17,7 +17,7 @@ function isiPendampingan(wadah, kode) {
   }
 }
 
-export async function siapkan({ parameter, sinyal, pemuat, simpanan }) {
+export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }) {
   const { soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya } = await pemuat.ambilSoal(parameter.id);
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   simpanan.ingatTerakhir(soal.id);
@@ -100,6 +100,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan }) {
     sudahDinilai = true;
     hapusPesan();
     simpanan.catat(soal.id, penilaian.hasil);
+    percobaan.catat(soal.id, penilaian.hasil);
     jawaban?.kunci();
     tombol.hidden = true;
     hasil = buatHasil(soal, penilaian.hasil, { pemuat, sinyal, ulang });

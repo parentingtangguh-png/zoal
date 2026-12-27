@@ -271,6 +271,7 @@
     <section class="orang-tua">
       <h1>Untuk orang tua</h1>
       <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban diperiksa.</p>
+      <div data-wadah="laporan"></div>
       <h2>Kemajuan</h2>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
       <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
@@ -300,6 +301,71 @@
         </div>
       </dialog>
     </section>
+  </template>
+
+  <template id="tpl-laporan">
+    <section class="laporan">
+      <h2>Kemampuan anak</h2>
+      <p>Laporan ini dibuat dari latihan di situs ini, bukan nilai rapor atau hasil tes resmi.</p>
+      <p class="laporan-peringatan" role="status" data-isi="peringatan-laporan" hidden>Catatan untuk laporan belum dapat disimpan di perangkat ini. Laporan dapat hilang saat halaman ditutup.</p>
+      <fieldset class="kelas">
+        <legend>Kelas untuk laporan</legend>
+        <div class="pilihan-kelas" data-wadah="kelas-laporan"></div>
+      </fieldset>
+      <div class="laporan-elemen" data-wadah="elemen-laporan"></div>
+      <details class="laporan-cara">
+        <summary>Cara membaca laporan</summary>
+        <dl>
+          <dt>Sudah menguasai:</dt>
+          <dd>semua soal untuk kemampuan itu dijawab benar.</dd>
+          <dt>Sedang belajar:</dt>
+          <dd>sebagian soal sudah benar, tetapi belum semuanya.</dd>
+          <dt>Perlu dibantu:</dt>
+          <dd>kurang dari separuh soal yang dikerjakan dijawab benar.</dd>
+          <dt>Belum cukup data:</dt>
+          <dd>kurang dari tiga soal yang dikerjakan.</dd>
+        </dl>
+        <p>Hanya jawaban pertama pada setiap soal setiap hari yang dihitung, karena kunci terlihat sesudah jawaban diperiksa. Soal yang belum benar dapat dicoba lagi pada hari lain.</p>
+        <p>Latihan yang dikerjakan sebelum laporan ini ada tidak dihitung.</p>
+      </details>
+    </section>
+  </template>
+
+  <template id="tpl-laporan-kelas">
+    <label><input type="radio" name="kelas-laporan" data-aksi="pilih-kelas"><span data-isi="kelas"></span></label>
+  </template>
+
+  <template id="tpl-laporan-elemen">
+    <details class="laporan-materi">
+      <summary>
+        <h3 data-isi="nama"></h3>
+        <span class="laporan-ringkasan" data-isi="ringkasan"></span>
+      </summary>
+      <div class="laporan-rincian" data-wadah="rincian"></div>
+    </details>
+  </template>
+
+  <template id="tpl-laporan-kosong">
+    <section class="laporan-materi laporan-kosong">
+      <h3 data-isi="nama"></h3>
+      <p data-isi="pesan"></p>
+    </section>
+  </template>
+
+  <template id="tpl-laporan-tp">
+    <section class="laporan-tp">
+      <h4 data-isi="rumusan-tp"></h4>
+      <ul class="laporan-kemampuan" data-wadah="kemampuan" role="list"></ul>
+    </section>
+  </template>
+
+  <template id="tpl-laporan-kemampuan">
+    <li>
+      <p class="laporan-rumusan" data-isi="rumusan-kemampuan"></p>
+      <p class="laporan-status" data-isi="status-kemampuan" tabindex="-1"></p>
+      <p class="laporan-hitungan" data-isi="hitungan"></p>
+      <a class="tombol-sekunder" data-aksi="berikutnya" hidden>Buka soal berikutnya</a>
+    </li>
   </template>
 
   <template id="tpl-kemajuan">

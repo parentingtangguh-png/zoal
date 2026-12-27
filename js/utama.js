@@ -1,5 +1,6 @@
 import { pemuat, GalatData } from "./data.js";
 import { simpanan } from "./simpan.js";
+import { percobaan } from "./percobaan.js";
 import { salin, cari } from "./bantu.js";
 import * as beranda from "./beranda.js";
 import * as daftar from "./daftar.js";
@@ -152,7 +153,7 @@ async function jalankan(id, letak, pertama = false, sudahOtomatis = false) {
   }
   try {
     halaman.hasil = await rute.halaman.siapkan({
-      parameter, saringan, sinyal: halaman.pengendali.signal, pemuat, simpanan
+      parameter, saringan, sinyal: halaman.pengendali.signal, pemuat, simpanan, percobaan
     });
     // Hasil terlambat tetap perlu dibersihkan, tetapi tidak boleh dipasang.
     if (aktif !== halaman) { bersihkan(halaman); return; }

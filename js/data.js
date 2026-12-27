@@ -12,6 +12,7 @@ const BAGIAN_TP = "MTK-[ABC]-(?:BIL|ALJ|PGK|GEO|ADP)-[0-9]{2}";
 const BAGIAN_SOAL = `SOAL-${BAGIAN_TP}(?:-[0-9]{2}){3}`;
 const AKHIR = "(?![\\s\\S])";
 const POLA_TP = new RegExp(`^TP-${BAGIAN_TP}${AKHIR}`);
+const POLA_INDIKATOR = new RegExp(`^IND-${BAGIAN_TP}(?:-[0-9]{2}){2}${AKHIR}`);
 const POLA_SOAL = new RegExp(`^${BAGIAN_SOAL}${AKHIR}`);
 const POLA_ASET = new RegExp(`^(${BAGIAN_SOAL})-(?:(STATIS|PILIHAN-[A-D]|PEMBAHASAN)-v([0-9]+)\\.svg|(INTERAKTIF)-v([0-9]+)\\.html)${AKHIR}`);
 const POLA_VERSI = /^[0-9a-f]{12}(?![\s\S])/;
@@ -91,6 +92,33 @@ function periksaRingkas(soal, idTp, bagian) {
   }
 }
 
+function idIndikatorSoal(id) { return `IND-${id.split("-").slice(1, -1).join("-")}`; }
+
+function periksaIndikator(tp, bagian) {
+  wajib(daftar(tp.indikator), bagian, "daftar indikator tidak sah atau kosong");
+  const id = [];
+  for (const [i, indikator] of tp.indikator.entries()) {
+    const letak = `${bagian}[${i}]`;
+    lengkap(indikator, ["id", "rumusan"], letak);
+    wajib(cocok(POLA_INDIKATOR, indikator.id) && idTpSoal(indikator.id) === tp.id, `${letak}.id`, "ID indikator tidak sesuai TP");
+    wajib(teks(indikator.rumusan), `${letak}.rumusan`, "rumusan tidak sah");
+    wajib(i === 0 || id[i - 1] < indikator.id, `${letak}.id`, "ID indikator tidak urut atau berulang");
+    id.push(indikator.id);
+  }
+  const harus = [...new Set(tp.soal.map(soal => idIndikatorSoal(soal.id)))].sort();
+  wajib(id.length === harus.length && id.every((nilai, i) => nilai === harus[i]), bagian, "kumpulan ID indikator tidak sama dengan soal");
+}
+
+function samaNilai(a, b) {
+  if (a === b) return true;
+  if (Array.isArray(a) || Array.isArray(b)) {
+    return Array.isArray(a) && Array.isArray(b) && a.length === b.length && a.every((nilai, i) => samaNilai(nilai, b[i]));
+  }
+  if (!objek(a) || !objek(b)) return false;
+  const kunci = Object.keys(a);
+  return kunci.length === Object.keys(b).length && kunci.every(k => milik(b, k) && samaNilai(a[k], b[k]));
+}
+
 function periksaIndeks(indeks) {
   lengkap(indeks, ["skema", "versi_data", "jumlah_soal", "fase"], "indeks");
   wajib(indeks.skema === 1, "indeks.skema", "skema harus 1");
@@ -98,6 +126,7 @@ function periksaIndeks(indeks) {
   wajib(bilangan(indeks.jumlah_soal), "indeks.jumlah_soal", "jumlah tidak sah");
   wajib(Array.isArray(indeks.fase), "indeks.fase", "harus berupa daftar");
   const faseDitemui = new Set(), tpDitemui = new Set(), soalDitemui = new Set();
+  let denganIndikator = null;
   for (const [i, fase] of indeks.fase.entries()) {
     const bf = `indeks.fase[${i}]`;
     lengkap(fase, ["kode", "elemen"], bf);
@@ -125,6 +154,10 @@ function periksaIndeks(indeks) {
           wajib(!soalDitemui.has(soal.id), `${bs}.id`, "ID soal berulang");
           soalDitemui.add(soal.id);
         }
+        const adaIndikator = milik(tp, "indikator");
+        if (denganIndikator === null) denganIndikator = adaIndikator;
+        wajib(denganIndikator === adaIndikator, `${bt}.indikator`, "keberadaan indikator antar-TP tidak konsisten");
+        if (adaIndikator) periksaIndikator(tp, `${bt}.indikator`);
       }
     }
   }
@@ -262,6 +295,9 @@ function periksaTp(tp, ringkasan) {
     rusak(`${bagian}.soal`, "daftar ID soal berbeda dari indeks", { segarkan: true });
   }
   if (tp.rumusan !== ringkasan.rumusan) rusak(`${bagian}.rumusan`, "rumusan TP berbeda dari indeks", { segarkan: true });
+  if (milik(tp, "indikator") !== milik(ringkasan, "indikator") || !samaNilai(tp.indikator, ringkasan.indikator)) {
+    rusak(`${bagian}.indikator`, "indikator TP berbeda dari indeks", { segarkan: true });
+  }
   for (const [i, soal] of tp.soal.entries()) {
     periksaSoal(soal, tp.id, `${bagian}.soal[${i}]`);
     for (const kunci of ["kelas", "bentuk", "kesulitan"]) if (soal[kunci] !== ringkasan.soal[i][kunci]) rusak(`${bagian}.soal[${i}].${kunci}`, "nilai berbeda dari indeks", { segarkan: true });

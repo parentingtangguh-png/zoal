@@ -1,6 +1,7 @@
 import { salin, cari } from "./bantu.js";
+import { buatLaporan, laporanTidakTersedia } from "./laporan.js";
 
-export async function siapkan({ sinyal, pemuat, simpanan }) {
+export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
   const indeks = await pemuat.ambilIndeks();
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   const unsur = salin("tpl-orang-tua");
@@ -77,7 +78,9 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
   function konfirmasi() {
     if (!terbuka || menghapus || dihentikan || sinyal.aborted) return;
     menghapus = true;
-    const berhasil = simpanan.hapusSemua();
+    const kemajuanTerhapus = simpanan.hapusSemua();
+    const percobaanTerhapus = percobaan.hapusSemua();
+    const berhasil = kemajuanTerhapus && percobaanTerhapus;
     tutup();
     pesan.textContent = berhasil
       ? "Semua kemajuan sudah dihapus."
@@ -94,11 +97,23 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
   document.addEventListener("keydown", papanKetik);
   sinyal.addEventListener("abort", selesai, { once: true });
 
+  let laporan;
+  const wadahLaporan = cari(unsur, "wadah", "laporan");
+  try {
+    laporan = buatLaporan({ indeks, simpanan, percobaan, sinyal });
+    wadahLaporan.append(laporan.unsur);
+  } catch (galat) {
+    laporan?.selesai();
+    console.error(galat);
+    wadahLaporan.replaceChildren(laporanTidakTersedia());
+  }
+
   function selesai() {
     if (dihentikan) return;
     dihentikan = true;
     tutup(false);
     berhenti();
+    laporan?.selesai();
     hapus.removeEventListener("click", buka);
     batal.removeEventListener("click", batalkan);
     ya.removeEventListener("click", konfirmasi);

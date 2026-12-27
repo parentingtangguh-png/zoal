@@ -397,3 +397,41 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
   .pilihan:has(input:disabled), button:disabled, a[aria-disabled="true"] { border: 2px dashed GrayText; }
   .hasil[data-status], .kegagalan, .pesan-isian { border: 2px solid CanvasText; }
 }
+
+/* Laporan kemampuan di halaman orang tua. */
+.laporan { overflow-wrap: anywhere; }
+.laporan-peringatan { padding: var(--jarak-kecil) var(--jarak); border-inline-start: 4px solid var(--jingga); background: var(--jingga-muda); color: var(--jingga); }
+.laporan-elemen { display: grid; gap: var(--jarak-kecil); }
+.laporan-materi, .laporan-cara { border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--putih); min-width: 0; }
+.laporan summary { padding: var(--jarak); min-height: var(--ketuk); cursor: pointer; color: var(--biru); font-weight: 700; border-radius: var(--sudut); }
+.laporan summary h3 { display: inline; margin: 0; }
+.laporan-ringkasan { display: block; margin-block-start: .3rem; color: var(--tinta-lembut); font-weight: 400; }
+.laporan-kosong { padding: var(--jarak); }
+.laporan-kosong p { margin: 0; color: var(--tinta-lembut); }
+.laporan-rincian { padding: 0 var(--jarak) var(--jarak); }
+.laporan-tp { border-block-start: 2px solid var(--garis); padding-block-start: var(--jarak); }
+.laporan-tp + .laporan-tp { margin-block-start: var(--jarak); }
+.laporan-tp h4 { font-size: 1rem; line-height: 1.35; margin: 0 0 var(--jarak-kecil); }
+.laporan-kemampuan { list-style: none; padding: 0; }
+.laporan-kemampuan > li { padding: var(--jarak-kecil) 0 var(--jarak); border-block-end: 1px solid var(--garis); }
+.laporan-kemampuan > li:last-child { border-block-end: 0; padding-block-end: 0; }
+.laporan-rumusan { margin-block-end: var(--jarak-kecil); }
+.laporan-status { display: flex; align-items: center; gap: var(--jarak-kecil); margin: 0 0 .2rem; font-weight: 700; color: var(--tinta-lembut); }
+.laporan-status::before { content: ""; display: inline-block; inline-size: .8rem; block-size: .8rem; flex: 0 0 auto; border: 2px solid currentColor; }
+.laporan-status[data-status="belum-cukup"]::before { border-radius: 50%; }
+.laporan-status[data-status="menguasai"] { color: var(--hijau); }
+.laporan-status[data-status="menguasai"]::before { border-inline-start: 0; border-block-start: 0; inline-size: .5rem; transform: rotate(45deg); margin-inline: .15rem; }
+.laporan-status[data-status="sedang-belajar"] { color: var(--biru); }
+.laporan-status[data-status="perlu-dibantu"] { color: var(--jingga); }
+.laporan-status[data-status="perlu-dibantu"]::before { transform: rotate(45deg) scale(.8); }
+.laporan-hitungan { margin: 0 0 var(--jarak-kecil); color: var(--tinta-lembut); }
+.laporan-kemampuan a { max-width: 100%; }
+.laporan-cara { margin-block-start: var(--jarak); }
+.laporan-cara > :not(summary) { margin-inline: var(--jarak); }
+.laporan-cara dl { margin-block: 0 var(--jarak); }
+.laporan-cara dt { font-weight: 700; }
+.laporan-cara dd { margin: .2rem 0 var(--jarak-kecil); }
+@media (forced-colors: active) {
+  .laporan-materi, .laporan-cara, .laporan-tp, .laporan-kemampuan > li, .laporan-peringatan { border-color: CanvasText; }
+  .laporan-status[data-status] { color: CanvasText; }
+}
