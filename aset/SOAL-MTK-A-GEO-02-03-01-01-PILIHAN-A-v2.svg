@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-02-03-01-01</title>
+  <desc id="deskripsi">Sebuah topi ulang tahun.</desc>
+  <defs><linearGradient id="badan" gradientUnits="userSpaceOnUse" x1="66" y1="0" x2="174" y2="0"><stop offset="0" stop-color="#8E24AA"/><stop offset="0.3" stop-color="#C77FD8"/><stop offset="0.65" stop-color="#8E24AA"/><stop offset="1" stop-color="#591270"/></linearGradient></defs>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <ellipse cx="120" cy="161" rx="54" ry="16" fill="url(#badan)" stroke="#212121" stroke-width="3" />
+  <polygon points="120,27 66,159 174,159" fill="url(#badan)" stroke="none" />
+  <line x1="120" y1="27" x2="66" y2="159" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="120" y1="27" x2="174" y2="159" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <circle cx="116" cy="73" r="6" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <circle cx="134" cy="105" r="6" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <circle cx="100" cy="115" r="6" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <circle cx="124" cy="145" r="6" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Topi ulang tahun</text>
+</svg>

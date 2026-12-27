@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-02-02-01-02</title>
+  <desc id="deskripsi">Sebuah bangun ruang berwarna biru.</desc>
+  <defs><radialGradient id="bola" gradientUnits="userSpaceOnUse" cx="94.1" cy="70.4" r="107.3"><stop offset="0" stop-color="#7DBFF7"/><stop offset="0.45" stop-color="#1E88E5"/><stop offset="1" stop-color="#0F559A"/></radialGradient></defs>
+  <rect x="0" y="0" width="240" height="200" fill="#FFFFFF" stroke="none" />
+  <circle cx="120" cy="100" r="74" fill="url(#bola)" stroke="none" />
+  <circle cx="120" cy="100" r="74" fill="none" stroke="#212121" stroke-width="3" />
+</svg>

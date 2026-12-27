@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-02-03-01-05</title>
+  <desc id="deskripsi">Sebuah batu bata.</desc>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <rect x="23" y="89" width="150" height="54" fill="#C62828" stroke="#212121" stroke-width="3" />
+  <polygon points="23,89 67,45 217,45 173,89" fill="#EF7F7F" stroke="#212121" stroke-width="3" />
+  <polygon points="173,89 217,45 217,99 173,143" fill="#8E1717" stroke="#212121" stroke-width="3" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Batu bata</text>
+</svg>

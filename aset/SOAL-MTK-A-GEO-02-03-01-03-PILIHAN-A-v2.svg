@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 216" font-family="sans-serif" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-A-GEO-02-03-01-03</title>
+  <desc id="deskripsi">Sebuah jeruk.</desc>
+  <defs><radialGradient id="bola" gradientUnits="userSpaceOnUse" cx="97.6" cy="74.4" r="92.8"><stop offset="0" stop-color="#FFC26B"/><stop offset="0.45" stop-color="#FB8C00"/><stop offset="1" stop-color="#B25900"/></radialGradient></defs>
+  <rect x="0" y="0" width="240" height="216" fill="#FFFFFF" stroke="none" />
+  <circle cx="120" cy="100" r="64" fill="url(#bola)" stroke="none" />
+  <circle cx="120" cy="100" r="64" fill="none" stroke="#212121" stroke-width="3" />
+  <line x1="120" y1="35" x2="123" y2="22" stroke="#212121" stroke-width="4" stroke-linecap="round" />
+  <polygon points="123,28 142,16 148,30" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <text x="120" y="204" text-anchor="middle" font-size="24" fill="#212121">Jeruk</text>
+</svg>
