@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 384" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-GEO-02-02-01-04</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna jingga dengan titik-titik bantu yang jaraknya sama. Di bawahnya ada salah satu jawaban yang benar. Cara 1 memakai satu segitiga siku-siku yang tinggi dengan sudut siku-siku di kanan bawah, dua persegi panjang mendatar, dan satu segitiga siku-siku yang tinggi dengan sudut siku-siku di kiri bawah. Cara 2 memakai satu segitiga siku-siku yang tinggi dengan sudut siku-siku di kanan bawah, dua persegi panjang tegak, dan satu segitiga siku-siku yang tinggi dengan sudut siku-siku di kiri bawah.</desc>
+  <rect x="0" y="0" width="320" height="384" fill="#FFFFFF" stroke="none" />
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF" stroke="none" />
+  <polygon points="100,60 220,60 280,180 40,180" fill="#FB8C00" stroke="#212121" stroke-width="4" />
+  <circle cx="100" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="160" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="220" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="100" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="160" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="220" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="40" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="100" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="160" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="220" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="280" cy="180" r="4" fill="#424242" stroke="none" />
+  <text x="160" y="262" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Salah satu jawaban yang benar</text>
+  <text x="80" y="290" font-size="20" fill="#212121" text-anchor="middle" font-family="sans-serif">Cara 1</text>
+  <polygon points="46,302 46,370 12,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="46,302 114,302 114,336 46,336" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="46,336 114,336 114,370 46,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="114,302 148,370 114,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="46,302 114,302 148,370 12,370" fill="none" stroke="#212121" stroke-width="4" />
+  <text x="240" y="290" font-size="20" fill="#212121" text-anchor="middle" font-family="sans-serif">Cara 2</text>
+  <polygon points="206,302 206,370 172,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="206,302 240,302 240,370 206,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="240,302 274,302 274,370 240,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="274,302 308,370 274,370" fill="#CE93D8" stroke="#212121" stroke-width="2" />
+  <polygon points="206,302 274,302 308,370 172,370" fill="none" stroke="#212121" stroke-width="4" />
+</svg>

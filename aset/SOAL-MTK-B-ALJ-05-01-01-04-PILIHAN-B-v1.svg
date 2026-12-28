@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 94" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-05-01-01-04</title>
+  <desc id="deskripsi">Satu kotak berisi stiker.</desc>
+  <rect x="0" y="0" width="120" height="94" fill="#FFFFFF" stroke="none" />
+  <rect x="18" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="34,10 37,17 45,17 39,23 41,31 34,26 27,31 29,23 23,17 31,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="60,10 63,17 71,17 65,23 67,31 60,26 53,31 55,23 49,17 57,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="86,10 89,17 97,17 91,23 93,31 86,26 79,31 81,23 75,17 83,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="34,36 37,43 45,43 39,49 41,57 34,52 27,57 29,49 23,43 31,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="60,36 63,43 71,43 65,49 67,57 60,52 53,57 55,49 49,43 57,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="86,36 89,43 97,43 91,49 93,57 86,52 79,57 81,49 75,43 83,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="34,62 37,69 45,69 39,75 41,83 34,78 27,83 29,75 23,69 31,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+</svg>

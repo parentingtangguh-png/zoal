@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-24-01-02-05</title>
+  <desc>Selembar kertas yang dibagi menjadi beberapa bagian. Sebagian diberi warna.</desc>
+  <rect x="0" y="0" width="340" height="140" fill="#FFFFFF"/>
+  <rect x="50" y="10" width="80" height="40" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="130" y="10" width="80" height="40" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="210" y="10" width="80" height="40" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="50" y="50" width="80" height="40" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="130" y="50" width="80" height="40" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="210" y="50" width="80" height="40" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="50" y="90" width="80" height="40" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="130" y="90" width="80" height="40" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="210" y="90" width="80" height="40" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 94" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-03-01-01-03</title>
+  <desc id="deskripsi">Empat kotak dari kiri ke kanan. Setiap kotak berisi donat, dan banyaknya berubah menurut pola.</desc>
+  <rect x="0" y="0" width="368" height="94" fill="#FFFFFF" stroke="none" />
+  <rect x="4" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="46" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="72" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="164" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="164" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="164" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="164" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="138" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="188" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="230" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="230" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="256" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="256" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="230" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="230" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="256" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="256" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="73" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="73" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="280" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="322" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="322" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="348" cy="21" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="348" cy="21" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="322" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="322" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="348" cy="47" r="11" fill="#8D6E63" stroke="#212121" stroke-width="2" />
+  <circle cx="348" cy="47" r="4" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+</svg>

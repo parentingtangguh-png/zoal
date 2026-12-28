@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 688" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-02-01-06</title>
+<desc>Bagian atas: Tabel berjudul &quot;Hadiah Lomba&quot; dengan kolom &quot;Hadiah&quot; dan &quot;Banyak hadiah&quot;. Isinya 6 baris: Buku, Pensil, Bola, Topi, Gelas, dan Baju. Bagian bawah, jawaban yang benar: diagram gambar berjudul &quot;Hadiah Lomba&quot; yang sudah terisi, yaitu Buku 10, Pensil 9, Bola 5, Topi 8, Gelas 7, dan Baju 6.</desc>
+<rect width="320" height="688" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="324" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Hadiah Lomba</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="280" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="314" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Hadiah</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak hadiah</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Buku</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">10</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Pensil</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">9</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Bola</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">5</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Topi</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">8</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="261" font-size="17" fill="#212121" text-anchor="start">Gelas</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="261" font-size="19" fill="#212121" text-anchor="middle">7</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="301" font-size="17" fill="#212121" text-anchor="start">Baju</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="301" font-size="19" fill="#212121" text-anchor="middle">6</ns0:text>
+
+<text x="160" y="346" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="379" font-size="18" fill="#212121" text-anchor="middle">Hadiah Lomba</text>
+<rect x="4" y="390" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+<line x1="4" y1="438" x2="316" y2="438" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="486" x2="316" y2="486" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="534" x2="316" y2="534" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="582" x2="316" y2="582" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="630" x2="316" y2="630" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="88" y1="390" x2="88" y2="678" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="420" font-size="16" fill="#212121" text-anchor="start">Buku</text>
+<rect x="99" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="101" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="121" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="123" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="143" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="145" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="165" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="167" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="187" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="189" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="209" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="211" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="231" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="233" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="253" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="255" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="275" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="277" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<rect x="297" y="406" width="12" height="16" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="299" y="409" width="8" height="4" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<text x="12" y="468" font-size="16" fill="#212121" text-anchor="start">Pensil</text>
+<rect x="96" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="109,459 114,462 109,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="118" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="131,459 136,462 131,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="140" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="153,459 158,462 153,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="162" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="175,459 180,462 175,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="184" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="197,459 202,462 197,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="206" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="219,459 224,462 219,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="228" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="241,459 246,462 241,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="250" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="263,459 268,462 263,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<rect x="272" y="459" width="13" height="6" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="285,459 290,462 285,465" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<text x="12" y="516" font-size="16" fill="#212121" text-anchor="start">Bola</text>
+<circle cx="105" cy="510" r="8" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<ellipse cx="105" cy="510" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1" />
+<line x1="97" y1="510" x2="113" y2="510" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="127" cy="510" r="8" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<ellipse cx="127" cy="510" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1" />
+<line x1="119" y1="510" x2="135" y2="510" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="149" cy="510" r="8" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<ellipse cx="149" cy="510" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1" />
+<line x1="141" y1="510" x2="157" y2="510" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="171" cy="510" r="8" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<ellipse cx="171" cy="510" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1" />
+<line x1="163" y1="510" x2="179" y2="510" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="193" cy="510" r="8" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<ellipse cx="193" cy="510" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1" />
+<line x1="185" y1="510" x2="201" y2="510" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="564" font-size="16" fill="#212121" text-anchor="start">Topi</text>
+<ellipse cx="105" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="100,562 100,556 103,552 107,552 110,556 110,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="127" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="122,562 122,556 125,552 129,552 132,556 132,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="149" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="144,562 144,556 147,552 151,552 154,556 154,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="171" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="166,562 166,556 169,552 173,552 176,556 176,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="193" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="188,562 188,556 191,552 195,552 198,556 198,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="215" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="210,562 210,556 213,552 217,552 220,556 220,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="237" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="232,562 232,556 235,552 239,552 242,556 242,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<ellipse cx="259" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="254,562 254,556 257,552 261,552 264,556 264,562" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="612" font-size="16" fill="#212121" text-anchor="start">Gelas</text>
+<polygon points="99,598 111,598 109,614 101,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="100,602 110,602 109,612 101,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="121,598 133,598 131,614 123,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="122,602 132,602 131,612 123,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="143,598 155,598 153,614 145,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="144,602 154,602 153,612 145,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="165,598 177,598 175,614 167,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="166,602 176,602 175,612 167,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="187,598 199,598 197,614 189,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="188,602 198,602 197,612 189,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="209,598 221,598 219,614 211,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="210,602 220,602 219,612 211,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="231,598 243,598 241,614 233,614" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+<polygon points="232,602 242,602 241,612 233,612" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<text x="12" y="660" font-size="16" fill="#212121" text-anchor="start">Baju</text>
+<polygon points="102,646 108,646 114,650 111,654 109,653 109,662 101,662 101,653 99,654 96,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<polygon points="124,646 130,646 136,650 133,654 131,653 131,662 123,662 123,653 121,654 118,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<polygon points="146,646 152,646 158,650 155,654 153,653 153,662 145,662 145,653 143,654 140,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<polygon points="168,646 174,646 180,650 177,654 175,653 175,662 167,662 167,653 165,654 162,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<polygon points="190,646 196,646 202,650 199,654 197,653 197,662 189,662 189,653 187,654 184,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<polygon points="212,646 218,646 224,650 221,654 219,653 219,662 211,662 211,653 209,654 206,650" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+</svg>

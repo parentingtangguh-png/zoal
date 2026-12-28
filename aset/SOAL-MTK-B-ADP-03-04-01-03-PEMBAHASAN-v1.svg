@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 652" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-04-01-03</title>
+<desc>Bagian atas: Tabel berjudul &quot;Lama Mengerjakan Tugas&quot; dengan kolom &quot;Nama&quot; dan &quot;Lama (menit)&quot;. Isinya 4 baris: Dewi, Bayu, Nina, dan Agus. Bagian bawah, jawaban yang benar: diagram batang berjudul &quot;Lama Mengerjakan Tugas&quot; yang sudah terisi, yaitu Dewi 13, Bayu 8, Nina 15, dan Agus 11.</desc>
+<rect width="320" height="652" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="244" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Lama Mengerjakan Tugas</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Nama</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Lama (menit)</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Dewi</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">13</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Bayu</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">8</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Nina</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">15</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Agus</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">11</ns0:text>
+
+<text x="160" y="266" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="299" font-size="18" fill="#212121" text-anchor="middle">Lama Mengerjakan Tugas</text>
+<text x="8" y="321" font-size="13" fill="#212121" text-anchor="start">Lama (menit)</text>
+<line x1="36" y1="588" x2="314" y2="588" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="570" x2="314" y2="570" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="552" x2="314" y2="552" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="534" x2="314" y2="534" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="516" x2="314" y2="516" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="498" x2="314" y2="498" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="480" x2="314" y2="480" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="462" x2="314" y2="462" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="444" x2="314" y2="444" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="426" x2="314" y2="426" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="408" x2="314" y2="408" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="390" x2="314" y2="390" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="372" x2="314" y2="372" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="354" x2="314" y2="354" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="336" x2="314" y2="336" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<text x="20" y="610" font-size="12" fill="#212121" text-anchor="middle">0</text>
+<text x="20" y="592" font-size="12" fill="#212121" text-anchor="middle">1</text>
+<text x="20" y="574" font-size="12" fill="#212121" text-anchor="middle">2</text>
+<text x="20" y="556" font-size="12" fill="#212121" text-anchor="middle">3</text>
+<text x="20" y="538" font-size="12" fill="#212121" text-anchor="middle">4</text>
+<text x="20" y="520" font-size="12" fill="#212121" text-anchor="middle">5</text>
+<text x="20" y="502" font-size="12" fill="#212121" text-anchor="middle">6</text>
+<text x="20" y="484" font-size="12" fill="#212121" text-anchor="middle">7</text>
+<text x="20" y="466" font-size="12" fill="#212121" text-anchor="middle">8</text>
+<text x="20" y="448" font-size="12" fill="#212121" text-anchor="middle">9</text>
+<text x="20" y="430" font-size="12" fill="#212121" text-anchor="middle">10</text>
+<text x="20" y="412" font-size="12" fill="#212121" text-anchor="middle">11</text>
+<text x="20" y="394" font-size="12" fill="#212121" text-anchor="middle">12</text>
+<text x="20" y="376" font-size="12" fill="#212121" text-anchor="middle">13</text>
+<text x="20" y="358" font-size="12" fill="#212121" text-anchor="middle">14</text>
+<text x="20" y="340" font-size="12" fill="#212121" text-anchor="middle">15</text>
+<rect x="52" y="372" width="40" height="234" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<rect x="121" y="462" width="40" height="144" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<rect x="190" y="336" width="40" height="270" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<rect x="259" y="408" width="40" height="198" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<line x1="36" y1="332" x2="36" y2="606" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<line x1="36" y1="606" x2="314" y2="606" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="72" y="624" font-size="14" fill="#212121" text-anchor="middle">Dewi</text>
+<text x="141" y="624" font-size="14" fill="#212121" text-anchor="middle">Bayu</text>
+<text x="210" y="624" font-size="14" fill="#212121" text-anchor="middle">Nina</text>
+<text x="279" y="624" font-size="14" fill="#212121" text-anchor="middle">Agus</text>
+<text x="175" y="644" font-size="13" fill="#212121" text-anchor="middle">Nama</text>
+</svg>

@@ -5,6 +5,7 @@ import { buatHasil } from "./hasil.js";
 import { buatAlat } from "./alat.js";
 import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
+import { duaCaraSah, buatCeklis } from "./ceklis.js";
 
 function isiPendampingan(wadah, kode) {
   const panduan = salin("tpl-orang-tua");
@@ -58,7 +59,8 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const pesan = cari(unsur, "isi", "pesan");
   const tombol = cari(unsur, "aksi", "periksa");
   const wadahHasil = cari(unsur, "wadah", "hasil");
-  let sudahDinilai = false, ditinggalkan = false, hasil, pengatur, alat;
+  const wadahCeklis = cari(unsur, "wadah", "ceklis");
+  let sudahDinilai = false, ditinggalkan = false, hasil, pengatur, alat, ceklis;
   if (soal.alat) {
     cari(unsur, "isi", "petunjuk").hidden = true;
     if (mengirim) form.hidden = true;
@@ -85,6 +87,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     if (!sudahDinilai || ditinggalkan || sinyal.aborted) return;
     hasil?.selesai();
     hasil = undefined;
+    ceklis?.selesai();
+    ceklis = undefined;
+    wadahCeklis.replaceChildren();
     wadahHasil.replaceChildren();
     hapusPesan();
     jawaban?.kosongkan();
@@ -112,6 +117,30 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
 
   function terimaJawaban(isi) {
     if (sudahDinilai || ditinggalkan || sinyal.aborted || !mengirim) return;
+    if (soal.jawaban.jenis === "rubrik") {
+      if (!duaCaraSah(isi)) {
+        alat.gagalkan();
+        console.error(soal.id);
+      } else if (!ceklis) {
+        ceklis = buatCeklis(soal, { nilai: daftar => {
+          if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
+          const penilaian = nilaiJawaban(soal, daftar);
+          if (penilaian.hasil === "belum") ceklis.beriPesan(penilaian.pesan, penilaian.bagian);
+          else if (penilaian.hasil === "tidak-sah") {
+            ceklis.beriPesan("Jawaban tidak dapat dinilai. Muat ulang halaman ini.");
+            console.error(soal.id);
+          } else {
+            ceklis.kunci();
+            tampilkanHasil(penilaian);
+          }
+        } });
+        wadahCeklis.append(ceklis.unsur);
+        ceklis.unsur.focus({ preventScroll: true });
+        const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        ceklis.unsur.scrollIntoView({ block: "start", behavior: gerak ? "auto" : "smooth" });
+      }
+      return;
+    }
     const penilaian = nilaiJawaban(soal, isi);
     if (penilaian.hasil === "benar" || penilaian.hasil === "salah") tampilkanHasil(penilaian);
     else {
@@ -173,5 +202,6 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     jawaban?.selesai();
     alat?.selesai();
     hasil?.selesai();
+    ceklis?.selesai();
   } };
 }

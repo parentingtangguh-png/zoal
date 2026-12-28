@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 110" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-25-01-01-01</title>
+  <desc>Kertas yang dibagi menjadi beberapa bagian yang sama besar. Sebagian diberi warna.</desc>
+  <rect x="0" y="0" width="340" height="110" fill="#FFFFFF"/>
+  <rect x="20" y="10" width="30" height="90" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="50" y="10" width="30" height="90" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="80" y="10" width="30" height="90" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="110" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="140" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="170" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="200" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="230" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="260" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="290" y="10" width="30" height="90" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+</svg>

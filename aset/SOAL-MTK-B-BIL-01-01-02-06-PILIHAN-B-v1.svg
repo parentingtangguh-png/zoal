@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 224" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-01-01-02-06</title>
+  <desc>Kartu nilai yang tersusun berbaris menurut nilainya.</desc>
+  <rect x="0" y="0" width="340" height="224" fill="#FFFFFF"/>
+  <rect x="8" y="42" width="60" height="36" rx="6" fill="#F8BBD0" stroke="#212121" stroke-width="2"/>
+  <text x="38" y="66" text-anchor="middle" font-size="18" fill="#212121">1.000</text>
+  <rect x="74" y="42" width="60" height="36" rx="6" fill="#F8BBD0" stroke="#212121" stroke-width="2"/>
+  <text x="104" y="66" text-anchor="middle" font-size="18" fill="#212121">1.000</text>
+  <rect x="140" y="42" width="60" height="36" rx="6" fill="#F8BBD0" stroke="#212121" stroke-width="2"/>
+  <text x="170" y="66" text-anchor="middle" font-size="18" fill="#212121">1.000</text>
+  <rect x="206" y="42" width="60" height="36" rx="6" fill="#F8BBD0" stroke="#212121" stroke-width="2"/>
+  <text x="236" y="66" text-anchor="middle" font-size="18" fill="#212121">1.000</text>
+  <rect x="272" y="42" width="60" height="36" rx="6" fill="#F8BBD0" stroke="#212121" stroke-width="2"/>
+  <text x="302" y="66" text-anchor="middle" font-size="18" fill="#212121">1.000</text>
+  <rect x="8" y="94" width="60" height="36" rx="6" fill="#C5E1A5" stroke="#212121" stroke-width="2"/>
+  <text x="38" y="118" text-anchor="middle" font-size="18" fill="#212121">10</text>
+  <rect x="74" y="94" width="60" height="36" rx="6" fill="#C5E1A5" stroke="#212121" stroke-width="2"/>
+  <text x="104" y="118" text-anchor="middle" font-size="18" fill="#212121">10</text>
+  <rect x="8" y="146" width="60" height="36" rx="6" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+  <text x="38" y="170" text-anchor="middle" font-size="18" fill="#212121">1</text>
+  <rect x="74" y="146" width="60" height="36" rx="6" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+  <text x="104" y="170" text-anchor="middle" font-size="18" fill="#212121">1</text>
+  <rect x="140" y="146" width="60" height="36" rx="6" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+  <text x="170" y="170" text-anchor="middle" font-size="18" fill="#212121">1</text>
+  <rect x="206" y="146" width="60" height="36" rx="6" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+  <text x="236" y="170" text-anchor="middle" font-size="18" fill="#212121">1</text>
+</svg>

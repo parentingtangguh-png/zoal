@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 424" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-02-01-02</title>
+<desc>Bagian atas: Tabel berjudul &quot;Buah yang Dibeli Tini&quot; dengan kolom &quot;Buah&quot; dan &quot;Banyak buah&quot;. Isinya 3 baris: Jeruk, Apel, dan Pisang. Bagian bawah, jawaban yang benar: diagram gambar berjudul &quot;Buah yang Dibeli Tini&quot; yang sudah terisi, yaitu Jeruk 7, Apel 5, dan Pisang 9.</desc>
+<rect width="320" height="424" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="204" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Buah yang Dibeli Tini</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="160" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Buah</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak buah</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Jeruk</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">7</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Apel</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">5</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Pisang</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">9</ns0:text>
+
+<text x="160" y="226" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="259" font-size="18" fill="#212121" text-anchor="middle">Buah yang Dibeli Tini</text>
+<rect x="4" y="270" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+<line x1="4" y1="318" x2="316" y2="318" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="366" x2="316" y2="366" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="88" y1="270" x2="88" y2="414" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="300" font-size="16" fill="#212121" text-anchor="start">Jeruk</text>
+<circle cx="106" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="106" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="100" y1="294" x2="112" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="103" y1="289" x2="109" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="103" y1="299" x2="109" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="130" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="130" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="124" y1="294" x2="136" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="127" y1="289" x2="133" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="127" y1="299" x2="133" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="154" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="154" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="148" y1="294" x2="160" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="151" y1="289" x2="157" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="151" y1="299" x2="157" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="178" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="178" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="172" y1="294" x2="184" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="175" y1="289" x2="181" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="175" y1="299" x2="181" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="202" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="202" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="196" y1="294" x2="208" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="199" y1="289" x2="205" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="199" y1="299" x2="205" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="226" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="226" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="220" y1="294" x2="232" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="223" y1="289" x2="229" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="223" y1="299" x2="229" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<circle cx="250" cy="294" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+<circle cx="250" cy="294" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<line x1="244" y1="294" x2="256" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="247" y1="289" x2="253" y2="299" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="247" y1="299" x2="253" y2="289" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="348" font-size="16" fill="#212121" text-anchor="start">Apel</text>
+<circle cx="106" cy="344" r="7" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="106,338 112,332 112,338" fill="#43A047" stroke="#212121" stroke-width="1" />
+<circle cx="130" cy="344" r="7" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="130,338 136,332 136,338" fill="#43A047" stroke="#212121" stroke-width="1" />
+<circle cx="154" cy="344" r="7" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="154,338 160,332 160,338" fill="#43A047" stroke="#212121" stroke-width="1" />
+<circle cx="178" cy="344" r="7" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="178,338 184,332 184,338" fill="#43A047" stroke="#212121" stroke-width="1" />
+<circle cx="202" cy="344" r="7" fill="#C62828" stroke="#212121" stroke-width="1" />
+<polygon points="202,338 208,332 208,338" fill="#43A047" stroke="#212121" stroke-width="1" />
+<text x="12" y="396" font-size="16" fill="#212121" text-anchor="start">Pisang</text>
+<polygon points="96,387 100,394 106,397 112,394 116,386 110,391 104,392 100,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="120,387 124,394 130,397 136,394 140,386 134,391 128,392 124,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="144,387 148,394 154,397 160,394 164,386 158,391 152,392 148,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="168,387 172,394 178,397 184,394 188,386 182,391 176,392 172,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="192,387 196,394 202,397 208,394 212,386 206,391 200,392 196,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="216,387 220,394 226,397 232,394 236,386 230,391 224,392 220,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="240,387 244,394 250,397 256,394 260,386 254,391 248,392 244,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="264,387 268,394 274,397 280,394 284,386 278,391 272,392 268,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+<polygon points="288,387 292,394 298,397 304,394 308,386 302,391 296,392 292,388" fill="#FDD835" stroke="#212121" stroke-width="1" />
+</svg>

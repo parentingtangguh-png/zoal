@@ -55,11 +55,17 @@
           <label><input type="radio" name="kelas" value="" checked> Semua</label>
           <label><input type="radio" name="kelas" value="I"> Kelas I</label>
           <label><input type="radio" name="kelas" value="II"> Kelas II</label>
+          <label><input type="radio" name="kelas" value="III"> Kelas III</label>
+          <label><input type="radio" name="kelas" value="IV"> Kelas IV</label>
         </div>
       </fieldset>
       <h2>Materi</h2>
-      <ul class="daftar-elemen" data-wadah="elemen"></ul>
+      <div class="daftar-fase" data-wadah="fase"></div>
     </section>
+  </template>
+
+  <template id="tpl-fase">
+    <section class="fase"><h3 data-isi="kelas"></h3><ul class="daftar-elemen" data-wadah="elemen"></ul></section>
   </template>
 
   <template id="tpl-elemen">
@@ -77,12 +83,15 @@
     <section class="daftar-soal">
       <a class="kembali" href="#/" data-aksi="kembali">Semua materi</a>
       <h1 data-isi="nama"></h1>
+      <p class="keterangan" data-isi="kelas-materi"></p>
       <form class="saringan">
         <label>Kelas
           <select data-aksi="kelas">
             <option value="">Semua kelas</option>
             <option value="I">Kelas I</option>
             <option value="II">Kelas II</option>
+            <option value="III">Kelas III</option>
+            <option value="IV">Kelas IV</option>
           </select>
         </label>
         <label>Tingkat kesulitan
@@ -139,6 +148,7 @@
         <p class="pesan-isian" role="alert" data-isi="pesan"></p>
         <button type="submit" data-aksi="periksa">Periksa jawaban</button>
       </form>
+      <div data-wadah="ceklis"></div>
       <div data-wadah="hasil"></div>
       <details class="panduan">
         <summary>Panduan untuk orang tua</summary>
@@ -150,6 +160,27 @@
         <a class="tombol-sekunder" data-aksi="berikutnya">Soal berikutnya</a>
       </nav>
     </article>
+  </template>
+
+  <template id="tpl-ceklis">
+    <section class="ceklis" tabindex="-1" aria-labelledby="judul-ceklis">
+      <h2 id="judul-ceklis">Penilaian oleh orang tua</h2>
+      <p>Lihat hasil kerja anak pada Cara 1 dan Cara 2. Pilih Ya atau Belum untuk setiap butir, lalu simpan penilaiannya.</p>
+      <form data-aksi="nilai" novalidate>
+        <div data-wadah="butir"></div>
+        <details class="contoh-jawaban"><summary>Lihat contoh jawaban</summary><p data-isi="contoh"></p></details>
+        <p class="pesan-isian" role="alert" data-isi="pesan-ceklis"></p>
+        <button type="submit" data-aksi="simpan-penilaian">Simpan penilaian</button>
+      </form>
+    </section>
+  </template>
+  <template id="tpl-ceklis-butir">
+    <fieldset class="butir-ceklis"><legend data-isi="butir"></legend>
+      <div class="pilihan-kelas">
+        <label><input type="radio" value="ya"> Ya</label>
+        <label><input type="radio" value="belum"> Belum</label>
+      </div>
+    </fieldset>
   </template>
 
   <template id="tpl-gambar">
@@ -239,6 +270,38 @@
           </label>
         </div>
       </fieldset>
+    </div>
+  </template>
+
+  <template id="tpl-kotak-isian">
+    <label class="isian"><span data-isi="label"></span>
+      <input type="text" data-aksi="kotak" inputmode="numeric" autocomplete="off" maxlength="4">
+    </label>
+  </template>
+  <template id="tpl-isian-ganda">
+    <div class="isian-berpasangan"></div>
+  </template>
+  <template id="tpl-isian-susunan-nilai">
+    <div class="dua-susunan">
+      <fieldset><legend>Susunan pertama</legend><div class="isian-berpasangan" data-wadah="susunan-1"></div></fieldset>
+      <fieldset><legend>Susunan kedua</legend><div class="isian-berpasangan" data-wadah="susunan-2"></div></fieldset>
+    </div>
+  </template>
+  <template id="tpl-isian-persen">
+    <label class="isian isian-persen"><span>Jawabanmu</span>
+      <span class="baris-persen"><input type="text" data-aksi="bilangan" inputmode="numeric" autocomplete="off" maxlength="4"><span>%</span></span>
+    </label>
+  </template>
+  <template id="tpl-isian-desimal">
+    <label class="isian">Jawabanmu
+      <input type="text" data-aksi="desimal" inputmode="decimal" autocomplete="off" maxlength="9">
+    </label>
+  </template>
+  <template id="tpl-isian-pecahan">
+    <div class="isian-pecahan">
+      <label class="isian"><span>Pembilang</span><input type="text" data-aksi="pembilang" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <span class="garis-isian-pecahan" aria-hidden="true"></span>
+      <label class="isian"><span>Penyebut</span><input type="text" data-aksi="penyebut" inputmode="numeric" autocomplete="off" maxlength="4"></label>
     </div>
   </template>
 

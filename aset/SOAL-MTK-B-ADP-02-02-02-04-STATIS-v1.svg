@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 244" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-02-02-04</title>
+  <desc>Tabel berjudul "Lomba Lompat Tinggi" dengan kolom "Nama" dan "Tinggi (cm)". Isinya 4 baris: Bayu, Joko, Beni, dan Agus.</desc>
+  <rect x="0" y="0" width="320" height="244" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Lomba Lompat Tinggi</text>
+  <rect x="4" y="34" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="164" y1="34" x2="164" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Nama</text>
+  <text x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Tinggi (cm)</text>
+  <text x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Bayu</text>
+  <text x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">68</text>
+  <text x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Joko</text>
+  <text x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">75</text>
+  <text x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Beni</text>
+  <text x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">82</text>
+  <text x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Agus</text>
+  <text x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">60</text>
+</svg>

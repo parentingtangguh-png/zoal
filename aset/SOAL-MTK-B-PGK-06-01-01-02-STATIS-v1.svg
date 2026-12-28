@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 146" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-06-01-01-02</title>
+  <desc id="deskripsi">Tumpukan kotak kapur yang sama besar dan tersusun padat.</desc>
+  <rect x="0" y="0" width="220" height="146" fill="#FFFFFF" stroke="none" />
+  <rect x="14" y="102" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="14" y="68" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="14" y="34" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="66" y="102" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="66" y="68" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="66" y="34" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="118" y="102" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="118" y="68" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="118" y="34" width="52" height="34" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="14,34 66,34 84,22 32,22" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="32,22 84,22 102,10 50,10" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="66,34 118,34 136,22 84,22" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="84,22 136,22 154,10 102,10" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="118,34 170,34 188,22 136,22" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="136,22 188,22 206,10 154,10" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="170,136 188,124 188,90 170,102" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <polygon points="188,124 206,112 206,78 188,90" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <polygon points="170,102 188,90 188,56 170,68" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <polygon points="188,90 206,78 206,44 188,56" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <polygon points="170,68 188,56 188,22 170,34" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <polygon points="188,56 206,44 206,10 188,22" fill="#F9A825" stroke="#212121" stroke-width="2" />
+</svg>

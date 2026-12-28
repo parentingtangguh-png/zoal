@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-B-ALJ-04-01-01-06</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+html,body{margin:0;background:#FFFFFF;color:#212121;font-family:Arial,sans-serif}
+main{padding:8px;text-align:center}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.instructions{margin:0 0 14px;font-size:16px;line-height:1.4}
+button{font-family:inherit;position:relative;margin:0;padding:0;display:inline-flex;align-items:center;justify-content:center;outline:none;-webkit-tap-highlight-color:transparent;cursor:pointer;color:#212121;background:#FFFFFF}
+button:disabled{opacity:1;cursor:default}
+.slots{display:flex;justify-content:center;gap:8px}
+.slot{flex:0 0 70px;width:70px;height:112px;border:2px dashed #616161;border-radius:8px;font-size:26px;touch-action:pan-y pinch-zoom}
+.slot.filled{border:2px solid #212121}
+.bank{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:24px}
+.card-row{display:flex;justify-content:center;gap:8px}
+.card,.ghost{width:70px;height:112px;border:3px solid #1565C0;border-radius:8px;font-size:26px;background:#FFFFFF;color:#212121}
+.card{touch-action:none;flex:0 0 70px}
+.card[aria-pressed="true"]{box-shadow:0 0 0 3px #212121}
+button:focus-visible::after{content:"";position:absolute;inset:3px;border:2px dashed #212121;border-radius:4px;pointer-events:none}
+.finish:focus-visible::after{border-color:#FFFFFF}
+.message{height:20px;line-height:20px;font-size:14px;margin:10px 0 8px}
+.actions{display:flex;justify-content:center;gap:8px}
+.action{height:44px;width:96px;border:2px solid #1565C0;border-radius:8px;font-size:16px;touch-action:pan-y pinch-zoom}
+.finish{background:#1565C0;color:#FFFFFF}
+.reset{color:#1565C0}
+.ghost{position:fixed;z-index:10;display:flex;align-items:center;justify-content:center;pointer-events:none;transform:translate(-50%,-50%)}
+.base{width:100%;max-width:368px;margin:0 auto 16px}
+.base svg{display:block;width:100%;height:auto}
+.card svg,.slot svg,.ghost svg{display:block;flex:none;width:63px;height:105px;pointer-events:none}
+</style>
+</head>
+<body>
+<main>
+<p class="sr-only">Alat interaktif: 4 tempat kosong dari kiri ke kanan, dan 6 kartu bergambar stiker yang banyaknya berbeda. Empat kotak dari kiri ke kanan. Setiap kotak berisi stiker, dan banyaknya berubah menurut pola.</p>
+<p class="instructions">Ketuk satu kartu, lalu ketuk tempat yang kosong untuk memasangnya. Kartu juga boleh digeser ke tempatnya. Setelah semua tempat terisi, ketuk Selesai.</p>
+<div class="base" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 146" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-04-01-01-06</title>
+  <desc id="deskripsi">Empat kotak dari kiri ke kanan. Setiap kotak berisi stiker, dan banyaknya berubah menurut pola.</desc>
+  <rect x="0" y="0" width="368" height="146" fill="#FFFFFF" stroke="none" />
+  <rect x="4" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="20,10 23,17 31,17 25,23 27,31 20,26 13,31 15,23 9,17 17,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,10 49,17 57,17 51,23 53,31 46,26 39,31 41,23 35,17 43,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,10 75,17 83,17 77,23 79,31 72,26 65,31 67,23 61,17 69,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,36 23,43 31,43 25,49 27,57 20,52 13,57 15,49 9,43 17,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,36 49,43 57,43 51,49 53,57 46,52 39,57 41,49 35,43 43,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,36 75,43 83,43 77,49 79,57 72,52 65,57 67,49 61,43 69,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,62 23,69 31,69 25,75 27,83 20,78 13,83 15,75 9,69 17,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,62 49,69 57,69 51,75 53,83 46,78 39,83 41,75 35,69 43,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,62 75,69 83,69 77,75 79,83 72,78 65,83 67,75 61,69 69,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,88 23,95 31,95 25,101 27,109 20,104 13,109 15,101 9,95 17,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,88 49,95 57,95 51,101 53,109 46,104 39,109 41,101 35,95 43,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,88 75,95 83,95 77,101 79,109 72,104 65,109 67,101 61,95 69,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,114 23,121 31,121 25,127 27,135 20,130 13,135 15,127 9,121 17,121" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="112,10 115,17 123,17 117,23 119,31 112,26 105,31 107,23 101,17 109,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,10 141,17 149,17 143,23 145,31 138,26 131,31 133,23 127,17 135,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,10 167,17 175,17 169,23 171,31 164,26 157,31 159,23 153,17 161,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,36 115,43 123,43 117,49 119,57 112,52 105,57 107,49 101,43 109,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,36 141,43 149,43 143,49 145,57 138,52 131,57 133,49 127,43 135,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,36 167,43 175,43 169,49 171,57 164,52 157,57 159,49 153,43 161,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,62 115,69 123,69 117,75 119,83 112,78 105,83 107,75 101,69 109,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,62 141,69 149,69 143,75 145,83 138,78 131,83 133,75 127,69 135,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,62 167,69 175,69 169,75 171,83 164,78 157,83 159,75 153,69 161,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="188" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="204,10 207,17 215,17 209,23 211,31 204,26 197,31 199,23 193,17 201,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,10 233,17 241,17 235,23 237,31 230,26 223,31 225,23 219,17 227,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="256,10 259,17 267,17 261,23 263,31 256,26 249,31 251,23 245,17 253,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="204,36 207,43 215,43 209,49 211,57 204,52 197,57 199,49 193,43 201,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,36 233,43 241,43 235,49 237,57 230,52 223,57 225,49 219,43 227,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="280" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="296,10 299,17 307,17 301,23 303,31 296,26 289,31 291,23 285,17 293,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+</svg>
+</div>
+<div class="slots">
+<button class="slot" type="button" data-place="T1" aria-label="Tempat 1 kosong"></button>
+<button class="slot" type="button" data-place="T2" aria-label="Tempat 2 kosong"></button>
+<button class="slot" type="button" data-place="T3" aria-label="Tempat 3 kosong"></button>
+<button class="slot" type="button" data-place="T4" aria-label="Tempat 4 kosong"></button>
+</div>
+<div class="bank">
+<div class="card-row">
+<button class="card" type="button" data-code="K69" aria-label="Kartu 1" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,7 45,14 53,14 47,20 49,28 42,23 35,28 37,20 31,14 39,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,7 71,14 79,14 73,20 75,28 68,23 61,28 63,20 57,14 65,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,33 19,40 27,40 21,46 23,54 16,49 9,54 11,46 5,40 13,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,33 45,40 53,40 47,46 49,54 42,49 35,54 37,46 31,40 39,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+<button class="card" type="button" data-code="K33" aria-label="Kartu 2" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,7 45,14 53,14 47,20 49,28 42,23 35,28 37,20 31,14 39,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,7 71,14 79,14 73,20 75,28 68,23 61,28 63,20 57,14 65,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,33 19,40 27,40 21,46 23,54 16,49 9,54 11,46 5,40 13,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,33 45,40 53,40 47,46 49,54 42,49 35,54 37,46 31,40 39,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,33 71,40 79,40 73,46 75,54 68,49 61,54 63,46 57,40 65,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,59 19,66 27,66 21,72 23,80 16,75 9,80 11,72 5,66 13,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,59 45,66 53,66 47,72 49,80 42,75 35,80 37,72 31,66 39,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,59 71,66 79,66 73,72 75,80 68,75 61,80 63,72 57,66 65,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,85 19,92 27,92 21,98 23,106 16,101 9,106 11,98 5,92 13,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,85 45,92 53,92 47,98 49,106 42,101 35,106 37,98 31,92 39,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,85 71,92 79,92 73,98 75,106 68,101 61,106 63,98 57,92 65,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,111 19,118 27,118 21,124 23,132 16,127 9,132 11,124 5,118 13,118" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+<button class="card" type="button" data-code="K47" aria-label="Kartu 3" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,7 45,14 53,14 47,20 49,28 42,23 35,28 37,20 31,14 39,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,7 71,14 79,14 73,20 75,28 68,23 61,28 63,20 57,14 65,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,33 19,40 27,40 21,46 23,54 16,49 9,54 11,46 5,40 13,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,33 45,40 53,40 47,46 49,54 42,49 35,54 37,46 31,40 39,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,33 71,40 79,40 73,46 75,54 68,49 61,54 63,46 57,40 65,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,59 19,66 27,66 21,72 23,80 16,75 9,80 11,72 5,66 13,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,59 45,66 53,66 47,72 49,80 42,75 35,80 37,72 31,66 39,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+</div>
+<div class="card-row">
+<button class="card" type="button" data-code="K82" aria-label="Kartu 4" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+<button class="card" type="button" data-code="K15" aria-label="Kartu 5" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,7 45,14 53,14 47,20 49,28 42,23 35,28 37,20 31,14 39,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,7 71,14 79,14 73,20 75,28 68,23 61,28 63,20 57,14 65,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,33 19,40 27,40 21,46 23,54 16,49 9,54 11,46 5,40 13,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,33 45,40 53,40 47,46 49,54 42,49 35,54 37,46 31,40 39,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,33 71,40 79,40 73,46 75,54 68,49 61,54 63,46 57,40 65,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,59 19,66 27,66 21,72 23,80 16,75 9,80 11,72 5,66 13,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,59 45,66 53,66 47,72 49,80 42,75 35,80 37,72 31,66 39,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,59 71,66 79,66 73,72 75,80 68,75 61,80 63,72 57,66 65,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,85 19,92 27,92 21,98 23,106 16,101 9,106 11,98 5,92 13,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,85 45,92 53,92 47,98 49,106 42,101 35,106 37,98 31,92 39,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,85 71,92 79,92 73,98 75,106 68,101 61,106 63,98 57,92 65,92" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+<button class="card" type="button" data-code="K63" aria-label="Kartu 6" aria-pressed="false">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 140" width="63" height="105" aria-hidden="true" focusable="false">
+<rect x="0" y="0" width="84" height="140" rx="8" fill="#FFFFFF" stroke="none"/>
+<polygon points="16,7 19,14 27,14 21,20 23,28 16,23 9,28 11,20 5,14 13,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,7 45,14 53,14 47,20 49,28 42,23 35,28 37,20 31,14 39,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,7 71,14 79,14 73,20 75,28 68,23 61,28 63,20 57,14 65,14" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,33 19,40 27,40 21,46 23,54 16,49 9,54 11,46 5,40 13,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,33 45,40 53,40 47,46 49,54 42,49 35,54 37,46 31,40 39,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,33 71,40 79,40 73,46 75,54 68,49 61,54 63,46 57,40 65,40" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="16,59 19,66 27,66 21,72 23,80 16,75 9,80 11,72 5,66 13,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="42,59 45,66 53,66 47,72 49,80 42,75 35,80 37,72 31,66 39,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="68,59 71,66 79,66 73,72 75,80 68,75 61,80 63,72 57,66 65,66" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+</svg>
+</button>
+</div>
+</div>
+<p class="message" role="status" aria-live="polite"></p>
+<div class="actions"><button class="action reset" type="button">Ulangi</button><button class="action finish" type="button">Selesai</button></div>
+</main>
+<script>
+(() => {
+  "use strict";
+  const main = document.querySelector("main");
+  const places = [...main.querySelectorAll(".slot")];
+  const cards = [...main.querySelectorAll(".card")];
+  const controls = [...main.querySelectorAll("button")];
+  const reset = main.querySelector(".reset");
+  const finish = main.querySelector(".finish");
+  const message = main.querySelector(".message");
+  const placed = new Map();
+  let selected = null;
+  let locked = false;
+  let gesture = null;
+  let ghost = null;
+  function select(card) {
+    selected = card;
+    cards.forEach(c => c.setAttribute("aria-pressed", String(c === card)));
+  }
+  function showPlace(slot, card) {
+    if (card) placed.set(slot, card);
+    else placed.delete(slot);
+    const number = places.indexOf(slot) + 1;
+    if (card) slot.replaceChildren(card.querySelector("svg").cloneNode(true));
+    else slot.replaceChildren();
+    slot.classList.toggle("filled", !!card);
+    slot.setAttribute("aria-label", "Tempat " + number + (card ? " berisi kartu " + (cards.indexOf(card) + 1) : " kosong"));
+  }
+  function install(slot, card) {
+    if (locked) return;
+    showPlace(slot, card);
+    select(null);
+    message.textContent = "";
+  }
+  function activate(control) {
+    if (locked || control.disabled) return;
+    if (cards.includes(control)) select(selected === control ? null : control);
+    else if (places.includes(control)) {
+      if (selected) install(control, selected);
+      else if (placed.has(control)) showPlace(control, null);
+    } else if (control === reset) {
+      places.forEach(slot => showPlace(slot, null));
+      select(null);
+      message.textContent = "";
+    } else if (control === finish) {
+      if (!placed.size) {
+        message.textContent = "Jawabanmu belum diisi.";
+        return;
+      }
+      const jawaban = places.filter(slot => placed.has(slot)).map(slot => ({
+        benda: placed.get(slot).dataset.code, tempat: slot.dataset.place, putaran: 0
+      }));
+      locked = true;
+      select(null);
+      controls.forEach(b => b.disabled = true);
+      window.parent.postMessage({jenis:"jawaban_soal",id_soal:"SOAL-MTK-B-ALJ-04-01-01-06",versi:1,jawaban}, "*");
+    }
+  }
+  function hit(el, x, y) {
+    const r = el.getBoundingClientRect();
+    return x >= r.left && x < r.right && y >= r.top && y < r.bottom;
+  }
+  function clearGesture() {
+    gesture = null;
+    if (ghost) { ghost.remove(); ghost = null; }
+  }
+  // Clear native keyboard focus on all pointer presses. Suppress native focus
+  // on accepted pointer controls; pointerup implements taps independently.
+  window.addEventListener("pointerdown", e => {
+    if (document.activeElement && typeof document.activeElement.blur === "function") document.activeElement.blur();
+    if (!e.isPrimary || e.button !== 0) return;
+    clearGesture();
+    const control = e.target instanceof Element ? e.target.closest("button") : null;
+    if (locked || !controls.includes(control)) return;
+    if (e.cancelable) e.preventDefault();
+    gesture = {id:e.pointerId, control, x:e.clientX, y:e.clientY};
+    try { control.setPointerCapture(e.pointerId); } catch (_) {}
+  }, {capture:true,passive:false});
+  window.addEventListener("pointermove", e => {
+    if (!gesture || e.pointerId !== gesture.id || !cards.includes(gesture.control)) return;
+    if (!ghost && e.clientX === gesture.x && e.clientY === gesture.y) return;
+    if (!ghost) {
+      ghost = document.createElement("div");
+      ghost.className = "ghost";
+      ghost.setAttribute("aria-hidden","true");
+      ghost.replaceChildren(gesture.control.querySelector("svg").cloneNode(true));
+      document.body.appendChild(ghost);
+    }
+    ghost.style.left = e.clientX + "px";
+    ghost.style.top = e.clientY + "px";
+  });
+  window.addEventListener("pointerup", e => {
+    if (!gesture || e.pointerId !== gesture.id) return;
+    const source = gesture.control;
+    clearGesture();
+    if (locked) return;
+    if (hit(source,e.clientX,e.clientY)) {
+      activate(source);
+    } else if (cards.includes(source)) {
+      const destination = places.find(slot => hit(slot,e.clientX,e.clientY));
+      if (destination) install(destination, source);
+    }
+  }, true);
+  window.addEventListener("pointercancel", e => {
+    if (gesture && e.pointerId === gesture.id) clearGesture();
+  }, true);
+  window.addEventListener("lostpointercapture", e => {
+    if (gesture && e.pointerId === gesture.id) clearGesture();
+  }, true);
+  window.addEventListener("scroll", clearGesture, {capture:true,passive:true});
+  window.addEventListener("blur", clearGesture);
+  main.addEventListener("click", e => {
+    const control = e.target instanceof Element ? e.target.closest("button") : null;
+    if (e.detail === 0 && controls.includes(control)) activate(control);
+    else if (controls.includes(control)) e.preventDefault();
+  });
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-B-ALJ-04-01-01-06",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

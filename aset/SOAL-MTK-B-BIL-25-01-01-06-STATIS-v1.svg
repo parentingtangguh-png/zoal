@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-25-01-01-06</title>
+  <desc>Kertas yang dibagi menjadi banyak petak yang sama besar. Sebagian diberi warna.</desc>
+  <rect x="0" y="0" width="340" height="220" fill="#FFFFFF"/>
+  <rect x="70" y="10" width="200" height="200" fill="#FFFFFF"/>
+  <rect x="70" y="10" width="20" height="180" fill="#8E24AA"/>
+  <line x1="90" y1="10" x2="90" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="110" y1="10" x2="110" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="130" y1="10" x2="130" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="150" y1="10" x2="150" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="10" x2="170" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="190" y1="10" x2="190" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="210" y1="10" x2="210" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="230" y1="10" x2="230" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="250" y1="10" x2="250" y2="210" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="30" x2="270" y2="30" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="50" x2="270" y2="50" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="70" x2="270" y2="70" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="90" x2="270" y2="90" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="110" x2="270" y2="110" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="130" x2="270" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="150" x2="270" y2="150" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="170" x2="270" y2="170" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="190" x2="270" y2="190" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+  <rect x="70" y="10" width="200" height="200" fill="none" stroke="#212121" stroke-width="3"/>
+</svg>

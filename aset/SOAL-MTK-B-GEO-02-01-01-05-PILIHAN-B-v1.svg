@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" font-family="sans-serif">
+  <title>SOAL-MTK-B-GEO-02-01-01-05</title>
+  <desc>Dua bangun datar berwarna ungu yang diletakkan terpisah.</desc>
+  <rect x="0" y="0" width="320" height="200" fill="#FFFFFF" stroke="none"/>
+  <polygon points="86,60 146,140 26,140" fill="#8E24AA" stroke="#212121" stroke-width="4"/>
+  <polygon points="174,60 294,60 234,140" fill="#8E24AA" stroke="#212121" stroke-width="4"/>
+</svg>

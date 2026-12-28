@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 534" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-03-01-04</title>
+<desc>Bagian atas: Tabel berjudul &quot;Botol Bekas&quot; dengan kolom &quot;Kelas&quot; dan &quot;Banyak botol&quot;. Isinya 4 baris: Kelas III, Kelas IV, Kelas V, dan Kelas VI. Bagian bawah, jawaban yang benar: piktogram berjudul &quot;Botol Bekas&quot; yang sudah terisi, yaitu Kelas III 5 gambar yang bernilai 25, Kelas IV 8 gambar yang bernilai 40, Kelas V 3 gambar yang bernilai 15, dan Kelas VI 6 gambar yang bernilai 30.</desc>
+<rect width="320" height="534" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="244" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Botol Bekas</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Kelas</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak botol</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Kelas III</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">25</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Kelas IV</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">40</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Kelas V</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">15</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Kelas VI</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">30</ns0:text>
+
+<text x="160" y="266" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="299" font-size="18" fill="#212121" text-anchor="middle">Botol Bekas</text>
+<rect x="4" y="310" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+<line x1="4" y1="358" x2="316" y2="358" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="406" x2="316" y2="406" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="454" x2="316" y2="454" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="88" y1="310" x2="88" y2="502" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="331" font-size="15" fill="#212121" text-anchor="start">Kelas</text>
+<text x="12" y="349" font-size="15" fill="#212121" text-anchor="start">III</text>
+<rect x="102" y="331" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="102,331 105,327 109,327 112,331" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="105" y="323" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="129" y="331" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="129,331 132,327 136,327 139,331" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="132" y="323" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="156" y="331" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="156,331 159,327 163,327 166,331" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="159" y="323" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="183" y="331" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="183,331 186,327 190,327 193,331" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="186" y="323" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="210" y="331" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="210,331 213,327 217,327 220,331" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="213" y="323" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<text x="12" y="379" font-size="15" fill="#212121" text-anchor="start">Kelas</text>
+<text x="12" y="397" font-size="15" fill="#212121" text-anchor="start">IV</text>
+<rect x="102" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="102,379 105,375 109,375 112,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="105" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="129" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="129,379 132,375 136,375 139,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="132" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="156" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="156,379 159,375 163,375 166,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="159" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="183" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="183,379 186,375 190,375 193,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="186" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="210" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="210,379 213,375 217,375 220,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="213" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="237" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="237,379 240,375 244,375 247,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="240" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="264" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="264,379 267,375 271,375 274,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="267" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="291" y="379" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="291,379 294,375 298,375 301,379" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="294" y="371" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<text x="12" y="427" font-size="15" fill="#212121" text-anchor="start">Kelas</text>
+<text x="12" y="445" font-size="15" fill="#212121" text-anchor="start">V</text>
+<rect x="102" y="427" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="102,427 105,423 109,423 112,427" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="105" y="419" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="129" y="427" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="129,427 132,423 136,423 139,427" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="132" y="419" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="156" y="427" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="156,427 159,423 163,423 166,427" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="159" y="419" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<text x="12" y="475" font-size="15" fill="#212121" text-anchor="start">Kelas</text>
+<text x="12" y="493" font-size="15" fill="#212121" text-anchor="start">VI</text>
+<rect x="102" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="102,475 105,471 109,471 112,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="105" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="129" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="129,475 132,471 136,471 139,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="132" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="156" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="156,475 159,471 163,471 166,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="159" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="183" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="183,475 186,471 190,471 193,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="186" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="210" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="210,475 213,471 217,471 220,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="213" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<rect x="237" y="475" width="10" height="14" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<polygon points="237,475 240,471 244,471 247,475" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+<rect x="240" y="467" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1" />
+<text x="160" y="524" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 5 botol</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 188" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-14-02-01-03</title>
+  <desc>Beberapa nampan. Setiap nampan berisi telur yang sama banyak.</desc>
+  <rect x="0" y="0" width="340" height="188" fill="#FFFFFF"/>
+  <rect x="64" y="8" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="68" y="12" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="176" y="8" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="180" y="12" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="64" y="100" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="68" y="104" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="176" y="100" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="180" y="104" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="86" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="114" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="142" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="86" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="114" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="142" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="198" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="226" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="254" cy="34" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="198" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="226" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="254" cy="62" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="86" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="114" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="142" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="86" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="114" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="142" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="198" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="226" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="254" cy="126" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="198" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="226" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="254" cy="154" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+</svg>

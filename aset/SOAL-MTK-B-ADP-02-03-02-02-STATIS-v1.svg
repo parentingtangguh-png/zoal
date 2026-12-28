@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-03-02-02</title>
+  <desc>Piktogram berjudul "Hasil Panen Pisang" dengan 3 baris: Pak Danu, Pak Karta, dan Bu Siti. Keterangannya: 1 gambar = 2 kg.</desc>
+  <rect x="0" y="0" width="320" height="210" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Hasil Panen Pisang</text>
+  <rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="55" font-size="15" fill="#212121" text-anchor="start">Pak</text>
+  <text x="12" y="73" font-size="15" fill="#212121" text-anchor="start">Danu</text>
+  <polygon points="96,55 100,62 106,65 112,62 116,54 110,59 104,60 100,56" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="120,55 124,62 130,65 136,62 140,54 134,59 128,60 124,56" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="144,55 148,62 154,65 160,62 164,54 158,59 152,60 148,56" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="168,55 172,62 178,65 184,62 188,54 182,59 176,60 172,56" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="192,55 196,62 202,65 208,62 212,54 206,59 200,60 196,56" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <text x="12" y="103" font-size="15" fill="#212121" text-anchor="start">Pak</text>
+  <text x="12" y="121" font-size="15" fill="#212121" text-anchor="start">Karta</text>
+  <polygon points="96,103 100,110 106,113 112,110 116,102 110,107 104,108 100,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="120,103 124,110 130,113 136,110 140,102 134,107 128,108 124,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="144,103 148,110 154,113 160,110 164,102 158,107 152,108 148,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="168,103 172,110 178,113 184,110 188,102 182,107 176,108 172,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="192,103 196,110 202,113 208,110 212,102 206,107 200,108 196,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="216,103 220,110 226,113 232,110 236,102 230,107 224,108 220,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="240,103 244,110 250,113 256,110 260,102 254,107 248,108 244,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="264,103 268,110 274,113 280,110 284,102 278,107 272,108 268,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="288,103 292,110 298,113 304,110 308,102 302,107 296,108 292,104" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <text x="12" y="151" font-size="15" fill="#212121" text-anchor="start">Bu</text>
+  <text x="12" y="169" font-size="15" fill="#212121" text-anchor="start">Siti</text>
+  <polygon points="96,151 100,158 106,161 112,158 116,150 110,155 104,156 100,152" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="120,151 124,158 130,161 136,158 140,150 134,155 128,156 124,152" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <text x="160" y="200" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 2 kg</text>
+</svg>

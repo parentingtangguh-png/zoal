@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-GEO-02-01-01-06</title>
+  <desc id="deskripsi">Tiga bangun datar berwarna biru muda yang diletakkan terpisah.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF" stroke="none" />
+  <polygon points="26,46 146,46 146,106 26,106" fill="#90CAF9" stroke="#212121" stroke-width="4" />
+  <polygon points="174,46 294,46 294,106 174,106" fill="#90CAF9" stroke="#212121" stroke-width="4" />
+  <polygon points="100,134 220,134 220,194 100,194" fill="#90CAF9" stroke="#212121" stroke-width="4" />
+</svg>

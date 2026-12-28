@@ -1,0 +1,126 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 332" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-01-02-06</title>
+  <desc>Diagram gambar berjudul "Makanan untuk Pesta" dengan 6 baris: Donat, Kue, Apel, Pisang, Semangka, dan Jeruk. Setiap baris berisi deretan gambar.</desc>
+  <rect x="0" y="0" width="320" height="332" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Makanan untuk Pesta</text>
+  <rect x="4" y="34" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="226" x2="316" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="322" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Donat</text>
+  <circle cx="105" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="105" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="127" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="127" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="149" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="149" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="171" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="171" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="193" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="193" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="215" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="215" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="237" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="237" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="259" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="259" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="281" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="281" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <circle cx="303" cy="58" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <circle cx="303" cy="58" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Kue</text>
+  <rect x="97" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="97" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="105" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="119" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="119" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="127" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="141" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="141" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="149" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="163" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="163" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="171" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="185" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="185" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="193" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="207" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="207" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="215" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="229" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="229" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="237" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <rect x="251" y="104" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <rect x="251" y="100" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <circle cx="259" cy="99" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Apel</text>
+  <circle cx="105" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="105,150 110,145 111,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="127" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="127,150 132,145 133,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="149" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="149,150 154,145 155,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="171" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="171,150 176,145 177,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="193" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="193,150 198,145 199,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="215" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="215,150 220,145 221,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="237" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="237,150 242,145 243,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="259" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="259,150 264,145 265,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="281" cy="156" r="6" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="281,150 286,145 287,150" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <text x="12" y="208" font-size="16" fill="#212121" text-anchor="start">Pisang</text>
+  <polygon points="96,199 99,206 105,208 111,206 114,198 109,203 104,204 100,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="118,199 121,206 127,208 133,206 136,198 131,203 126,204 122,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="140,199 143,206 149,208 155,206 158,198 153,203 148,204 144,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="162,199 165,206 171,208 177,206 180,198 175,203 170,204 166,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="184,199 187,206 193,208 199,206 202,198 197,203 192,204 188,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="206,199 209,206 215,208 221,206 224,198 219,203 214,204 210,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <polygon points="228,199 231,206 237,208 243,206 246,198 241,203 236,204 232,201" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <text x="12" y="256" font-size="15" fill="#212121" text-anchor="start">Semangka</text>
+  <polygon points="96,244 114,244 105,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="100,246 110,246 105,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="118,244 136,244 127,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="122,246 132,246 127,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="140,244 158,244 149,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="144,246 154,246 149,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="162,244 180,244 171,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="166,246 176,246 171,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="184,244 202,244 193,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="188,246 198,246 193,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <polygon points="206,244 224,244 215,258" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="210,246 220,246 215,255" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <text x="12" y="304" font-size="16" fill="#212121" text-anchor="start">Jeruk</text>
+  <circle cx="105" cy="298" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+  <circle cx="105" cy="298" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <line x1="100" y1="298" x2="110" y2="298" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="102" y1="294" x2="108" y2="302" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="102" y1="302" x2="108" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="127" cy="298" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+  <circle cx="127" cy="298" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <line x1="122" y1="298" x2="132" y2="298" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="124" y1="294" x2="130" y2="302" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="124" y1="302" x2="130" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="149" cy="298" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+  <circle cx="149" cy="298" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <line x1="144" y1="298" x2="154" y2="298" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="146" y1="294" x2="152" y2="302" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="146" y1="302" x2="152" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="171" cy="298" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+  <circle cx="171" cy="298" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <line x1="166" y1="298" x2="176" y2="298" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="168" y1="294" x2="174" y2="302" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="168" y1="302" x2="174" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="193" cy="298" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1" />
+  <circle cx="193" cy="298" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <line x1="188" y1="298" x2="198" y2="298" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="190" y1="294" x2="196" y2="302" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="190" y1="302" x2="196" y2="294" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+</svg>

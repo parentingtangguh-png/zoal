@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 128" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-01-02-02</title>
+  <desc id="deskripsi">Kotak dadu berupa kotak bening, dan satu dadu di sudut kiri depan bawahnya.</desc>
+  <rect x="0" y="0" width="304" height="128" fill="#FFFFFF" stroke="none" />
+  <line x1="54" y1="58" x2="294" y2="58" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="54" y1="58" x2="54" y2="10" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="10" y1="94" x2="54" y2="58" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <rect x="10" y="46" width="48" height="48" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="10,46 58,46 80,28 32,28" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="58,94 80,76 80,28 58,46" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <rect x="10" y="46" width="240" height="48" stroke="#212121" stroke-width="2" fill="none" />
+  <polygon points="10,46 250,46 294,10 54,10" fill="none" stroke="#212121" stroke-width="2" />
+  <polygon points="250,94 294,58 294,10 250,46" fill="none" stroke="#212121" stroke-width="2" />
+  <text x="152" y="118" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kotak dadu</text>
+</svg>

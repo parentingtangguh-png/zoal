@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 186" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-02-01-02</title>
+  <desc id="deskripsi">Kotak berupa kotak bening, dan satu kubus di sudut kiri depan bawahnya. Satu kubus berarti 1 cm³.</desc>
+  <rect x="0" y="0" width="280" height="186" fill="#FFFFFF" stroke="none" />
+  <line x1="71" y1="76" x2="269" y2="76" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="71" y1="76" x2="71" y2="10" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="11" y1="124" x2="71" y2="76" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <rect x="11" y="58" width="66" height="66" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="11,58 77,58 107,34 41,34" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="77,124 107,100 107,34 77,58" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <rect x="11" y="58" width="198" height="66" stroke="#212121" stroke-width="2" fill="none" />
+  <polygon points="11,58 209,58 269,10 71,10" fill="none" stroke="#212121" stroke-width="2" />
+  <polygon points="209,124 269,76 269,10 209,58" fill="none" stroke="#212121" stroke-width="2" />
+  <text x="140" y="148" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kotak</text>
+  <text x="140" y="174" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kubus berwarna = 1 cm³</text>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 315 226" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-02-02-04</title>
+  <desc id="deskripsi">Kotak manik-manik berupa kotak bening, dan satu kubus di sudut kiri depan bawahnya. Satu kubus berarti 1 cm³.</desc>
+  <rect x="0" y="0" width="315" height="226" fill="#FFFFFF" stroke="none" />
+  <line x1="95" y1="94" x2="305" y2="94" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="95" y1="94" x2="95" y2="10" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="10" y1="164" x2="95" y2="94" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <rect x="10" y="122" width="42" height="42" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="10,122 52,122 69,108 27,108" fill="#FFF59D" stroke="#212121" stroke-width="2" />
+  <polygon points="52,164 69,150 69,108 52,122" fill="#F9A825" stroke="#212121" stroke-width="2" />
+  <rect x="10" y="80" width="210" height="84" stroke="#212121" stroke-width="2" fill="none" />
+  <polygon points="10,80 220,80 305,10 95,10" fill="none" stroke="#212121" stroke-width="2" />
+  <polygon points="220,164 305,94 305,10 220,80" fill="none" stroke="#212121" stroke-width="2" />
+  <text x="157" y="188" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kotak manik-manik</text>
+  <text x="157" y="214" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kubus berwarna = 1 cm³</text>
+</svg>

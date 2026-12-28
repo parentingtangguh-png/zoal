@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-GEO-01-01-01-01</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna merah.</desc>
+  <rect x="0" y="0" width="320" height="220" fill="#FFFFFF" stroke="none" />
+  <polygon points="45,35 275,85 105,185" fill="#C62828" stroke="#212121" stroke-width="4" />
+</svg>

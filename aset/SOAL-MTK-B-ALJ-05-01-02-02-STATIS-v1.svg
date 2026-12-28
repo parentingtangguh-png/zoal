@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 68" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-05-01-02-02</title>
+  <desc id="deskripsi">Tiga kotak dari kiri ke kanan. Setiap kotak berisi tomat, dan banyaknya berubah menurut pola.</desc>
+  <rect x="0" y="0" width="368" height="68" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="66" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="59,14 66,10 73,14 66,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="142" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="158" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="151,14 158,10 165,14 158,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="184" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="177,14 184,10 191,14 184,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="210" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="203,14 210,10 217,14 210,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="234" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="250" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="243,14 250,10 257,14 250,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="276" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="269,14 276,10 283,14 276,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="302" cy="22" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="295,14 302,10 309,14 302,18" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="250" cy="48" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="243,40 250,36 257,40 250,44" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="276" cy="48" r="10" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <polygon points="269,40 276,36 283,40 276,44" fill="#43A047" stroke="#212121" stroke-width="1" />
+</svg>

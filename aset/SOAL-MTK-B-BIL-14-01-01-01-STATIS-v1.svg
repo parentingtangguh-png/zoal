@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-14-01-01-01</title>
+  <desc>Beberapa piring. Setiap piring berisi apel yang sama banyak.</desc>
+  <rect x="0" y="0" width="340" height="72" fill="#FFFFFF"/>
+  <ellipse cx="74" cy="36" rx="42" ry="28" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="74" cy="36" rx="37" ry="23" fill="none" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="170" cy="36" rx="42" ry="28" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="170" cy="36" rx="37" ry="23" fill="none" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="266" cy="36" rx="42" ry="28" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="266" cy="36" rx="37" ry="23" fill="none" stroke="#212121" stroke-width="1"/>
+  <circle cx="60" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="60" y1="29" x2="61" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="61,28 68,24 68,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="88" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="88" y1="29" x2="89" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="89,28 96,24 96,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="156" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="156" y1="29" x2="157" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="157,28 164,24 164,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="184" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="184" y1="29" x2="185" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="185,28 192,24 192,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="252" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="252" y1="29" x2="253" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="253,28 260,24 260,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="280" cy="38" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="280" y1="29" x2="281" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="281,28 288,24 288,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+</svg>

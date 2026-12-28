@@ -20,9 +20,9 @@ const POLA_KODE = /^[A-Z]+[0-9]+(?![\s\S])/;
 const POLA_KELOMPOK = /^K[0-9]+(?![\s\S])/;
 const POLA_GAMBAR = /^D[0-9]+(?![\s\S])/;
 const LAMBANG = ["=", "<", ">", "+", "−"];
-const JENIS_IS = ["bilangan", "lambang", "operasi", "rentang", "puluhan_satuan", "dua_susunan"];
+const JENIS_IS = ["bilangan", "lambang", "operasi", "rentang", "puluhan_satuan", "dua_susunan", "persen", "desimal", "pecahan", "isian_ganda", "susunan_nilai"];
 const JENIS_BENTUK = { PG: "pilih_satu", PGK: "pilih_banyak", UR: "urutan", TD: "tandai", SU: "susun", TM: "kelompok", BU: "banyak" };
-const ATURAN_JENIS = { pilih_satu: "N1", pilih_banyak: "N2", bilangan: "N1", lambang: "N1", rentang: "N4", puluhan_satuan: "N3", dua_susunan: "N6", urutan: "N3", tandai: "N6", susun: "N3", kelompok: "N3", banyak: "N3" };
+const ATURAN_JENIS = { pilih_satu: "N1", pilih_banyak: "N2", bilangan: "N1", lambang: "N1", rentang: "N4", puluhan_satuan: "N3", dua_susunan: "N6", urutan: "N3", tandai: "N6", susun: "N3", kelompok: "N3", banyak: "N3", persen: "N1", desimal: "N5", pecahan: "N5", isian_ganda: "N3", susunan_nilai: "N6", rubrik: "Rubrik ceklis" };
 const PESAN = {
   luring: "Sambungan internet terputus. Periksa sambungan, lalu coba lagi.",
   waktu: "Waktu memuat data habis. Coba lagi saat sambungan lebih stabil.",
@@ -69,6 +69,7 @@ function lengkap(nilai, kunci, bagian) {
 }
 
 function teks(nilai) { return typeof nilai === "string" && nilai.trim().length > 0; }
+function punyaKotak(k) { return objek(k) && teks(k.label) && bilangan(k.kunci); }
 function bilangan(nilai) { return Number.isSafeInteger(nilai) && nilai >= 0; }
 function daftar(nilai) { return Array.isArray(nilai) && nilai.length > 0; }
 function cocok(pola, nilai) { return typeof nilai === "string" && pola.test(nilai); }
@@ -181,11 +182,11 @@ function periksaPilihan(soal, bagian) {
   const pilihan = soal.pilihan;
   wajib(Array.isArray(pilihan), bagian, "harus berupa daftar");
   const pilihanWajib = ["PG", "PGK"].includes(soal.bentuk);
-  wajib(pilihanWajib ? pilihan.length >= 2 && pilihan.length <= 4 : pilihan.length === 0, bagian, "jumlah pilihan tidak sesuai bentuk");
+  wajib(pilihanWajib ? pilihan.length >= 2 && pilihan.length <= 5 : pilihan.length === 0, bagian, "jumlah pilihan tidak sesuai bentuk");
   for (const [i, p] of pilihan.entries()) {
     const letak = `${bagian}[${i}]`;
     lengkap(p, ["kode", "teks", "gambar"], letak);
-    wajib(p.kode === "ABCD"[i], `${letak}.kode`, "kode tidak berurutan dari A");
+    wajib(p.kode === "ABCDE"[i] && (i < 4 || p.gambar === null), `${letak}.kode`, "kode tidak berurutan dari A atau gambar melebihi D");
     wajib((teks(p.teks) && p.gambar === null) || (p.teks === null && objek(p.gambar)), letak, "harus tepat teks atau gambar");
     if (p.gambar !== null) periksaMedia(p.gambar, soal, `PILIHAN-${p.kode}`, `${letak}.gambar`);
   }
@@ -208,11 +209,16 @@ function periksaPasangan(nilai, bagian, polaKunci, periksaNilai) {
 function periksaJawaban(soal, bagian) {
   const j = soal.jawaban;
   lengkap(j, ["jenis"], bagian);
-  wajib(soal.bentuk === "IS" ? JENIS_IS.includes(j.jenis) : JENIS_BENTUK[soal.bentuk] === j.jenis, `${bagian}.jenis`, "jenis tidak sesuai bentuk soal");
-  if (j.jenis !== "operasi") wajib(soal.aturan === ATURAN_JENIS[j.jenis], `${bagian}.aturan`, "aturan tidak sesuai jenis jawaban");
+  wajib(j.jenis === "rubrik" ? ["SU","TD"].includes(soal.bentuk) : soal.bentuk === "IS" ? JENIS_IS.includes(j.jenis) : JENIS_BENTUK[soal.bentuk] === j.jenis, `${bagian}.jenis`, "jenis tidak sesuai bentuk soal");
+  if (j.jenis === "rubrik") wajib(["SU", "TD"].includes(soal.bentuk) && soal.aturan === "Rubrik ceklis", bagian, "rubrik tidak sesuai bentuk");
+  else wajib(soal.aturan !== "Rubrik ceklis", bagian, "aturan rubrik memerlukan jenis rubrik");
+  if (j.jenis === "tandai") wajib(["N1", "N6"].includes(soal.aturan), bagian, "aturan tanda tidak sah");
+  else if (j.jenis !== "operasi") wajib(soal.aturan === ATURAN_JENIS[j.jenis], `${bagian}.aturan`, "aturan tidak sesuai jenis jawaban");
   const bidang = {
     operasi: ["diterima"], rentang: ["dari", "sampai", "sebenarnya"],
     puluhan_satuan: ["puluhan", "satuan"], dua_susunan: ["diterima", "wajib_puluhan"], tandai: ["diterima"],
+    isian_ganda: ["kotak"], susunan_nilai: ["nilai", "satuan", "wajib_dua_besar"], rubrik: ["butir"],
+    pecahan: ["pembilang", "penyebut", "penyebut_tetap"],
   };
   lengkap(j, bidang[j.jenis] ?? ["kunci"], bagian);
   const kodePilihan = soal.pilihan.map(p => p.kode);
@@ -222,6 +228,19 @@ function periksaJawaban(soal, bagian) {
     wajib(daftar(j.kunci) && j.kunci.every(k => kodePilihan.includes(k)) && unik(j.kunci) && j.kunci.every((k, i) => i === 0 || j.kunci[i - 1] < k), `${bagian}.kunci`, "kode PGK tidak sah atau tidak urut");
   } else if (j.jenis === "bilangan" || j.jenis === "lambang") {
     wajib(j.jenis === "bilangan" ? bilangan(j.kunci) : LAMBANG.includes(j.kunci), `${bagian}.kunci`, "bilangan atau lambang tidak sah");
+    if (j.jenis === "lambang" && milik(j, "pilihan")) wajib(samaNilai(j.pilihan, ["<", ">", "="]) && j.pilihan.includes(j.kunci), bagian, "pilihan lambang tidak sah");
+  } else if (j.jenis === "persen") {
+    wajib(bilangan(j.kunci), bagian, "persen tidak sah");
+  } else if (j.jenis === "desimal") {
+    wajib(cocok(/^[0-9]+,[0-9]+(?![\s\S])/, j.kunci), bagian, "desimal tidak sah");
+  } else if (j.jenis === "pecahan") {
+    wajib(bilangan(j.pembilang) && bilangan(j.penyebut) && j.penyebut > 0 && typeof j.penyebut_tetap === "boolean", bagian, "pecahan tidak sah");
+  } else if (j.jenis === "isian_ganda") {
+    wajib(daftar(j.kotak) && j.kotak.length >= 2 && j.kotak.length <= 4 && j.kotak.every(k => punyaKotak(k)) && unik(j.kotak.map(k => k.label)), bagian, "kotak isian tidak sah");
+  } else if (j.jenis === "susunan_nilai") {
+    wajib(bilangan(j.nilai) && (samaNilai(j.satuan, ["ratusan","puluhan","satuan"]) || samaNilai(j.satuan, ["ribuan","ratusan","puluhan","satuan"])) && typeof j.wajib_dua_besar === "boolean", bagian, "susunan nilai tidak sah");
+  } else if (j.jenis === "rubrik") {
+    wajib(Array.isArray(j.butir) && j.butir.length >= 2 && j.butir.every(teks) && unik(j.butir), bagian, "butir rubrik tidak sah");
   } else if (j.jenis === "operasi") {
     wajib(daftar(j.diterima) && j.diterima.every(o => Array.isArray(o) && o.length === 3 && bilangan(o[0]) && ["+", "−"].includes(o[1]) && bilangan(o[2])), `${bagian}.diterima`, "operasi tidak sah");
     wajib((soal.aturan === "N1" && j.diterima.length === 1) || (soal.aturan === "N6" && j.diterima.length >= 2), `${bagian}.aturan`, "aturan atau jumlah operasi tidak sesuai");
@@ -253,7 +272,7 @@ function periksaJawaban(soal, bagian) {
   } else if (j.jenis === "kelompok") {
     periksaPasangan(j.kunci, `${bagian}.kunci`, POLA_GAMBAR, nilai => cocok(POLA_KELOMPOK, nilai));
   } else if (j.jenis === "banyak") {
-    periksaPasangan(j.kunci, `${bagian}.kunci`, POLA_KELOMPOK, bilangan);
+    periksaPasangan(j.kunci, `${bagian}.kunci`, /^[KT][0-9]+(?![\s\S])/, bilangan);
   }
 }
 
@@ -272,7 +291,8 @@ function periksaSoal(soal, idTp, bagian) {
   wajib(soal.alat === null || soal.gambar === null, bagian, "alat dan gambar utama tidak boleh bersamaan");
   const aktif = ["UR", "TD", "SU", "TM", "BU"].includes(soal.bentuk);
   wajib(aktif ? soal.alat !== null && soal.alat.mengirim_jawaban : soal.alat === null || !soal.alat.mengirim_jawaban, `${bagian}.alat`, "alat tidak sesuai bentuk soal");
-  wajib(["TD", "SU", "TM", "BU"].includes(soal.bentuk) === (soal.gambar_pembahasan !== null), `${bagian}.gambar_pembahasan`, "gambar pembahasan tidak sesuai bentuk soal");
+  const perluGambar = ["TD", "SU", "TM", "BU"].includes(soal.bentuk);
+  wajib(perluGambar === (soal.gambar_pembahasan !== null) || (soal.bentuk === "SU" && soal.aturan === "N3" && soal.gambar_pembahasan === null), `${bagian}.gambar_pembahasan`, "gambar pembahasan tidak sesuai bentuk soal");
   if (soal.gambar_pembahasan !== null) periksaMedia(soal.gambar_pembahasan, soal, "PEMBAHASAN", `${bagian}.gambar_pembahasan`);
   periksaPilihan(soal, `${bagian}.pilihan`);
   periksaJawaban(soal, `${bagian}.jawaban`);

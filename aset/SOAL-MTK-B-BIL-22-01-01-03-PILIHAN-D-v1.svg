@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 120" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-22-01-01-03</title>
+  <desc>Dua pita yang sama panjang. Setiap pita dibagi menjadi bagian yang sama besar, dan ada bagian yang diberi warna.</desc>
+  <rect x="0" y="0" width="340" height="120" fill="#FFFFFF"/>
+  <rect x="26" y="14" width="72" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="98" y="14" width="72" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="170" y="14" width="72" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="242" y="14" width="72" height="36" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="26" y="70" width="36" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="62" y="70" width="36" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="98" y="70" width="36" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="134" y="70" width="36" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="170" y="70" width="36" height="36" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <rect x="206" y="70" width="36" height="36" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="242" y="70" width="36" height="36" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="278" y="70" width="36" height="36" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+</svg>

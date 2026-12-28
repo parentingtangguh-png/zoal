@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-B-ALJ-07-01-01-05</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+html,body{margin:0;background:#FFFFFF;color:#212121;font-family:Arial,sans-serif}
+main{padding:8px;text-align:center}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.instructions{margin:0 0 14px;font-size:16px;line-height:1.4}
+button{font-family:inherit;position:relative;margin:0;padding:0;display:inline-flex;align-items:center;justify-content:center;outline:none;-webkit-tap-highlight-color:transparent;cursor:pointer;color:#212121;background:#FFFFFF}
+button:disabled{opacity:1;cursor:default}
+.slots{display:flex;justify-content:center;gap:6px}
+.slot{flex:0 0 56px;width:56px;height:56px;border:2px dashed #616161;border-radius:8px;font-size:26px;touch-action:pan-y pinch-zoom}
+.slot.filled{border:2px solid #212121}
+.bank{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:24px}
+.card-row{display:flex;justify-content:center;gap:8px}
+.card,.ghost{width:64px;height:56px;border:3px solid #1565C0;border-radius:8px;font-size:26px;background:#FFFFFF;color:#212121}
+.card{touch-action:none;flex:0 0 64px}
+.card[aria-pressed="true"]{box-shadow:0 0 0 3px #212121}
+button:focus-visible::after{content:"";position:absolute;inset:3px;border:2px dashed #212121;border-radius:4px;pointer-events:none}
+.finish:focus-visible::after{border-color:#FFFFFF}
+.message{height:20px;line-height:20px;font-size:14px;margin:10px 0 8px}
+.actions{display:flex;justify-content:center;gap:8px}
+.action{height:44px;width:96px;border:2px solid #1565C0;border-radius:8px;font-size:16px;touch-action:pan-y pinch-zoom}
+.finish{background:#1565C0;color:#FFFFFF}
+.reset{color:#1565C0}
+.ghost{position:fixed;z-index:10;display:flex;align-items:center;justify-content:center;pointer-events:none;transform:translate(-50%,-50%)}
+</style>
+</head>
+<body>
+<main>
+<p class="sr-only">Alat interaktif: 5 tempat kosong dari kiri ke kanan, dan 7 kartu bilangan: 26, 38, 14, 36, 20, 24, 32.</p>
+<p class="instructions">Ketuk satu kartu, lalu ketuk tempat yang kosong untuk memasangnya. Kartu juga boleh digeser ke tempatnya. Setelah semua tempat terisi, ketuk Selesai.</p>
+<div class="slots">
+<button class="slot" type="button" data-place="T1" aria-label="Tempat 1 kosong"></button>
+<button class="slot" type="button" data-place="T2" aria-label="Tempat 2 kosong"></button>
+<button class="slot" type="button" data-place="T3" aria-label="Tempat 3 kosong"></button>
+<button class="slot" type="button" data-place="T4" aria-label="Tempat 4 kosong"></button>
+<button class="slot" type="button" data-place="T5" aria-label="Tempat 5 kosong"></button>
+</div>
+<div class="bank">
+<div class="card-row">
+<button class="card" type="button" data-code="K47" aria-label="Kartu 26" aria-pressed="false">26</button>
+<button class="card" type="button" data-code="K82" aria-label="Kartu 38" aria-pressed="false">38</button>
+<button class="card" type="button" data-code="K15" aria-label="Kartu 14" aria-pressed="false">14</button>
+<button class="card" type="button" data-code="K63" aria-label="Kartu 36" aria-pressed="false">36</button>
+</div>
+<div class="card-row">
+<button class="card" type="button" data-code="K29" aria-label="Kartu 20" aria-pressed="false">20</button>
+<button class="card" type="button" data-code="K74" aria-label="Kartu 24" aria-pressed="false">24</button>
+<button class="card" type="button" data-code="K38" aria-label="Kartu 32" aria-pressed="false">32</button>
+</div>
+</div>
+<p class="message" role="status" aria-live="polite"></p>
+<div class="actions"><button class="action reset" type="button">Ulangi</button><button class="action finish" type="button">Selesai</button></div>
+</main>
+<script>
+(() => {
+  "use strict";
+  const main = document.querySelector("main");
+  const places = [...main.querySelectorAll(".slot")];
+  const cards = [...main.querySelectorAll(".card")];
+  const controls = [...main.querySelectorAll("button")];
+  const reset = main.querySelector(".reset");
+  const finish = main.querySelector(".finish");
+  const message = main.querySelector(".message");
+  const placed = new Map();
+  let selected = null;
+  let locked = false;
+  let gesture = null;
+  let ghost = null;
+  function select(card) {
+    selected = card;
+    cards.forEach(c => c.setAttribute("aria-pressed", String(c === card)));
+  }
+  function showPlace(slot, card) {
+    if (card) placed.set(slot, card);
+    else placed.delete(slot);
+    const number = places.indexOf(slot) + 1;
+    slot.textContent = card ? card.textContent : "";
+    slot.classList.toggle("filled", !!card);
+    slot.setAttribute("aria-label", "Tempat " + number + (card ? " berisi " + card.textContent : " kosong"));
+  }
+  function install(slot, card) {
+    if (locked) return;
+    showPlace(slot, card);
+    select(null);
+    message.textContent = "";
+  }
+  function activate(control) {
+    if (locked || control.disabled) return;
+    if (cards.includes(control)) select(selected === control ? null : control);
+    else if (places.includes(control)) {
+      if (selected) install(control, selected);
+      else if (placed.has(control)) showPlace(control, null);
+    } else if (control === reset) {
+      places.forEach(slot => showPlace(slot, null));
+      select(null);
+      message.textContent = "";
+    } else if (control === finish) {
+      if (!placed.size) {
+        message.textContent = "Jawabanmu belum diisi.";
+        return;
+      }
+      const jawaban = places.filter(slot => placed.has(slot)).map(slot => ({
+        benda: placed.get(slot).dataset.code, tempat: slot.dataset.place, putaran: 0
+      }));
+      locked = true;
+      select(null);
+      controls.forEach(b => b.disabled = true);
+      window.parent.postMessage({jenis:"jawaban_soal",id_soal:"SOAL-MTK-B-ALJ-07-01-01-05",versi:1,jawaban}, "*");
+    }
+  }
+  function hit(el, x, y) {
+    const r = el.getBoundingClientRect();
+    return x >= r.left && x < r.right && y >= r.top && y < r.bottom;
+  }
+  function clearGesture() {
+    gesture = null;
+    if (ghost) { ghost.remove(); ghost = null; }
+  }
+  // Clear native keyboard focus on all pointer presses. Suppress native focus
+  // on accepted pointer controls; pointerup implements taps independently.
+  window.addEventListener("pointerdown", e => {
+    if (document.activeElement && typeof document.activeElement.blur === "function") document.activeElement.blur();
+    if (!e.isPrimary || e.button !== 0) return;
+    clearGesture();
+    const control = e.target instanceof Element ? e.target.closest("button") : null;
+    if (locked || !controls.includes(control)) return;
+    if (e.cancelable) e.preventDefault();
+    gesture = {id:e.pointerId, control, x:e.clientX, y:e.clientY};
+    try { control.setPointerCapture(e.pointerId); } catch (_) {}
+  }, {capture:true,passive:false});
+  window.addEventListener("pointermove", e => {
+    if (!gesture || e.pointerId !== gesture.id || !cards.includes(gesture.control)) return;
+    if (!ghost && e.clientX === gesture.x && e.clientY === gesture.y) return;
+    if (!ghost) {
+      ghost = document.createElement("div");
+      ghost.className = "ghost";
+      ghost.setAttribute("aria-hidden","true");
+      ghost.textContent = gesture.control.textContent;
+      document.body.appendChild(ghost);
+    }
+    ghost.style.left = e.clientX + "px";
+    ghost.style.top = e.clientY + "px";
+  });
+  window.addEventListener("pointerup", e => {
+    if (!gesture || e.pointerId !== gesture.id) return;
+    const source = gesture.control;
+    clearGesture();
+    if (locked) return;
+    if (hit(source,e.clientX,e.clientY)) {
+      activate(source);
+    } else if (cards.includes(source)) {
+      const destination = places.find(slot => hit(slot,e.clientX,e.clientY));
+      if (destination) install(destination, source);
+    }
+  }, true);
+  window.addEventListener("pointercancel", e => {
+    if (gesture && e.pointerId === gesture.id) clearGesture();
+  }, true);
+  window.addEventListener("lostpointercapture", e => {
+    if (gesture && e.pointerId === gesture.id) clearGesture();
+  }, true);
+  window.addEventListener("scroll", clearGesture, {capture:true,passive:true});
+  window.addEventListener("blur", clearGesture);
+  main.addEventListener("click", e => {
+    const control = e.target instanceof Element ? e.target.closest("button") : null;
+    if (e.detail === 0 && controls.includes(control)) activate(control);
+    else if (controls.includes(control)) e.preventDefault();
+  });
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-B-ALJ-07-01-01-05",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 622" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-03-01-05</title>
+<desc>Bagian atas: Tabel berjudul &quot;Penumpang Kapal&quot; dengan kolom &quot;Hari&quot; dan &quot;Banyak orang&quot;. Isinya 5 baris: Senin, Selasa, Rabu, Kamis, dan Jumat. Bagian bawah, jawaban yang benar: piktogram berjudul &quot;Penumpang Kapal&quot; yang sudah terisi, yaitu Senin 3 gambar yang bernilai 60, Selasa 2 gambar yang bernilai 40, Rabu 1 gambar yang bernilai 20, Kamis 4 gambar yang bernilai 80, dan Jumat 5 gambar yang bernilai 100.</desc>
+<rect width="320" height="622" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="284" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Penumpang Kapal</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="240" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Hari</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak orang</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Senin</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">60</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Selasa</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">40</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Rabu</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">20</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Kamis</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">80</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="261" font-size="17" fill="#212121" text-anchor="start">Jumat</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="261" font-size="19" fill="#212121" text-anchor="middle">100</ns0:text>
+
+<text x="160" y="306" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="339" font-size="18" fill="#212121" text-anchor="middle">Penumpang Kapal</text>
+<rect x="4" y="350" width="312" height="240" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+<line x1="4" y1="398" x2="316" y2="398" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="446" x2="316" y2="446" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="494" x2="316" y2="494" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="542" x2="316" y2="542" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="88" y1="350" x2="88" y2="590" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="380" font-size="16" fill="#212121" text-anchor="start">Senin</text>
+<circle cx="112" cy="374" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="108" cy="371" r="2" fill="#424242" stroke="none" />
+<circle cx="116" cy="371" r="2" fill="#424242" stroke="none" />
+<line x1="108" y1="379" x2="116" y2="379" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="148" cy="374" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="144" cy="371" r="2" fill="#424242" stroke="none" />
+<circle cx="152" cy="371" r="2" fill="#424242" stroke="none" />
+<line x1="144" y1="379" x2="152" y2="379" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="184" cy="374" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="180" cy="371" r="2" fill="#424242" stroke="none" />
+<circle cx="188" cy="371" r="2" fill="#424242" stroke="none" />
+<line x1="180" y1="379" x2="188" y2="379" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="12" y="428" font-size="16" fill="#212121" text-anchor="start">Selasa</text>
+<circle cx="112" cy="422" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="108" cy="419" r="2" fill="#424242" stroke="none" />
+<circle cx="116" cy="419" r="2" fill="#424242" stroke="none" />
+<line x1="108" y1="427" x2="116" y2="427" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="148" cy="422" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="144" cy="419" r="2" fill="#424242" stroke="none" />
+<circle cx="152" cy="419" r="2" fill="#424242" stroke="none" />
+<line x1="144" y1="427" x2="152" y2="427" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="12" y="476" font-size="16" fill="#212121" text-anchor="start">Rabu</text>
+<circle cx="112" cy="470" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="108" cy="467" r="2" fill="#424242" stroke="none" />
+<circle cx="116" cy="467" r="2" fill="#424242" stroke="none" />
+<line x1="108" y1="475" x2="116" y2="475" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="12" y="524" font-size="16" fill="#212121" text-anchor="start">Kamis</text>
+<circle cx="112" cy="518" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="108" cy="515" r="2" fill="#424242" stroke="none" />
+<circle cx="116" cy="515" r="2" fill="#424242" stroke="none" />
+<line x1="108" y1="523" x2="116" y2="523" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="148" cy="518" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="144" cy="515" r="2" fill="#424242" stroke="none" />
+<circle cx="152" cy="515" r="2" fill="#424242" stroke="none" />
+<line x1="144" y1="523" x2="152" y2="523" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="184" cy="518" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="180" cy="515" r="2" fill="#424242" stroke="none" />
+<circle cx="188" cy="515" r="2" fill="#424242" stroke="none" />
+<line x1="180" y1="523" x2="188" y2="523" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="220" cy="518" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="216" cy="515" r="2" fill="#424242" stroke="none" />
+<circle cx="224" cy="515" r="2" fill="#424242" stroke="none" />
+<line x1="216" y1="523" x2="224" y2="523" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="12" y="572" font-size="16" fill="#212121" text-anchor="start">Jumat</text>
+<circle cx="112" cy="566" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="108" cy="563" r="2" fill="#424242" stroke="none" />
+<circle cx="116" cy="563" r="2" fill="#424242" stroke="none" />
+<line x1="108" y1="571" x2="116" y2="571" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="148" cy="566" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="144" cy="563" r="2" fill="#424242" stroke="none" />
+<circle cx="152" cy="563" r="2" fill="#424242" stroke="none" />
+<line x1="144" y1="571" x2="152" y2="571" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="184" cy="566" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="180" cy="563" r="2" fill="#424242" stroke="none" />
+<circle cx="188" cy="563" r="2" fill="#424242" stroke="none" />
+<line x1="180" y1="571" x2="188" y2="571" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="220" cy="566" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="216" cy="563" r="2" fill="#424242" stroke="none" />
+<circle cx="224" cy="563" r="2" fill="#424242" stroke="none" />
+<line x1="216" y1="571" x2="224" y2="571" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<circle cx="256" cy="566" r="13" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+<circle cx="252" cy="563" r="2" fill="#424242" stroke="none" />
+<circle cx="260" cy="563" r="2" fill="#424242" stroke="none" />
+<line x1="252" y1="571" x2="260" y2="571" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="160" y="612" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 20 orang</text>
+</svg>

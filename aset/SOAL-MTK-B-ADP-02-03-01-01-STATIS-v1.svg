@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-03-01-01</title>
+  <desc>Piktogram berjudul "Bibit yang Ditanam" dengan 3 baris: Merah, Putih, dan Biru. Keterangannya: 1 gambar = 5 bibit.</desc>
+  <rect x="0" y="0" width="320" height="210" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Bibit yang Ditanam</text>
+  <rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Merah</text>
+  <polygon points="105,60 103,55 97,54 100,59" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="105,59 107,54 112,51 111,57" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="99,66 100,62 110,62 111,66" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="127,60 125,55 119,54 122,59" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="127,59 129,54 134,51 133,57" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="121,66 122,62 132,62 133,66" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="149,60 147,55 141,54 144,59" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="149,59 151,54 156,51 155,57" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="143,66 144,62 154,62 155,66" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Putih</text>
+  <polygon points="105,108 103,103 97,102 100,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="105,107 107,102 112,99 111,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="99,114 100,110 110,110 111,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="127,108 125,103 119,102 122,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="127,107 129,102 134,99 133,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="121,114 122,110 132,110 133,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="149,108 147,103 141,102 144,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="149,107 151,102 156,99 155,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="143,114 144,110 154,110 155,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="171,108 169,103 163,102 166,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="171,107 173,102 178,99 177,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="165,114 166,110 176,110 177,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="193,108 191,103 185,102 188,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="193,107 195,102 200,99 199,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="187,114 188,110 198,110 199,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="215,108 213,103 207,102 210,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="215,107 217,102 222,99 221,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="209,114 210,110 220,110 221,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="237,108 235,103 229,102 232,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="237,107 239,102 244,99 243,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="231,114 232,110 242,110 243,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="259,108 257,103 251,102 254,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="259,107 261,102 266,99 265,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="253,114 254,110 264,110 265,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="281,108 279,103 273,102 276,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="281,107 283,102 288,99 287,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="275,114 276,110 286,110 287,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="303,108 301,103 295,102 298,107" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="303,107 305,102 310,99 309,105" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="297,114 298,110 308,110 309,114" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Biru</text>
+  <polygon points="105,156 103,151 97,150 100,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="105,155 107,150 112,147 111,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="99,162 100,158 110,158 111,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="127,156 125,151 119,150 122,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="127,155 129,150 134,147 133,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="121,162 122,158 132,158 133,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="149,156 147,151 141,150 144,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="149,155 151,150 156,147 155,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="143,162 144,158 154,158 155,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="171,156 169,151 163,150 166,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="171,155 173,150 178,147 177,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="165,162 166,158 176,158 177,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="193,156 191,151 185,150 188,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="193,155 195,150 200,147 199,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="187,162 188,158 198,158 199,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="215,156 213,151 207,150 210,155" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="215,155 217,150 222,147 221,153" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <polygon points="209,162 210,158 220,158 221,162" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <text x="160" y="200" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 5 bibit</text>
+</svg>

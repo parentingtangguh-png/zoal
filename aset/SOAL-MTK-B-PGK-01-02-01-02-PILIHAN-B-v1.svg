@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-01-02-01-02</title>
+  <desc id="deskripsi">Selembar pita dan sebuah penggaris.</desc>
+  <rect x="0" y="0" width="340" height="130" fill="#FFFFFF" stroke="none" />
+  <polygon points="32,8 322,8 322,54 32,54" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <line x1="46" y1="8" x2="46" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="72" y1="8" x2="72" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="98" y1="8" x2="98" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="124" y1="8" x2="124" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="150" y1="8" x2="150" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="176" y1="8" x2="176" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="202" y1="8" x2="202" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="228" y1="8" x2="228" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="254" y1="8" x2="254" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="280" y1="8" x2="280" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="306" y1="8" x2="306" y2="24" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <text x="46" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">0</text>
+  <text x="72" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">1</text>
+  <text x="98" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">2</text>
+  <text x="124" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">3</text>
+  <text x="150" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">4</text>
+  <text x="176" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">5</text>
+  <text x="202" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">6</text>
+  <text x="228" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">7</text>
+  <text x="254" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">8</text>
+  <text x="280" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">9</text>
+  <text x="306" y="40" font-size="14" fill="#212121" text-anchor="middle" font-family="sans-serif">10</text>
+  <text x="310" y="52" font-size="12" fill="#212121" text-anchor="middle" font-family="sans-serif">cm</text>
+  <rect x="46" y="86" width="156" height="24" fill="#C62828" stroke="#212121" stroke-width="2" />
+</svg>

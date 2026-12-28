@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-B-BIL-25-02-01-05</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #FFFFFF; }
+  body { font-family: sans-serif; color: #212121; }
+  #alat {
+    width: 100%;
+    max-width: 496px;
+    margin: 0 auto;
+    padding: 8px;
+    background: #FFFFFF;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  #petunjuk { margin: 0 0 8px; font-size: 16px; line-height: 1.4; }
+  #gambar {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  #gambar-dasar, #gambar-dasar svg { display: block; width: 100%; height: auto; pointer-events: none; }
+  #lapisan-sentuh {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    touch-action: pan-y pinch-zoom;
+    cursor: crosshair;
+  }
+  #lapisan-sentuh, button { outline: none; }
+  #lapisan-sentuh:focus-visible {
+    outline: 2px dashed #212121;
+    outline-offset: -2px;
+  }
+  #panah {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 8px;
+  }
+  button {
+    font: inherit;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: pan-y pinch-zoom;
+    cursor: pointer;
+  }
+  .tombol-panah {
+    width: 72px;
+    height: 48px;
+    min-width: 72px;
+    min-height: 48px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #1565C0;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #212121;
+  }
+  .tombol-panah svg { width: 18px; height: 22px; display: block; pointer-events: none; }
+  .tombol-panah:focus-visible, #aksi button:focus-visible {
+    outline: 2px dashed #212121;
+    outline-offset: -5px;
+  }
+  #pesan {
+    min-height: 1.4em;
+    margin: 8px 0 0;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  #aksi {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  #aksi button {
+    min-width: 88px;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 2px solid #1565C0;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #212121;
+    font-size: 16px;
+  }
+  button:disabled { cursor: default; opacity: 1; }
+  @media (max-width: 320px) {
+    #petunjuk { font-size: 15px; }
+  }
+</style>
+</head>
+<body>
+<main id="alat">
+  <p id="keterangan" class="sr-only">Alat interaktif: garis bilangan dengan satu penanda yang dapat ditaruh dan digeser. Garis bilangan dari 0 sampai 1 yang dibagi menjadi 10 bagian sama besar.</p>
+  <p id="petunjuk">Ketuk garis bilangan untuk menaruh penanda. Ketuk tombol panah untuk menggesernya. Jika sudah tepat, ketuk Selesai.</p>
+
+  <div id="gambar">
+    <div id="gambar-dasar" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-25-02-01-05</title>
+  <desc>Garis bilangan dari 0 sampai 1 yang dibagi menjadi 10 bagian sama besar.</desc>
+  <rect x="0" y="0" width="380" height="104" fill="#FFFFFF"/>
+  <line x1="25" y1="56" x2="355" y2="56" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <line x1="25" y1="46" x2="25" y2="66" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <line x1="58" y1="46" x2="58" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="91" y1="46" x2="91" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="124" y1="46" x2="124" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="157" y1="46" x2="157" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="190" y1="46" x2="190" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="223" y1="46" x2="223" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="256" y1="46" x2="256" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="289" y1="46" x2="289" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="322" y1="46" x2="322" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="355" y1="46" x2="355" y2="66" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <text x="25" y="90" text-anchor="middle" font-size="18" fill="#212121">0</text>
+  <text x="355" y="90" text-anchor="middle" font-size="18" fill="#212121">1</text>
+</svg>
+    </div>
+
+    <svg id="lapisan-sentuh" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 104"
+      role="slider" aria-label="Penanda pada garis bilangan" aria-valuemin="0"
+      aria-valuemax="10" aria-valuenow="0" aria-valuetext="belum ada penanda"
+      tabindex="0" data-action="garis">
+      <rect x="0" y="0" width="380" height="104" fill="#FFFFFF" fill-opacity="0" pointer-events="all"/>
+      <g id="penanda" pointer-events="none"></g>
+    </svg>
+  </div>
+
+  <div id="panah">
+    <button class="tombol-panah" type="button" aria-label="Geser penanda ke kiri" data-action="kiri">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 22" aria-hidden="true">
+        <polygon points="0,11 18,0 18,22" fill="#212121"/>
+      </svg>
+    </button>
+    <button class="tombol-panah" type="button" aria-label="Geser penanda ke kanan" data-action="kanan">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 22" aria-hidden="true">
+        <polygon points="18,11 0,0 0,22" fill="#212121"/>
+      </svg>
+    </button>
+  </div>
+
+  <p id="pesan" role="status" aria-live="polite"></p>
+  <div id="aksi">
+    <button type="button" data-action="ulangi">Ulangi</button>
+    <button type="button" data-action="selesai">Selesai</button>
+  </div>
+</main>
+
+<script>
+(() => {
+  'use strict';
+
+  const alat = document.getElementById('alat');
+  const lapisan = document.getElementById('lapisan-sentuh');
+  const penanda = document.getElementById('penanda');
+  const pesan = document.getElementById('pesan');
+  const tombol = Array.from(document.querySelectorAll('button[data-action]'));
+  const posisiX = [25, 58, 91, 124, 157, 190, 223, 256, 289, 322, 355];
+  const kode = ['L77', 'L24', 'L86', 'L43', 'L59', 'L13', 'L98', 'L61', 'L18', 'L92', 'L35'];
+  let pilihan = null;
+  let terkirim = false;
+  let sentuhanAktif = null;
+
+  function perbaruiAksesibilitas() {
+    if (pilihan === null) {
+      lapisan.setAttribute('aria-valuenow', '0');
+      lapisan.setAttribute('aria-valuetext', 'belum ada penanda');
+    } else {
+      lapisan.setAttribute('aria-valuenow', String(pilihan));
+      let teks = pilihan === 0 ? 'ujung kiri' :
+        pilihan === 10 ? 'ujung kanan' :
+        pilihan + ' bagian dari ujung kiri';
+      lapisan.setAttribute('aria-valuetext', teks);
+    }
+    if (terkirim) {
+      lapisan.setAttribute('aria-disabled', 'true');
+      lapisan.setAttribute('tabindex', '-1');
+    } else {
+      lapisan.removeAttribute('aria-disabled');
+      lapisan.setAttribute('tabindex', '0');
+    }
+  }
+
+  function gambarPenanda() {
+    penanda.replaceChildren();
+    if (pilihan !== null) {
+      const x = posisiX[pilihan];
+      const garis = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+      garis.setAttribute('x1', x);
+      garis.setAttribute('y1', '46');
+      garis.setAttribute('x2', x);
+      garis.setAttribute('y2', '66');
+      garis.setAttribute('stroke', '#212121');
+      garis.setAttribute('stroke-width', '6');
+      garis.setAttribute('stroke-linecap', 'round');
+
+      const segitiga = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
+      segitiga.setAttribute('points', `${x - 10},18 ${x + 10},18 ${x},42`);
+      segitiga.setAttribute('fill', '#FB8C00');
+      segitiga.setAttribute('stroke', '#212121');
+      segitiga.setAttribute('stroke-width', '2');
+
+      penanda.append(garis, segitiga);
+    }
+    perbaruiAksesibilitas();
+  }
+
+  function taruh(index) {
+    if (terkirim) return;
+    pilihan = Math.max(0, Math.min(10, index));
+    pesan.textContent = '';
+    gambarPenanda();
+  }
+
+  function pilihDariTitik(clientX) {
+    const rect = lapisan.getBoundingClientRect();
+    const x = (clientX - rect.left) * 380 / rect.width;
+    const index = Math.max(0, Math.min(10, Math.floor((x - 25) / 33 + 0.5 + 1e-9)));
+    taruh(index);
+  }
+
+  function geser(arah) {
+    if (terkirim) return;
+    if (pilihan === null) taruh(arah > 0 ? 0 : 10);
+    else taruh(pilihan + arah);
+  }
+
+  function ulangi() {
+    if (terkirim) return;
+    pilihan = null;
+    pesan.textContent = '';
+    gambarPenanda();
+  }
+
+  function selesai() {
+    if (terkirim) return;
+    if (pilihan === null) {
+      pesan.textContent = 'Jawabanmu belum diisi.';
+      return;
+    }
+    const jawaban = [kode[pilihan]].sort();
+    const data = {
+      jenis: 'jawaban_soal',
+      id_soal: 'SOAL-MTK-B-BIL-25-02-01-05',
+      versi: 1,
+      jawaban: jawaban
+    };
+    terkirim = true;
+    lapisan.setAttribute('aria-disabled', 'true');
+    lapisan.setAttribute('tabindex', '-1');
+    tombol.forEach((b) => { b.disabled = true; });
+    window.parent.postMessage(data, '*');
+  }
+
+  function jalankanAksi(target, x) {
+    if (terkirim || !target) return;
+    switch (target.dataset.action) {
+      case 'garis': pilihDariTitik(x); break;
+      case 'kiri': geser(-1); break;
+      case 'kanan': geser(1); break;
+      case 'ulangi': ulangi(); break;
+      case 'selesai': selesai(); break;
+    }
+  }
+
+  function elemenAksi(node) {
+    if (!(node instanceof Element)) return null;
+    return node.closest('[data-action]');
+  }
+
+  window.addEventListener('pointerdown', (event) => {
+    if (terkirim || !event.isPrimary || (event.pointerType === 'mouse' && event.button !== 0)) return;
+    sentuhanAktif = null;
+    const target = elemenAksi(event.target);
+    if (!target || !alat.contains(target)) return;
+    const r = target.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right ||
+        event.clientY < r.top || event.clientY > r.bottom) return;
+    sentuhanAktif = {
+      id: event.pointerId,
+      target: target,
+      dibatalkan: false,
+      scrollX: window.scrollX,
+      scrollY: window.scrollY
+    };
+    target.setPointerCapture(event.pointerId);
+  }, true);
+
+  window.addEventListener('scroll', () => {
+    if (sentuhanAktif) sentuhanAktif.dibatalkan = true;
+  }, true);
+
+  window.addEventListener('pointerup', (event) => {
+    const catatan = sentuhanAktif;
+    try {
+      if (!catatan || catatan.id !== event.pointerId || catatan.dibatalkan || terkirim) return;
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      if (window.scrollX !== catatan.scrollX || window.scrollY !== catatan.scrollY) return;
+      const r = catatan.target.getBoundingClientRect();
+      const diDalam = event.clientX >= r.left && event.clientX <= r.right &&
+        event.clientY >= r.top && event.clientY <= r.bottom;
+      if (diDalam) jalankanAksi(catatan.target, event.clientX);
+    } finally {
+      // Clear the start on every received pointerup, including unmatched releases.
+      sentuhanAktif = null;
+    }
+  }, true);
+
+  window.addEventListener('pointercancel', () => {
+    sentuhanAktif = null;
+  }, true);
+
+  window.addEventListener('lostpointercapture', (event) => {
+    if (sentuhanAktif && sentuhanAktif.id === event.pointerId) sentuhanAktif = null;
+  }, true);
+
+  document.addEventListener('click', (event) => {
+    if (event.detail !== 0 || terkirim) return;
+    const target = elemenAksi(event.target);
+    if (target && alat.contains(target)) {
+      const rect = target.getBoundingClientRect();
+      jalankanAksi(target, rect.left + rect.width / 2);
+    }
+  });
+
+  lapisan.addEventListener('keydown', (event) => {
+    if (terkirim) return;
+    let ditangani = true;
+    switch (event.key) {
+      case 'ArrowRight':
+      case 'ArrowUp': geser(1); break;
+      case 'ArrowLeft':
+      case 'ArrowDown': geser(-1); break;
+      case 'Home': taruh(0); break;
+      case 'End': taruh(10); break;
+      default: ditangani = false;
+    }
+    if (ditangani) event.preventDefault();
+  });
+
+  gambarPenanda();
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-B-BIL-25-02-01-05",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

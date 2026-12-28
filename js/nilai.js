@@ -5,7 +5,7 @@ const LAMBANG = ["=", "<", ">", "+", "−"];
 const POLA_ANGKA = /^[0-9]{1,4}(?![\s\S])/;
 const POLA_OPERASI = /^([0-9]{1,4})([+−])([0-9]{1,4})(?![\s\S])/;
 const POLA_KODE = /^[A-Z]+[0-9]+(?![\s\S])/;
-const POLA_PILIHAN = /^[A-D](?![\s\S])/;
+const POLA_PILIHAN = /^[A-E](?![\s\S])/;
 const POLA_KELOMPOK = /^K[0-9]+(?![\s\S])/;
 const POLA_GAMBAR = /^D[0-9]+(?![\s\S])/;
 const POLA_TEMPAT = /^T[1-9][0-9]*(?![\s\S])/;
@@ -74,15 +74,19 @@ function rapikanTanda(teks) {
   return teks.replace(POLA_RUANG, "").replace(POLA_MINUS, "−");
 }
 
-function bacaKotak(jawaban, nama) {
+function bacaKotak(jawaban, nama, batas = 9) {
   const isi = nama.length === 1 ? [jawaban] : punya(jawaban, ...nama) ? nama.map(k => jawaban[k]) : null;
   if (isi === null || !isi.every(v => typeof v === "string")) return TIDAK_SAH;
   const rapi = isi.map(v => v.replace(POLA_TEPI, ""));
   const kosong = nama.filter((_, i) => rapi[i] === "");
   if (kosong.length) return belum(nama.length === 1 ? "Isi dahulu jawabanmu." : "Isi dahulu semua kotak jawaban.", kosong);
-  const keliru = nama.filter((_, i) => !cocok(POLA_ANGKA, rapi[i]));
+  const keliru = nama.filter((_, i) => !/^[0-9.]+(?![\s\S])/.test(rapi[i]) || !/[0-9]/.test(rapi[i]));
   if (keliru.length) return belum("Tulis jawabanmu dengan angka saja.", keliru);
-  return { angka: rapi.map(Number) };
+  const titik = nama.filter((_, i) => !/^(?:[0-9]+|[0-9]{1,3}(?:\.[0-9]{3})+)(?![\s\S])/.test(rapi[i]));
+  if (titik.length) return belum("Periksa letak titik pada bilanganmu.", titik);
+  const panjang = nama.filter((_, i) => rapi[i].replace(/\./g, "").length > batas);
+  if (panjang.length) return belum(`Tulis paling banyak ${batas} angka.`, panjang);
+  return { angka: rapi.map(v => Number(v.replace(/\./g, ""))) };
 }
 
 function nilaiBilangan(kunci, jawaban) {
@@ -99,6 +103,11 @@ function nilaiRentang(kunci, jawaban) {
 
 function nilaiLambang(kunci, jawaban) {
   if (!punya(kunci, "kunci") || !LAMBANG.includes(kunci.kunci) || typeof jawaban !== "string") return TIDAK_SAH;
+  if (milik(kunci, "pilihan")) {
+    if (!daftar(kunci.pilihan, (v,i) => v === ["<",">","="][i]) || kunci.pilihan.length !== 3 || !kunci.pilihan.includes(kunci.kunci)) return TIDAK_SAH;
+    const tanda = jawaban.replace(POLA_TEPI, "");
+    return ["<",">","="].includes(tanda) ? hasil(tanda === kunci.kunci) : belum("Tulis satu tanda: <, >, atau =.", ["lambang"]);
+  }
   const rapi = rapikanTanda(jawaban);
   if (!LAMBANG.includes(rapi)) return belum("Tulis satu tanda: =, <, >, +, atau −.", ["lambang"]);
   return hasil(rapi === kunci.kunci);
@@ -179,10 +188,67 @@ function nilaiKelompok(kunci, jawaban) {
 }
 
 function nilaiBanyak(kunci, jawaban) {
-  const kode = kunciPeta(kunci, POLA_KELOMPOK, cacah);
+  const kode = kunciPeta(kunci, /^[KT][0-9]+(?![\s\S])/, cacah);
   if (!kode || !petaJawabanSah(jawaban, kode, v => v === null || cacah(v))) return TIDAK_SAH;
   return hasil(kode.every(k => (jawaban[k] === null ? 0 : jawaban[k]) === kunci.kunci[k]));
 }
+
+function desimalBaku(s) {
+  const [a, b = ""] = s.split(",");
+  return (a.replace(/^0+(?=[0-9])/, "") || "0") + "," + b.replace(/0+$/, "");
+}
+
+function nilaiDesimal(kunci, jawaban) {
+  if (!punya(kunci, "kunci") || !cocok(/^[0-9]+,[0-9]+(?![\s\S])/, kunci.kunci) || typeof jawaban !== "string") return TIDAK_SAH;
+  const s = jawaban.replace(POLA_TEPI, "").replace(/\./g, ",");
+  if (!s) return belum("Isi dahulu jawabanmu.", ["desimal"]);
+  if (/[^0-9,]/.test(s)) return belum("Tulis jawabanmu dengan angka dan satu koma.", ["desimal"]);
+  if (!/^[0-9]+(?:,[0-9]+)?(?![\s\S])/.test(s)) return belum("Tulis angka di kiri dan di kanan koma.", ["desimal"]);
+  if (s.length > 9) return belum("Tulis jawaban yang lebih pendek.", ["desimal"]);
+  return hasil(desimalBaku(s) === desimalBaku(kunci.kunci));
+}
+
+function nilaiPersen(kunci, jawaban) {
+  if (!punya(kunci, "kunci") || !cacah(kunci.kunci) || typeof jawaban !== "string") return TIDAK_SAH;
+  if (jawaban.includes("%")) return belum("Tanda % sudah tersedia. Tulis angkanya saja.", ["bilangan"]);
+  return nilaiBilangan(kunci, jawaban);
+}
+
+function nilaiPecahan(kunci, jawaban) {
+  if (!punya(kunci, "pembilang", "penyebut", "penyebut_tetap") || !cacah(kunci.pembilang) || !cacah(kunci.penyebut) || !kunci.penyebut || typeof kunci.penyebut_tetap !== "boolean") return TIDAK_SAH;
+  const baca = bacaKotak(jawaban, ["pembilang", "penyebut"], 4);
+  if (!baca.angka) return baca;
+  const [a,b] = baca.angka;
+  return hasil(b !== 0 && (!kunci.penyebut_tetap || b === kunci.penyebut) && a * kunci.penyebut === b * kunci.pembilang);
+}
+
+function nilaiIsianGanda(kunci, jawaban) {
+  if (!punya(kunci, "kotak") || !daftar(kunci.kotak, k => punya(k, "label", "kunci") && typeof k.label === "string" && k.label.trim() && cacah(k.kunci), 2) || kunci.kotak.length > 4 || !unik(kunci.kotak.map(k => k.label))) return TIDAK_SAH;
+  const nama = kunci.kotak.map((_, i) => `kotak-${i+1}`);
+  const baca = bacaKotak(jawaban, nama);
+  return baca.angka ? hasil(samaUrutan(baca.angka, kunci.kotak.map(k => k.kunci))) : baca;
+}
+
+function nilaiSusunanNilai(kunci, jawaban) {
+  const tiga = ["ratusan","puluhan","satuan"], empat = ["ribuan", ...tiga];
+  if (!punya(kunci, "nilai", "satuan", "wajib_dua_besar") || !cacah(kunci.nilai) || !Array.isArray(kunci.satuan) || !(samaUrutan(kunci.satuan,tiga) || samaUrutan(kunci.satuan,empat)) || typeof kunci.wajib_dua_besar !== "boolean") return TIDAK_SAH;
+  const satuan = kunci.satuan;
+  const nama = [1,2].flatMap(i => satuan.map(s => `${s}-${i}`));
+  const baca = bacaKotak(jawaban, nama);
+  if (!baca.angka) return baca;
+  const n = satuan.length, a = baca.angka.slice(0,n), b = baca.angka.slice(n);
+  const nilai = xs => xs.reduce((v,x,i) => v + x * 10 ** (n-1-i), 0);
+  return hasil(!samaUrutan(a,b) && nilai(a) === kunci.nilai && nilai(b) === kunci.nilai &&
+    (!kunci.wajib_dua_besar || [a,b].some(xs => xs.filter(x => x > 9).length >= 2)));
+}
+
+function nilaiRubrik(kunci, jawaban) {
+  if (!punya(kunci, "butir") || !daftar(kunci.butir, b => typeof b === "string" && b.trim().length > 0, 2) || !unik(kunci.butir)) return TIDAK_SAH;
+  if (!daftar(jawaban, v => v === null || v === "ya" || v === "belum", 2) || jawaban.length !== kunci.butir.length) return TIDAK_SAH;
+  const kosong = jawaban.flatMap((v,i) => v === null ? [`butir-${i+1}`] : []);
+  return kosong.length ? belum("Pilih Ya atau Belum untuk setiap butir.", kosong) : hasil(jawaban.every(v => v === "ya"));
+}
+
 
 export function nilaiJawaban(soal, jawaban) {
   try {
@@ -191,6 +257,12 @@ export function nilaiJawaban(soal, jawaban) {
     switch (kunci.jenis) {
       case "pilih_satu": return nilaiPilihSatu(soal, kunci, jawaban);
       case "pilih_banyak": return nilaiPilihBanyak(soal, kunci, jawaban);
+      case "persen": return nilaiPersen(kunci, jawaban);
+      case "desimal": return nilaiDesimal(kunci, jawaban);
+      case "pecahan": return nilaiPecahan(kunci, jawaban);
+      case "isian_ganda": return nilaiIsianGanda(kunci, jawaban);
+      case "susunan_nilai": return nilaiSusunanNilai(kunci, jawaban);
+      case "rubrik": return nilaiRubrik(kunci, jawaban);
       case "bilangan": return nilaiBilangan(kunci, jawaban);
       case "rentang": return nilaiRentang(kunci, jawaban);
       case "lambang": return nilaiLambang(kunci, jawaban);

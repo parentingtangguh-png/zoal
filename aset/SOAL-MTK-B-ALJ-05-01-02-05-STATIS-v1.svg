@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 120" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-05-01-02-05</title>
+  <desc id="deskripsi">Tiga kotak dari kiri ke kanan. Setiap kotak berisi telur, dan banyaknya berubah menurut pola.</desc>
+  <rect x="0" y="0" width="368" height="120" fill="#FFFFFF" stroke="none" />
+  <rect x="50" y="4" width="84" height="112" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <ellipse cx="66" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="92" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <rect x="142" y="4" width="84" height="112" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <ellipse cx="158" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="184" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="210" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="158" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="184" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="210" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <rect x="234" y="4" width="84" height="112" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <ellipse cx="250" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="276" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="302" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="250" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="276" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="302" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="250" cy="73" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="276" cy="73" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="302" cy="73" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="250" cy="99" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+</svg>

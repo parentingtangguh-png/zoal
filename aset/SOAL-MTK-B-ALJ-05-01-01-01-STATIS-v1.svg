@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 68" font-family="sans-serif">
+  <title>SOAL-MTK-B-ALJ-05-01-01-01</title>
+  <desc>Tiga kotak dari kiri ke kanan. Setiap kotak berisi kancing, dan banyaknya berubah menurut pola.</desc>
+  <rect x="0" y="0" width="368" height="68" fill="#FFFFFF"/>
+  <rect x="50" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <circle cx="66" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="62" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="70" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="92" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="88" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="96" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="118" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="114" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="122" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="142" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <circle cx="158" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="154" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="162" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="184" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="180" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="188" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="210" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="206" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="214" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="158" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="154" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="162" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="234" y="4" width="84" height="60" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <circle cx="250" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="246" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="276" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="272" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="280" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="302" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="298" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="306" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="250" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="246" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="276" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="272" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="280" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+</svg>

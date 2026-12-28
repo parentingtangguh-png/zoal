@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 206" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-05-02-01-02</title>
+  <desc id="deskripsi">Daerah berwarna pada kertas berpetak. Satu petak berarti 1 m².</desc>
+  <rect x="0" y="0" width="220" height="206" fill="#FFFFFF" stroke="none" />
+  <rect x="20" y="5" width="180" height="150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="50" y="35" width="120" height="30" fill="#90CAF9" stroke="none" />
+  <rect x="50" y="65" width="120" height="30" fill="#90CAF9" stroke="none" />
+  <rect x="50" y="95" width="120" height="30" fill="#90CAF9" stroke="none" />
+  <line x1="50" y1="5" x2="50" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="80" y1="5" x2="80" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="110" y1="5" x2="110" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="140" y1="5" x2="140" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="170" y1="5" x2="170" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="20" y1="35" x2="200" y2="35" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="20" y1="65" x2="200" y2="65" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="20" y1="95" x2="200" y2="95" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="20" y1="125" x2="200" y2="125" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="50" y1="35" x2="170" y2="35" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="50" y1="125" x2="170" y2="125" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="50" y1="35" x2="50" y2="125" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="170" y1="35" x2="170" y2="125" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <rect x="58" y="168" width="30" height="30" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <text x="98" y="190" font-size="20" fill="#212121" text-anchor="start" font-family="sans-serif">= 1 m²</text>
+</svg>

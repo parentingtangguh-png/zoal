@@ -3,7 +3,9 @@ import { buatGambar } from "./gambar.js";
 
 const TEMPLAT = {
   bilangan: "tpl-isian-bilangan", rentang: "tpl-isian-bilangan", lambang: "tpl-isian-lambang",
-  operasi: "tpl-isian-operasi", puluhan_satuan: "tpl-isian-puluhan-satuan", dua_susunan: "tpl-isian-dua-susunan"
+  operasi: "tpl-isian-operasi", puluhan_satuan: "tpl-isian-puluhan-satuan", dua_susunan: "tpl-isian-dua-susunan",
+  persen: "tpl-isian-persen", desimal: "tpl-isian-desimal", pecahan: "tpl-isian-pecahan",
+  isian_ganda: "tpl-isian-ganda", susunan_nilai: "tpl-isian-susunan-nilai"
 };
 
 function pasangLambang(unsur, isian, jenis) {
@@ -73,6 +75,34 @@ export function buatJawaban(wadah, soal, pilihan) {
     const templat = TEMPLAT[jenis];
     if (!templat) throw new Error("Jenis jawaban belum tersedia.");
     const unsur = salin(templat);
+    function tambahKotak(wadahKotak, label, aksi) {
+      const kotak = salin("tpl-kotak-isian");
+      cari(kotak, "isi", "label").textContent = label;
+      cari(kotak, "aksi", "kotak").dataset.aksi = aksi;
+      wadahKotak.append(kotak);
+    }
+    if (jenis === "isian_ganda") {
+      soal.jawaban.kotak.forEach((k, i) => tambahKotak(unsur, k.label, `kotak-${i + 1}`));
+    }
+    if (jenis === "susunan_nilai") {
+      for (const i of [1, 2]) {
+        const tempat = cari(unsur, "wadah", `susunan-${i}`);
+        for (const nama of soal.jawaban.satuan) tambahKotak(tempat, nama[0].toUpperCase() + nama.slice(1), `${nama}-${i}`);
+      }
+    }
+    if (jenis === "lambang" && soal.jawaban.pilihan) {
+      const tempat = cari(unsur, "wadah", "tombol");
+      const tombol = [...tempat.querySelectorAll("button[data-lambang]")];
+      for (const t of tombol) t.remove();
+      for (const tanda of soal.jawaban.pilihan) {
+        const t = tombol.find(b => b.dataset.lambang === tanda);
+        if (t) tempat.append(t);
+      }
+    }
+    const [, , fase, elemen] = soal.id.split("-");
+    if (["bilangan", "rentang", "isian_ganda", "susunan_nilai"].includes(jenis)) {
+      for (const input of unsur.querySelectorAll("input")) input.maxLength = fase === "A" || elemen === "ALJ" ? 4 : 11;
+    }
     wadah.append(unsur);
     for (const input of wadah.querySelectorAll("input")) input.name = input.dataset.aksi;
     aturKursor = pasangLambang(unsur, wadah.querySelector("input"), jenis) ?? aturKursor;

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 94" font-family="sans-serif">
+  <title>SOAL-MTK-B-ALJ-05-01-01-01</title>
+  <desc>Satu kotak berisi kancing.</desc>
+  <rect x="0" y="0" width="120" height="94" fill="#FFFFFF"/>
+  <rect x="18" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <circle cx="34" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="30" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="38" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="60" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="56" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="64" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="21" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="82" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="90" cy="21" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="34" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="30" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="38" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="60" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="56" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="64" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="47" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <circle cx="82" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="90" cy="47" r="2" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+</svg>

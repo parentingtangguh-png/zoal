@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 710" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-03-01-06</title>
+<desc>Bagian atas: Tabel berjudul &quot;Kue yang Dibuat&quot; dengan kolom &quot;Toko&quot; dan &quot;Banyak kue&quot;. Isinya 6 baris: Mawar, Melati, Dahlia, Kenanga, Teratai, dan Anggrek. Bagian bawah, jawaban yang benar: piktogram berjudul &quot;Kue yang Dibuat&quot; yang sudah terisi, yaitu Mawar 7 gambar yang bernilai 35, Melati 10 gambar yang bernilai 50, Dahlia 4 gambar yang bernilai 20, Kenanga 9 gambar yang bernilai 45, Teratai 6 gambar yang bernilai 30, dan Anggrek 5 gambar yang bernilai 25.</desc>
+<rect width="320" height="710" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="324" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Kue yang Dibuat</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="280" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="314" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Toko</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak kue</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Mawar</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">35</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Melati</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">50</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Dahlia</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">20</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Kenanga</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">45</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="261" font-size="17" fill="#212121" text-anchor="start">Teratai</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="261" font-size="19" fill="#212121" text-anchor="middle">30</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="301" font-size="17" fill="#212121" text-anchor="start">Anggrek</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="301" font-size="19" fill="#212121" text-anchor="middle">25</ns0:text>
+
+<text x="160" y="346" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="379" font-size="18" fill="#212121" text-anchor="middle">Kue yang Dibuat</text>
+<rect x="4" y="390" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+<line x1="4" y1="438" x2="316" y2="438" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="486" x2="316" y2="486" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="534" x2="316" y2="534" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="582" x2="316" y2="582" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="4" y1="630" x2="316" y2="630" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<line x1="88" y1="390" x2="88" y2="678" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+<text x="12" y="420" font-size="16" fill="#212121" text-anchor="start">Mawar</text>
+<rect x="97" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="185" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="185" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="193" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="207" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="207" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="215" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="229" y="412" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="229" y="408" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="237" cy="407" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="468" font-size="16" fill="#212121" text-anchor="start">Melati</text>
+<rect x="97" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="185" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="185" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="193" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="207" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="207" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="215" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="229" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="229" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="237" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="251" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="251" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="259" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="273" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="273" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="281" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="295" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="295" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="303" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="516" font-size="16" fill="#212121" text-anchor="start">Dahlia</text>
+<rect x="97" y="508" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="504" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="503" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="508" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="504" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="503" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="508" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="504" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="503" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="508" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="504" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="503" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="564" font-size="16" fill="#212121" text-anchor="start">Kenanga</text>
+<rect x="97" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="185" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="185" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="193" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="207" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="207" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="215" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="229" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="229" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="237" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="251" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="251" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="259" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="273" y="556" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="273" y="552" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="281" cy="551" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="612" font-size="16" fill="#212121" text-anchor="start">Teratai</text>
+<rect x="97" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="185" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="185" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="193" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="207" y="604" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="207" y="600" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="215" cy="599" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="12" y="660" font-size="16" fill="#212121" text-anchor="start">Anggrek</text>
+<rect x="97" y="652" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="97" y="648" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="105" cy="647" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="119" y="652" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="119" y="648" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="127" cy="647" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="141" y="652" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="141" y="648" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="149" cy="647" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="163" y="652" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="163" y="648" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="171" cy="647" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<rect x="185" y="652" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+<rect x="185" y="648" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+<circle cx="193" cy="647" r="1" fill="#C62828" stroke="#212121" stroke-width="1" />
+<text x="160" y="700" font-size="16" fill="#212121" text-anchor="middle">1 gambar = 5 kue</text>
+</svg>

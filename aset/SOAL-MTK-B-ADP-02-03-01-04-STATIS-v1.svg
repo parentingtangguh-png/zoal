@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 236" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-03-01-04</title>
+  <desc>Diagram gambar berjudul "Kendaraan Mainan di Lantai" dengan 4 baris: Kapal, Bus, Mobil, dan Sepeda. Setiap baris berisi deretan gambar.</desc>
+  <rect x="0" y="0" width="320" height="236" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Kendaraan Mainan di Lantai</text>
+  <rect x="4" y="34" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="88" y1="34" x2="88" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="12" y="64" font-size="16" fill="#212121" text-anchor="start">Kapal</text>
+  <polygon points="96,61 122,61 117,69 101,69" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="108,59 108,46 119,59" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <polygon points="127,61 153,61 148,69 132,69" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="139,59 139,46 150,59" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <polygon points="158,61 184,61 179,69 163,69" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="170,59 170,46 181,59" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <polygon points="189,61 215,61 210,69 194,69" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="201,59 201,46 212,59" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <polygon points="220,61 246,61 241,69 225,69" fill="#8D6E63" stroke="#212121" stroke-width="1" />
+  <polygon points="232,59 232,46 243,59" fill="#FFE0B2" stroke="#212121" stroke-width="1" />
+  <text x="12" y="112" font-size="16" fill="#212121" text-anchor="start">Bus</text>
+  <rect x="96" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="99" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="102" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="116" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="127" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="130" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="133" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="147" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="158" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="161" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="178" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="189" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="192" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="195" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="209" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="220" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="223" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="226" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="240" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="251" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="254" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="257" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="271" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <rect x="282" y="96" width="26" height="17" fill="#FDD835" stroke="#212121" stroke-width="1" />
+  <rect x="285" y="99" width="20" height="6" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <circle cx="288" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="302" cy="114" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <text x="12" y="160" font-size="16" fill="#212121" text-anchor="start">Mobil</text>
+  <polygon points="102,153 105,145 114,145 117,153" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <rect x="96" y="153" width="26" height="8" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <circle cx="102" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="116" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <polygon points="133,153 136,145 145,145 148,153" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <rect x="127" y="153" width="26" height="8" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <circle cx="133" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="147" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <polygon points="164,153 167,145 176,145 179,153" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <rect x="158" y="153" width="26" height="8" fill="#C62828" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <circle cx="178" cy="161" r="3" fill="#424242" stroke="#212121" stroke-width="1" />
+  <text x="12" y="208" font-size="16" fill="#212121" text-anchor="start">Sepeda</text>
+  <circle cx="102" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="116" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="102" y1="207" x2="107" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="107" y1="197" x2="116" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="107" y1="197" x2="114" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="114" y1="193" x2="116" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="133" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="147" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="133" y1="207" x2="138" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="138" y1="197" x2="147" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="138" y1="197" x2="145" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="145" y1="193" x2="147" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="164" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="178" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="164" y1="207" x2="169" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="169" y1="197" x2="178" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="169" y1="197" x2="176" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="176" y1="193" x2="178" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="195" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="209" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="195" y1="207" x2="200" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="200" y1="197" x2="209" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="200" y1="197" x2="207" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="207" y1="193" x2="209" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="226" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="240" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="226" y1="207" x2="231" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="231" y1="197" x2="240" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="231" y1="197" x2="238" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="238" y1="193" x2="240" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <circle cx="257" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <circle cx="271" cy="207" r="5" fill="none" stroke="#212121" stroke-width="1" />
+  <line x1="257" y1="207" x2="262" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="262" y1="197" x2="271" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="262" y1="197" x2="269" y2="197" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="269" y1="193" x2="271" y2="207" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+</svg>

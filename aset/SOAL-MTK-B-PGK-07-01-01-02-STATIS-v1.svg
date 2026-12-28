@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 172" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-07-01-01-02</title>
+  <desc id="deskripsi">Papan berbentuk persegi panjang, dan satu kertas di sudut kiri atasnya.</desc>
+  <rect x="0" y="0" width="280" height="172" fill="#FFFFFF" stroke="none" />
+  <rect x="14" y="10" width="252" height="128" fill="#43A047" stroke="#212121" stroke-width="3" />
+  <rect x="14" y="10" width="84" height="64" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <text x="140" y="162" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Papan</text>
+</svg>

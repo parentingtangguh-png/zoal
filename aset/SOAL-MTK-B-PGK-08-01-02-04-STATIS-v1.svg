@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 236" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-01-02-04</title>
+  <desc id="deskripsi">Kardus berupa kotak bening, dan satu kotak teh di sudut kiri depan bawahnya.</desc>
+  <rect x="0" y="0" width="280" height="236" fill="#FFFFFF" stroke="none" />
+  <line x1="89" y1="154" x2="257" y2="154" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="89" y1="154" x2="89" y2="10" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="23" y1="202" x2="89" y2="154" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <rect x="23" y="154" width="56" height="48" fill="#43A047" stroke="#212121" stroke-width="2" />
+  <polygon points="23,154 79,154 101,138 45,138" fill="#A5D6A7" stroke="#212121" stroke-width="2" />
+  <polygon points="79,202 101,186 101,138 79,154" fill="#2E7D32" stroke="#212121" stroke-width="2" />
+  <rect x="23" y="58" width="168" height="144" stroke="#212121" stroke-width="2" fill="none" />
+  <polygon points="23,58 191,58 257,10 89,10" fill="none" stroke="#212121" stroke-width="2" />
+  <polygon points="191,202 257,154 257,10 191,58" fill="none" stroke="#212121" stroke-width="2" />
+  <text x="140" y="226" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kardus</text>
+</svg>

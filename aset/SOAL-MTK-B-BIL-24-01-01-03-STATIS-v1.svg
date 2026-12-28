@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-24-01-01-03</title>
+  <desc>Sebuah kebun yang dibagi menjadi petak yang sama besar. Sebagian petak berwarna hijau.</desc>
+  <rect x="0" y="0" width="340" height="140" fill="#FFFFFF"/>
+  <rect x="50" y="10" width="80" height="60" fill="#43A047" stroke="#212121" stroke-width="2"/>
+  <rect x="130" y="10" width="80" height="60" fill="#43A047" stroke="#212121" stroke-width="2"/>
+  <rect x="210" y="10" width="80" height="60" fill="#43A047" stroke="#212121" stroke-width="2"/>
+  <rect x="50" y="70" width="80" height="60" fill="#43A047" stroke="#212121" stroke-width="2"/>
+  <rect x="130" y="70" width="80" height="60" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <rect x="210" y="70" width="80" height="60" fill="#43A047" stroke="#212121" stroke-width="2"/>
+</svg>

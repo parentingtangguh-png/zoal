@@ -6,6 +6,16 @@ export function salin(idTemplat) {
   return document.importNode(sumber.content.firstElementChild, true);
 }
 
+const URUTAN_KELAS = ["I", "II", "III", "IV", "V", "VI"];
+export function kelasDari(soal) {
+  const ada = new Set(soal.map(s => s.kelas));
+  return URUTAN_KELAS.filter(k => ada.has(k));
+}
+export function namaKelas(kelas) {
+  if (!kelas.length) return "";
+  return "Kelas " + (kelas.length === 1 ? kelas[0] : kelas.slice(0, -1).join(", ") + " dan " + kelas.at(-1));
+}
+
 export function cari(akar, atribut, nama) {
   const penanda = `data-${atribut}`;
   if (akar.getAttribute?.(penanda) === nama) return akar;
@@ -17,37 +27,71 @@ export function cari(akar, atribut, nama) {
 
 export function isiTeks(unsur, teks) {
   const tulisan = String(teks ?? "");
-  const potongan = document.createDocumentFragment();
+  const hasil = document.createDocumentFragment();
   function tulis(wadah, bagian) {
-    // Hanya spasi di dalam rangkaian hitung yang diganti, bukan spasi di sekitarnya.
-    const pola = /(^|[^\p{L}\p{N}/+\u2212=<>\u2610])((?:[0-9]{1,4}|[+\u2212=<>\u2610])(?: (?:[0-9]{1,4}|[+\u2212=<>\u2610])){2,})(?![\p{L}\p{N}/+\u2212=<>\u2610])/gu;
-    const rapi = bagian.replace(pola, (cocok, tepi, hitung) =>
-      /[+\u2212=<>\u2610]/.test(hitung) ? tepi + hitung.replace(/ /g, "\u00A0") : cocok);
-    if (rapi) wadah.append(rapi);
-  }
-  // Pecahan tidak boleh merupakan bagian dari bilangan, kata, atau rangkaian garis miring.
-  function pecahan(wadah, bagian) {
     let awal = 0;
-    const pola = /(^|[^\p{L}\p{N}/])([0-9]{1,3})\/([0-9]{1,3})(?![\p{L}\p{N}/])/gu;
-    for (const cocok of bagian.matchAll(pola)) {
-      tulis(wadah, bagian.slice(awal, cocok.index + cocok[1].length));
-      const salinan = salin("tpl-pecahan");
-      cari(salinan, "isi", "pembilang").textContent = cocok[2];
-      cari(salinan, "isi", "penyebut").textContent = cocok[3];
-      cari(salinan, "isi", "baca").textContent = `${cocok[2]} per ${cocok[3]}`;
-      wadah.append(salinan);
-      awal = cocok.index + cocok[0].length;
+    const pola = /(?<![\p{L}\p{N}/.,])([0-9]{1,3}|\.\.\.)\/([0-9]{1,3}|\.\.\.)(?![\p{L}\p{N}/]|[.,][0-9])/gu;
+    for (const m of bagian.matchAll(pola)) {
+      wadah.append(bagian.slice(awal, m.index));
+      const f = salin("tpl-pecahan");
+      cari(f, "isi", "pembilang").textContent = m[1];
+      cari(f, "isi", "penyebut").textContent = m[2];
+      const baca = s => s === "..." ? "titik-titik" : s;
+      cari(f, "isi", "baca").textContent = `${baca(m[1])} per ${baca(m[2])}`;
+      wadah.append(f);
+      awal = m.index + m[0].length;
     }
-    tulis(wadah, bagian.slice(awal));
+    wadah.append(bagian.slice(awal));
+  }
+  const tanda = /^[+\-\u2212\u00D7:=<>]$/;
+  const nilai = /^(?:[0-9]+(?:\.[0-9]{3})*(?:,[0-9]+)?%?|(?:[0-9]{1,3}|\.\.\.)\/(?:[0-9]{1,3}|\.\.\.)|\u2610|\.\.\.)$/;
+  function jenis(token) {
+    const akhir = token.endsWith("...") ? token : token.replace(/[.,]$/, "");
+    const t = akhir.replace(/^\(/, "").replace(/\)$/, "");
+    if (tanda.test(t)) return 1;
+    if (t === "..." || t === "\u2610") return 2;
+    return nilai.test(t) ? 3 : 0;
+  }
+  function rangkaian(wadah, bagian) {
+    const token = [...bagian.matchAll(/\S+/g)];
+    let posisi = 0, i = 0;
+    while (i < token.length) {
+      let j = i, ada = false;
+      while (j < token.length && jenis(token[j][0]) &&
+        (j === i || bagian.slice(token[j-1].index + token[j-1][0].length, token[j].index) === " ")) {
+        ada ||= jenis(token[j][0]) !== 3;
+        j++;
+      }
+      if (j-i >= 3 && ada) {
+        const mulai = token[i].index, akhir = token[j-1].index + token[j-1][0].length;
+        tulis(wadah, bagian.slice(posisi, mulai));
+        const pendek = [...bagian.slice(mulai, akhir)].length <= 24;
+        let potong = token[i][0];
+        function keluarkan() {
+          if (potong.includes("/")) {
+            const span = document.createElement("span");
+            span.className = "hitungan";
+            tulis(span, potong);
+            wadah.append(span);
+          } else tulis(wadah, potong);
+        }
+        for (let k=i+1; k<j; k++) {
+          if (!pendek && jenis(token[k][0]) === 1) {
+            keluarkan(); wadah.append(" "); potong = token[k][0];
+          } else potong += "\u00a0" + token[k][0];
+        }
+        keluarkan(); posisi = akhir; i = j;
+      } else i = j > i ? j : i + 1;
+    }
+    tulis(wadah, bagian.slice(posisi));
   }
   let awal = 0;
-  for (const cocok of tulisan.matchAll(/\*(?![\s*])([^*]*?[^\s*])\*/g)) {
-    pecahan(potongan, tulisan.slice(awal, cocok.index));
-    const miring = document.createElement("em");
-    pecahan(miring, cocok[1]);
-    potongan.append(miring);
-    awal = cocok.index + cocok[0].length;
+  for (const m of tulisan.matchAll(/\*(?![\s*])([^*]*?[^\s*])\*/g)) {
+    rangkaian(hasil, tulisan.slice(awal, m.index));
+    const em = document.createElement("em");
+    rangkaian(em, m[1]); hasil.append(em);
+    awal = m.index + m[0].length;
   }
-  pecahan(potongan, tulisan.slice(awal));
-  unsur.replaceChildren(potongan);
+  rangkaian(hasil, tulisan.slice(awal));
+  unsur.replaceChildren(hasil);
 }

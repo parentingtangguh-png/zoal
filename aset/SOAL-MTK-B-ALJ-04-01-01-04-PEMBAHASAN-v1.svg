@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 224" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-04-01-01-04</title>
+  <desc id="deskripsi">Empat kotak dari kiri ke kanan. Setiap kotak berisi jeruk, dan banyaknya berubah menurut pola. Di bawahnya ada susunan yang benar, dari kiri ke kanan: 8, 7, 6, dan 5 jeruk.</desc>
+  <rect x="0" y="0" width="368" height="224" fill="#FFFFFF" stroke="none" />
+  <rect x="0" y="0" width="368" height="94" fill="#FFFFFF" stroke="none" />
+  <rect x="4" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,12 27,9 28,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,12 53,9 54,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="72" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="72,12 79,9 80,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="20" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,38 27,35 28,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,38 53,35 54,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="72" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="72,38 79,35 80,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="20" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,64 27,61 28,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,64 53,61 54,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="96" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,12 119,9 120,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="138" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="138,12 145,9 146,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="164,12 171,9 172,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="112" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,38 119,35 120,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="138" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="138,38 145,35 146,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="164,38 171,35 172,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="112" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,64 119,61 120,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="188" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="204,12 211,9 212,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="230" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="230,12 237,9 238,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="256" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="256,12 263,9 264,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="204" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="204,38 211,35 212,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="230" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="230,38 237,35 238,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="256" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="256,38 263,35 264,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="280" y="4" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="296,12 303,9 304,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="322" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="322,12 329,9 330,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="348" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="348,12 355,9 356,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="296" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="296,38 303,35 304,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="322" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="322,38 329,35 330,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <text x="184" y="120" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#212121">Susunan yang benar</text>
+  <rect x="4" y="134" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="20" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,142 27,139 28,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,142 53,139 54,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="72" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="72,142 79,139 80,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="20" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,168 27,165 28,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,168 53,165 54,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="72" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="72,168 79,165 80,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="20" cy="204" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="20,194 27,191 28,196" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="46" cy="204" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="46,194 53,191 54,196" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="96" y="134" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="112" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,142 119,139 120,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="138" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="138,142 145,139 146,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="164,142 171,139 172,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="112" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,168 119,165 120,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="138" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="138,168 145,165 146,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="164" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="164,168 171,165 172,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="112" cy="204" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="112,194 119,191 120,196" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="188" y="134" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="204" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="204,142 211,139 212,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="230" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="230,142 237,139 238,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="256" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="256,142 263,139 264,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="204" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="204,168 211,165 212,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="230" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="230,168 237,165 238,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="256" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="256,168 263,165 264,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <rect x="280" y="134" width="84" height="86" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="296" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="296,142 303,139 304,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="322" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="322,142 329,139 330,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="348" cy="152" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="348,142 355,139 356,144" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="296" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="296,168 303,165 304,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="322" cy="178" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="322,168 329,165 330,170" fill="#43A047" stroke="#212121" stroke-width="1" />
+</svg>

@@ -435,3 +435,29 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
   .laporan-materi, .laporan-cara, .laporan-tp, .laporan-kemampuan > li, .laporan-peringatan { border-color: CanvasText; }
   .laporan-status[data-status] { color: CanvasText; }
 }
+.isian-persen .baris-persen { display: flex; align-items: center; gap: var(--jarak-kecil); min-width: 0; }
+.isian-persen .baris-persen input { flex: 1; width: 0; }
+.isian-pecahan { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 6rem); gap: var(--jarak-kecil); align-items: center; max-width: 18rem; }
+.isian-pecahan .isian { display: contents; }
+.isian-pecahan input { width: 100%; }
+.garis-isian-pecahan { grid-column: 2; border-block-start: 2px solid currentColor; }
+.hitungan { white-space: nowrap; }
+.isian-pecahan input[readonly], .isian-persen input[readonly] { color: var(--tinta); background: var(--kertas); }
+.isian-pecahan input[aria-invalid="true"], .isian-persen input[aria-invalid="true"] { border-color: var(--jingga); }
+@media (forced-colors: active) {
+  .garis-isian-pecahan { border-color: CanvasText; }
+  .isian-pecahan input[aria-invalid="true"], .isian-persen input[aria-invalid="true"] { border: 3px double Highlight; }
+}
+.daftar-fase { display: grid; gap: var(--jarak-besar); }
+.fase h3 { padding: var(--jarak-kecil) var(--jarak); background: var(--biru-muda); border: 1px solid var(--garis); border-radius: var(--sudut); }
+.ceklis { border: 2px solid var(--biru); border-radius: var(--sudut); padding: var(--jarak); margin-block: var(--jarak-besar); min-width: 0; }
+.butir-ceklis { min-width: 0; border: 0; border-block-end: 1px solid var(--garis); padding: var(--jarak-kecil) 0; margin-block: var(--jarak-kecil); }
+.butir-ceklis[aria-invalid="true"] { outline: 3px dashed var(--jingga); outline-offset: 2px; }
+.ceklis .pilihan-kelas label, .ceklis summary, .ceklis button { min-height: 48px; }
+.ceklis .pilihan-kelas label { display: flex; align-items: center; border: 3px solid var(--tinta-lembut); }
+.ceklis .pilihan-kelas label:has(input:checked) { border: 3px double var(--biru); }
+.ceklis .pilihan-kelas label:has(input:disabled) { opacity: 1; color: var(--tinta); }
+@media (forced-colors: active) {
+  .butir-ceklis[aria-invalid="true"] { outline-color: Highlight; }
+  .ceklis .pilihan-kelas label:has(input:checked) { border-color: Highlight; }
+}

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 236" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-05-02-01-04</title>
+  <desc id="deskripsi">Daerah berwarna pada kertas berpetak. Satu petak berarti 1 m².</desc>
+  <rect x="0" y="0" width="310" height="236" fill="#FFFFFF" stroke="none" />
+  <rect x="5" y="5" width="300" height="180" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <rect x="35" y="35" width="240" height="30" fill="#C5E1A5" stroke="none" />
+  <rect x="35" y="65" width="240" height="30" fill="#C5E1A5" stroke="none" />
+  <rect x="35" y="95" width="240" height="30" fill="#C5E1A5" stroke="none" />
+  <rect x="35" y="125" width="240" height="30" fill="#C5E1A5" stroke="none" />
+  <line x1="35" y1="5" x2="35" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="65" y1="5" x2="65" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="95" y1="5" x2="95" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="125" y1="5" x2="125" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="155" y1="5" x2="155" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="185" y1="5" x2="185" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="215" y1="5" x2="215" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="245" y1="5" x2="245" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="275" y1="5" x2="275" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="5" y1="35" x2="305" y2="35" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="5" y1="65" x2="305" y2="65" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="5" y1="95" x2="305" y2="95" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="5" y1="125" x2="305" y2="125" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="5" y1="155" x2="305" y2="155" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="35" y1="35" x2="275" y2="35" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="35" y1="155" x2="275" y2="155" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="35" y1="35" x2="35" y2="155" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="275" y1="35" x2="275" y2="155" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <rect x="103" y="198" width="30" height="30" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <text x="143" y="220" font-size="20" fill="#212121" text-anchor="start" font-family="sans-serif">= 1 m²</text>
+</svg>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-05-01-01-06</title>
+  <desc id="deskripsi">Satu kotak berisi telur.</desc>
+  <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" stroke="none" />
+  <rect x="18" y="4" width="84" height="112" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <ellipse cx="34" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="60" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="86" cy="21" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="34" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="60" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="86" cy="47" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="34" cy="73" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <ellipse cx="60" cy="73" rx="8" ry="11" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+</svg>

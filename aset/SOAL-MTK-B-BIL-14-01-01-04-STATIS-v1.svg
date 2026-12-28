@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 132" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-14-01-01-04</title>
+  <desc>Beberapa stoples. Setiap stoples berisi permen yang sama banyak.</desc>
+  <rect x="0" y="0" width="340" height="132" fill="#FFFFFF"/>
+  <rect x="8" y="14" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="16" y="8" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="120" y="14" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="128" y="8" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="232" y="14" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="240" y="8" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="8" y="78" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="16" y="72" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="120" y="78" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="128" y="72" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="232" y="78" width="100" height="46" rx="10" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="240" y="72" width="84" height="8" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <polygon points="25,37 20,31 20,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="35,37 40,31 40,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="30" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="53,37 48,31 48,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="63,37 68,31 68,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="58" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="81,37 76,31 76,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="91,37 96,31 96,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="86" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="137,37 132,31 132,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="147,37 152,31 152,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="142" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="165,37 160,31 160,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="175,37 180,31 180,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="170" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="193,37 188,31 188,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="203,37 208,31 208,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="198" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="249,37 244,31 244,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="259,37 264,31 264,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="254" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="277,37 272,31 272,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="287,37 292,31 292,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="282" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="305,37 300,31 300,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="315,37 320,31 320,43" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="310" cy="37" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="25,101 20,95 20,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="35,101 40,95 40,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="30" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="53,101 48,95 48,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="63,101 68,95 68,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="58" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="81,101 76,95 76,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="91,101 96,95 96,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="86" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="137,101 132,95 132,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="147,101 152,95 152,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="142" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="165,101 160,95 160,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="175,101 180,95 180,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="170" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="193,101 188,95 188,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="203,101 208,95 208,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="198" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="249,101 244,95 244,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="259,101 264,95 264,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="254" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="277,101 272,95 272,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="287,101 292,95 292,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="282" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+  <polygon points="305,101 300,95 300,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <polygon points="315,101 320,95 320,107" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="310" cy="101" rx="7" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+</svg>

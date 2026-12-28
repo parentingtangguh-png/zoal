@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 136" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-17-01-01-01</title>
+  <desc>Sekumpulan apel dan beberapa piring kosong.</desc>
+  <rect x="0" y="0" width="340" height="136" fill="#FFFFFF"/>
+  <circle cx="26" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="26" y1="13" x2="27" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="27,12 34,8 34,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="58" y1="13" x2="59" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="59,12 66,8 66,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="90" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="90" y1="13" x2="91" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="91,12 98,8 98,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="122" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="122" y1="13" x2="123" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="123,12 130,8 130,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="154" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="154" y1="13" x2="155" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="155,12 162,8 162,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="186" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="186" y1="13" x2="187" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="187,12 194,8 194,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="218" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="218" y1="13" x2="219" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="219,12 226,8 226,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="250" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="250" y1="13" x2="251" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="251,12 258,8 258,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="282" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="282" y1="13" x2="283" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="283,12 290,8 290,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="314" cy="22" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="314" y1="13" x2="315" y2="9" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="315,12 322,8 322,13" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="26" cy="54" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="26" y1="45" x2="27" y2="41" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="27,44 34,40 34,45" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="54" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="58" y1="45" x2="59" y2="41" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="59,44 66,40 66,45" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="90" cy="54" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="90" y1="45" x2="91" y2="41" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="91,44 98,40 98,45" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="122" cy="54" r="9" fill="#C62828" stroke="#212121" stroke-width="2"/>
+  <line x1="122" y1="45" x2="123" y2="41" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="123,44 130,40 130,45" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="137" cy="100" rx="27" ry="20" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="137" cy="100" rx="22" ry="15" fill="none" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="203" cy="100" rx="27" ry="20" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="203" cy="100" rx="22" ry="15" fill="none" stroke="#212121" stroke-width="1"/>
+</svg>

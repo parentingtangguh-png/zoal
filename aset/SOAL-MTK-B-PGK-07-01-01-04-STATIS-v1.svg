@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 188" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-07-01-01-04</title>
+  <desc id="deskripsi">Karpet berbentuk persegi panjang, dan satu bantal di sudut kiri atasnya.</desc>
+  <rect x="0" y="0" width="300" height="188" fill="#FFFFFF" stroke="none" />
+  <rect x="10" y="10" width="280" height="144" fill="#43A047" stroke="#212121" stroke-width="3" />
+  <rect x="10" y="10" width="56" height="48" rx="6" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <text x="150" y="178" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Karpet</text>
+</svg>

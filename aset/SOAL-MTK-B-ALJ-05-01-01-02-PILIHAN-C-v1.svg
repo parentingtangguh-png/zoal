@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-05-01-01-02</title>
+  <desc id="deskripsi">Satu kotak berisi jeruk.</desc>
+  <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" stroke="none" />
+  <rect x="18" y="4" width="84" height="112" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <circle cx="34" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="34,12 41,9 42,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="60" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="60,12 67,9 68,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="86" cy="22" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="86,12 93,9 94,14" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="34" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="34,38 41,35 42,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="60" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="60,38 67,35 68,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="86" cy="48" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="86,38 93,35 94,40" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="34" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="34,64 41,61 42,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="60" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="60,64 67,61 68,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+  <circle cx="86" cy="74" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="86,64 93,61 94,66" fill="#43A047" stroke="#212121" stroke-width="1" />
+</svg>

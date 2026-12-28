@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 324" font-family="sans-serif">
+  <title>SOAL-MTK-B-ADP-02-01-01-06</title>
+  <desc>Tabel berjudul "Hasil Panen" dengan kolom "Tanaman" dan "Berat (kg)". Isinya 6 baris: Padi, Kedelai, Jagung, Kacang, Singkong, dan Ubi.</desc>
+  <rect x="0" y="0" width="320" height="324" fill="#FFFFFF" stroke="none" />
+  <text x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Hasil Panen</text>
+  <rect x="4" y="34" width="312" height="280" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <line x1="164" y1="34" x2="164" y2="314" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  <text x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Tanaman</text>
+  <text x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Berat (kg)</text>
+  <text x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Padi</text>
+  <text x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">96</text>
+  <text x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Kedelai</text>
+  <text x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">45</text>
+  <text x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Jagung</text>
+  <text x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">69</text>
+  <text x="16" y="221" font-size="17" fill="#212121" text-anchor="start">Kacang</text>
+  <text x="240" y="221" font-size="19" fill="#212121" text-anchor="middle">54</text>
+  <text x="16" y="261" font-size="17" fill="#212121" text-anchor="start">Singkong</text>
+  <text x="240" y="261" font-size="19" fill="#212121" text-anchor="middle">90</text>
+  <text x="16" y="301" font-size="17" fill="#212121" text-anchor="start">Ubi</text>
+  <text x="240" y="301" font-size="19" fill="#212121" text-anchor="middle">100</text>
+</svg>

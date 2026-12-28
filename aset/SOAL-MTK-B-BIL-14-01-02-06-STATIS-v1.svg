@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-14-01-02-06</title>
+  <desc>Beberapa nampan. Setiap nampan berisi jeruk yang sama banyak.</desc>
+  <rect x="0" y="0" width="340" height="280" fill="#FFFFFF"/>
+  <rect x="8" y="8" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="12" y="12" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="120" y="8" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="124" y="12" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="232" y="8" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="236" y="12" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="8" y="100" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="12" y="104" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="120" y="100" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="124" y="104" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="232" y="100" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="236" y="104" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <rect x="120" y="192" width="100" height="80" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <rect x="124" y="196" width="92" height="72" rx="9" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+  <circle cx="30" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="30,25 37,22 38,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="58,25 65,22 66,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="86,25 93,22 94,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="30" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="30,53 37,50 38,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="58,53 65,50 66,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="86,53 93,50 94,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,25 149,22 150,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,25 177,22 178,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,25 205,22 206,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,53 149,50 150,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,53 177,50 178,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,53 205,50 206,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="254,25 261,22 262,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="282" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="282,25 289,22 290,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="310" cy="35" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="310,25 317,22 318,27" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="254,53 261,50 262,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="282" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="282,53 289,50 290,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="310" cy="63" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="310,53 317,50 318,55" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="30" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="30,117 37,114 38,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="58,117 65,114 66,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="86,117 93,114 94,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="30" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="30,145 37,142 38,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="58" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="58,145 65,142 66,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="86" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="86,145 93,142 94,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,117 149,114 150,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,117 177,114 178,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,117 205,114 206,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,145 149,142 150,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,145 177,142 178,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,145 205,142 206,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="254,117 261,114 262,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="282" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="282,117 289,114 290,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="310" cy="127" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="310,117 317,114 318,119" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="254" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="254,145 261,142 262,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="282" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="282,145 289,142 290,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="310" cy="155" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="310,145 317,142 318,147" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="219" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,209 149,206 150,211" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="219" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,209 177,206 178,211" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="219" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,209 205,206 206,211" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="142" cy="247" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="142,237 149,234 150,239" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="170" cy="247" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="170,237 177,234 178,239" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="198" cy="247" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="198,237 205,234 206,239" fill="#43A047" stroke="#212121" stroke-width="1"/>
+</svg>

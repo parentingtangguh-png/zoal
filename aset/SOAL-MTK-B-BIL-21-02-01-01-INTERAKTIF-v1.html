@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-B-BIL-21-02-01-01</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 8px; overflow-x: clip; background: #FFFFFF; color: #212121; font: 16px/1.4 sans-serif; }
+main { text-align: center; }
+.instructions { margin: 0 0 12px; }
+.direction { font-size: 16px; color: #212121; margin: 4px 0; }
+#cards { display: flex; flex-direction: column; gap: 8px; align-items: center; padding: 0; margin: 0; }
+button { font-family: inherit; cursor: pointer; }
+.card { display: grid; place-items: center; width: 180px; height: 76px; flex: none; background: #FFFFFF; border: 3px solid #1565C0; border-radius: 8px; font-size: 26px; font-weight: normal; line-height: 28px; color: #212121; padding: 0; touch-action: none; user-select: none; -webkit-user-select: none; position: relative; }
+.fraction { display: flex; flex-direction: column; align-items: center; gap: 2px; color: #212121; font-size: 26px; line-height: 28px; pointer-events: none; }
+.fraction .numerator, .fraction .denominator { height: 28px; line-height: 28px; }
+.fraction .bar { width: 36px; height: 2px; background: #212121; }
+.card[aria-pressed="true"] { box-shadow: 0 0 0 3px #212121; }
+.card.dragging { z-index: 1; }
+.card:focus-visible, #reset:focus-visible, #finish:focus-visible { outline: 2px dashed #212121; outline-offset: -7px; }
+#finish:focus-visible { outline-color: #FFFFFF; }
+#message { min-height: 1.4em; margin: 8px 0 4px; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.actions button { min-width: 96px; min-height: 44px; padding: 8px 16px; border: 2px solid #1565C0; border-radius: 8px; font-size: 16px; touch-action: pan-y pinch-zoom; }
+#reset { background: #FFFFFF; color: #212121; }
+#finish { background: #1565C0; color: #FFFFFF; }
+button:disabled { cursor: default; opacity: 1; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<main aria-describedby="description">
+  <p class="sr-only" id="description">Alat interaktif: 3 kartu pecahan yang tersusun ke bawah. Urutan awal dari atas ke bawah: 3 per 5, 1 per 5, dan 4 per 5. Tempat kartu dapat ditukar.</p>
+  <p class="instructions">Ketuk satu kartu, lalu ketuk kartu lain untuk menukar tempatnya. Kartu juga boleh digeser. Jika sudah urut, ketuk Selesai.</p>
+  <p class="direction">Terkecil</p>
+  <div id="cards"></div>
+  <p class="direction">Terbesar</p>
+  <p id="message" role="status" aria-live="polite"></p>
+  <div class="actions">
+    <button id="reset" type="button">Ulangi</button>
+    <button id="finish" type="button">Selesai</button>
+  </div>
+</main>
+<script>
+'use strict';
+const initial = ["B86", "B21", "B47"];
+const values = {"B86": "3/5", "B21": "1/5", "B47": "4/5"};
+const cards = document.getElementById('cards');
+const message = document.getElementById('message');
+const reset = document.getElementById('reset');
+const finish = document.getElementById('finish');
+const buttons = Object.create(null);
+let order = initial.slice(), selected = null, acted = false, locked = false, gesture = null;
+
+function sync(focusCode = null) {
+  for (let i = 0; i < order.length; i++) {
+    const code = order[i], button = buttons[code];
+    if (cards.children[i] !== button) cards.insertBefore(button, cards.children[i] || null);
+    button.setAttribute('aria-label', 'Kartu ' + values[code].replace('/', ' per ') + ', tempat ' + (i + 1) + ' dari 3');
+    button.setAttribute('aria-pressed', String(selected === code));
+    button.disabled = locked;
+  }
+  if (focusCode && !locked) buttons[focusCode].focus({preventScroll:true});
+}
+function swap(a, b, focusCode) {
+  if (locked || a === b) return;
+  const i = order.indexOf(a), j = order.indexOf(b);
+  [order[i], order[j]] = [order[j], order[i]];
+  selected = null;
+  acted = true;
+  message.textContent = '';
+  sync(focusCode);
+}
+function tap(code) {
+  if (locked) return;
+  if (selected === null) selected = code;
+  else if (selected === code) selected = null;
+  else { swap(selected, code, code); return; }
+  sync(code);
+}
+function clearGesture() {
+  const active = gesture;
+  gesture = null;
+  if (active) {
+    active.button.style.transform = '';
+    active.button.classList.remove('dragging');
+    if (active.button.hasPointerCapture(active.id)) active.button.releasePointerCapture(active.id);
+  }
+  return active;
+}
+function start(event, code) {
+  if (locked || gesture || !event.isPrimary || event.button !== 0) return;
+  const button = buttons[code];
+  gesture = { id: event.pointerId, code, button, x:event.clientX, y:event.clientY };
+  button.setPointerCapture(event.pointerId);
+}
+function move(event) {
+  if (!gesture || event.pointerId !== gesture.id) return;
+  const dx = event.clientX - gesture.x, dy = event.clientY - gesture.y;
+  gesture.button.classList.add('dragging');
+  gesture.button.style.transform = 'translate(' + dx + 'px,' + dy + 'px)';
+}
+function end(event) {
+  if (!gesture || event.pointerId !== gesture.id) return;
+  event.preventDefault();
+  const active = clearGesture();
+  const target = order.find(code => {
+    const r = buttons[code].getBoundingClientRect();
+    return event.clientX >= r.left && event.clientX <= r.right &&
+           event.clientY >= r.top && event.clientY <= r.bottom;
+  });
+  if (target === active.code) tap(active.code);
+  else if (target) swap(active.code, target, active.code);
+}
+function cancel(event) {
+  if (gesture && gesture.id === event.pointerId) clearGesture();
+}
+for (const code of initial) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'card';
+  const [numerator, denominator] = values[code].split('/');
+  const fraction = document.createElement('span');
+  fraction.className = 'fraction';
+  fraction.setAttribute('aria-hidden', 'true');
+  const top = document.createElement('span');
+  top.className = 'numerator';
+  top.textContent = numerator;
+  const bar = document.createElement('span');
+  bar.className = 'bar';
+  const bottom = document.createElement('span');
+  bottom.className = 'denominator';
+  bottom.textContent = denominator;
+  fraction.append(top, bar, bottom);
+  button.appendChild(fraction);
+  button.addEventListener('pointerdown', event => start(event, code));
+  button.addEventListener('pointermove', move);
+  button.addEventListener('pointerup', end);
+  button.addEventListener('pointercancel', cancel);
+  button.addEventListener('lostpointercapture', cancel);
+  // Native virtual and keyboard activation; pointer taps already handled at pointerup.
+  button.addEventListener('click', event => {
+    if (event.detail === 0 && !gesture) tap(code);
+  });
+  buttons[code] = button;
+  cards.appendChild(button);
+}
+function resetState() {
+  if (locked) return;
+  clearGesture();
+  order = initial.slice();
+  selected = null;
+  acted = false;
+  message.textContent = '';
+  sync();
+}
+function finishState() {
+  if (locked) return;
+  if (!acted) { message.textContent = 'Jawabanmu belum diisi.'; return; }
+  clearGesture();
+  locked = true;
+  reset.disabled = true;
+  finish.disabled = true;
+  sync();
+  window.parent.postMessage({
+    jenis: 'jawaban_soal',
+    id_soal: 'SOAL-MTK-B-BIL-21-02-01-01',
+    versi: 1,
+    jawaban: order.slice()
+  }, '*');
+}
+function bindAction(button, action) {
+  let activePointer = null;
+  button.addEventListener('pointerdown', event => {
+    if (locked || !event.isPrimary || event.button !== 0) return;
+    activePointer = event.pointerId;
+    button.setPointerCapture(event.pointerId);
+  });
+  button.addEventListener('pointerup', event => {
+    if (activePointer !== event.pointerId) return;
+    activePointer = null;
+    const r = button.getBoundingClientRect();
+    if (event.clientX >= r.left && event.clientX <= r.right &&
+        event.clientY >= r.top && event.clientY <= r.bottom) action();
+  });
+  function cancelAction(event) {
+    if (activePointer === event.pointerId) activePointer = null;
+  }
+  button.addEventListener('pointercancel', cancelAction);
+  button.addEventListener('lostpointercapture', cancelAction);
+  button.addEventListener('click', event => {
+    if (event.detail === 0) action();
+  });
+}
+bindAction(reset, resetState);
+bindAction(finish, finishState);
+sync();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-B-BIL-21-02-01-01",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>
+

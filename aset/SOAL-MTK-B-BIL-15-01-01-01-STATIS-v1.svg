@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 100" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-15-01-01-01</title>
+  <desc>Beberapa piring. Setiap piring berisi jeruk yang sama banyak.</desc>
+  <rect x="0" y="0" width="340" height="100" fill="#FFFFFF"/>
+  <ellipse cx="108" cy="50" rx="56" ry="42" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="108" cy="50" rx="51" ry="37" fill="none" stroke="#212121" stroke-width="1"/>
+  <ellipse cx="232" cy="50" rx="56" ry="42" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <ellipse cx="232" cy="50" rx="51" ry="37" fill="none" stroke="#212121" stroke-width="1"/>
+  <circle cx="80" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="80,27 87,24 88,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="108" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="108,27 115,24 116,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="136" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="136,27 143,24 144,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="80" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="80,55 87,52 88,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="108" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="108,55 115,52 116,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="136" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="136,55 143,52 144,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="204" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="204,27 211,24 212,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="232" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="232,27 239,24 240,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="260" cy="37" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="260,27 267,24 268,29" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="204" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="204,55 211,52 212,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="232" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="232,55 239,52 240,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+  <circle cx="260" cy="65" r="10" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <polygon points="260,55 267,52 268,57" fill="#43A047" stroke="#212121" stroke-width="1"/>
+</svg>

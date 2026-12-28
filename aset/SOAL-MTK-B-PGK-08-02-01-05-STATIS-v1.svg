@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 318" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-02-01-05</title>
+  <desc id="deskripsi">Drum bening bersisi tegak yang sudah berisi 10 L air. Sisanya masih kosong.</desc>
+  <rect x="0" y="0" width="300" height="318" fill="#FFFFFF" stroke="none" />
+  <rect x="59" y="246" width="120" height="28" fill="#90CAF9" stroke="none" />
+  <line x1="59" y1="246" x2="179" y2="246" stroke="#1E88E5" stroke-width="3" stroke-linecap="round" />
+  <line x1="59" y1="22" x2="59" y2="274" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="179" y1="22" x2="179" y2="274" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="59" y1="274" x2="179" y2="274" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <rect x="51" y="12" width="136" height="10" rx="3" fill="#BDBDBD" stroke="#212121" stroke-width="2" />
+  <line x1="185" y1="274" x2="193" y2="274" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="193" y1="274" x2="193" y2="246" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <line x1="193" y1="246" x2="185" y2="246" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+  <text x="201" y="266" font-size="18" fill="#212121" text-anchor="start" font-family="sans-serif">10 L</text>
+  <text x="119" y="306" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Drum</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 144" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-24-01-01-04</title>
+  <desc>Satu nampan berisi kue kering yang sama besar. Sebagian kue kering bertabur cokelat.</desc>
+  <rect x="0" y="0" width="340" height="144" fill="#FFFFFF"/>
+  <rect x="48" y="10" width="244" height="124" rx="12" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+  <circle cx="84" cy="44" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="142" cy="44" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="200" cy="44" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="258" cy="44" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="84" cy="100" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="142" cy="100" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="200" cy="100" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="258" cy="100" r="20" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+  <circle cx="76" cy="38" r="4" fill="#8D6E63"/>
+  <circle cx="92" cy="40" r="4" fill="#8D6E63"/>
+  <circle cx="84" cy="52" r="4" fill="#8D6E63"/>
+  <circle cx="192" cy="38" r="4" fill="#8D6E63"/>
+  <circle cx="208" cy="40" r="4" fill="#8D6E63"/>
+  <circle cx="200" cy="52" r="4" fill="#8D6E63"/>
+  <circle cx="134" cy="94" r="4" fill="#8D6E63"/>
+  <circle cx="150" cy="96" r="4" fill="#8D6E63"/>
+  <circle cx="142" cy="108" r="4" fill="#8D6E63"/>
+</svg>

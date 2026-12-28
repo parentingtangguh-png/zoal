@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-22-01-01-02</title>
+  <desc>Dua kertas yang sama besar. Setiap kertas dibagi menjadi bagian yang sama besar, dan ada bagian yang diberi warna.</desc>
+  <rect x="0" y="0" width="340" height="140" fill="#FFFFFF"/>
+  <rect x="16" y="10" width="72" height="120" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+  <rect x="88" y="10" width="72" height="120" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+  <rect x="180" y="10" width="72" height="60" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+  <rect x="252" y="10" width="72" height="60" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+  <rect x="180" y="70" width="72" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+  <rect x="252" y="70" width="72" height="60" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+</svg>

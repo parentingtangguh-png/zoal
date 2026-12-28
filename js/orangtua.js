@@ -1,4 +1,4 @@
-import { salin, cari } from "./bantu.js";
+import { salin, cari, kelasDari, namaKelas } from "./bantu.js";
 import { buatLaporan, laporanTidakTersedia } from "./laporan.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
@@ -11,9 +11,10 @@ export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
     for (const elemen of fase.elemen) {
       const baris = salin("tpl-kemajuan");
       const ids = elemen.tp.flatMap(tp => tp.soal.map(soal => soal.id));
-      cari(baris, "isi", "nama").textContent = elemen.nama;
+      const nama = `${elemen.nama}, ${namaKelas(kelasDari(elemen.tp.flatMap(tp => tp.soal)))}`;
+      cari(baris, "isi", "nama").textContent = nama;
       const batang = cari(baris, "isi", "batang");
-      batang.setAttribute("aria-label", `Kemajuan ${elemen.nama}`);
+      batang.setAttribute("aria-label", `Kemajuan ${nama}`);
       batang.max = ids.length;
       materi.push({ ids, batang, keterangan: cari(baris, "isi", "keterangan") });
       daftar.append(baris);

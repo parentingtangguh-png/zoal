@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 328" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-ALJ-04-01-01-06</title>
+  <desc id="deskripsi">Empat kotak dari kiri ke kanan. Setiap kotak berisi stiker, dan banyaknya berubah menurut pola. Di bawahnya ada susunan yang benar, dari kiri ke kanan: 13, 9, 5, dan 1 stiker.</desc>
+  <rect x="0" y="0" width="368" height="328" fill="#FFFFFF" stroke="none" />
+  <rect x="0" y="0" width="368" height="146" fill="#FFFFFF" stroke="none" />
+  <rect x="4" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="20,10 23,17 31,17 25,23 27,31 20,26 13,31 15,23 9,17 17,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,10 49,17 57,17 51,23 53,31 46,26 39,31 41,23 35,17 43,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,10 75,17 83,17 77,23 79,31 72,26 65,31 67,23 61,17 69,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,36 23,43 31,43 25,49 27,57 20,52 13,57 15,49 9,43 17,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,36 49,43 57,43 51,49 53,57 46,52 39,57 41,49 35,43 43,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,36 75,43 83,43 77,49 79,57 72,52 65,57 67,49 61,43 69,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,62 23,69 31,69 25,75 27,83 20,78 13,83 15,75 9,69 17,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,62 49,69 57,69 51,75 53,83 46,78 39,83 41,75 35,69 43,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,62 75,69 83,69 77,75 79,83 72,78 65,83 67,75 61,69 69,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,88 23,95 31,95 25,101 27,109 20,104 13,109 15,101 9,95 17,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,88 49,95 57,95 51,101 53,109 46,104 39,109 41,101 35,95 43,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,88 75,95 83,95 77,101 79,109 72,104 65,109 67,101 61,95 69,95" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,114 23,121 31,121 25,127 27,135 20,130 13,135 15,127 9,121 17,121" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="112,10 115,17 123,17 117,23 119,31 112,26 105,31 107,23 101,17 109,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,10 141,17 149,17 143,23 145,31 138,26 131,31 133,23 127,17 135,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,10 167,17 175,17 169,23 171,31 164,26 157,31 159,23 153,17 161,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,36 115,43 123,43 117,49 119,57 112,52 105,57 107,49 101,43 109,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,36 141,43 149,43 143,49 145,57 138,52 131,57 133,49 127,43 135,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,36 167,43 175,43 169,49 171,57 164,52 157,57 159,49 153,43 161,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,62 115,69 123,69 117,75 119,83 112,78 105,83 107,75 101,69 109,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,62 141,69 149,69 143,75 145,83 138,78 131,83 133,75 127,69 135,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,62 167,69 175,69 169,75 171,83 164,78 157,83 159,75 153,69 161,69" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="188" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="204,10 207,17 215,17 209,23 211,31 204,26 197,31 199,23 193,17 201,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,10 233,17 241,17 235,23 237,31 230,26 223,31 225,23 219,17 227,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="256,10 259,17 267,17 261,23 263,31 256,26 249,31 251,23 245,17 253,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="204,36 207,43 215,43 209,49 211,57 204,52 197,57 199,49 193,43 201,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,36 233,43 241,43 235,49 237,57 230,52 223,57 225,49 219,43 227,43" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="280" y="4" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="296,10 299,17 307,17 301,23 303,31 296,26 289,31 291,23 285,17 293,17" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <text x="184" y="172" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#212121">Susunan yang benar</text>
+  <rect x="4" y="186" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="20,192 23,199 31,199 25,205 27,213 20,208 13,213 15,205 9,199 17,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,192 49,199 57,199 51,205 53,213 46,208 39,213 41,205 35,199 43,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,192 75,199 83,199 77,205 79,213 72,208 65,213 67,205 61,199 69,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,218 23,225 31,225 25,231 27,239 20,234 13,239 15,231 9,225 17,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,218 49,225 57,225 51,231 53,239 46,234 39,239 41,231 35,225 43,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,218 75,225 83,225 77,231 79,239 72,234 65,239 67,231 61,225 69,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,244 23,251 31,251 25,257 27,265 20,260 13,265 15,257 9,251 17,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,244 49,251 57,251 51,257 53,265 46,260 39,265 41,257 35,251 43,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,244 75,251 83,251 77,257 79,265 72,260 65,265 67,257 61,251 69,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,270 23,277 31,277 25,283 27,291 20,286 13,291 15,283 9,277 17,277" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="46,270 49,277 57,277 51,283 53,291 46,286 39,291 41,283 35,277 43,277" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="72,270 75,277 83,277 77,283 79,291 72,286 65,291 67,283 61,277 69,277" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="20,296 23,303 31,303 25,309 27,317 20,312 13,317 15,309 9,303 17,303" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="186" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="112,192 115,199 123,199 117,205 119,213 112,208 105,213 107,205 101,199 109,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,192 141,199 149,199 143,205 145,213 138,208 131,213 133,205 127,199 135,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,192 167,199 175,199 169,205 171,213 164,208 157,213 159,205 153,199 161,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,218 115,225 123,225 117,231 119,239 112,234 105,239 107,231 101,225 109,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,218 141,225 149,225 143,231 145,239 138,234 131,239 133,231 127,225 135,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,218 167,225 175,225 169,231 171,239 164,234 157,239 159,231 153,225 161,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="112,244 115,251 123,251 117,257 119,265 112,260 105,265 107,257 101,251 109,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="138,244 141,251 149,251 143,257 145,265 138,260 131,265 133,257 127,251 135,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="164,244 167,251 175,251 169,257 171,265 164,260 157,265 159,257 153,251 161,251" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="188" y="186" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="204,192 207,199 215,199 209,205 211,213 204,208 197,213 199,205 193,199 201,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,192 233,199 241,199 235,205 237,213 230,208 223,213 225,205 219,199 227,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="256,192 259,199 267,199 261,205 263,213 256,208 249,213 251,205 245,199 253,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="204,218 207,225 215,225 209,231 211,239 204,234 197,239 199,231 193,225 201,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="230,218 233,225 241,225 235,231 237,239 230,234 223,239 225,231 219,225 227,225" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <rect x="280" y="186" width="84" height="138" rx="6" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="296,192 299,199 307,199 301,205 303,213 296,208 289,213 291,205 285,199 293,199" fill="#FDD835" stroke="#212121" stroke-width="2" />
+</svg>

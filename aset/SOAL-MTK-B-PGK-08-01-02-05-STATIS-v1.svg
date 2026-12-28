@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326 203" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-08-01-02-05</title>
+  <desc id="deskripsi">Peti berupa kotak bening, dan satu batu bata di sudut kiri depan bawahnya.</desc>
+  <rect x="0" y="0" width="326" height="203" fill="#FFFFFF" stroke="none" />
+  <line x1="64" y1="130" x2="316" y2="130" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="64" y1="130" x2="64" y2="10" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <line x1="10" y1="169" x2="64" y2="130" stroke="#616161" stroke-width="1" stroke-linecap="round" />
+  <rect x="10" y="139" width="42" height="30" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="10,139 52,139 70,126 28,126" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="52,169 70,156 70,126 52,139" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <rect x="10" y="49" width="252" height="120" stroke="#212121" stroke-width="2" fill="none" />
+  <polygon points="10,49 262,49 316,10 64,10" fill="none" stroke="#212121" stroke-width="2" />
+  <polygon points="262,169 316,130 316,10 262,49" fill="none" stroke="#212121" stroke-width="2" />
+  <text x="163" y="193" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Peti</text>
+</svg>

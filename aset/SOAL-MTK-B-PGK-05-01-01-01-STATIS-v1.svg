@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 188" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-05-01-01-01</title>
+  <desc id="deskripsi">Papan yang seluruhnya tertutup kartu yang sama besar, tanpa celah.</desc>
+  <rect x="0" y="0" width="300" height="188" fill="#FFFFFF" stroke="none" />
+  <rect x="40" y="10" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="62,29 69,38 62,47 55,38" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="84" y="10" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="106,29 113,38 106,47 99,38" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="128" y="10" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="150,29 157,38 150,47 143,38" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="172" y="10" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="194,29 201,38 194,47 187,38" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="216" y="10" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="238,29 245,38 238,47 231,38" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="40" y="66" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="62,85 69,94 62,103 55,94" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="84" y="66" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="106,85 113,94 106,103 99,94" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="128" y="66" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="150,85 157,94 150,103 143,94" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="172" y="66" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="194,85 201,94 194,103 187,94" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="216" y="66" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="238,85 245,94 238,103 231,94" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="40" y="122" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="62,141 69,150 62,159 55,150" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="84" y="122" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="106,141 113,150 106,159 99,150" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="128" y="122" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="150,141 157,150 150,159 143,150" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="172" y="122" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="194,141 201,150 194,159 187,150" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+  <rect x="216" y="122" width="44" height="56" fill="#FDD835" stroke="#212121" stroke-width="2" />
+  <polygon points="238,141 245,150 238,159 231,150" fill="#FFFFFF" stroke="#212121" stroke-width="1" />
+</svg>

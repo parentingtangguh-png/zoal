@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 210" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-06-01-01-01</title>
+  <desc id="deskripsi">Sebuah ember berisi air, dan beberapa gelas berisi air yang sama banyak, tersusun dalam beberapa baris.</desc>
+  <rect x="0" y="0" width="330" height="210" fill="#FFFFFF" stroke="none" />
+  <polygon points="119,24 211,24 199,96 131,96" fill="#C62828" stroke="#212121" stroke-width="2" />
+  <ellipse cx="165" cy="24" rx="46" ry="10" fill="#90CAF9" stroke="#212121" stroke-width="2" />
+  <line x1="119" y1="24" x2="135" y2="6" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="135" y1="6" x2="195" y2="6" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <line x1="195" y1="6" x2="211" y2="24" stroke="#212121" stroke-width="3" stroke-linecap="round" />
+  <polygon points="57,116 83,116 79,150 61,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="59,121 81,121 79,149 61,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="95,116 121,116 117,150 99,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="97,121 119,121 117,149 99,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="133,116 159,116 155,150 137,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="135,121 157,121 155,149 137,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="171,116 197,116 193,150 175,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="173,121 195,121 193,149 175,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="209,116 235,116 231,150 213,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="211,121 233,121 231,149 213,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="247,116 273,116 269,150 251,150" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="249,121 271,121 269,149 251,149" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="57,162 83,162 79,196 61,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="59,167 81,167 79,195 61,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="95,162 121,162 117,196 99,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="97,167 119,167 117,195 99,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="133,162 159,162 155,196 137,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="135,167 157,167 155,195 137,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="171,162 197,162 193,196 175,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="173,167 195,167 193,195 175,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="209,162 235,162 231,196 213,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="211,167 233,167 231,195 213,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+  <polygon points="247,162 273,162 269,196 251,196" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  <polygon points="249,167 271,167 269,195 251,195" fill="#90CAF9" stroke="#212121" stroke-width="1" />
+</svg>

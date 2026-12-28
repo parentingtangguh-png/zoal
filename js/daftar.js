@@ -1,5 +1,5 @@
 import { GalatData } from "./data.js";
-import { salin, cari, isiTeks } from "./bantu.js";
+import { salin, cari, isiTeks, kelasDari, namaKelas } from "./bantu.js";
 
 const TEKS_STATUS = { belum: "Belum dikerjakan", benar: "Benar", salah: "Belum tepat" };
 const NAMA_SARINGAN = ["kelas", "kesulitan", "status"];
@@ -11,6 +11,12 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   const elemen = fase?.elemen.find(e => e.kode === parameter.elemen);
   if (!elemen) throw new GalatData("tidak-ada");
   const unsur = salin("tpl-daftar");
+  const kelasMateri = kelasDari(elemen.tp.flatMap(t => t.soal));
+  const namaMateri = `${elemen.nama}, ${namaKelas(kelasMateri)}`;
+  cari(unsur, "isi", "kelas-materi").textContent = namaKelas(kelasMateri);
+  for (const opsi of [...cari(unsur, "aksi", "kelas").options]) {
+    if (opsi.value && !kelasMateri.includes(opsi.value)) opsi.remove();
+  }
   cari(unsur, "isi", "nama").textContent = elemen.nama;
   const jumlah = cari(unsur, "isi", "jumlah");
   const kosong = cari(unsur, "isi", "kosong");
@@ -87,7 +93,7 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   const berhenti = simpanan.pantau(perbarui);
   form.addEventListener("change", ubah);
   form.addEventListener("submit", cegahKirim);
-  return { unsur, judul: elemen.nama, selesai() {
+  return { unsur, judul: namaMateri, selesai() {
     berhenti();
     form.removeEventListener("change", ubah);
     form.removeEventListener("submit", cegahKirim);

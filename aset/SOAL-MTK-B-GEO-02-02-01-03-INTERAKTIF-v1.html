@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-B-GEO-02-02-01-03</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#FFFFFF;color:#212121;font-family:sans-serif;font-size:16px}
+main{padding:8px;user-select:none;-webkit-user-select:none}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.instructions{margin:0 0 16px;line-height:1.5}
+.work{display:flex;flex-direction:column;align-items:center}
+.work+.work{margin-top:32px}
+h2{font-size:22px;color:#212121;margin:0 0 8px;line-height:1.3}
+.board{position:relative;width:100%;max-width:480px}
+.base,.layer{position:absolute;inset:0;width:100%;height:100%}
+.base{pointer-events:none}
+.base svg{display:block;width:100%;height:100%}
+button{font:inherit;color:#212121;cursor:pointer;border:2px solid #616161;background:#FFFFFF;border-radius:8px;min-width:44px;min-height:44px;touch-action:pan-y pinch-zoom;-webkit-tap-highlight-color:transparent;padding:8px 16px;outline:none}
+button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+button:disabled{cursor:default;opacity:1}
+.reset{margin-top:12px}
+.message{height:24px;line-height:24px;margin:12px 0 4px;text-align:center;white-space:nowrap}
+.finish{display:block;margin:0 auto;background:#212121;color:#FFFFFF;border-color:#212121}
+.finish:focus-visible{outline-color:#FFFFFF}
+
+.board{aspect-ratio:320/240}
+.layer{pointer-events:none}
+.grid{position:absolute;left:21.875%;top:25%;width:56.25%;height:50%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)}
+.cell{width:100%;height:100%;min-width:0;min-height:0;margin:0;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none}
+.cell:focus-visible{outline-offset:-2px}
+.bank{display:flex;flex-direction:column;gap:8px;margin-top:12px;align-items:center}
+.card-row{display:flex;gap:8px;justify-content:center}
+.card{padding:0;height:76px;display:grid;place-items:center;touch-action:none}
+.card[aria-pressed="true"]{box-shadow:0 0 0 3px #212121}
+.card svg{display:block;pointer-events:none;overflow:visible}
+.ghost{position:fixed;pointer-events:none;z-index:10;overflow:visible}
+</style>
+</head>
+<body>
+<main>
+<p class="sr-only">Dua tempat kerja, Cara 1 dan Cara 2. Setiap tempat kerja berisi sebuah bangun datar berwarna hijau muda dengan titik-titik bantu yang jaraknya sama, dan 4 jenis potongan yang dapat dipasang.</p>
+<p class="instructions">Ketuk satu potongan, lalu ketuk tempatnya. Potongan juga boleh digeser. Ketuk potongan yang terpasang untuk melepasnya. Kerjakan Cara 1 dan Cara 2, lalu ketuk Selesai.</p>
+<section class="work" data-way="1"><h2>Cara 1</h2><div class="board"><div class="base" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-GEO-02-02-01-03</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna hijau muda dengan titik-titik bantu yang jaraknya sama.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF" stroke="none" />
+  <polygon points="70,60 250,60 250,180 70,180" fill="#C5E1A5" stroke="#212121" stroke-width="4" />
+  <circle cx="70" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="70" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="70" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="180" r="4" fill="#424242" stroke="none" />
+</svg>
+</div><svg class="layer" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg><div class="grid">
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="0" aria-label="Cara 1 baris 1 kolom 1 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="1" aria-label="Cara 1 baris 1 kolom 2 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="2" aria-label="Cara 1 baris 1 kolom 3 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="0" aria-label="Cara 1 baris 2 kolom 1 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="1" aria-label="Cara 1 baris 2 kolom 2 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="2" aria-label="Cara 1 baris 2 kolom 3 kosong"></button>
+</div></div>
+<div class="bank">
+<div class="card-row">
+<button type="button" class="card" data-action="card" data-code="K91" style="width:76px" aria-label="Cara 1 potongan persegi panjang mendatar" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="28" viewBox="0 0 56 28" aria-hidden="true"><polygon points="0,0 56,0 56,28 0,28" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K20" style="width:48px" aria-label="Cara 1 potongan persegi panjang tegak" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="56" viewBox="0 0 28 56" aria-hidden="true"><polygon points="0,0 28,0 28,56 0,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K69" style="width:76px" aria-label="Cara 1 potongan segitiga siku-siku dengan sudut siku-siku di kiri bawah" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><polygon points="0,0 56,56 0,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K33" style="width:76px" aria-label="Cara 1 potongan segitiga siku-siku dengan sudut siku-siku di kanan atas" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><polygon points="0,0 56,0 56,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+</div>
+</div>
+<button class="reset" type="button" data-action="reset" aria-label="Ulangi Cara 1">Ulangi</button></section>
+<section class="work" data-way="2"><h2>Cara 2</h2><div class="board"><div class="base" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-GEO-02-02-01-03</title>
+  <desc id="deskripsi">Sebuah bangun datar berwarna hijau muda dengan titik-titik bantu yang jaraknya sama.</desc>
+  <rect x="0" y="0" width="320" height="240" fill="#FFFFFF" stroke="none" />
+  <polygon points="70,60 250,60 250,180 70,180" fill="#C5E1A5" stroke="#212121" stroke-width="4" />
+  <circle cx="70" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="60" r="4" fill="#424242" stroke="none" />
+  <circle cx="70" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="120" r="4" fill="#424242" stroke="none" />
+  <circle cx="70" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="130" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="190" cy="180" r="4" fill="#424242" stroke="none" />
+  <circle cx="250" cy="180" r="4" fill="#424242" stroke="none" />
+</svg>
+</div><svg class="layer" viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg><div class="grid">
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="0" aria-label="Cara 2 baris 1 kolom 1 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="1" aria-label="Cara 2 baris 1 kolom 2 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="0" data-c="2" aria-label="Cara 2 baris 1 kolom 3 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="0" aria-label="Cara 2 baris 2 kolom 1 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="1" aria-label="Cara 2 baris 2 kolom 2 kosong"></button>
+<button class="cell" type="button" data-action="cell" data-r="1" data-c="2" aria-label="Cara 2 baris 2 kolom 3 kosong"></button>
+</div></div>
+<div class="bank">
+<div class="card-row">
+<button type="button" class="card" data-action="card" data-code="K91" style="width:76px" aria-label="Cara 2 potongan persegi panjang mendatar" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="28" viewBox="0 0 56 28" aria-hidden="true"><polygon points="0,0 56,0 56,28 0,28" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K20" style="width:48px" aria-label="Cara 2 potongan persegi panjang tegak" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="56" viewBox="0 0 28 56" aria-hidden="true"><polygon points="0,0 28,0 28,56 0,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K69" style="width:76px" aria-label="Cara 2 potongan segitiga siku-siku dengan sudut siku-siku di kiri bawah" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><polygon points="0,0 56,56 0,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+<button type="button" class="card" data-action="card" data-code="K33" style="width:76px" aria-label="Cara 2 potongan segitiga siku-siku dengan sudut siku-siku di kanan atas" aria-pressed="false"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><polygon points="0,0 56,0 56,56" fill="#CE93D8" stroke="#6A1B9A" stroke-width="2"/></svg></button>
+</div>
+</div>
+<button class="reset" type="button" data-action="reset" aria-label="Ulangi Cara 2">Ulangi</button></section>
+<p class="message" role="status" aria-live="polite"></p>
+<button type="button" data-action="finish" class="finish">Selesai</button>
+</main>
+<script>
+"use strict";
+const SOAL="SOAL-MTK-B-GEO-02-02-01-03";
+const pieces={"K91": {"code": "K91", "label": "persegi panjang mendatar", "points": [[0, 0], [2, 0], [2, 1], [0, 1]], "w": 2, "h": 1, "handle": 0}, "K20": {"code": "K20", "label": "persegi panjang tegak", "points": [[0, 0], [1, 0], [1, 2], [0, 2]], "w": 1, "h": 2, "handle": 0}, "K69": {"code": "K69", "label": "segitiga siku-siku dengan sudut siku-siku di kiri bawah", "points": [[0, 0], [2, 2], [0, 2]], "w": 2, "h": 2, "handle": 0}, "K33": {"code": "K33", "label": "segitiga siku-siku dengan sudut siku-siku di kanan atas", "points": [[0, 0], [2, 0], [2, 2]], "w": 2, "h": 2, "handle": 0}};
+const outer="70,60 250,60 250,180 70,180";
+
+const works=[...document.querySelectorAll('.work')].map(section=>({section,way:Number(section.dataset.way),board:section.querySelector('.board'),layer:section.querySelector('.layer'),cards:[...section.querySelectorAll('.card')],cells:[...section.querySelectorAll('.cell')],selected:null,placed:[]}));
+let ghost=null;
+function vertices(item){return pieces[item.code].points.map(([x,y])=>[x+item.c,y+item.r]);}
+function overlap(a,b){
+ for(const poly of [a,b])for(let j=0;j<poly.length;j++){
+  const [x,y]=poly[j], [u,v]=poly[(j+1)%poly.length],nx=y-v,ny=u-x;
+  const p=a.map(([px,py])=>nx*px+ny*py),q=b.map(([px,py])=>nx*px+ny*py);
+  if(Math.max(...p)<=Math.min(...q)||Math.max(...q)<=Math.min(...p))return false;
+ }
+ return true;
+}
+function cellPoly(r,c){return [[c,r],[c+1,r],[c+1,r+1],[c,r+1]];}
+function contains(poly,x,y){
+ let positive=false,negative=false;
+ for(let j=0;j<poly.length;j++){
+  const [a,b]=poly[j],[c,d]=poly[(j+1)%poly.length];
+  const k=(c-a)*(y-b)-(d-b)*(x-a);
+  if(k>1e-8)positive=true;if(k< -1e-8)negative=true;
+ }
+ return !(positive&&negative);
+}
+function render(w){
+ const shapes=w.placed.map(a=>svgEl('polygon',{points:vertices(a).map(([x,y])=>[70+60*x,60+60*y].join(',')).join(' '),fill:'#CE93D8',stroke:'#6A1B9A','stroke-width':3}));
+ shapes.push(svgEl('polygon',{points:outer,fill:'none',stroke:'#212121','stroke-width':4}));
+ w.layer.replaceChildren(...shapes);
+ for(const card of w.cards)card.setAttribute('aria-pressed',String(w.selected===card.dataset.code));
+ for(const cell of w.cells){
+  const r=Number(cell.dataset.r),c=Number(cell.dataset.c);
+  const used=w.placed.some(a=>overlap(vertices(a),cellPoly(r,c)));
+  cell.setAttribute('aria-label','Cara '+w.way+' baris '+(r+1)+' kolom '+(c+1)+(used?' terisi':' kosong'));
+ }
+}
+function mount(w,code,r,c,isDrag){
+ const piece=pieces[code];c=Math.max(0,Math.min(3-piece.w,c));r=Math.max(0,Math.min(2-piece.h,r));
+ const item={code,r,c};if(w.placed.some(a=>overlap(vertices(item),vertices(a)))){if(isDrag)w.selected=null;render(w);return;}
+ w.placed.push(item);w.selected=null;clearMessage();render(w);
+}
+function gridPoint(w,e){const b=w.board.getBoundingClientRect();return [(e.clientX-b.left)/b.width*320/60-70/60,(e.clientY-b.top)/b.height*240/60-60/60];}
+function activate(n,w,e){
+ switch(n.dataset.action){
+ case 'card':w.selected=w.selected===n.dataset.code?null:n.dataset.code;render(w);break;
+ case 'cell':{
+  const r=Number(n.dataset.r),c=Number(n.dataset.c);
+  if(w.selected){mount(w,w.selected,r,c-pieces[w.selected].handle,false);break;}
+  let index=-1;const point=e?gridPoint(w,e):null;
+  for(let j=w.placed.length-1;j>=0;j--){
+   const poly=vertices(w.placed[j]);
+   if(point?contains(poly,...point):overlap(poly,cellPoly(r,c))){index=j;break;}
+  }
+  if(index>=0){w.placed.splice(index,1);render(w);}
+  break;
+ }
+ case 'reset':w.placed=[];w.selected=null;clearMessage();render(w);break;
+ case 'finish':submit();break;
+ }
+}
+function isTap(n,x,y){return isIn(n.getBoundingClientRect(),x,y);}
+function startGesture(g,e){}
+function moveGesture(g,e){
+ if(g.control.dataset.action!=='card')return;
+ if(!ghost&&e.clientX===g.startX&&e.clientY===g.startY)return;
+ const piece=pieces[g.control.dataset.code],b=g.work.board.getBoundingClientRect(),scale=b.width/320;
+ if(!ghost){
+  ghost=svgEl('svg',{class:'ghost','aria-hidden':'true',viewBox:'0 0 '+(piece.w*60)+' '+(piece.h*60)});
+  ghost.append(svgEl('polygon',{points:piece.points.map(([x,y])=>[x*60,y*60].join(',')).join(' '),fill:'#CE93D8',stroke:'#6A1B9A','stroke-width':3}));document.body.append(ghost);
+ }
+ const width=piece.w*60*scale,height=piece.h*60*scale;
+ Object.assign(ghost.style,{width:width+'px',height:height+'px',left:(e.clientX-width/2)+'px',top:(e.clientY-height/2)+'px'});
+}
+function removeGhost(){if(ghost){ghost.remove();ghost=null;}}
+function releaseOutside(g,e){
+ if(g.control.dataset.action!=='card')return;
+ const w=g.work,code=g.control.dataset.code,a=pieces[code];w.selected=null;
+ const [x,y]=gridPoint(w,e);
+ if(x>=0&&x<=3&&y>=0&&y<=2)mount(w,code,Math.round(y-a.h/2),Math.round(x-a.w/2),true);
+ else render(w);
+}
+function hasWork(w){return w.placed.length>0;}
+function serialize(w){return w.placed.map(a=>({benda:a.code,tempat:'B'+(a.r+1)+'K'+(a.c+1),putaran:0})).sort((a,b)=>a.tempat.localeCompare(b.tempat)||a.benda.localeCompare(b.benda));}
+function freeze(w){w.selected=null;}
+
+
+const NS='http://www.w3.org/2000/svg';
+const msg=document.querySelector('.message'),finish=document.querySelector('.finish');
+let locked=false,gesture=null;
+function svgEl(tag,attrs,txt){const n=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(txt!==undefined)n.textContent=txt;return n;}
+function isIn(rect,x,y){return x>=rect.left&&x<=rect.right&&y>=rect.top&&y<=rect.bottom;}
+function clearMessage(){msg.textContent='';}
+function submit(){
+ if(locked)return;
+ if(works.some(w=>!hasWork(w))){msg.textContent='Kerjakan kedua cara dahulu.';return;}
+ const answer={cara_1:serialize(works[0]),cara_2:serialize(works[1])};
+ locked=true;clearMessage();cancelGesture();
+ works.forEach(w=>{freeze(w);render(w);});
+ for(const n of document.querySelectorAll('button'))n.disabled=true;
+ window.parent.postMessage({jenis:'jawaban_soal',id_soal:SOAL,versi:1,jawaban:answer},'*');
+}
+window.addEventListener('pointerdown',e=>{
+ const active=document.activeElement;if(active&&typeof active.blur==='function')active.blur();
+ if(locked||gesture||!e.isPrimary||e.button!==0)return;
+ const control=e.target.closest('[data-action]');
+ if(!control||control.disabled||control.getAttribute('aria-disabled')==='true')return;
+ gesture={id:e.pointerId,control,work:works.find(w=>w.section.contains(control)),startX:e.clientX,startY:e.clientY};
+ if(e.pointerType==='mouse')e.preventDefault();
+ startGesture(gesture,e);
+});
+window.addEventListener('pointermove',e=>{if(gesture&&e.pointerId===gesture.id)moveGesture(gesture,e);});
+window.addEventListener('pointerup',e=>{
+ if(!gesture||e.pointerId!==gesture.id)return;
+ const g=gesture;gesture=null;removeGhost();
+ if(locked)return;
+ if(isTap(g.control,e.clientX,e.clientY))activate(g.control,g.work,e);
+ else releaseOutside(g,e);
+});
+window.addEventListener('pointercancel',e=>{if(gesture&&e.pointerId===gesture.id)cancelGesture();});
+window.addEventListener('blur',cancelGesture);
+window.addEventListener('scroll',()=>{if(gesture)cancelGesture();},{capture:true,passive:true});
+function cancelGesture(){gesture=null;removeGhost();}
+document.addEventListener('click',e=>{
+ const n=e.target.closest('[data-action]');if(!n)return;
+ if(e.detail!==0){e.preventDefault();return;}
+ if(locked||n.disabled||n.getAttribute('aria-disabled')==='true')return;
+ activate(n,works.find(w=>w.section.contains(n)),null);
+});
+
+works.forEach(render);
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-B-GEO-02-02-01-03",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

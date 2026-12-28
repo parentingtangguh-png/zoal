@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 582" font-family="sans-serif">
+<title>SOAL-MTK-B-ADP-03-04-01-01</title>
+<desc>Bagian atas: Tabel berjudul &quot;Burung di Halaman&quot; dengan kolom &quot;Waktu&quot; dan &quot;Banyak burung&quot;. Isinya 3 baris: Pagi, Siang, dan Sore. Bagian bawah, jawaban yang benar: diagram batang berjudul &quot;Burung di Halaman&quot; yang sudah terisi, yaitu Pagi 9, Siang 4, dan Sore 7.</desc>
+<rect width="320" height="582" fill="#FFFFFF" />
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="0" y="0" width="320" height="204" fill="#FFFFFF" stroke="none" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="160" y="23" font-size="18" fill="#212121" text-anchor="middle">Burung di Halaman</ns0:text>
+  
+<ns0:rect xmlns:ns0="http://www.w3.org/2000/svg" x="4" y="34" width="312" height="160" fill="#FFFFFF" stroke="#212121" stroke-width="2" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:line xmlns:ns0="http://www.w3.org/2000/svg" x1="164" y1="34" x2="164" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round" />
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="60" font-size="16" fill="#212121" text-anchor="start">Waktu</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="60" font-size="16" fill="#212121" text-anchor="middle">Banyak burung</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="101" font-size="17" fill="#212121" text-anchor="start">Pagi</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="101" font-size="19" fill="#212121" text-anchor="middle">9</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="141" font-size="17" fill="#212121" text-anchor="start">Siang</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="141" font-size="19" fill="#212121" text-anchor="middle">4</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="16" y="181" font-size="17" fill="#212121" text-anchor="start">Sore</ns0:text>
+  
+<ns0:text xmlns:ns0="http://www.w3.org/2000/svg" x="240" y="181" font-size="19" fill="#212121" text-anchor="middle">7</ns0:text>
+
+<text x="160" y="226" font-size="18" fill="#212121" text-anchor="middle">Jawaban yang benar</text>
+<text x="160" y="259" font-size="18" fill="#212121" text-anchor="middle">Burung di Halaman</text>
+<text x="8" y="281" font-size="13" fill="#212121" text-anchor="start">Banyak burung</text>
+<line x1="36" y1="512" x2="314" y2="512" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="488" x2="314" y2="488" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="464" x2="314" y2="464" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="440" x2="314" y2="440" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="416" x2="314" y2="416" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="392" x2="314" y2="392" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="368" x2="314" y2="368" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="344" x2="314" y2="344" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="320" x2="314" y2="320" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<line x1="36" y1="296" x2="314" y2="296" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round" />
+<text x="20" y="540" font-size="12" fill="#212121" text-anchor="middle">0</text>
+<text x="20" y="516" font-size="12" fill="#212121" text-anchor="middle">1</text>
+<text x="20" y="492" font-size="12" fill="#212121" text-anchor="middle">2</text>
+<text x="20" y="468" font-size="12" fill="#212121" text-anchor="middle">3</text>
+<text x="20" y="444" font-size="12" fill="#212121" text-anchor="middle">4</text>
+<text x="20" y="420" font-size="12" fill="#212121" text-anchor="middle">5</text>
+<text x="20" y="396" font-size="12" fill="#212121" text-anchor="middle">6</text>
+<text x="20" y="372" font-size="12" fill="#212121" text-anchor="middle">7</text>
+<text x="20" y="348" font-size="12" fill="#212121" text-anchor="middle">8</text>
+<text x="20" y="324" font-size="12" fill="#212121" text-anchor="middle">9</text>
+<text x="20" y="300" font-size="12" fill="#212121" text-anchor="middle">10</text>
+<rect x="57" y="320" width="54" height="216" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<rect x="149" y="440" width="54" height="96" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<rect x="241" y="368" width="54" height="168" fill="#1E88E5" stroke="#212121" stroke-width="2" />
+<line x1="36" y1="292" x2="36" y2="536" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<line x1="36" y1="536" x2="314" y2="536" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+<text x="84" y="554" font-size="14" fill="#212121" text-anchor="middle">Pagi</text>
+<text x="176" y="554" font-size="14" fill="#212121" text-anchor="middle">Siang</text>
+<text x="268" y="554" font-size="14" fill="#212121" text-anchor="middle">Sore</text>
+<text x="175" y="574" font-size="13" fill="#212121" text-anchor="middle">Waktu</text>
+</svg>

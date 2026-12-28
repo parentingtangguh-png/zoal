@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 164" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-24-01-01-02</title>
+  <desc>Sebuah martabak bundar yang dipotong menjadi bagian yang sama besar. Sebagian bertabur cokelat, yaitu bagian yang warnanya lebih gelap.</desc>
+  <rect x="0" y="0" width="340" height="164" fill="#FFFFFF"/>
+  <circle cx="170" cy="82" r="72" fill="#FFE0B2"/>
+  <polygon points="170,82 170,10 179,11 189,12 198,15 206,20 214,25 221,31 227,38 232,46 237,54 240,63 241,73 242,82" fill="#8D6E63"/>
+  <polygon points="170,82 242,82 241,91 240,101 237,110 232,118 227,126 221,133 214,139 206,144 198,149 189,152 179,153 170,154" fill="#8D6E63"/>
+  <polygon points="170,82 170,154 161,153 151,152 142,149 134,144 126,139 119,133 113,126 108,118 103,110 100,101 99,91 98,82" fill="#8D6E63"/>
+  <line x1="170" y1="82" x2="170" y2="10" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="170" y1="82" x2="242" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="170" y1="82" x2="170" y2="154" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="170" y1="82" x2="98" y2="82" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="170" cy="82" r="72" fill="none" stroke="#212121" stroke-width="3"/>
+</svg>

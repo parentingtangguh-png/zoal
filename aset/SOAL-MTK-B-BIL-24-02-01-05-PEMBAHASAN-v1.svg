@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 170" font-family="sans-serif">
+  <title>SOAL-MTK-B-BIL-24-02-01-05</title>
+  <desc>Garis bilangan dari 0 sampai 1 yang dibagi menjadi 9 bagian sama besar. Penanda tepat di 4 per 9, yaitu 4 bagian di sebelah kanan 0.</desc>
+  <rect x="0" y="0" width="380" height="170" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="380" height="104" fill="#FFFFFF"/>
+  <line x1="40" y1="56" x2="346" y2="56" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="46" x2="40" y2="66" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <line x1="74" y1="46" x2="74" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="108" y1="46" x2="108" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="142" y1="46" x2="142" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="176" y1="46" x2="176" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="210" y1="46" x2="210" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="244" y1="46" x2="244" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="278" y1="46" x2="278" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="312" y1="46" x2="312" y2="66" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="346" y1="46" x2="346" y2="66" stroke="#212121" stroke-width="3" stroke-linecap="round"/>
+  <text x="40" y="92" text-anchor="middle" font-size="18" fill="#212121">0</text>
+  <text x="346" y="92" text-anchor="middle" font-size="18" fill="#212121">1</text>
+  <line x1="176" y1="46" x2="176" y2="66" stroke="#212121" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="166,18 186,18 176,42" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+  <text x="176" y="88" text-anchor="middle" font-size="18" fill="#212121">4</text>
+  <line x1="164" y1="94" x2="188" y2="94" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <text x="176" y="111" text-anchor="middle" font-size="18" fill="#212121">9</text>
+  <text x="254" y="148" text-anchor="end" font-size="20" fill="#212121">Penanda tepat di</text>
+  <text x="274" y="136" text-anchor="middle" font-size="18" fill="#212121">4</text>
+  <line x1="262" y1="142" x2="286" y2="142" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <text x="274" y="159" text-anchor="middle" font-size="18" fill="#212121">9</text>
+</svg>

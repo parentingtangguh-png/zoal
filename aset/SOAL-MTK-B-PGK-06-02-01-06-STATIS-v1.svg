@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-06-02-01-06</title>
+  <desc id="deskripsi">Tumpukan kubus satuan yang sama besar dan tersusun padat dengan tinggi kolom yang berbeda. Satu kubus berarti 1 cm³.</desc>
+  <rect x="0" y="0" width="220" height="260" fill="#FFFFFF" stroke="none" />
+  <rect x="28" y="170" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="28" y="136" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="28" y="102" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="28" y="68" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="28" y="34" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="62" y="170" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="62" y="136" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="62" y="102" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="62" y="68" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="170" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="96" y="136" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="130" y="170" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <rect x="130" y="136" width="34" height="34" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="28,34 62,34 76,22 42,22" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="42,22 76,22 90,10 56,10" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="62,68 76,56 76,22 62,34" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="76,56 90,44 90,10 76,22" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="62,68 96,68 110,56 76,56" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="76,56 110,56 124,44 90,44" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="96,136 110,124 110,90 96,102" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="110,124 124,112 124,78 110,90" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="96,102 110,90 110,56 96,68" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="110,90 124,78 124,44 110,56" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="96,136 130,136 144,124 110,124" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="110,124 144,124 158,112 124,112" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="130,136 164,136 178,124 144,124" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="144,124 178,124 192,112 158,112" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="164,204 178,192 178,158 164,170" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="178,192 192,180 192,146 178,158" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="164,170 178,158 178,124 164,136" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <polygon points="178,158 192,146 192,112 178,124" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <rect x="54" y="230" width="22" height="22" fill="#FB8C00" stroke="#212121" stroke-width="2" />
+  <polygon points="54,230 76,230 84,223 62,223" fill="#FFCC80" stroke="#212121" stroke-width="2" />
+  <polygon points="76,252 84,245 84,223 76,230" fill="#EF6C00" stroke="#212121" stroke-width="2" />
+  <text x="94" y="248" font-size="20" fill="#212121" text-anchor="start" font-family="sans-serif">= 1 cm³</text>
+</svg>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 184" role="img" aria-labelledby="judul deskripsi">
+  <title id="judul">SOAL-MTK-B-PGK-07-02-01-02</title>
+  <desc id="deskripsi">Kolam berbentuk persegi panjang, dan satu petak di sudut kiri atasnya. Satu petak berarti 1 m².</desc>
+  <rect x="0" y="0" width="300" height="184" fill="#FFFFFF" stroke="none" />
+  <rect x="10" y="10" width="280" height="112" fill="#90CAF9" stroke="#212121" stroke-width="3" />
+  <rect x="10" y="10" width="56" height="56" fill="#FFE0B2" stroke="#212121" stroke-width="2" />
+  <text x="150" y="146" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Kolam</text>
+  <text x="150" y="172" font-size="18" fill="#212121" text-anchor="middle" font-family="sans-serif">Petak di sudut = 1 m²</text>
+</svg>
