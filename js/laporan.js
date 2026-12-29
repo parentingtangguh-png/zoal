@@ -10,7 +10,7 @@ const STATUS = {
 };
 
 // Hanya untuk sesi halaman, bukan penyimpanan perangkat.
-let ingatan = { kelas: "", terbuka: new Set() };
+let ingatan = { kelas: "", terbuka: new Set(), semua: new Set() };
 
 export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
   if (dikerjakan < 3) return "belum-cukup";
@@ -34,6 +34,11 @@ export function laporanTidakTersedia() {
   try { unsur.append(salin("tpl-kode-pendampingan")); } catch { /* Pesan tetap tampil. */ }
   unsur.append(pesan);
   return unsur;
+}
+
+// Yang tampil dahulu. Jawaban salah selalu terlihat walaupun datanya belum cukup.
+function perluPerhatian({ status, salah }) {
+  return status === "sedang-belajar" || status === "perlu-dibantu" || (status === "belum-cukup" && salah.length > 0);
 }
 
 const idKemampuan = id => id.replace(/^SOAL-/, "IND-").slice(0, -3);
@@ -108,11 +113,17 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   let materi = [], berhenti, dihentikan = false;
 
   function lepasElemen() {
-    for (const m of materi) m.bagian.removeEventListener("toggle", m.toggle);
+    for (const m of materi) {
+      m.bagian.removeEventListener("toggle", m.toggle);
+      m.saklar.removeEventListener("change", m.ubahSaklar);
+    }
   }
 
   function ingatElemen() {
-    ingatan = { kelas, terbuka: new Set(materi.filter(m => m.bagian.open).map(m => m.kode)) };
+    ingatan = {
+      kelas, terbuka: new Set(materi.filter(m => m.bagian.open).map(m => m.kode)),
+      semua: new Set(materi.filter(m => m.saklar.checked).map(m => m.kode))
+    };
   }
 
   function selesai() {
@@ -149,7 +160,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
         rumusan.id = "laporan-" + kemampuan.id;
         tautan.id = "lanjut-" + kemampuan.id;
         tautan.setAttribute("aria-labelledby", tautan.id + " " + rumusan.id);
-        kemampuan.rincian = { status, hitungan, tautan, besok,
+        kemampuan.rincian = { baris, bagian, status, hitungan, tautan, besok,
           salah: cari(baris, "isi", "soal-salah"), belum: cari(baris, "isi", "soal-belum") };
         daftar.append(baris);
       }
@@ -197,7 +208,37 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
       jumlah.belum += nilai.belum.length;
     }
     m.jumlah = jumlah;
+    m.bagian.toggleAttribute("data-selesai", ringkas.menguasai === m.kemampuan.length);
+    saring(m, semua);
     teks(m.ringkasan, m.kemampuan.length + " kemampuan: " + bagian.join(", "));
+  }
+
+  function saring(m, semua) {
+    const lain = {};
+    let banyakLain = 0;
+    const tampilTp = new Map();
+    for (const [i, kemampuan] of m.kemampuan.entries()) {
+      const penting = perluPerhatian(semua[i]);
+      if (!penting) {
+        banyakLain++;
+        lain[semua[i].status] = (lain[semua[i].status] ?? 0) + 1;
+      }
+      if (!kemampuan.rincian) continue;
+      const { baris, bagian } = kemampuan.rincian;
+      const tampil = penting || m.saklar.checked;
+      if (!tampil && baris.contains(document.activeElement)) m.judul.focus({ preventScroll: true });
+      baris.hidden = !tampil;
+      tampilTp.set(bagian, tampilTp.get(bagian) || tampil);
+    }
+    for (const [bagian, tampil] of tampilTp) bagian.hidden = !tampil;
+    m.saklar.parentElement.hidden = banyakLain === 0;
+    const rinci = Object.keys(STATUS).filter(k => lain[k]).map(k => lain[k] + " " + STATUS[k].toLowerCase());
+    const semuaLain = banyakLain === m.kemampuan.length;
+    teks(m.labelSaklar, semuaLain ? "Tampilkan semua kemampuan (" + rinci.join(", ") + ")"
+      : "Tampilkan juga " + banyakLain + " kemampuan lain (" + rinci.join(", ") + ")");
+    tampilkan(m.pesanSaringan, semuaLain && !m.saklar.checked
+      ? (lain["menguasai"] === banyakLain ? "Semua kemampuan pada materi ini sudah dikuasai."
+        : "Belum ada kemampuan yang sedang belajar atau perlu dibantu pada materi ini.") : "");
   }
 
   function perbarui() {
@@ -212,7 +253,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
       ". Buka materi di bawah untuk melihat nomor soalnya." : "Kelas " + kelas + ": semua soal sudah dijawab benar.");
   }
 
-  function buatElemen(pulihkan) {
+  function buatElemen(pulihkan, pulihkanSemua) {
     lepasElemen();
     materi = [];
     wadahElemen.replaceChildren();
@@ -234,6 +275,14 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
           kode: f.kode + "-" + elemen.kode, bagian, tp, kemampuan,
           ringkasan: cari(bagian, "isi", "ringkasan"),
           rincian: cari(bagian, "wadah", "rincian"), dibuat: false,
+          judul: bagian.querySelector("summary"),
+          saklar: cari(bagian, "aksi", "tampilkan-semua"),
+          labelSaklar: cari(bagian, "isi", "label-saklar"),
+          pesanSaringan: cari(bagian, "isi", "pesan-saringan"),
+          ubahSaklar() {
+            if (dihentikan || sinyal.aborted) return;
+            try { perbaruiElemen(m); ingatElemen(); } catch (galat) { gagal(galat); }
+          },
           toggle() {
             if (dihentikan || sinyal.aborted) return;
             try {
@@ -243,6 +292,8 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
           }
         };
         materi.push(m);
+        m.saklar.checked = pulihkanSemua.has(m.kode);
+        m.saklar.addEventListener("change", m.ubahSaklar);
         bagian.addEventListener("toggle", m.toggle);
         if (pulihkan.has(m.kode)) {
           bagian.open = true;
@@ -262,8 +313,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
     try {
       kelas = pilihan.value;
       simpanan.ingatKelas(kelas);
-      ingatan = { kelas, terbuka: new Set() };
-      buatElemen(ingatan.terbuka);
+      buatElemen(new Set(), new Set());
     } catch (galat) { gagal(galat); }
   }
 
@@ -287,7 +337,8 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
       radio.push(input);
       wadahKelas.append(pilihan);
     }
-    buatElemen(ingatan.kelas === kelas ? new Set(ingatan.terbuka) : new Set());
+    const samaKelas = ingatan.kelas === kelas;
+    buatElemen(new Set(samaKelas ? ingatan.terbuka : []), new Set(samaKelas ? ingatan.semua : []));
     wadahKelas.addEventListener("change", pilih);
     berhenti = percobaan.pantau(pantau);
     document.addEventListener("visibilitychange", terlihat);

@@ -112,7 +112,7 @@
   </template>
 
   <template id="tpl-tp">
-    <details class="tp">
+    <details class="tp lipat">
       <summary>
         <span class="tp-isi">
           <h2 data-isi="rumusan"></h2>
@@ -424,6 +424,7 @@
           <dt>Belum cukup data:</dt>
           <dd>kurang dari tiga soal yang dikerjakan.</dd>
         </dl>
+        <p>Saat materi dibuka, yang tampil dahulu adalah kemampuan yang sedang belajar, perlu dibantu, atau punya jawaban salah. Beri tanda centang untuk menampilkan kemampuan yang lain.</p>
         <p>Setiap hari, dua jawaban pertama pada setiap soal dihitung. Jika keduanya salah, soal itu dihitung lagi besok, supaya jawabannya tidak ditebak sampai habis. Nomor soal sama dengan nomor pada daftar soal.</p>
         <p>Latihan yang dikerjakan sebelum laporan ini ada tidak dihitung.</p>
       </details>
@@ -442,11 +443,18 @@
   </template>
 
   <template id="tpl-laporan-elemen">
-    <details class="laporan-materi">
+    <details class="laporan-materi lipat">
       <summary>
-        <h3 data-isi="nama"></h3>
-        <span class="laporan-ringkasan" data-isi="ringkasan"></span>
+        <span class="tp-isi">
+          <h3 data-isi="nama"></h3>
+          <span class="laporan-ringkasan" data-isi="ringkasan"></span>
+        </span>
+        <span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span>
       </summary>
+      <div class="laporan-saringan">
+        <p data-isi="pesan-saringan" hidden></p>
+        <label class="laporan-saklar"><input type="checkbox" data-aksi="tampilkan-semua"><span data-isi="label-saklar"></span></label>
+      </div>
       <div class="laporan-rincian" data-wadah="rincian"></div>
     </details>
   </template>
