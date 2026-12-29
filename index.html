@@ -85,6 +85,8 @@
       <a class="kembali" href="#/" data-aksi="kembali">Semua materi</a>
       <h1 data-isi="nama"></h1>
       <p class="keterangan" data-isi="kelas-materi"></p>
+      <a class="tombol-utama lompat" data-aksi="lompat" hidden></a>
+      <p class="tuntas" data-isi="tuntas" hidden></p>
       <form class="saringan">
         <label>Tingkat kesulitan
           <select data-aksi="kesulitan">
@@ -110,10 +112,16 @@
   </template>
 
   <template id="tpl-tp">
-    <section class="tp">
-      <h2 data-isi="rumusan"></h2>
+    <details class="tp">
+      <summary>
+        <span class="tp-isi">
+          <h2 data-isi="rumusan"></h2>
+          <span class="tp-ringkasan" data-isi="ringkasan"></span>
+        </span>
+        <span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span>
+      </summary>
       <ol class="daftar-butir" data-wadah="soal"></ol>
-    </section>
+    </details>
   </template>
 
   <template id="tpl-butir">
