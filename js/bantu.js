@@ -25,6 +25,13 @@ export function cari(akar, atribut, nama) {
   throw new Error(`Penanda ${atribut}:${nama} tidak ditemukan.`);
 }
 
+// Warna dan ikon hanya hiasan: nama materi selalu tertulis, jadi kode baru tetap tampil tanpa ikon.
+export function hiasiMateri(unsur, kode) {
+  if (!document.getElementById(`tpl-ikon-${kode}`)) return;
+  unsur.dataset.materi = kode;
+  unsur.prepend(salin(`tpl-ikon-${kode}`));
+}
+
 export function isiTeks(unsur, teks) {
   const tulisan = String(teks ?? "");
   const hasil = document.createDocumentFragment();

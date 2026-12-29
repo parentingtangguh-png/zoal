@@ -25,6 +25,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const unsur = salin("tpl-soal");
   const judul = `Soal ${nomor}, ${elemen.nama}`;
   cari(unsur, "isi", "posisi").textContent = `Soal ${nomor} dari ${jumlah}`;
+  const batang = cari(unsur, "isi", "batang-posisi");
+  batang.max = jumlah;
+  batang.value = nomor;
   cari(unsur, "isi", "keterangan").textContent = `Kelas ${soal.kelas}, ${soal.kesulitan}`;
   for (const nama of ["konteks", "pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);

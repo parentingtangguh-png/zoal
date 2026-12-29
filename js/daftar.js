@@ -1,5 +1,5 @@
 import { GalatData } from "./data.js";
-import { salin, cari, isiTeks, kelasDari, namaKelas } from "./bantu.js";
+import { salin, cari, isiTeks, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
 
 const TEKS_STATUS = { belum: "Belum dikerjakan", benar: "Benar", salah: "Belum tepat" };
 const NAMA_SARINGAN = ["kesulitan", "status"];
@@ -19,6 +19,7 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan, p
   const namaMateri = `${elemen.nama}, ${labelKelas}`;
   cari(unsur, "isi", "kelas-materi").textContent = labelKelas;
   cari(unsur, "isi", "nama").textContent = elemen.nama;
+  hiasiMateri(cari(unsur, "wadah", "kepala-materi"), elemen.kode);
   const jumlah = cari(unsur, "isi", "jumlah");
   const kosong = cari(unsur, "isi", "kosong");
   const lompat = cari(unsur, "aksi", "lompat");
