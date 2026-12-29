@@ -9,6 +9,27 @@ const objek = (nilai) => nilai !== null && typeof nilai === "object" && !Array.i
 const kamus = () => Object.create(null);
 const kosong = () => ({ skema: 1, soal: kamus() });
 
+// Di memori: [tanggal, hasil, habis]. habis berarti sudah dua kali salah pada tanggal itu.
+// Di penyimpanan, habis ditulis terpisah supaya versi lama situs tetap dapat membaca "soal".
+function tulis(isi) {
+  const hasil = { skema: 1, soal: {}, habis: {} };
+  for (const [id, [tanggal, nilai, habis]] of Object.entries(isi.soal)) {
+    hasil.soal[id] = [tanggal, nilai];
+    if (habis) hasil.habis[id] = tanggal;
+  }
+  return JSON.stringify(hasil);
+}
+
+// Catatan sesudah satu jawaban; objek yang sama berarti jawaban itu tidak dihitung.
+function sesudah(lama, tanggal, hasil) {
+  if (lama?.[0] !== tanggal) return [tanggal, hasil, false];
+  if (lama[1] === "benar" || lama[2]) return lama;
+  return hasil === "benar" ? [tanggal, "benar", false] : [tanggal, "salah", true];
+}
+
+// Untuk tanggal yang sama, catatan yang lebih jauh didahulukan: benar, habis, lalu salah.
+const tahap = (nilai) => nilai[1] === "benar" ? 2 : nilai[2] ? 1 : 0;
+
 // Hanya menerima bagian yang dikenal. null menandai skema yang lebih baru.
 function uraikan(teks) {
   let isi;
@@ -21,7 +42,11 @@ function uraikan(teks) {
   if (objek(isi.soal)) {
     for (const [id, nilai] of Object.entries(isi.soal)) {
       if (idSah(id) && Array.isArray(nilai) && nilai.length === 2 &&
-        tanggalSah(nilai[0]) && hasilSah(nilai[1])) hasil.soal[id] = nilai;
+        tanggalSah(nilai[0]) && hasilSah(nilai[1])) {
+        const habis = nilai[1] === "salah" && objek(isi.habis) &&
+          Object.hasOwn(isi.habis, id) && isi.habis[id] === nilai[0];
+        hasil.soal[id] = [nilai[0], nilai[1], habis];
+      }
     }
   }
   return hasil;
@@ -31,7 +56,7 @@ function isiSama(a, b) {
   // Perubahan tanggal saja tidak mengubah hasil yang dipantau.
   const daftar = Object.keys(a.soal);
   return daftar.length === Object.keys(b.soal).length &&
-    daftar.every((id) => a.soal[id][1] === b.soal[id]?.[1]);
+    daftar.every((id) => a.soal[id][1] === b.soal[id]?.[1] && a.soal[id][2] === b.soal[id][2]);
 }
 
 export function buatPercobaan(opsi = {}) {
@@ -70,9 +95,9 @@ export function buatPercobaan(opsi = {}) {
       skemaBaru = isi === null;
       if (!skemaBaru && !gantiSeluruhnya) {
         dasar = isi;
-        // Percobaan pada tanggal yang sama di penyimpanan didahulukan.
         for (const [id, nilai] of Object.entries(tertunda)) {
-          if (dasar.soal[id]?.[0] === nilai[0]) delete tertunda[id];
+          const tersimpan = dasar.soal[id];
+          if (tersimpan?.[0] === nilai[0] && tahap(tersimpan) >= tahap(nilai)) delete tertunda[id];
         }
       }
       return penyimpanan;
@@ -147,19 +172,19 @@ export function buatPercobaan(opsi = {}) {
       const sebelum = potret();
       const penyimpanan = bacaUlang();
       const dapatDitulis = penyimpanan && (!skemaBaru || gantiSeluruhnya);
-      if (nilaiIsi(id)?.[0] !== tanggal) {
-        if (dapatDitulis && !gantiSeluruhnya && dasar.soal[id]?.[0] === tanggal) {
-          // Catatan tertunda dari tanggal berbeda tidak menggeser catatan hari ini.
-          delete tertunda[id];
-        } else tertunda[id] = [tanggal, hasil];
-      }
+      // Catatan tertunda dari tanggal berbeda tidak menggeser catatan hari ini.
+      if (dapatDitulis && !gantiSeluruhnya && dasar.soal[id]?.[0] === tanggal &&
+        tertunda[id] && tertunda[id][0] !== tanggal) delete tertunda[id];
+      const lama = nilaiIsi(id);
+      const baru = sesudah(lama, tanggal, hasil);
+      if (baru !== lama) tertunda[id] = baru;
       // Jika soal ini sudah tersimpan, tetap coba menyimpan soal lain yang tertunda.
       let berhasil = Boolean(dapatDitulis && !gantiSeluruhnya &&
         dasar.soal[id]?.[0] === tanggal && tertunda[id] === undefined);
       if (dapatDitulis && (gantiSeluruhnya || Object.keys(tertunda).length > 0)) {
         const isi = gabungan();
         try {
-          penyimpanan.setItem(KUNCI, JSON.stringify(isi));
+          penyimpanan.setItem(KUNCI, tulis(isi));
           sudahTersimpan(isi);
           berhasil = true;
         } catch { /* Percobaan tertunda tetap diingat. */ }
@@ -172,6 +197,14 @@ export function buatPercobaan(opsi = {}) {
       mulai();
       return nilaiIsi(id)?.[1] ?? "belum";
     },
+    // Benar jika soal ini sudah dua kali salah hari ini; jawaban berikutnya dihitung besok.
+    habisHariIni(id) {
+      if (!idSah(id)) return false;
+      mulai();
+      const tanggal = hariIni();
+      const nilai = nilaiIsi(id);
+      return tanggalSah(tanggal) && nilai?.[0] === tanggal && nilai[2] === true;
+    },
     hapusSemua() {
       mulai();
       const sebelum = potret();
@@ -182,7 +215,7 @@ export function buatPercobaan(opsi = {}) {
       try {
         const penyimpanan = buka();
         try { penyimpanan.removeItem(KUNCI); }
-        catch { penyimpanan.setItem(KUNCI, JSON.stringify(dasar)); }
+        catch { penyimpanan.setItem(KUNCI, tulis(dasar)); }
         berhasil = true;
         sudahTersimpan(dasar);
       } catch { /* Penghapusan tetap berlaku di memori. */ }

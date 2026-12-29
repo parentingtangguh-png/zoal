@@ -344,8 +344,9 @@
   </template>
 
   <template id="tpl-hasil">
-    <section class="hasil" tabindex="-1">
-      <h2 data-isi="judul"></h2>
+    <section class="hasil" data-status="benar" tabindex="-1">
+      <h2>Benar</h2>
+      <p data-isi="catatan-laporan" hidden>Soal ini sudah dua kali salah hari ini, jadi laporan orang tua belum berubah. Coba lagi besok.</p>
       <p class="kunci">Kunci: <span data-isi="kunci"></span></p>
       <h3>Pembahasan</h3>
       <p data-isi="pembahasan"></p>
@@ -357,10 +358,22 @@
     </section>
   </template>
 
+  <template id="tpl-coba-lagi">
+    <section class="hasil" data-status="salah" tabindex="-1">
+      <h2>Belum tepat, coba lagi</h2>
+      <div data-wadah="bantuan">
+        <h3 data-isi="judul-bantuan"></h3>
+        <p data-isi="kesalahan"></p>
+      </div>
+      <p data-isi="catatan-laporan" hidden>Kamu boleh mencoba lagi sekarang. Untuk laporan orang tua, soal ini dihitung lagi besok.</p>
+      <button type="button" data-aksi="lagi">Coba lagi</button>
+    </section>
+  </template>
+
   <template id="tpl-orang-tua">
     <section class="orang-tua">
       <h1>Untuk orang tua</h1>
-      <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban diperiksa.</p>
+      <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <div data-wadah="laporan"></div>
       <h2>Kemajuan</h2>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
@@ -402,6 +415,7 @@
         <legend>Kelas untuk laporan</legend>
         <div class="pilihan-kelas" data-wadah="kelas-laporan"></div>
       </fieldset>
+      <p data-isi="sisa-laporan"></p>
       <div class="laporan-elemen" data-wadah="elemen-laporan"></div>
       <details class="laporan-cara">
         <summary>Cara membaca laporan</summary>
@@ -415,7 +429,7 @@
           <dt>Belum cukup data:</dt>
           <dd>kurang dari tiga soal yang dikerjakan.</dd>
         </dl>
-        <p>Hanya jawaban pertama pada setiap soal setiap hari yang dihitung, karena kunci terlihat sesudah jawaban diperiksa. Soal yang belum benar dapat dicoba lagi pada hari lain.</p>
+        <p>Setiap hari, dua jawaban pertama pada setiap soal dihitung. Jika keduanya salah, soal itu dihitung lagi besok, supaya jawabannya tidak ditebak sampai habis. Nomor soal sama dengan nomor pada daftar soal.</p>
         <p>Latihan yang dikerjakan sebelum laporan ini ada tidak dihitung.</p>
       </details>
     </section>
@@ -454,6 +468,9 @@
       <p class="laporan-rumusan" data-isi="rumusan-kemampuan"></p>
       <p class="laporan-status" data-isi="status-kemampuan" tabindex="-1"></p>
       <p class="laporan-hitungan" data-isi="hitungan"></p>
+      <p class="laporan-hitungan" data-isi="soal-salah" hidden></p>
+      <p class="laporan-hitungan" data-isi="soal-belum" hidden></p>
+      <p class="laporan-hitungan" data-isi="coba-besok" hidden></p>
       <a class="tombol-sekunder" data-aksi="berikutnya" hidden>Buka soal berikutnya</a>
     </li>
   </template>

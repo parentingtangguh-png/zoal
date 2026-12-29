@@ -1,7 +1,7 @@
 import { salin, cari, isiTeks } from "./bantu.js";
 import { buatGambar } from "./gambar.js";
 import { buatJawaban } from "./jawaban.js";
-import { buatHasil } from "./hasil.js";
+import { buatHasil, buatCobaLagi } from "./hasil.js";
 import { buatAlat } from "./alat.js";
 import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
@@ -60,7 +60,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const tombol = cari(unsur, "aksi", "periksa");
   const wadahHasil = cari(unsur, "wadah", "hasil");
   const wadahCeklis = cari(unsur, "wadah", "ceklis");
-  let sudahDinilai = false, ditinggalkan = false, hasil, pengatur, alat, ceklis;
+  let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (soal.alat) {
     cari(unsur, "isi", "petunjuk").hidden = true;
     if (mengirim) form.hidden = true;
@@ -108,7 +108,12 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     percobaan.catat(soal.id, penilaian.hasil);
     jawaban?.kunci();
     tombol.hidden = true;
-    hasil = buatHasil(soal, penilaian.hasil, { pemuat, sinyal, ulang });
+    // Dibaca sesudah dicatat: benar berarti laporan baru dapat berubah besok.
+    const habis = percobaan.habisHariIni(soal.id);
+    if (penilaian.hasil === "salah") banyakSalah++;
+    hasil = penilaian.hasil === "benar"
+      ? buatHasil(soal, { pemuat, sinyal, ulang, habis })
+      : buatCobaLagi(soal, { ulang, habis, bantuan: habis || banyakSalah > 1 });
     wadahHasil.replaceChildren(hasil.unsur);
     hasil.unsur.focus({ preventScroll: true });
     const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
