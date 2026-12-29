@@ -329,9 +329,6 @@ select, .isian input {
 .orang-tua h2 { margin-block-start: var(--jarak-besar); }
 .daftar-kemajuan { display: grid; gap: var(--jarak); }
 .kemajuan { display: grid; gap: .3rem; padding-block-end: var(--jarak); border-block-end: 1px solid var(--garis); }
-.kode-pendampingan { margin: 0; }
-.kode-pendampingan dt { font-weight: 750; color: var(--biru); margin-block-start: var(--jarak); }
-.kode-pendampingan dd { margin: .2rem 0 var(--jarak); }
 [data-isi="pesan-hapus"]:empty {
   position: absolute;
   width: 1px;

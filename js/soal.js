@@ -8,7 +8,7 @@ import { simpanUntukLuring } from "./luring.js";
 import { duaCaraSah, buatCeklis } from "./ceklis.js";
 
 function isiPendampingan(wadah, kode) {
-  const panduan = salin("tpl-orang-tua");
+  const panduan = salin("tpl-kode-pendampingan");
   const penjelasan = new Map([...panduan.querySelectorAll("dt")].map(dt =>
     [dt.textContent.trim(), dt.nextElementSibling.textContent.trim()]));
   for (const k of kode) {
