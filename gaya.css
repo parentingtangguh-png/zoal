@@ -126,6 +126,11 @@ a[aria-disabled="true"] { text-decoration: line-through; }
 .nama-situs { color: var(--tinta); font-size: 1.15rem; text-decoration: none; }
 .kepala nav { display: flex; flex-wrap: wrap; gap: var(--jarak-kecil); }
 .kepala nav a { font-size: .94rem; }
+/* Tiga menu tetap sebaris di layar paling sempit. */
+@media (max-width: 379px) {
+  .kepala nav { gap: .15rem; }
+  .kepala nav a { padding-inline: .38rem; }
+}
 .kepala nav a[aria-current="page"] {
   color: var(--tinta);
   background: var(--biru-muda);
@@ -371,7 +376,7 @@ select, .isian input {
 .panduan p, .panduan ul { color: var(--tinta-lembut); margin-block: var(--jarak-kecil) var(--jarak); }
 .soal-lain { display: flex; flex-wrap: wrap; gap: var(--jarak-kecil); justify-content: space-between; margin-block-start: var(--jarak); }
 .soal-lain > a { flex: 1 1 10rem; }
-.orang-tua h2 { margin-block-start: var(--jarak-besar); }
+.orang-tua h2, .halaman-kemajuan h2 { margin-block-start: var(--jarak-besar); }
 .daftar-kemajuan { display: grid; gap: var(--jarak); }
 .kemajuan { display: grid; gap: .3rem; padding-block-end: var(--jarak); border-block-end: 1px solid var(--garis); }
 [data-isi="pesan-hapus"]:empty {

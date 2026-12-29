@@ -6,6 +6,7 @@ import * as beranda from "./beranda.js";
 import * as daftar from "./daftar.js";
 import * as soal from "./soal.js";
 import * as orangtua from "./orangtua.js";
+import * as kemajuan from "./kemajuan.js";
 import { mulaiPendaftaran } from "./luring.js";
 
 // Satu baris rute untuk setiap modul halaman.
@@ -14,6 +15,7 @@ const RUTE = [
   { pola: /^\/materi\/([^/]+)\/([^/]+)$/, nama: ["fase", "elemen"], halaman: daftar, saring: true },
   { pola: /^\/soal\/([^/]+)$/, nama: ["id"], halaman: soal, saring: false },
   { pola: /^\/orang-tua$/, nama: [], halaman: orangtua, saring: false, menu: "#/orang-tua" },
+  { pola: /^\/kemajuan$/, nama: [], halaman: kemajuan, saring: false, menu: "#/kemajuan" },
 ];
 
 const JUDUL_GALAT = {

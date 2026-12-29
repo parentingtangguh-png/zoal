@@ -22,6 +22,7 @@
       <nav aria-label="Menu utama">
         <a href="#/">Beranda</a>
         <a href="#/orang-tua">Orang tua</a>
+        <a href="#/kemajuan">Kemajuan</a>
       </nav>
     </div>
   </header>
@@ -371,11 +372,16 @@
       <h1>Untuk orang tua</h1>
       <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <div data-wadah="laporan"></div>
-      <h2>Kemajuan</h2>
+    </section>
+  </template>
+
+  <template id="tpl-halaman-kemajuan">
+    <section class="halaman-kemajuan">
+      <h1>Kemajuan</h1>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
       <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
       <h2>Hapus kemajuan</h2>
-      <p>Semua catatan latihan di perangkat ini akan hilang.</p>
+      <p>Semua catatan latihan di perangkat ini akan hilang, termasuk laporan untuk orang tua.</p>
       <button type="button" class="tombol-peringatan" data-aksi="hapus">Hapus semua kemajuan</button>
       <p role="status" data-isi="pesan-hapus"></p>
       <dialog data-isi="dialog" aria-label="Hapus semua kemajuan?">
