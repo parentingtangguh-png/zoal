@@ -44,7 +44,7 @@ function uraikan(teks) {
       if (idSah(id) && Array.isArray(nilai) && nilai.length === 2 &&
         tanggalSah(nilai[0]) && hasilSah(nilai[1])) {
         const habis = nilai[1] === "salah" && objek(isi.habis) &&
-          Object.hasOwn(isi.habis, id) && isi.habis[id] === nilai[0];
+          Object.prototype.hasOwnProperty.call(isi.habis, id) && isi.habis[id] === nilai[0];
         hasil.soal[id] = [nilai[0], nilai[1], habis];
       }
     }

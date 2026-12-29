@@ -13,7 +13,7 @@ export function kelasDari(soal) {
 }
 export function namaKelas(kelas) {
   if (!kelas.length) return "";
-  return "Kelas " + (kelas.length === 1 ? kelas[0] : kelas.slice(0, -1).join(", ") + " dan " + kelas.at(-1));
+  return "Kelas " + (kelas.length === 1 ? kelas[0] : kelas.slice(0, -1).join(", ") + " dan " + kelas[kelas.length - 1]);
 }
 
 export function cari(akar, atribut, nama) {
@@ -37,15 +37,17 @@ export function isiTeks(unsur, teks) {
   const hasil = document.createDocumentFragment();
   function tulis(wadah, bagian) {
     let awal = 0;
-    const pola = /(?<![\p{L}\p{N}/.,])(?:([0-9]{1,3})[ \u00a0])?([0-9]{1,3}|\.\.\.)\/([0-9]{1,3}|\.\.\.)(?![\p{L}\p{N}/]|[.,][0-9])/gu;
+    // Lookbehind tidak dikenal Safari sebelum 16.4 dan menggagalkan seluruh berkas, jadi batas kirinya ditangkap sebagai kelompok 1.
+    const pola = /(^|[^\p{L}\p{N}/.,])(?:([0-9]{1,3})[ \u00a0])?([0-9]{1,3}|\.\.\.)\/([0-9]{1,3}|\.\.\.)(?![\p{L}\p{N}/]|[.,][0-9])/gu;
     for (const m of bagian.matchAll(pola)) {
-      wadah.append(bagian.slice(awal, m.index));
-      const f = salin(m[1] ? "tpl-pecahan-campuran" : "tpl-pecahan");
-      if (m[1]) cari(f, "isi", "bulat").textContent = m[1];
-      cari(f, "isi", "pembilang").textContent = m[2];
-      cari(f, "isi", "penyebut").textContent = m[3];
+      const [, batas, bulat, pembilang, penyebut] = m;
+      wadah.append(bagian.slice(awal, m.index + batas.length));
+      const f = salin(bulat ? "tpl-pecahan-campuran" : "tpl-pecahan");
+      if (bulat) cari(f, "isi", "bulat").textContent = bulat;
+      cari(f, "isi", "pembilang").textContent = pembilang;
+      cari(f, "isi", "penyebut").textContent = penyebut;
       const baca = s => s === "..." ? "titik-titik" : s;
-      cari(f, "isi", "baca").textContent = (m[1] ? m[1] + " bulat " : "") + baca(m[2]) + " per " + baca(m[3]);
+      cari(f, "isi", "baca").textContent = (bulat ? bulat + " bulat " : "") + baca(pembilang) + " per " + baca(penyebut);
       const akhir = m.index + m[0].length;
       const tanda = /^[.,?;:!)](?=\s|$)/.exec(bagian.slice(akhir));
       if (tanda) {
