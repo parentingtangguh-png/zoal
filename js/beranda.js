@@ -46,7 +46,9 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
     const kelas = radio.some(pilihan => !pilihan.disabled && pilihan.value === ingatan) ? ingatan : "";
     for (const g of kelompok) {
       g.bagian.hidden = !!kelas && !g.kelas.includes(kelas);
-      g.judul.textContent = namaKelas(kelas ? [kelas] : g.kelas);
+      // Kelas yang dipilih sudah terlihat pada tombolnya.
+      g.judul.hidden = !!kelas;
+      teks(g.judul, namaKelas(g.kelas));
     }
     for (const pilihan of radio) {
       const terpilih = pilihan.value === kelas;
