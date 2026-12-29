@@ -1,4 +1,5 @@
 import { salin, cari, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
+import { buatDeretLencana } from "./lencana.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
   const indeks = await pemuat.ambilIndeks();
@@ -9,24 +10,29 @@ export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
   for (const fase of indeks.fase) {
     for (const elemen of fase.elemen) {
       const baris = salin("tpl-kemajuan");
-      const ids = elemen.tp.flatMap(tp => tp.soal.map(soal => soal.id));
-      const nama = `${elemen.nama}, ${namaKelas(kelasDari(elemen.tp.flatMap(tp => tp.soal)))}`;
+      const soal = elemen.tp.flatMap(tp => tp.soal);
+      const ids = soal.map(s => s.id);
+      const kelas = kelasDari(soal);
+      const nama = `${elemen.nama}, ${namaKelas(kelas)}`;
       cari(baris, "isi", "nama").textContent = nama;
       hiasiMateri(baris, elemen.kode);
       const batang = cari(baris, "isi", "batang");
       batang.setAttribute("aria-label", `Kemajuan ${nama}`);
       batang.max = ids.length;
-      materi.push({ ids, batang, keterangan: cari(baris, "isi", "keterangan") });
+      const lencana = kelas.map(k => ({ ids: soal.filter(s => s.kelas === k).map(s => s.id), deret: buatDeretLencana(namaKelas([k])) }));
+      cari(baris, "wadah", "lencana").append(...lencana.map(l => l.deret.unsur));
+      materi.push({ ids, batang, lencana, keterangan: cari(baris, "isi", "keterangan") });
       daftar.append(baris);
     }
   }
   function perbarui() {
-    for (const { ids, batang, keterangan } of materi) {
+    for (const { ids, batang, lencana, keterangan } of materi) {
       const { benar, salah } = simpanan.ringkas(ids);
       const k = benar + salah;
       const teks = k === 0 ? "Belum dikerjakan" : `${k} dari ${ids.length} sudah dikerjakan, ${benar} benar`;
       if (keterangan.textContent !== teks) keterangan.textContent = teks;
       if (batang.value !== k) batang.value = k;
+      for (const l of lencana) l.deret.perbarui(simpanan.ringkas(l.ids));
     }
   }
 
