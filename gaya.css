@@ -388,6 +388,15 @@ select, .isian input {
 .pilihan:has(input:focus-visible), .pilihan-kelas label:has(input:focus-visible) { outline: 3px solid var(--tinta); outline-offset: 3px; }
 .kode-pilihan { display: grid; place-items: center; min-inline-size: 2rem; min-block-size: 2rem; border: 2px solid var(--bingkai); border-radius: .6rem; background: var(--putih); font-weight: var(--judul); flex: 0 0 auto; }
 .pilihan:has(input:checked) .kode-pilihan { border-color: var(--biru); background: var(--biru); color: var(--putih); }
+/* Peramban tanpa :has(), misalnya Firefox sebelum 121 dan Chrome sebelum 105: input yang menutupi kartu sendiri yang menggambar tandanya. */
+@supports not selector(:has(*)) {
+  :is(.pilihan-kelas label, .pilihan) > input:is(:checked, :focus-visible) { opacity: 1; appearance: none; -webkit-appearance: none; background: transparent; border: 4px solid transparent; border-radius: calc(var(--sudut) - 2px); }
+  :is(.pilihan-kelas label, .pilihan) > input:checked { border-color: var(--biru); }
+  :is(.pilihan-kelas label, .pilihan) > input:focus-visible { outline: 3px solid var(--tinta); outline-offset: 5px; }
+  .pilihan > input:checked + .kode-pilihan { border-color: var(--biru); background: var(--biru); color: var(--putih); }
+  .pilihan > input:disabled { cursor: not-allowed; }
+  .pilihan > input:disabled:not(:checked) ~ * { opacity: .7; }
+}
 .teks-pilihan { font-weight: var(--tebal); flex: 1 1 5rem; }
 .gambar-pilihan { display: block; flex: 1 0 100%; max-width: 100%; }
 .pilihan-bergambar { grid-template-columns: minmax(0, 1fr); }

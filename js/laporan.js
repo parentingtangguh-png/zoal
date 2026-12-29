@@ -81,7 +81,7 @@ function bacaKemampuan(soal, percobaan) {
 function sebutSoal(butir) {
   const n = butir.map(b => b.nomor);
   if (n.length < 3) return "soal " + n.join(" dan ");
-  return "soal " + n.slice(0, -1).join(", ") + ", dan " + n.at(-1);
+  return "soal " + n.slice(0, -1).join(", ") + ", dan " + n[n.length - 1];
 }
 
 function tampilkan(unsur, nilai) {
