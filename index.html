@@ -378,19 +378,6 @@
       <h2>Kemajuan</h2>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
       <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
-      <h2>Kode pendampingan</h2>
-      <dl class="kode-pendampingan">
-        <dt>P0</dt>
-        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan soal dan menjelaskan maksudnya, tetapi tidak memberi tahu jawaban atau langkah sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
-        <dt>P1</dt>
-        <dd>Nama bilangan dan lambang bilangan yang ditanyakan tidak dibacakan, karena kemampuan membacanya yang diukur.</dd>
-        <dt>P2</dt>
-        <dd>Nama atau arti lambang dan tanda yang ditanyakan tidak disebutkan.</dd>
-        <dt>P3</dt>
-        <dd>Orang tua tidak membilang, menghitung, atau mengukur lebih dahulu bersama anak.</dd>
-        <dt>P4</dt>
-        <dd>Orang tua boleh membacakan judul dan nama kategori, tetapi tidak membacakan banyak data, nilai data, atau hasil ukurnya.</dd>
-      </dl>
       <h2>Hapus kemajuan</h2>
       <p>Semua catatan latihan di perangkat ini akan hilang.</p>
       <button type="button" class="tombol-peringatan" data-aksi="hapus">Hapus semua kemajuan</button>
@@ -404,6 +391,24 @@
         </div>
       </dialog>
     </section>
+  </template>
+
+  <template id="tpl-kode-pendampingan">
+    <details class="laporan-cara">
+      <summary>Kode pendampingan</summary>
+      <dl>
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan soal dan menjelaskan maksudnya, tetapi tidak memberi tahu jawaban atau langkah sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
+        <dt>P1</dt>
+        <dd>Nama bilangan dan lambang bilangan yang ditanyakan tidak dibacakan, karena kemampuan membacanya yang diukur.</dd>
+        <dt>P2</dt>
+        <dd>Nama atau arti lambang dan tanda yang ditanyakan tidak disebutkan.</dd>
+        <dt>P3</dt>
+        <dd>Orang tua tidak membilang, menghitung, atau mengukur lebih dahulu bersama anak.</dd>
+        <dt>P4</dt>
+        <dd>Orang tua boleh membacakan judul dan nama kategori, tetapi tidak membacakan banyak data, nilai data, atau hasil ukurnya.</dd>
+      </dl>
+    </details>
   </template>
 
   <template id="tpl-laporan">
@@ -426,6 +431,7 @@
         <p>Setiap hari, dua jawaban pertama pada setiap soal dihitung. Jika keduanya salah, soal itu dihitung lagi besok, supaya jawabannya tidak ditebak sampai habis. Nomor soal sama dengan nomor pada daftar soal.</p>
         <p>Latihan yang dikerjakan sebelum laporan ini ada tidak dihitung.</p>
       </details>
+      <div data-wadah="kode-pendampingan"></div>
       <fieldset class="kelas">
         <legend>Kelas untuk laporan</legend>
         <div class="pilihan-kelas" data-wadah="kelas-laporan"></div>

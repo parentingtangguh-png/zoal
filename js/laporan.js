@@ -29,7 +29,10 @@ export function laporanTidakTersedia() {
   pengantar.textContent = "Laporan ini dibuat dari latihan di situs ini, bukan nilai rapor atau hasil tes resmi.";
   const pesan = document.createElement("p");
   pesan.textContent = PESAN_TIDAK_TERSEDIA;
-  unsur.append(judul, pengantar, pesan);
+  unsur.append(judul, pengantar);
+  // Penjelasan kode tetap berguna walaupun laporannya tidak ada.
+  try { unsur.append(salin("tpl-kode-pendampingan")); } catch { /* Pesan tetap tampil. */ }
+  unsur.append(pesan);
   return unsur;
 }
 
@@ -96,6 +99,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   const disimpan = simpanan.kelas();
   let kelas = kelasTersedia.includes(disimpan) ? disimpan : kelasTersedia[0];
   const unsur = salin("tpl-laporan");
+  cari(unsur, "wadah", "kode-pendampingan").replaceWith(salin("tpl-kode-pendampingan"));
   const peringatan = cari(unsur, "isi", "peringatan-laporan");
   const sisa = cari(unsur, "isi", "sisa-laporan");
   const wadahKelas = cari(unsur, "wadah", "kelas-laporan");
