@@ -585,3 +585,27 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
 
 /* Tombol di dalam pilihan (muat ulang gambar) harus tetap dapat diketuk di atas input yang menutupi kartu. */
 .pilihan button { position: relative; z-index: 1; }
+
+/* Lencana: yang sudah diraih kuning penuh, yang belum bergaris putus; keduanya selalu bernama. */
+.kemajuan[data-materi] > .lencana-materi:not(.ikon-materi) { grid-column: 1 / -1; }
+.kemajuan[data-materi] > .ikon-materi { grid-row: 1 / span 3; }
+.lencana-materi { display: grid; gap: var(--jarak); margin-block-start: var(--jarak-kecil); padding-block-start: var(--jarak); border-block-start: 2px solid var(--garis); }
+.lencana-kelas { display: flex; flex-wrap: wrap; align-items: center; gap: var(--jarak-kecil); }
+.lencana-judul { flex: 0 0 4.5rem; font-size: var(--teks-kecil); font-weight: var(--tebal); }
+.lencana-deret { flex: 1 1 min(100%, 15rem); min-inline-size: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.4rem), 1fr)); gap: .15rem; margin: 0; padding: 0; list-style: none; }
+.lencana { position: relative; display: grid; justify-items: center; align-content: start; gap: .2rem; margin: 0; text-align: center; font-size: var(--teks-kecil); line-height: 1.2; color: var(--tinta-lembut); overflow-wrap: anywhere; }
+.lencana[data-diraih="ya"] { color: var(--tinta); font-weight: var(--tebal); }
+.ikon-lencana { inline-size: 2.8rem; block-size: 2.8rem; flex: 0 0 auto; border: 2px dashed var(--bingkai); border-radius: 50%; background: var(--putih); color: var(--bingkai); fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.ikon-lencana .isi { fill: currentColor; }
+:is(.lencana[data-diraih="ya"], .lencana-diraih) .ikon-lencana { border: 3px solid var(--tinta); background: var(--kuning); color: var(--tinta); }
+.lencana-diraih { display: flex; align-items: center; gap: var(--jarak); margin-block-end: var(--jarak); padding: var(--jarak); border: 2px solid var(--tinta); border-radius: var(--sudut); background: var(--putih); }
+.lencana-diraih p { margin: 0; }
+.lencana-diraih .ikon-lencana { inline-size: 3.6rem; block-size: 3.6rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .lencana-diraih .ikon-lencana { animation: lencana-muncul .7s cubic-bezier(.3, 1.6, .5, 1) .25s both; }
+}
+@keyframes lencana-muncul {
+  from { transform: scale(.2) rotate(-40deg); opacity: 0; box-shadow: 0 0 0 0 var(--kuning); }
+  60% { opacity: 1; box-shadow: 0 0 0 .5rem var(--kuning); }
+  to { transform: none; opacity: 1; box-shadow: 0 0 0 0 transparent; }
+}

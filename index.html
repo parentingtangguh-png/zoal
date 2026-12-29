@@ -385,9 +385,10 @@
     <section class="halaman-kemajuan">
       <h1>Kemajuan</h1>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
+      <p>Setiap materi di setiap kelas punya tiga lencana: Mulai (1 soal benar), Setengah jalan (separuh soal benar), dan Tuntas (semua soal benar).</p>
       <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
       <h2>Hapus kemajuan</h2>
-      <p>Semua catatan latihan di perangkat ini akan hilang, termasuk laporan untuk orang tua.</p>
+      <p>Semua catatan latihan di perangkat ini akan hilang, termasuk lencana dan laporan untuk orang tua.</p>
       <button type="button" class="tombol-peringatan" data-aksi="hapus">Hapus semua kemajuan</button>
       <p role="status" data-isi="pesan-hapus"></p>
       <dialog data-isi="dialog" aria-label="Hapus semua kemajuan?">
@@ -518,7 +519,34 @@
       <span class="nama-elemen" data-isi="nama"></span>
       <span class="keterangan" data-isi="keterangan"></span>
       <progress data-isi="batang" value="0" max="1" aria-label="Kemajuan materi"></progress>
+      <div class="lencana-materi" data-wadah="lencana"></div>
     </li>
+  </template>
+  <template id="tpl-lencana-kelas">
+    <div class="lencana-kelas">
+      <span class="lencana-judul" data-isi="kelas"></span>
+      <ul class="lencana-deret" data-wadah="deret"></ul>
+    </div>
+  </template>
+  <template id="tpl-lencana">
+    <li class="lencana">
+      <span class="lencana-nama" data-isi="nama"></span>
+      <span class="pembaca-layar" data-isi="status"></span>
+    </li>
+  </template>
+  <template id="tpl-lencana-diraih">
+    <div class="lencana-diraih">
+      <p><strong>Lencana diraih: <span data-isi="nama"></span></strong><br><span data-isi="materi"></span></p>
+    </div>
+  </template>
+  <template id="tpl-ikon-lencana-mulai">
+    <svg class="ikon-lencana" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M17 37V12h16l-4 6 4 6H17"/></svg>
+  </template>
+  <template id="tpl-ikon-lencana-setengah">
+    <svg class="ikon-lencana" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="11"/><path class="isi" d="M24 13a11 11 0 0 0 0 22Z"/></svg>
+  </template>
+  <template id="tpl-ikon-lencana-tuntas">
+    <svg class="ikon-lencana" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="isi" d="m24 11 4 8.500 9.300 1.200-6.800 6.400 1.700 9.200L24 31.800l-8.200 4.500 1.700-9.200-6.800-6.400 9.300-1.200Z"/></svg>
   </template>
 
   <template id="tpl-pecahan-campuran">

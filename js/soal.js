@@ -1,4 +1,5 @@
-import { salin, cari, isiTeks } from "./bantu.js";
+import { salin, cari, isiTeks, namaKelas } from "./bantu.js";
+import { tingkatLencana, buatPerayaan } from "./lencana.js";
 import { buatGambar } from "./gambar.js";
 import { buatJawaban } from "./jawaban.js";
 import { buatHasil, buatCobaLagi } from "./hasil.js";
@@ -20,6 +21,7 @@ function isiPendampingan(wadah, kode) {
 
 export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }) {
   const { soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya, sekelas } = await pemuat.ambilSoal(parameter.id);
+  const indeks = await pemuat.ambilIndeks();
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   simpanan.ingatTerakhir(soal.id);
   const unsur = salin("tpl-soal");
@@ -65,6 +67,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const tombol = cari(unsur, "aksi", "periksa");
   const wadahHasil = cari(unsur, "wadah", "hasil");
   const wadahCeklis = cari(unsur, "wadah", "ceklis");
+  // Lencana dihitung per materi dan kelas, sama seperti di halaman Kemajuan.
+  const idSekelas = indeks.fase.find(f => f.kode === fase).elemen.find(e => e.kode === elemen.kode)
+    .tp.flatMap(t => t.soal).filter(s => s.kelas === soal.kelas).map(s => s.id);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (soal.alat) {
     cari(unsur, "isi", "petunjuk").hidden = true;
@@ -109,7 +114,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
     sudahDinilai = true;
     hapusPesan();
+    const lencanaSebelum = tingkatLencana(simpanan.ringkas(idSekelas));
     simpanan.catat(soal.id, penilaian.hasil);
+    const lencana = tingkatLencana(simpanan.ringkas(idSekelas));
     percobaan.catat(soal.id, penilaian.hasil);
     jawaban?.kunci();
     tombol.hidden = true;
@@ -119,6 +126,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     hasil = penilaian.hasil === "benar"
       ? buatHasil(soal, { pemuat, sinyal, ulang, habis })
       : buatCobaLagi(soal, { ulang, habis, bantuan: habis || banyakSalah > 1 });
+    if (penilaian.hasil === "benar" && lencana > lencanaSebelum) {
+      hasil.unsur.querySelector("h2").after(buatPerayaan(lencana, `${elemen.nama}, ${namaKelas([soal.kelas])}`));
+    }
     wadahHasil.replaceChildren(hasil.unsur);
     hasil.unsur.focus({ preventScroll: true });
     const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
