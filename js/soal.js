@@ -108,7 +108,10 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     percobaan.catat(soal.id, penilaian.hasil);
     jawaban?.kunci();
     tombol.hidden = true;
-    hasil = buatHasil(soal, penilaian.hasil, { pemuat, sinyal, ulang });
+    // Jawaban pertama hari ini salah: jawaban benar sekarang belum mengubah laporan.
+    const belumDihitung = penilaian.hasil === "benar" &&
+      percobaan.hasil(soal.id) === "salah" && percobaan.sudahHariIni(soal.id);
+    hasil = buatHasil(soal, penilaian.hasil, { pemuat, sinyal, ulang, belumDihitung });
     wadahHasil.replaceChildren(hasil.unsur);
     hasil.unsur.focus({ preventScroll: true });
     const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;

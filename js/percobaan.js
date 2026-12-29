@@ -172,6 +172,13 @@ export function buatPercobaan(opsi = {}) {
       mulai();
       return nilaiIsi(id)?.[1] ?? "belum";
     },
+    // Benar jika jawaban berikutnya pada hari ini tidak lagi mengubah catatan.
+    sudahHariIni(id) {
+      if (!idSah(id)) return false;
+      mulai();
+      const tanggal = hariIni();
+      return tanggalSah(tanggal) && nilaiIsi(id)?.[0] === tanggal;
+    },
     hapusSemua() {
       mulai();
       const sebelum = potret();

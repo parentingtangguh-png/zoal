@@ -50,16 +50,21 @@ function kelompokTp(tp, kelas) {
 }
 
 function bacaKemampuan(soal, percobaan) {
-  let benar = 0, dikerjakan = 0, belum, salah;
+  let benar = 0, dikerjakan = 0, belum, salah, menunggu = false;
   for (const id of soal) {
     const hasil = percobaan.hasil(id);
     if (hasil === "benar") { benar++; dikerjakan++; }
-    else if (hasil === "salah") { dikerjakan++; salah ??= id; }
+    else if (hasil === "salah") {
+      dikerjakan++;
+      // Soal yang sudah dicoba hari ini baru dapat mengubah laporan besok.
+      if (percobaan.sudahHariIni(id)) menunggu = true;
+      else salah ??= id;
+    }
     else belum ??= id;
   }
   const jumlah = soal.length;
   return { jumlah, dikerjakan, benar, status: nilaiKemampuan({ jumlah, dikerjakan, benar }),
-    berikutnya: belum ?? salah };
+    berikutnya: belum ?? salah, menunggu };
 }
 
 function teks(unsur, nilai) {
@@ -97,6 +102,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
     ingatElemen();
     lepasElemen();
     wadahKelas.removeEventListener("change", pilih);
+    document.removeEventListener("visibilitychange", terlihat);
     sinyal.removeEventListener("abort", selesai);
     berhenti?.();
   }
@@ -119,11 +125,12 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
         const status = cari(baris, "isi", "status-kemampuan");
         const hitungan = cari(baris, "isi", "hitungan");
         const tautan = cari(baris, "aksi", "berikutnya");
+        const besok = cari(baris, "isi", "coba-besok");
         isiTeks(rumusan, kemampuan.rumusan);
         rumusan.id = "laporan-" + kemampuan.id;
         tautan.id = "lanjut-" + kemampuan.id;
         tautan.setAttribute("aria-labelledby", tautan.id + " " + rumusan.id);
-        kemampuan.rincian = { status, hitungan, tautan };
+        kemampuan.rincian = { status, hitungan, tautan, besok };
         daftar.append(baris);
       }
       m.rincian.append(bagian);
@@ -132,12 +139,13 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   }
 
   function perbaruiRincian(rincian, nilai) {
-    const { status, hitungan, tautan } = rincian;
+    const { status, hitungan, tautan, besok } = rincian;
     if (status.dataset.status !== nilai.status) status.dataset.status = nilai.status;
     teks(status, STATUS[nilai.status]);
     const belum = nilai.jumlah - nilai.dikerjakan;
     teks(hitungan, nilai.benar + " dari " + nilai.jumlah + " soal benar" +
       (belum ? ", " + belum + " belum dikerjakan" : ""));
+    besok.hidden = Boolean(nilai.berikutnya) || !nilai.menunggu;
     if (nilai.berikutnya) {
       const alamat = "#/soal/" + nilai.berikutnya;
       if (tautan.getAttribute("href") !== alamat) tautan.setAttribute("href", alamat);
@@ -226,6 +234,11 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
     try { perbarui(); } catch (galat) { gagal(galat); }
   }
 
+  // Hari dapat berganti selama halaman ini terbuka di latar belakang.
+  function terlihat() {
+    if (document.visibilityState === "visible") pantau();
+  }
+
   try {
     for (const k of kelasTersedia) {
       const pilihan = salin("tpl-laporan-kelas");
@@ -239,6 +252,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
     buatElemen(ingatan.kelas === kelas ? new Set(ingatan.terbuka) : new Set());
     wadahKelas.addEventListener("change", pilih);
     berhenti = percobaan.pantau(pantau);
+    document.addEventListener("visibilitychange", terlihat);
     sinyal.addEventListener("abort", selesai, { once: true });
     if (sinyal.aborted) selesai();
   } catch (galat) {
