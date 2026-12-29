@@ -340,14 +340,23 @@ function buatPotret(indeks) {
     for (const elemen of fase.elemen) {
       const ringkasElemen = bekuDalam({ kode: elemen.kode, nama: elemen.nama });
       const urutan = elemen.tp.flatMap(t => t.soal.map(s => s.id));
+      const urutanKelas = new Map();
+      for (const s of elemen.tp.flatMap(t => t.soal)) {
+        if (!urutanKelas.has(s.kelas)) urutanKelas.set(s.kelas, []);
+        urutanKelas.get(s.kelas).push(s.id);
+      }
+      const posisiKelas = new Map();
       let posisi = 0;
       for (const t of elemen.tp) {
         tp.set(t.id, t);
         const ringkasTp = bekuDalam({ id: t.id, rumusan: t.rumusan });
         for (const [i, s] of t.soal.entries()) {
+          const teman = urutanKelas.get(s.kelas), k = posisiKelas.get(s.kelas) ?? 0;
+          posisiKelas.set(s.kelas, k + 1);
           soal.set(s.id, bekuDalam({ tp: ringkasTp, elemen: ringkasElemen, fase: fase.kode,
             nomor: i + 1, jumlah: t.soal.length, sebelumnya: urutan[posisi - 1] ?? null,
-            berikutnya: urutan[posisi + 1] ?? null }));
+            berikutnya: urutan[posisi + 1] ?? null,
+            sekelas: { sebelumnya: teman[k - 1] ?? null, berikutnya: teman[k + 1] ?? null } }));
           posisi += 1;
         }
       }

@@ -13,7 +13,7 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   const unsur = salin("tpl-daftar");
   const kelasMateri = kelasDari(elemen.tp.flatMap(t => t.soal));
   const namaMateri = `${elemen.nama}, ${namaKelas(kelasMateri)}`;
-  cari(unsur, "isi", "kelas-materi").textContent = namaKelas(kelasMateri);
+  const labelKelas = cari(unsur, "isi", "kelas-materi");
   for (const opsi of [...cari(unsur, "aksi", "kelas").options]) {
     if (opsi.value && !kelasMateri.includes(opsi.value)) opsi.remove();
   }
@@ -30,7 +30,6 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
     pilihan.set(nama, pilih);
   }
 
-  let n = 0;
   const kelompok = [];
   for (const tp of elemen.tp) {
     const bagian = salin("tpl-tp");
@@ -44,7 +43,6 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
       cari(kartu, "aksi", "buka").setAttribute("href", `#/soal/${soal.id}`);
       butir.push({ soal, kartu, penanda: cari(kartu, "isi", "status") });
       wadahSoal.append(kartu);
-      n++;
     }
     kelompok.push({ bagian, butir });
     wadah.append(bagian);
@@ -54,7 +52,7 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
     const kelas = pilihan.get("kelas").value;
     const kesulitan = pilihan.get("kesulitan").value;
     const status = pilihan.get("status").value;
-    let m = 0;
+    let m = 0, n = 0;
     for (const { bagian, butir } of kelompok) {
       let tampil = 0;
       for (const { soal, kartu, penanda } of butir) {
@@ -63,7 +61,9 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
           penanda.dataset.status = keadaan;
           penanda.textContent = TEKS_STATUS[keadaan];
         }
-        const cocok = (!kelas || soal.kelas === kelas) &&
+        const sekelas = !kelas || soal.kelas === kelas;
+        if (sekelas) n++;
+        const cocok = sekelas &&
           (!kesulitan || soal.kesulitan === kesulitan) && (!status || keadaan === status);
         if (kartu.hidden === cocok) kartu.hidden = !cocok;
         if (cocok) tampil++;
@@ -71,6 +71,8 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
       if (bagian.hidden !== (tampil === 0)) bagian.hidden = tampil === 0;
       m += tampil;
     }
+    const label = namaKelas(kelas ? [kelas] : kelasMateri);
+    if (labelKelas.textContent !== label) labelKelas.textContent = label;
     const teks = `Menampilkan ${m} dari ${n} soal.`;
     if (jumlah.textContent !== teks) jumlah.textContent = teks;
     if (kosong.hidden !== (m !== 0)) kosong.hidden = m !== 0;
