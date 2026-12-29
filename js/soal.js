@@ -19,7 +19,7 @@ function isiPendampingan(wadah, kode) {
 }
 
 export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }) {
-  const { soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya } = await pemuat.ambilSoal(parameter.id);
+  const { soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya, sekelas } = await pemuat.ambilSoal(parameter.id);
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   simpanan.ingatTerakhir(soal.id);
   const unsur = salin("tpl-soal");
@@ -30,8 +30,10 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
   isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan);
   const kelas = simpanan.kelas();
-  cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(kelas)}` : ""}`);
-  for (const [nama, id] of [["sebelumnya", sebelumnya], ["berikutnya", berikutnya]]) {
+  cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
+  // Sesudah kelas dipilih, tautan ini tidak boleh membawa anak ke soal kelas lain.
+  const tetangga = kelas ? sekelas : { sebelumnya, berikutnya };
+  for (const [nama, id] of [["sebelumnya", tetangga.sebelumnya], ["berikutnya", tetangga.berikutnya]]) {
     const tautan = cari(unsur, "aksi", nama);
     if (id === null) tautan.hidden = true;
     else tautan.setAttribute("href", `#/soal/${id}`);
