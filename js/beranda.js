@@ -1,4 +1,4 @@
-import { salin, cari, kelasDari, namaKelas } from "./bantu.js";
+import { salin, cari, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan }) {
   const indeks = await pemuat.ambilIndeks();
@@ -26,6 +26,7 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
       const soal = elemen.tp.flatMap(tp => tp.soal);
       for (const butir of soal) semuaId.add(butir.id);
       cari(kartu, "isi", "nama").textContent = elemen.nama;
+      hiasiMateri(cari(kartu, "aksi", "buka"), elemen.kode);
       const batang = cari(kartu, "isi", "batang");
       batang.setAttribute("aria-label", `Kemajuan ${elemen.nama}, ${namaKelas(kelasDari(soal))}`);
       materi.push({

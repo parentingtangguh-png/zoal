@@ -6,7 +6,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan Matematika SD</title>
   <meta name="description" content="Latihan Matematika untuk anak sekolah dasar bersama orang tua.">
-  <meta name="theme-color" content="#1456A0">
+  <meta name="theme-color" content="#1769D2">
   <link rel="manifest" href="situs.webmanifest">
   <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
   <link rel="icon" type="image/png" sizes="192x192" href="ikon/ikon-192.png">
@@ -85,8 +85,12 @@
   <template id="tpl-daftar">
     <section class="daftar-soal">
       <a class="kembali" href="#/" data-aksi="kembali">Semua materi</a>
-      <h1 data-isi="nama"></h1>
-      <p class="keterangan" data-isi="kelas-materi"></p>
+      <div class="kepala-materi" data-wadah="kepala-materi">
+        <div>
+          <h1 data-isi="nama"></h1>
+          <p class="keterangan" data-isi="kelas-materi"></p>
+        </div>
+      </div>
       <a class="tombol-utama lompat" data-aksi="lompat" hidden></a>
       <p class="tuntas" data-isi="tuntas" hidden></p>
       <form class="saringan">
@@ -139,6 +143,7 @@
   <template id="tpl-soal">
     <article class="soal">
       <a class="kembali" data-aksi="kembali">Daftar soal</a>
+      <progress class="batang-posisi" data-isi="batang-posisi" value="0" max="1" aria-hidden="true"></progress>
       <p class="posisi" data-isi="posisi"></p>
       <p class="keterangan" data-isi="keterangan"></p>
       <p class="konteks" data-isi="konteks"></p>
@@ -152,8 +157,8 @@
       </form>
       <div data-wadah="ceklis"></div>
       <div data-wadah="hasil"></div>
-      <details class="panduan">
-        <summary>Panduan untuk orang tua</summary>
+      <details class="panduan lipat tenang">
+        <summary><span class="tp-isi">Panduan untuk orang tua</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
         <p data-isi="panduan"></p>
         <ul data-wadah="pendampingan"></ul>
       </details>
@@ -170,7 +175,7 @@
       <p>Lihat hasil kerja anak pada Cara 1 dan Cara 2. Pilih Ya atau Belum untuk setiap butir, lalu simpan penilaiannya.</p>
       <form data-aksi="nilai" novalidate>
         <div data-wadah="butir"></div>
-        <details class="contoh-jawaban"><summary>Lihat contoh jawaban</summary><p data-isi="contoh"></p></details>
+        <details class="contoh-jawaban lipat tenang"><summary><span class="tp-isi">Lihat contoh jawaban</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary><p data-isi="contoh"></p></details>
         <p class="pesan-isian" role="alert" data-isi="pesan-ceklis"></p>
         <button type="submit" data-aksi="simpan-penilaian">Simpan penilaian</button>
       </form>
@@ -397,8 +402,8 @@
   </template>
 
   <template id="tpl-kode-pendampingan">
-    <details class="laporan-cara">
-      <summary>Kode pendampingan</summary>
+    <details class="laporan-cara lipat tenang">
+      <summary><span class="tp-isi">Kode pendampingan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
       <dl>
         <dt>P0</dt>
         <dd>Berlaku untuk semua soal. Orang tua boleh membacakan soal dan menjelaskan maksudnya, tetapi tidak memberi tahu jawaban atau langkah sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
@@ -419,8 +424,8 @@
       <h2>Kemampuan anak</h2>
       <p>Laporan ini dibuat dari latihan di situs ini, bukan nilai rapor atau hasil tes resmi.</p>
       <p class="laporan-peringatan" role="status" data-isi="peringatan-laporan" hidden>Catatan untuk laporan belum dapat disimpan di perangkat ini. Laporan dapat hilang saat halaman ditutup.</p>
-      <details class="laporan-cara">
-        <summary>Cara membaca laporan</summary>
+      <details class="laporan-cara lipat tenang">
+        <summary><span class="tp-isi">Cara membaca laporan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
         <dl>
           <dt>Sudah menguasai:</dt>
           <dd>semua soal untuk kemampuan itu dijawab benar.</dd>
@@ -490,6 +495,22 @@
       <p class="laporan-hitungan" data-isi="coba-besok" hidden></p>
       <a class="tombol-sekunder" data-aksi="berikutnya" hidden>Buka soal berikutnya</a>
     </li>
+  </template>
+
+  <template id="tpl-ikon-BIL">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><text x="24" y="33" text-anchor="middle">12</text></svg>
+  </template>
+  <template id="tpl-ikon-ALJ">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="7" y="16" width="16" height="16" rx="3"/><path d="M28 24h13M34.5 17.5v13"/></svg>
+  </template>
+  <template id="tpl-ikon-PGK">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="16" width="38" height="17" rx="3"/><path d="M12.5 16v7M20 16v10M27.5 16v7M35 16v10"/></svg>
+  </template>
+  <template id="tpl-ikon-GEO">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M18 9 31 31H5Z"/><circle cx="33" cy="30" r="9"/></svg>
+  </template>
+  <template id="tpl-ikon-ADP">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M7 40h34M13 33V24M24 33V10M35 33V18"/></svg>
   </template>
 
   <template id="tpl-kemajuan">
