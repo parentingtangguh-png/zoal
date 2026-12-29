@@ -37,11 +37,12 @@ const idKemampuan = id => id.replace(/^SOAL-/, "IND-").slice(0, -3);
 
 function kelompokTp(tp, kelas) {
   const soalPerKemampuan = new Map();
-  for (const soal of tp.soal) {
+  // Nomor sama dengan nomor pada daftar soal dan halaman soal.
+  for (const [i, soal] of tp.soal.entries()) {
     if (soal.kelas !== kelas) continue;
     const id = idKemampuan(soal.id);
     if (!soalPerKemampuan.has(id)) soalPerKemampuan.set(id, []);
-    soalPerKemampuan.get(id).push(soal.id);
+    soalPerKemampuan.get(id).push({ id: soal.id, nomor: i + 1 });
   }
   const kemampuan = tp.indikator.filter(ind => soalPerKemampuan.has(ind.id)).map(ind => ({
     id: ind.id, rumusan: ind.rumusan, soal: soalPerKemampuan.get(ind.id), rincian: null
@@ -50,21 +51,34 @@ function kelompokTp(tp, kelas) {
 }
 
 function bacaKemampuan(soal, percobaan) {
-  let benar = 0, dikerjakan = 0, belum, salah, menunggu = false;
-  for (const id of soal) {
-    const hasil = percobaan.hasil(id);
-    if (hasil === "benar") { benar++; dikerjakan++; }
+  const belum = [], salah = [], menunggu = [];
+  let benar = 0;
+  for (const butir of soal) {
+    const hasil = percobaan.hasil(butir.id);
+    if (hasil === "benar") benar++;
     else if (hasil === "salah") {
-      dikerjakan++;
-      // Soal yang sudah dicoba hari ini baru dapat mengubah laporan besok.
-      if (percobaan.sudahHariIni(id)) menunggu = true;
-      else salah ??= id;
+      salah.push(butir);
+      // Sudah dua kali salah hari ini: baru dapat mengubah laporan besok.
+      if (percobaan.habisHariIni(butir.id)) menunggu.push(butir);
     }
-    else belum ??= id;
+    else belum.push(butir);
   }
-  const jumlah = soal.length;
+  const jumlah = soal.length, dikerjakan = jumlah - belum.length;
   return { jumlah, dikerjakan, benar, status: nilaiKemampuan({ jumlah, dikerjakan, benar }),
-    berikutnya: belum ?? salah, menunggu };
+    berikutnya: (belum[0] ?? salah.find(butir => !menunggu.includes(butir)))?.id,
+    belum, salah, menunggu };
+}
+
+// "soal 3", "soal 3 dan 5", atau "soal 1, 3, dan 5".
+function sebutSoal(butir) {
+  const n = butir.map(b => b.nomor);
+  if (n.length < 3) return "soal " + n.join(" dan ");
+  return "soal " + n.slice(0, -1).join(", ") + ", dan " + n.at(-1);
+}
+
+function tampilkan(unsur, nilai) {
+  teks(unsur, nilai);
+  unsur.hidden = nilai === "";
 }
 
 function teks(unsur, nilai) {
@@ -83,6 +97,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   let kelas = kelasTersedia.includes(disimpan) ? disimpan : kelasTersedia[0];
   const unsur = salin("tpl-laporan");
   const peringatan = cari(unsur, "isi", "peringatan-laporan");
+  const sisa = cari(unsur, "isi", "sisa-laporan");
   const wadahKelas = cari(unsur, "wadah", "kelas-laporan");
   const wadahElemen = cari(unsur, "wadah", "elemen-laporan");
   const radio = [];
@@ -130,7 +145,8 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
         rumusan.id = "laporan-" + kemampuan.id;
         tautan.id = "lanjut-" + kemampuan.id;
         tautan.setAttribute("aria-labelledby", tautan.id + " " + rumusan.id);
-        kemampuan.rincian = { status, hitungan, tautan, besok };
+        kemampuan.rincian = { status, hitungan, tautan, besok,
+          salah: cari(baris, "isi", "soal-salah"), belum: cari(baris, "isi", "soal-belum") };
         daftar.append(baris);
       }
       m.rincian.append(bagian);
@@ -139,13 +155,16 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   }
 
   function perbaruiRincian(rincian, nilai) {
-    const { status, hitungan, tautan, besok } = rincian;
+    const { status, hitungan, tautan, besok, salah, belum } = rincian;
     if (status.dataset.status !== nilai.status) status.dataset.status = nilai.status;
     teks(status, STATUS[nilai.status]);
-    const belum = nilai.jumlah - nilai.dikerjakan;
     teks(hitungan, nilai.benar + " dari " + nilai.jumlah + " soal benar" +
-      (belum ? ", " + belum + " belum dikerjakan" : ""));
-    besok.hidden = Boolean(nilai.berikutnya) || !nilai.menunggu;
+      (nilai.salah.length ? ", " + nilai.salah.length + " salah" : "") +
+      (nilai.belum.length ? ", " + nilai.belum.length + " belum dikerjakan" : ""));
+    tampilkan(salah, nilai.salah.length ? "Jawabannya salah: " + sebutSoal(nilai.salah) + "." : "");
+    tampilkan(belum, nilai.belum.length ? "Belum dikerjakan: " + sebutSoal(nilai.belum) + "." : "");
+    tampilkan(besok, nilai.menunggu.length ? "Saran: " + sebutSoal(nilai.menunggu) +
+      " sudah dua kali salah hari ini. Bahas bersama anak, lalu coba lagi besok." : "");
     if (nilai.berikutnya) {
       const alamat = "#/soal/" + nilai.berikutnya;
       if (tautan.getAttribute("href") !== alamat) tautan.setAttribute("href", alamat);
@@ -159,19 +178,34 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
 
   function perbaruiElemen(m) {
     const ringkas = { "menguasai": 0, "sedang-belajar": 0, "perlu-dibantu": 0, "belum-cukup": 0 };
+    const semua = [];
     for (const kemampuan of m.kemampuan) {
       const nilai = bacaKemampuan(kemampuan.soal, percobaan);
+      semua.push(nilai);
       ringkas[nilai.status]++;
       if (kemampuan.rincian) perbaruiRincian(kemampuan.rincian, nilai);
     }
     const bagian = Object.keys(ringkas).filter(k => ringkas[k]).map(k =>
       ringkas[k] + " " + STATUS[k].toLowerCase());
+    const jumlah = { salah: 0, belum: 0 };
+    for (const nilai of semua) {
+      jumlah.salah += nilai.salah.length;
+      jumlah.belum += nilai.belum.length;
+    }
+    m.jumlah = jumlah;
     teks(m.ringkasan, m.kemampuan.length + " kemampuan: " + bagian.join(", "));
   }
 
   function perbarui() {
     peringatan.hidden = percobaan.keadaan() !== "tidak-tersimpan";
     for (const m of materi) perbaruiElemen(m);
+    const salah = materi.reduce((n, m) => n + m.jumlah.salah, 0);
+    const belum = materi.reduce((n, m) => n + m.jumlah.belum, 0);
+    const bagian = [];
+    if (salah) bagian.push(salah + " soal jawabannya salah");
+    if (belum) bagian.push(belum + " soal belum dikerjakan");
+    teks(sisa, bagian.length ? "Kelas " + kelas + ": " + bagian.join(" dan ") +
+      ". Buka materi di bawah untuk melihat nomor soalnya." : "Kelas " + kelas + ": semua soal sudah dijawab benar.");
   }
 
   function buatElemen(pulihkan) {
