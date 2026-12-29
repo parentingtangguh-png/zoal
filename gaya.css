@@ -239,9 +239,44 @@ select, .isian input {
   background: var(--putih);
 }
 .saringan select { font-size: .94rem; }
-.daftar-tp { display: grid; gap: var(--jarak-besar); }
-.tp { border-block-start: 1px solid var(--garis); padding-block-start: var(--jarak); }
-.tp h2 { margin-block-end: var(--jarak); }
+.lompat { margin-block-end: var(--jarak); }
+.tuntas { padding: var(--jarak-kecil) var(--jarak); border: 2px solid var(--hijau); border-radius: var(--sudut); background: var(--hijau-muda); color: var(--hijau); font-weight: 700; }
+.tuntas[data-status="besok"] { border-color: var(--jingga); background: var(--jingga-muda); color: var(--jingga); }
+.daftar-tp { display: grid; gap: var(--jarak); }
+/* Kelompok soal: judul berbingkai dan berwarna supaya terlihat dapat diketuk. */
+.tp { border: 2px solid var(--biru); border-radius: var(--sudut); background: var(--putih); min-width: 0; }
+.tp > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--jarak-kecil) var(--jarak);
+  min-height: var(--ketuk);
+  padding: .75rem var(--jarak);
+  border-radius: calc(var(--sudut) - 2px);
+  background: var(--biru-muda);
+  color: var(--biru);
+  cursor: pointer;
+  list-style: none;
+}
+.tp > summary::-webkit-details-marker { display: none; }
+.tp[open] > summary { border-end-start-radius: 0; border-end-end-radius: 0; border-block-end: 2px solid var(--biru); }
+.tp-isi { flex: 1 1 14rem; }
+.tp h2 { font-size: 1.1rem; margin: 0; color: var(--tinta); }
+.tp-ringkasan { display: block; margin-block-start: .3rem; font-size: .94rem; font-weight: 650; color: var(--tinta-lembut); }
+.tp-tanda { display: inline-flex; align-items: center; gap: .55rem; margin-inline-start: auto; padding: .3rem .8rem; border-radius: 999px; background: var(--biru); color: var(--putih); font-weight: 700; }
+.tp-tanda::after { content: ""; inline-size: .55rem; block-size: .55rem; flex: 0 0 auto; border: solid currentColor; border-width: 0 .16rem .16rem 0; transform: translateY(-.15rem) rotate(45deg); }
+.tp[open] > summary .tp-tanda::after { transform: translateY(.12rem) rotate(225deg); }
+.tp[open] > summary .tp-buka, .tp:not([open]) > summary .tp-tutup { display: none; }
+.tp[data-selesai], .tp[data-selesai][open] > summary { border-color: var(--hijau); }
+.tp[data-selesai] > summary { background: var(--hijau-muda); }
+.tp[data-selesai] .tp-ringkasan { color: var(--hijau); }
+.tp[data-selesai] .tp-tanda { background: var(--hijau); }
+@media (hover: hover) { .tp > summary:hover .tp-tanda { text-decoration: underline; text-underline-offset: .16em; } }
+@media (forced-colors: active) {
+  .tp, .tp[data-selesai], .tuntas { border-color: CanvasText; }
+  .tp-tanda { border: 2px solid ButtonText; }
+}
+.tp > .daftar-butir { padding: var(--jarak); }
 .daftar-butir { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--jarak-kecil); }
 .butir a { padding: .65rem .75rem; gap: .3rem; height: 100%; }
 .nomor-butir { font-weight: 700; color: var(--biru); }
