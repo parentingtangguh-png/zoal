@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>SOAL-MTK-C-GEO-01-01-01-05</title>
+  <desc>Enam bidang datar berwarna jingga yang dirangkai.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="220"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="17" y="77" width="88" height="66"/>
+  <line x1="39" y1="79" x2="39" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="61" y1="79" x2="61" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="83" y1="79" x2="83" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="19" y1="99" x2="103" y2="99" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="19" y1="121" x2="103" y2="121" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="105" y="77" width="66" height="66"/>
+  <line x1="127" y1="79" x2="127" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="149" y1="79" x2="149" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="107" y1="99" x2="169" y2="99" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="107" y1="121" x2="169" y2="121" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="171" y="77" width="88" height="66"/>
+  <line x1="193" y1="79" x2="193" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="215" y1="79" x2="215" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="237" y1="79" x2="237" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="173" y1="99" x2="257" y2="99" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="173" y1="121" x2="257" y2="121" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="259" y="77" width="44" height="66"/>
+  <line x1="281" y1="79" x2="281" y2="141" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="261" y1="99" x2="301" y2="99" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="261" y1="121" x2="301" y2="121" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="17" y="33" width="88" height="44"/>
+  <line x1="39" y1="35" x2="39" y2="75" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="61" y1="35" x2="61" y2="75" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="83" y1="35" x2="83" y2="75" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="19" y1="55" x2="103" y2="55" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="171" y="143" width="88" height="44"/>
+  <line x1="193" y1="145" x2="193" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="215" y1="145" x2="215" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="237" y1="145" x2="237" y2="185" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="173" y1="165" x2="257" y2="165" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+</svg>

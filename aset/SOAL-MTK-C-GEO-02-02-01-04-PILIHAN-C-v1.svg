@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120">
+  <title>SOAL-MTK-C-GEO-02-02-01-04</title>
+  <desc>Sebuah bangun berwarna merah dari kubus satuan.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="120"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="139,36 160,48 181,36 160,24"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="118,48 139,60 160,48 139,36"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="118,72 139,84 139,60 118,48"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="160,48 181,60 202,48 181,36"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="181,84 202,72 202,48 181,60"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="139,60 160,72 181,60 160,48"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="139,84 160,96 160,72 139,60"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="160,96 181,84 181,60 160,72"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-05-02-01-02</title>
+<desc>Beberapa kartu yang sama besar. Setiap kartu berisi satu gambar: mangga, semangka, atau apel.</desc>
+<rect x="0" y="0" width="320" height="210" fill="#FFFFFF"/>
+<rect x="19" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="42,29 51,24 53,32" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="37,29 46,29 52,37 51,45 44,52 34,52 27,46 26,39 30,32" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="79" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="85,28 115,28 100,53" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="90,32 110,32 100,48" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<rect x="139" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="162,29 171,24 173,32" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="157,29 166,29 172,37 171,45 164,52 154,52 147,46 146,39 150,32" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="199" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="205,28 235,28 220,53" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="210,32 230,32 220,48" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<rect x="259" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="282,29 291,24 293,32" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="277,29 286,29 292,37 291,45 284,52 274,52 267,46 266,39 270,32" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="19" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="40" cy="108" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<polygon points="40,98 49,90 50,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<rect x="79" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="102,95 111,90 113,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="97,95 106,95 112,103 111,111 104,118 94,118 87,112 86,105 90,98" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="139" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="162,95 171,90 173,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="157,95 166,95 172,103 171,111 164,118 154,118 147,112 146,105 150,98" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="199" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="205,94 235,94 220,119" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="210,98 230,98 220,114" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<rect x="259" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="282,95 291,90 293,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="277,95 286,95 292,103 291,111 284,118 274,118 267,112 266,105 270,98" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="49" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="72,161 81,156 83,164" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="67,161 76,161 82,169 81,177 74,184 64,184 57,178 56,171 60,164" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="109" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="132,161 141,156 143,164" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="127,161 136,161 142,169 141,177 134,184 124,184 117,178 116,171 120,164" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="169" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="192,161 201,156 203,164" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="187,161 196,161 202,169 201,177 194,184 184,184 177,178 176,171 180,164" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="229" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="235,160 265,160 250,185" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="240,164 260,164 250,180" fill="#C62828" stroke="#212121" stroke-width="2"/>
+</svg>

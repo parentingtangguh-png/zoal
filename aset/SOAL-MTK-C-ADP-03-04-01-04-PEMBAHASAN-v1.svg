@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 622" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-04-01-04</title>
+<desc>Bagian atas: Diagram batang berjudul "Murid Kelompok Seni" dengan 4 batang: Tari, Musik, Lukis, dan Drama. Sumbu tegaknya "Banyak murid", dengan skala dari 0 sampai 100. Jarak antara dua garis skala bernilai 10. Bagian bawah, jawaban yang benar: tabel frekuensi berjudul "Murid Kelompok Seni" yang sudah terisi, yaitu Tari 70, Musik 90, Lukis 40, dan Drama 60.</desc>
+<rect x="0" y="0" width="320" height="622" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="346" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Murid Kelompok Seni</text>
+<text x="8" y="45" text-anchor="start" font-size="13" fill="#212121">Banyak murid</text>
+<line x1="42" y1="276" x2="314" y2="276" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="252" x2="314" y2="252" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="228" x2="314" y2="228" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="204" x2="314" y2="204" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="180" x2="314" y2="180" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="156" x2="314" y2="156" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="132" x2="314" y2="132" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="108" x2="314" y2="108" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="84" x2="314" y2="84" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="60" x2="314" y2="60" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<text x="21" y="304" text-anchor="middle" font-size="12" fill="#212121">0</text>
+<text x="21" y="280" text-anchor="middle" font-size="12" fill="#212121">10</text>
+<text x="21" y="256" text-anchor="middle" font-size="12" fill="#212121">20</text>
+<text x="21" y="232" text-anchor="middle" font-size="12" fill="#212121">30</text>
+<text x="21" y="208" text-anchor="middle" font-size="12" fill="#212121">40</text>
+<text x="21" y="184" text-anchor="middle" font-size="12" fill="#212121">50</text>
+<text x="21" y="160" text-anchor="middle" font-size="12" fill="#212121">60</text>
+<text x="21" y="136" text-anchor="middle" font-size="12" fill="#212121">70</text>
+<text x="21" y="112" text-anchor="middle" font-size="12" fill="#212121">80</text>
+<text x="21" y="88" text-anchor="middle" font-size="12" fill="#212121">90</text>
+<text x="21" y="64" text-anchor="middle" font-size="12" fill="#212121">100</text>
+<rect x="57" y="132" width="40" height="168" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="124" y="84" width="40" height="216" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="191" y="204" width="40" height="96" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="258" y="156" width="40" height="144" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<line x1="42" y1="56" x2="42" y2="300" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="42" y1="300" x2="314" y2="300" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="77" y="318" text-anchor="middle" font-size="14" fill="#212121">Tari</text>
+<text x="144" y="318" text-anchor="middle" font-size="14" fill="#212121">Musik</text>
+<text x="211" y="318" text-anchor="middle" font-size="14" fill="#212121">Lukis</text>
+<text x="278" y="318" text-anchor="middle" font-size="14" fill="#212121">Drama</text>
+<text x="178" y="338" text-anchor="middle" font-size="13" fill="#212121">Kelompok</text>
+
+<text x="160" y="368" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="401" text-anchor="middle" font-size="18" fill="#212121">Murid Kelompok Seni</text>
+<rect x="4" y="412" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="452" x2="316" y2="452" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="492" x2="316" y2="492" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="532" x2="316" y2="532" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="572" x2="316" y2="572" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="412" x2="164" y2="612" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="438" text-anchor="start" font-size="16" fill="#212121">Kelompok</text>
+<text x="240" y="438" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="479" text-anchor="start" font-size="17" fill="#212121">Tari</text>
+<text x="240" y="479" text-anchor="middle" font-size="19" fill="#212121">70</text>
+<text x="16" y="519" text-anchor="start" font-size="17" fill="#212121">Musik</text>
+<text x="240" y="519" text-anchor="middle" font-size="19" fill="#212121">90</text>
+<text x="16" y="559" text-anchor="start" font-size="17" fill="#212121">Lukis</text>
+<text x="240" y="559" text-anchor="middle" font-size="19" fill="#212121">40</text>
+<text x="16" y="599" text-anchor="start" font-size="17" fill="#212121">Drama</text>
+<text x="240" y="599" text-anchor="middle" font-size="19" fill="#212121">60</text>
+</svg>

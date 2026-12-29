@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 248" font-family="sans-serif">
+<title>SOAL-MTK-C-BIL-09-01-01-03</title>
+<desc>Contoh uang: 2 lembar Rp10.000, 1 lembar Rp2.000, dan 1 keping Rp500.</desc>
+<rect x="0" y="0" width="316" height="248" fill="#FFFFFF"/>
+<rect x="8" y="8" width="144" height="64" fill="#E1BEE7" rx="6" stroke="#212121" stroke-width="2"/>
+<rect x="16" y="16" width="128" height="48" fill="#FFFFFF" rx="4" stroke="#212121" stroke-width="1"/>
+<text x="80" y="48" text-anchor="middle" font-size="22" fill="#212121">Rp10.000</text>
+<rect x="164" y="8" width="144" height="64" fill="#ECEFF1" rx="6" stroke="#212121" stroke-width="2"/>
+<rect x="172" y="16" width="128" height="48" fill="#FFFFFF" rx="4" stroke="#212121" stroke-width="1"/>
+<text x="236" y="48" text-anchor="middle" font-size="22" fill="#212121">Rp2.000</text>
+<rect x="8" y="84" width="144" height="64" fill="#E1BEE7" rx="6" stroke="#212121" stroke-width="2"/>
+<rect x="16" y="92" width="128" height="48" fill="#FFFFFF" rx="4" stroke="#212121" stroke-width="1"/>
+<text x="80" y="124" text-anchor="middle" font-size="22" fill="#212121">Rp10.000</text>
+<circle cx="50" cy="200" r="40" fill="#BDBDBD" stroke="#212121" stroke-width="2"/>
+<circle cx="50" cy="200" r="35" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<text x="50" y="205" text-anchor="middle" font-size="15" fill="#212121">Rp500</text>
+</svg>

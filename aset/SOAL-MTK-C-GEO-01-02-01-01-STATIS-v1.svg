@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <title>SOAL-MTK-C-GEO-01-02-01-01</title>
+  <desc>Dua bangun berwarna biru dari kubus satuan, diletakkan terpisah.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="140"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="71,40 97,55 123,40 97,25"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="71,70 97,85 97,55 71,40"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="97,55 123,70 149,55 123,40"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="97,85 123,100 123,70 97,55"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="123,70 149,85 175,70 149,55"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="123,100 149,115 149,85 123,70"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="2" points="149,115 175,100 175,70 149,85"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="197,55 223,70 249,55 223,40"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="197,85 223,100 223,70 197,55"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="2" points="223,100 249,85 249,55 223,70"/>
+</svg>

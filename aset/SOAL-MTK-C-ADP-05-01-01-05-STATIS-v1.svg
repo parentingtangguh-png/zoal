@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-05-01-01-05</title>
+<desc>Roda yang terbagi menjadi beberapa bagian sama besar, dengan penunjuk di atasnya. Setiap bagian berisi satu gambar: daun, bunga, atau balon.</desc>
+<rect x="0" y="0" width="320" height="300" fill="#FFFFFF"/>
+<polygon points="160,164 128,46 144,43 160,42 176,43 192,46" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<circle cx="160" cy="72" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="168" cy="80" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="160" cy="88" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="152" cy="80" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="160" cy="80" r="4" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 192,46 207,51 221,58 234,67 246,78" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<polygon points="188,91 196,83 206,83 216,91 206,99 196,99" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<line x1="192" y1="91" x2="212" y2="91" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="160,164 246,78 257,90 266,103 273,117 278,132" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<polygon points="219,122 227,114 237,114 247,122 237,130 227,130" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<line x1="223" y1="122" x2="243" y2="122" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="160,164 278,132 281,148 282,164 281,180 278,196" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<line x1="244" y1="171" x2="244" y2="178" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="244" cy="160" rx="9" ry="10" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 278,196 273,211 266,225 257,238 246,250" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<circle cx="233" cy="198" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="241" cy="206" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="233" cy="214" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="225" cy="206" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="233" cy="206" r="4" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 246,250 234,261 221,270 207,277 192,282" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<polygon points="188,237 196,229 206,229 216,237 206,245 196,245" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<line x1="192" y1="237" x2="212" y2="237" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="160,164 192,282 176,285 160,286 144,285 128,282" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<line x1="160" y1="255" x2="160" y2="262" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="160" cy="244" rx="9" ry="10" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 128,282 113,277 99,270 86,261 74,250" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<circle cx="118" cy="229" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="126" cy="237" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="118" cy="245" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="110" cy="237" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="118" cy="237" r="4" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 74,250 63,238 54,225 47,211 42,196" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<polygon points="73,206 81,198 91,198 101,206 91,214 81,214" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<line x1="77" y1="206" x2="97" y2="206" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="160,164 42,196 39,180 38,164 39,148 42,132" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<circle cx="76" cy="156" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="84" cy="164" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="76" cy="172" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="68" cy="164" r="6" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<circle cx="76" cy="164" r="4" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 42,132 47,117 54,103 63,90 74,78" fill="#90CAF9" stroke="#212121" stroke-width="2"/>
+<line x1="87" y1="129" x2="87" y2="136" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<ellipse cx="87" cy="118" rx="9" ry="10" fill="#8E24AA" stroke="#212121" stroke-width="2"/>
+<polygon points="160,164 74,78 86,67 99,58 113,51 128,46" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<polygon points="104,91 112,83 122,83 132,91 122,99 112,99" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<line x1="108" y1="91" x2="128" y2="91" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="160" cy="164" r="10" fill="#424242" stroke="#212121" stroke-width="2"/>
+<polygon points="146,14 174,14 160,50" fill="#C62828" stroke="#212121" stroke-width="2"/>
+</svg>

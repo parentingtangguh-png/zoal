@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 688" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-01-01-06</title>
+<desc>Bagian atas: Tabel frekuensi berjudul "Makanan Sisa di Kantin" dengan kolom "Makanan" dan "Frekuensi". Isinya 6 baris: Donat, Kue, Pisang, Jeruk, Apel, dan Semangka. Bagian bawah, jawaban yang benar: gambar data berjudul "Makanan Sisa di Kantin" yang sudah terisi, yaitu Donat 8 gambar, Kue 10 gambar, Pisang 6 gambar, Jeruk 9 gambar, Apel 7 gambar, dan Semangka 4 gambar.</desc>
+<rect x="0" y="0" width="320" height="688" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="324" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Makanan Sisa di Kantin</text>
+<rect x="4" y="34" width="312" height="280" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="34" x2="164" y2="314" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="60" text-anchor="start" font-size="16" fill="#212121">Makanan</text>
+<text x="240" y="60" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="101" text-anchor="start" font-size="17" fill="#212121">Donat</text>
+<text x="240" y="101" text-anchor="middle" font-size="19" fill="#212121">8</text>
+<text x="16" y="141" text-anchor="start" font-size="17" fill="#212121">Kue</text>
+<text x="240" y="141" text-anchor="middle" font-size="19" fill="#212121">10</text>
+<text x="16" y="181" text-anchor="start" font-size="17" fill="#212121">Pisang</text>
+<text x="240" y="181" text-anchor="middle" font-size="19" fill="#212121">6</text>
+<text x="16" y="221" text-anchor="start" font-size="17" fill="#212121">Jeruk</text>
+<text x="240" y="221" text-anchor="middle" font-size="19" fill="#212121">9</text>
+<text x="16" y="261" text-anchor="start" font-size="17" fill="#212121">Apel</text>
+<text x="240" y="261" text-anchor="middle" font-size="19" fill="#212121">7</text>
+<text x="16" y="301" text-anchor="start" font-size="17" fill="#212121">Semangka</text>
+<text x="240" y="301" text-anchor="middle" font-size="19" fill="#212121">4</text>
+
+<text x="160" y="346" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="379" text-anchor="middle" font-size="18" fill="#212121">Makanan Sisa di Kantin</text>
+<rect x="4" y="390" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="438" x2="316" y2="438" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="486" x2="316" y2="486" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="534" x2="316" y2="534" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="582" x2="316" y2="582" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="630" x2="316" y2="630" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="390" x2="88" y2="678" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="420" text-anchor="start" font-size="16" fill="#212121">Donat</text>
+<circle cx="105" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="414" r="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="414" r="3" fill="#FFFFFF" stroke="#212121" stroke-width="1"/>
+<text x="12" y="468" text-anchor="start" font-size="16" fill="#212121">Kue</text>
+<rect x="97" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="97" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="119" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="119" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="141" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="141" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="163" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="163" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="185" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="185" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="207" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="207" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="229" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="229" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="251" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="251" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="273" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="273" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="281" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<rect x="295" y="460" width="16" height="8" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<rect x="295" y="456" width="16" height="4" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<circle cx="303" cy="455" r="1" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="516" text-anchor="start" font-size="16" fill="#212121">Pisang</text>
+<polygon points="96,507 99,514 105,516 111,514 114,506 109,511 104,512 100,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="118,507 121,514 127,516 133,514 136,506 131,511 126,512 122,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="140,507 143,514 149,516 155,514 158,506 153,511 148,512 144,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="162,507 165,514 171,516 177,514 180,506 175,511 170,512 166,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="184,507 187,514 193,516 199,514 202,506 197,511 192,512 188,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="206,507 209,514 215,516 221,514 224,506 219,511 214,512 210,509" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<text x="12" y="564" text-anchor="start" font-size="16" fill="#212121">Jeruk</text>
+<circle cx="105" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="100" y1="558" x2="110" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="102" y1="554" x2="108" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="102" y1="562" x2="108" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="127" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="122" y1="558" x2="132" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="124" y1="554" x2="130" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="124" y1="562" x2="130" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="149" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="144" y1="558" x2="154" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="146" y1="554" x2="152" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="146" y1="562" x2="152" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="171" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="166" y1="558" x2="176" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="168" y1="554" x2="174" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="168" y1="562" x2="174" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="193" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="188" y1="558" x2="198" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="190" y1="554" x2="196" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="190" y1="562" x2="196" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="215" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="210" y1="558" x2="220" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="212" y1="554" x2="218" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="212" y1="562" x2="218" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="237" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="232" y1="558" x2="242" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="234" y1="554" x2="240" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="234" y1="562" x2="240" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="259" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="254" y1="558" x2="264" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="256" y1="554" x2="262" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="256" y1="562" x2="262" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="281" cy="558" r="8" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="281" cy="558" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="276" y1="558" x2="286" y2="558" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="278" y1="554" x2="284" y2="562" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="278" y1="562" x2="284" y2="554" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="612" text-anchor="start" font-size="16" fill="#212121">Apel</text>
+<circle cx="105" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="105,602 110,597 111,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="127,602 132,597 133,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="149,602 154,597 155,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="171,602 176,597 177,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="193,602 198,597 199,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="215,602 220,597 221,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="608" r="6" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="237,602 242,597 243,602" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<text x="12" y="660" text-anchor="start" font-size="15" fill="#212121">Semangka</text>
+<polygon points="96,648 114,648 105,662" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="100,650 110,650 105,659" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="118,648 136,648 127,662" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="122,650 132,650 127,659" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="140,648 158,648 149,662" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="144,650 154,650 149,659" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="162,648 180,648 171,662" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="166,650 176,650 171,659" fill="#C62828" stroke="#212121" stroke-width="1"/>
+</svg>

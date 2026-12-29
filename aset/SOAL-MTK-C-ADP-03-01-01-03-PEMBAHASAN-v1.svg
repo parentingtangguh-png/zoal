@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 526" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-01-01-03</title>
+<desc>Bagian atas: Piktogram berjudul "Hewan yang Dilihat Agus" dengan 4 baris: Kelinci, Burung, Kucing, dan Ikan. Keterangannya: 1 gambar = 2 ekor. Bagian bawah, jawaban yang benar: gambar data berjudul "Hewan yang Dilihat Agus" yang sudah terisi, yaitu Kelinci 4 gambar, Burung 10 gambar, Kucing 6 gambar, dan Ikan 8 gambar.</desc>
+<rect x="0" y="0" width="320" height="526" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="258" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Hewan yang Dilihat Agus</text>
+<rect x="4" y="34" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="64" text-anchor="start" font-size="16" fill="#212121">Kelinci</text>
+<polygon points="112,44 116,54 126,54 118,60 120,70 112,65 104,70 106,60 98,54 108,54" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="148,44 152,54 162,54 154,60 156,70 148,65 140,70 142,60 134,54 144,54" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<text x="12" y="112" text-anchor="start" font-size="16" fill="#212121">Burung</text>
+<polygon points="112,92 116,102 126,102 118,108 120,118 112,113 104,118 106,108 98,102 108,102" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="148,92 152,102 162,102 154,108 156,118 148,113 140,118 142,108 134,102 144,102" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="184,92 188,102 198,102 190,108 192,118 184,113 176,118 178,108 170,102 180,102" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="220,92 224,102 234,102 226,108 228,118 220,113 212,118 214,108 206,102 216,102" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="256,92 260,102 270,102 262,108 264,118 256,113 248,118 250,108 242,102 252,102" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<text x="12" y="160" text-anchor="start" font-size="16" fill="#212121">Kucing</text>
+<polygon points="112,140 116,150 126,150 118,156 120,166 112,161 104,166 106,156 98,150 108,150" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="148,140 152,150 162,150 154,156 156,166 148,161 140,166 142,156 134,150 144,150" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="184,140 188,150 198,150 190,156 192,166 184,161 176,166 178,156 170,150 180,150" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<text x="12" y="208" text-anchor="start" font-size="16" fill="#212121">Ikan</text>
+<polygon points="112,188 116,198 126,198 118,204 120,214 112,209 104,214 106,204 98,198 108,198" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="148,188 152,198 162,198 154,204 156,214 148,209 140,214 142,204 134,198 144,198" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="184,188 188,198 198,198 190,204 192,214 184,209 176,214 178,204 170,198 180,198" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<polygon points="220,188 224,198 234,198 226,204 228,214 220,209 212,214 214,204 206,198 216,198" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<text x="160" y="248" text-anchor="middle" font-size="16" fill="#212121">1 gambar = 2 ekor</text>
+
+<text x="160" y="280" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="313" text-anchor="middle" font-size="18" fill="#212121">Hewan yang Dilihat Agus</text>
+<rect x="4" y="324" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="372" x2="316" y2="372" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="420" x2="316" y2="420" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="468" x2="316" y2="468" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="324" x2="88" y2="516" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="354" text-anchor="start" font-size="16" fill="#212121">Kelinci</text>
+<ellipse cx="102" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<ellipse cx="108" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="351" r="5" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="103" cy="350" r="1" fill="#424242"/>
+<circle cx="107" cy="350" r="1" fill="#424242"/>
+<ellipse cx="124" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<ellipse cx="130" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="351" r="5" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="125" cy="350" r="1" fill="#424242"/>
+<circle cx="129" cy="350" r="1" fill="#424242"/>
+<ellipse cx="146" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<ellipse cx="152" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="351" r="5" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="147" cy="350" r="1" fill="#424242"/>
+<circle cx="151" cy="350" r="1" fill="#424242"/>
+<ellipse cx="168" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<ellipse cx="174" cy="344" rx="2" ry="4" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="351" r="5" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="169" cy="350" r="1" fill="#424242"/>
+<circle cx="173" cy="350" r="1" fill="#424242"/>
+<text x="12" y="402" text-anchor="start" font-size="16" fill="#212121">Burung</text>
+<polygon points="109,395 114,392 113,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="105" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="101" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="97,392 96,394 98,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="100" cy="392" r="1" fill="#424242"/>
+<polygon points="104,396 109,397 105,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="131,395 136,392 135,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="123" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="119,392 118,394 120,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="122" cy="392" r="1" fill="#424242"/>
+<polygon points="126,396 131,397 127,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="153,395 158,392 157,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="145" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="141,392 140,394 142,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="144" cy="392" r="1" fill="#424242"/>
+<polygon points="148,396 153,397 149,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="175,395 180,392 179,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="167" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="163,392 162,394 164,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="166" cy="392" r="1" fill="#424242"/>
+<polygon points="170,396 175,397 171,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="197,395 202,392 201,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="189" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="185,392 184,394 186,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="188" cy="392" r="1" fill="#424242"/>
+<polygon points="192,396 197,397 193,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="219,395 224,392 223,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="211" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="207,392 206,394 208,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="210" cy="392" r="1" fill="#424242"/>
+<polygon points="214,396 219,397 215,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="241,395 246,392 245,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="233" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="229,392 228,394 230,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="232" cy="392" r="1" fill="#424242"/>
+<polygon points="236,396 241,397 237,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="263,395 268,392 267,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="259" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="255" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="251,392 250,394 252,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="254" cy="392" r="1" fill="#424242"/>
+<polygon points="258,396 263,397 259,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="285,395 290,392 289,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="281" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="277" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="273,392 272,394 274,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="276" cy="392" r="1" fill="#424242"/>
+<polygon points="280,396 285,397 281,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="307,395 312,392 311,398" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="303" cy="397" rx="6" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="299" cy="393" r="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="295,392 294,394 296,394" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="298" cy="392" r="1" fill="#424242"/>
+<polygon points="302,396 307,397 303,400" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<text x="12" y="450" text-anchor="start" font-size="16" fill="#212121">Kucing</text>
+<polygon points="99,444 99,436 104,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="111,444 111,436 106,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="103" cy="445" r="1" fill="#424242"/>
+<circle cx="107" cy="445" r="1" fill="#424242"/>
+<polygon points="121,444 121,436 126,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="133,444 133,436 128,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="125" cy="445" r="1" fill="#424242"/>
+<circle cx="129" cy="445" r="1" fill="#424242"/>
+<polygon points="143,444 143,436 148,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="155,444 155,436 150,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="147" cy="445" r="1" fill="#424242"/>
+<circle cx="151" cy="445" r="1" fill="#424242"/>
+<polygon points="165,444 165,436 170,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="177,444 177,436 172,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="169" cy="445" r="1" fill="#424242"/>
+<circle cx="173" cy="445" r="1" fill="#424242"/>
+<polygon points="187,444 187,436 192,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="199,444 199,436 194,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="191" cy="445" r="1" fill="#424242"/>
+<circle cx="195" cy="445" r="1" fill="#424242"/>
+<polygon points="209,444 209,436 214,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<polygon points="221,444 221,436 216,440" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="446" r="6" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="213" cy="445" r="1" fill="#424242"/>
+<circle cx="217" cy="445" r="1" fill="#424242"/>
+<text x="12" y="498" text-anchor="start" font-size="16" fill="#212121">Ikan</text>
+<polygon points="108,492 114,487 114,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="103" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="100" cy="491" r="1" fill="#424242"/>
+<polygon points="130,492 136,487 136,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="125" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="122" cy="491" r="1" fill="#424242"/>
+<polygon points="152,492 158,487 158,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="147" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="144" cy="491" r="1" fill="#424242"/>
+<polygon points="174,492 180,487 180,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="169" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="166" cy="491" r="1" fill="#424242"/>
+<polygon points="196,492 202,487 202,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="191" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="188" cy="491" r="1" fill="#424242"/>
+<polygon points="218,492 224,487 224,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="213" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="210" cy="491" r="1" fill="#424242"/>
+<polygon points="240,492 246,487 246,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="235" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="232" cy="491" r="1" fill="#424242"/>
+<polygon points="262,492 268,487 268,497" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="257" cy="492" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="254" cy="491" r="1" fill="#424242"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 564" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-03-02-03</title>
+<desc>Bagian atas: Catatan berjudul "Ketinggian Air Sungai" dengan 4 baris: Senin, Selasa, Rabu, dan Kamis. Setiap baris berisi nama dan hasil pengukuran dalam satuan cm. Bagian bawah, jawaban yang benar: diagram batang berjudul "Ketinggian Air Sungai" yang sudah terisi, yaitu Senin 80, Selasa 140, Rabu 180, dan Kamis 100.</desc>
+<rect x="0" y="0" width="320" height="564" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="186" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Ketinggian Air Sungai</text>
+<rect x="20" y="36" width="280" height="140" rx="8" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<text x="40" y="64" text-anchor="start" font-size="18" fill="#212121">Senin: 80 cm</text>
+<text x="40" y="96" text-anchor="start" font-size="18" fill="#212121">Selasa: 140 cm</text>
+<text x="40" y="128" text-anchor="start" font-size="18" fill="#212121">Rabu: 180 cm</text>
+<text x="40" y="160" text-anchor="start" font-size="18" fill="#212121">Kamis: 100 cm</text>
+
+<text x="160" y="208" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="241" text-anchor="middle" font-size="18" fill="#212121">Ketinggian Air Sungai</text>
+<text x="8" y="263" text-anchor="start" font-size="13" fill="#212121">Ketinggian (cm)</text>
+<line x1="42" y1="494" x2="314" y2="494" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="470" x2="314" y2="470" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="446" x2="314" y2="446" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="422" x2="314" y2="422" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="398" x2="314" y2="398" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="374" x2="314" y2="374" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="350" x2="314" y2="350" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="326" x2="314" y2="326" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="302" x2="314" y2="302" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="278" x2="314" y2="278" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<text x="21" y="522" text-anchor="middle" font-size="12" fill="#212121">0</text>
+<text x="21" y="498" text-anchor="middle" font-size="12" fill="#212121">20</text>
+<text x="21" y="474" text-anchor="middle" font-size="12" fill="#212121">40</text>
+<text x="21" y="450" text-anchor="middle" font-size="12" fill="#212121">60</text>
+<text x="21" y="426" text-anchor="middle" font-size="12" fill="#212121">80</text>
+<text x="21" y="402" text-anchor="middle" font-size="12" fill="#212121">100</text>
+<text x="21" y="378" text-anchor="middle" font-size="12" fill="#212121">120</text>
+<text x="21" y="354" text-anchor="middle" font-size="12" fill="#212121">140</text>
+<text x="21" y="330" text-anchor="middle" font-size="12" fill="#212121">160</text>
+<text x="21" y="306" text-anchor="middle" font-size="12" fill="#212121">180</text>
+<text x="21" y="282" text-anchor="middle" font-size="12" fill="#212121">200</text>
+<rect x="57" y="422" width="40" height="96" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="124" y="350" width="40" height="168" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="191" y="302" width="40" height="216" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="258" y="398" width="40" height="120" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<line x1="42" y1="274" x2="42" y2="518" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="42" y1="518" x2="314" y2="518" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="77" y="536" text-anchor="middle" font-size="14" fill="#212121">Senin</text>
+<text x="144" y="536" text-anchor="middle" font-size="14" fill="#212121">Selasa</text>
+<text x="211" y="536" text-anchor="middle" font-size="14" fill="#212121">Rabu</text>
+<text x="278" y="536" text-anchor="middle" font-size="14" fill="#212121">Kamis</text>
+<text x="178" y="556" text-anchor="middle" font-size="13" fill="#212121">Hari</text>
+</svg>

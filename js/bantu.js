@@ -30,23 +30,31 @@ export function isiTeks(unsur, teks) {
   const hasil = document.createDocumentFragment();
   function tulis(wadah, bagian) {
     let awal = 0;
-    const pola = /(?<![\p{L}\p{N}/.,])([0-9]{1,3}|\.\.\.)\/([0-9]{1,3}|\.\.\.)(?![\p{L}\p{N}/]|[.,][0-9])/gu;
+    const pola = /(?<![\p{L}\p{N}/.,])(?:([0-9]{1,3})[ \u00a0])?([0-9]{1,3}|\.\.\.)\/([0-9]{1,3}|\.\.\.)(?![\p{L}\p{N}/]|[.,][0-9])/gu;
     for (const m of bagian.matchAll(pola)) {
       wadah.append(bagian.slice(awal, m.index));
-      const f = salin("tpl-pecahan");
-      cari(f, "isi", "pembilang").textContent = m[1];
-      cari(f, "isi", "penyebut").textContent = m[2];
+      const f = salin(m[1] ? "tpl-pecahan-campuran" : "tpl-pecahan");
+      if (m[1]) cari(f, "isi", "bulat").textContent = m[1];
+      cari(f, "isi", "pembilang").textContent = m[2];
+      cari(f, "isi", "penyebut").textContent = m[3];
       const baca = s => s === "..." ? "titik-titik" : s;
-      cari(f, "isi", "baca").textContent = `${baca(m[1])} per ${baca(m[2])}`;
-      wadah.append(f);
-      awal = m.index + m[0].length;
+      cari(f, "isi", "baca").textContent = (m[1] ? m[1] + " bulat " : "") + baca(m[2]) + " per " + baca(m[3]);
+      const akhir = m.index + m[0].length;
+      const tanda = /^[.,?;:!)](?=\s|$)/.exec(bagian.slice(akhir));
+      if (tanda) {
+        const span = document.createElement("span");
+        span.className = "hitungan";
+        span.append(f, tanda[0]);
+        wadah.append(span);
+      } else wadah.append(f);
+      awal = akhir + (tanda ? 1 : 0);
     }
     wadah.append(bagian.slice(awal));
   }
   const tanda = /^[+\-\u2212\u00D7:=<>]$/;
   const nilai = /^(?:[0-9]+(?:\.[0-9]{3})*(?:,[0-9]+)?%?|(?:[0-9]{1,3}|\.\.\.)\/(?:[0-9]{1,3}|\.\.\.)|\u2610|\.\.\.)$/;
   function jenis(token) {
-    const akhir = token.endsWith("...") ? token : token.replace(/[.,]$/, "");
+    const akhir = token.endsWith("...") ? token : token.includes("/") ? token.replace(/[.,?;:!)]$/, "") : token.replace(/[.,]$/, "");
     const t = akhir.replace(/^\(/, "").replace(/\)$/, "");
     if (tanda.test(t)) return 1;
     if (t === "..." || t === "\u2610") return 2;

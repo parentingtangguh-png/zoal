@@ -1,0 +1,84 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOAL-MTK-C-ADP-03-04-02-03</title><style>
+ *{box-sizing:border-box}body{margin:0;background:white;color:#212121;font-family:sans-serif}
+ main{max-width:496px;margin:auto;padding:8px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .base{max-width:480px;margin:auto;pointer-events:none}.base svg{display:block;width:100%;height:auto}
+ button{font:inherit;color:inherit;outline:none;touch-action:pan-y pinch-zoom;cursor:pointer}
+ button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+ .message{height:24px;line-height:24px}.actions{display:flex;justify-content:center;gap:8px}
+ .actions button{min-height:44px;padding:8px 18px;border:2px solid #1565c0;border-radius:8px;background:white}
+ .actions .finish{background:#1565c0;color:white}.actions .finish:focus-visible{outline-color:white}
+ 
+ .tt{text-align:center;font-size:18px;margin:12px 0}.ft{width:304px;max-width:100%;margin:auto;border:2px solid #212121}
+ .fr{display:grid;grid-template-columns:1fr 1fr;min-height:56px}.fr+.fr{border-top:1px solid #212121}
+ .fr>div{display:flex;align-items:center;justify-content:center}.fr>div:first-child{justify-content:flex-start;padding-left:12px;font-size:18px}
+ .fr>div+div{border-left:1px solid #212121}.fh{min-height:40px;font-size:16px;font-weight:bold}.fh>div:first-child{font-size:16px}
+ .fr input{width:104px;max-width:96%;height:46px;border:2px solid #1565c0;border-radius:8px;background:white;color:#212121;text-align:center;font:20px sans-serif;outline:none;user-select:text;-webkit-user-select:text}
+ .fr input:focus{border:3px solid #212121}
+ </style></head><body><main><p class="sr">Catatan berjudul "Tinggi Badan Murid" yang berisi hasil pengukuran satu per satu dan belum dikelompokkan. Alat interaktif: tabel frekuensi berjudul "Tinggi Badan Murid" dengan kolom "Tinggi badan" dan "Frekuensi", serta 4 baris yang frekuensinya masih kosong, yaitu 128 cm, 130 cm, 132 cm, dan 135 cm. Setiap baris mempunyai satu kotak isian bilangan.</p><p>Ketuk kotak pada setiap baris, lalu ketik frekuensinya. Jika semua baris sudah sesuai, ketuk Selesai.</p><div class="base" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 218" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-04-02-03</title>
+<desc>Catatan berjudul "Tinggi Badan Murid" yang berisi hasil pengukuran satu per satu dan belum dikelompokkan.</desc>
+<rect x="0" y="0" width="320" height="218" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Tinggi Badan Murid</text>
+<rect x="12" y="36" width="296" height="172" rx="8" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<text x="53" y="64" text-anchor="middle" font-size="17" fill="#212121">132 cm</text>
+<text x="124" y="64" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+<text x="195" y="64" text-anchor="middle" font-size="17" fill="#212121">135 cm</text>
+<text x="266" y="64" text-anchor="middle" font-size="17" fill="#212121">128 cm</text>
+<text x="53" y="96" text-anchor="middle" font-size="17" fill="#212121">128 cm</text>
+<text x="124" y="96" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+<text x="195" y="96" text-anchor="middle" font-size="17" fill="#212121">132 cm</text>
+<text x="266" y="96" text-anchor="middle" font-size="17" fill="#212121">128 cm</text>
+<text x="53" y="128" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+<text x="124" y="128" text-anchor="middle" font-size="17" fill="#212121">132 cm</text>
+<text x="195" y="128" text-anchor="middle" font-size="17" fill="#212121">132 cm</text>
+<text x="266" y="128" text-anchor="middle" font-size="17" fill="#212121">128 cm</text>
+<text x="53" y="160" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+<text x="124" y="160" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+<text x="195" y="160" text-anchor="middle" font-size="17" fill="#212121">132 cm</text>
+<text x="266" y="160" text-anchor="middle" font-size="17" fill="#212121">135 cm</text>
+<text x="53" y="192" text-anchor="middle" font-size="17" fill="#212121">130 cm</text>
+</svg></div><div class="tt">Tinggi Badan Murid</div><div class="ft" id="table"><div class="fr fh"><div>Tinggi badan</div><div>Frekuensi</div></div></div>
+ <div class="message" role="status" id="message"></div><div class="actions"><button id="reset">Ulangi</button><button class="finish" id="finish">Selesai</button></div></main><script>
+ const id="SOAL-MTK-C-ADP-03-04-02-03";const message=document.getElementById('message');let locked=false;
+ function send(answer){if(locked)return;locked=true;window.parent.postMessage({jenis:"jawaban_soal",id_soal:id,versi:1,jawaban:answer},"*");document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-disabled','true'));}
+ let press=null,ghost=null;
+ function inside(b,x,y){const r=b.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;}
+ function bind(b,fn,drag=false){
+ b.addEventListener('pointerdown',e=>{if(locked||press||e.button!==0||!e.isPrimary)return;if(document.activeElement instanceof HTMLButtonElement)document.activeElement.blur();press={b,fn,drag,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};b.setPointerCapture(e.pointerId);});
+ b.addEventListener('click',e=>{if(e.detail===0&&!locked)fn(true);});}
+ function move(e){if(ghost){ghost.style.left=(e.clientX-64)+'px';ghost.style.top=(e.clientY-24)+'px';}}
+ window.addEventListener('pointermove',e=>{if(!press||press.id!==e.pointerId||!press.drag)return;
+ if(!press.moved&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>6){press.moved=true;ghost=press.b.cloneNode(true);ghost.style.cssText='position:fixed;pointer-events:none;z-index:99;width:128px;height:48px;opacity:1';ghost.tabIndex=-1;ghost.setAttribute('aria-hidden','true');document.body.append(ghost);}move(e);});
+ function clear(){if(ghost)ghost.remove();ghost=null;}
+ window.addEventListener('pointerup',e=>{if(!press||press.id!==e.pointerId)return;const p=press;press=null;if(p.moved){if(window.dropCard)window.dropCard(p.b,e,inside(p.b,e.clientX,e.clientY));}else if(inside(p.b,e.clientX,e.clientY))p.fn(false);clear();});
+ window.addEventListener('pointercancel',e=>{if(press&&press.id===e.pointerId){press=null;clear();}});
+ 
+ const rows=[["T52", "128 cm"], ["T61", "130 cm"], ["T94", "132 cm"], ["T83", "135 cm"]];const inputs=[],prev=[];
+ rows.forEach(([code,label],i)=>{
+ const r=document.createElement('div');r.className='fr';const n=document.createElement('div');n.textContent=label;r.append(n);
+ const cell=document.createElement('div'),b=document.createElement('input');b.type='text';b.inputMode='numeric';b.autocomplete='off';b.maxLength=5;b.setAttribute('enterkeyhint','next');b.setAttribute('aria-label','Frekuensi '+label);cell.append(b);r.append(cell);document.getElementById('table').append(r);inputs.push(b);prev.push('');
+ b.addEventListener('input',()=>{if(locked)return;const v=b.value.replace(/[^0-9]/g,'').replace(/^0+(?=\d)/,'');if(v!==''&&Number(v)>1000){b.value=prev[i];return;}b.value=v;if(v!==prev[i])message.textContent='';prev[i]=v;});
+ b.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(i+1<inputs.length)inputs[i+1].focus();else b.blur();}});
+ });
+ for(const b of [document.getElementById('reset'),document.getElementById('finish')])b.addEventListener('pointerdown',e=>{if(document.activeElement===inputs.find(v=>v===document.activeElement))e.preventDefault();});
+ bind(document.getElementById('reset'),()=>{if(locked)return;inputs.forEach((b,i)=>{b.value='';prev[i]='';});message.textContent='';});
+ bind(document.getElementById('finish'),()=>{if(locked)return;if(inputs.every(b=>b.value==='')){message.textContent='Jawabanmu belum diisi.';return;}
+ const a=Object.fromEntries(rows.map(([c],i)=>[c,inputs[i].value===''?null:Number(inputs[i].value)]));inputs.forEach(b=>{b.readOnly=true;b.tabIndex=-1;});send(a);});
+ </script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-ADP-03-04-02-03",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

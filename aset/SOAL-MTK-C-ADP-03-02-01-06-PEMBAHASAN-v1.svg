@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 710" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-02-01-06</title>
+<desc>Bagian atas: Tabel frekuensi berjudul "Topi yang Disumbangkan" dengan kolom "Sekolah" dan "Frekuensi". Isinya 6 baris: Harapan, Cendana, Pelita, Bakti, Kartini, dan Pertiwi. Bagian bawah, jawaban yang benar: piktogram berjudul "Topi yang Disumbangkan" yang sudah terisi, yaitu Harapan 5 gambar yang bernilai 250, Cendana 9 gambar yang bernilai 450, Pelita 6 gambar yang bernilai 300, Bakti 10 gambar yang bernilai 500, Kartini 7 gambar yang bernilai 350, dan Pertiwi 8 gambar yang bernilai 400.</desc>
+<rect x="0" y="0" width="320" height="710" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="324" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Topi yang Disumbangkan</text>
+<rect x="4" y="34" width="312" height="280" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="234" x2="316" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="34" x2="164" y2="314" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="60" text-anchor="start" font-size="16" fill="#212121">Sekolah</text>
+<text x="240" y="60" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="101" text-anchor="start" font-size="17" fill="#212121">Harapan</text>
+<text x="240" y="101" text-anchor="middle" font-size="19" fill="#212121">250</text>
+<text x="16" y="141" text-anchor="start" font-size="17" fill="#212121">Cendana</text>
+<text x="240" y="141" text-anchor="middle" font-size="19" fill="#212121">450</text>
+<text x="16" y="181" text-anchor="start" font-size="17" fill="#212121">Pelita</text>
+<text x="240" y="181" text-anchor="middle" font-size="19" fill="#212121">300</text>
+<text x="16" y="221" text-anchor="start" font-size="17" fill="#212121">Bakti</text>
+<text x="240" y="221" text-anchor="middle" font-size="19" fill="#212121">500</text>
+<text x="16" y="261" text-anchor="start" font-size="17" fill="#212121">Kartini</text>
+<text x="240" y="261" text-anchor="middle" font-size="19" fill="#212121">350</text>
+<text x="16" y="301" text-anchor="start" font-size="17" fill="#212121">Pertiwi</text>
+<text x="240" y="301" text-anchor="middle" font-size="19" fill="#212121">400</text>
+
+<text x="160" y="346" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="379" text-anchor="middle" font-size="18" fill="#212121">Topi yang Disumbangkan</text>
+<rect x="4" y="390" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="438" x2="316" y2="438" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="486" x2="316" y2="486" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="534" x2="316" y2="534" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="582" x2="316" y2="582" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="630" x2="316" y2="630" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="390" x2="88" y2="678" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="420" text-anchor="start" font-size="16" fill="#212121">Harapan</text>
+<ellipse cx="105" cy="418" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,418 100,412 103,408 107,408 110,412 110,418" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="418" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,418 122,412 125,408 129,408 132,412 132,418" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="418" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,418 144,412 147,408 151,408 154,412 154,418" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="418" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,418 166,412 169,408 173,408 176,412 176,418" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="418" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,418 188,412 191,408 195,408 198,412 198,418" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="468" text-anchor="start" font-size="16" fill="#212121">Cendana</text>
+<ellipse cx="105" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,466 100,460 103,456 107,456 110,460 110,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,466 122,460 125,456 129,456 132,460 132,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,466 144,460 147,456 151,456 154,460 154,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,466 166,460 169,456 173,456 176,460 176,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,466 188,460 191,456 195,456 198,460 198,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="210,466 210,460 213,456 217,456 220,460 220,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="232,466 232,460 235,456 239,456 242,460 242,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="259" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="254,466 254,460 257,456 261,456 264,460 264,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="281" cy="466" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="276,466 276,460 279,456 283,456 286,460 286,466" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="516" text-anchor="start" font-size="16" fill="#212121">Pelita</text>
+<ellipse cx="105" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,514 100,508 103,504 107,504 110,508 110,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,514 122,508 125,504 129,504 132,508 132,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,514 144,508 147,504 151,504 154,508 154,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,514 166,508 169,504 173,504 176,508 176,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,514 188,508 191,504 195,504 198,508 198,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="514" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="210,514 210,508 213,504 217,504 220,508 220,514" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="564" text-anchor="start" font-size="16" fill="#212121">Bakti</text>
+<ellipse cx="105" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,562 100,556 103,552 107,552 110,556 110,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,562 122,556 125,552 129,552 132,556 132,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,562 144,556 147,552 151,552 154,556 154,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,562 166,556 169,552 173,552 176,556 176,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,562 188,556 191,552 195,552 198,556 198,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="210,562 210,556 213,552 217,552 220,556 220,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="232,562 232,556 235,552 239,552 242,556 242,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="259" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="254,562 254,556 257,552 261,552 264,556 264,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="281" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="276,562 276,556 279,552 283,552 286,556 286,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="303" cy="562" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="298,562 298,556 301,552 305,552 308,556 308,562" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="612" text-anchor="start" font-size="16" fill="#212121">Kartini</text>
+<ellipse cx="105" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,610 100,604 103,600 107,600 110,604 110,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,610 122,604 125,600 129,600 132,604 132,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,610 144,604 147,600 151,600 154,604 154,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,610 166,604 169,600 173,600 176,604 176,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,610 188,604 191,600 195,600 198,604 198,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="210,610 210,604 213,600 217,600 220,604 220,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="610" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="232,610 232,604 235,600 239,600 242,604 242,610" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="12" y="660" text-anchor="start" font-size="16" fill="#212121">Pertiwi</text>
+<ellipse cx="105" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,658 100,652 103,648 107,648 110,652 110,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="122,658 122,652 125,648 129,648 132,652 132,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="144,658 144,652 147,648 151,648 154,652 154,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="166,658 166,652 169,648 173,648 176,652 176,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="188,658 188,652 191,648 195,648 198,652 198,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="210,658 210,652 213,648 217,648 220,652 220,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="232,658 232,652 235,648 239,648 242,652 242,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="259" cy="658" rx="9" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="254,658 254,652 257,648 261,648 264,652 264,658" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<text x="160" y="700" text-anchor="middle" font-size="16" fill="#212121">1 gambar = 50 topi</text>
+</svg>

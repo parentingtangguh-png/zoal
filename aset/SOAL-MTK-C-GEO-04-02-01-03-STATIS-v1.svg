@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>SOAL-MTK-C-GEO-04-02-01-03</title>
+  <desc>Dua bangun datar. Bangun bertulisan Nina berwarna biru, dan bangun bertulisan Yuni berwarna jingga.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="220"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="4" points="32,48 132,48 132,148 32,148"/>
+  <text x="82" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Nina</text>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="4" points="238,23 278,98 238,173 198,98"/>
+  <text x="238" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Yuni</text>
+</svg>

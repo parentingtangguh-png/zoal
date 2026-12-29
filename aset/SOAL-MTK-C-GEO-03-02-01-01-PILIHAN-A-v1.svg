@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>SOAL-MTK-C-GEO-03-02-01-01</title>
+  <desc>Susunan kubus satuan berwarna biru dengan panah bertulisan depan dan samping.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="200"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="104,84 130,99 156,84 130,69"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="104,114 130,129 130,99 104,84"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="2" points="130,129 156,114 156,84 130,99"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="130,39 156,54 182,39 156,24"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="130,69 156,84 156,54 130,39"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="2" points="156,84 182,69 182,39 156,54"/>
+  <polygon fill="#BBDEFB" stroke="#212121" stroke-width="2" points="156,84 182,99 208,84 182,69"/>
+  <polygon fill="#64B5F6" stroke="#212121" stroke-width="2" points="156,114 182,129 182,99 156,84"/>
+  <polygon fill="#1E88E5" stroke="#212121" stroke-width="2" points="182,129 208,114 208,84 182,99"/>
+  <line x1="82" y1="156" x2="111" y2="140" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="122,134 113,148 105,134"/>
+  <text x="78" y="173" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">depan</text>
+  <line x1="230" y1="156" x2="200" y2="139" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="190,133 207,134 199,147"/>
+  <text x="234" y="173" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">samping</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-01-02-01-03</title>
+  <desc>Susunan kubus satuan berwarna hijau.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="108,108 129,120 129,96 108,84"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="129,48 150,60 171,48 150,36"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="108,60 129,72 150,60 129,48"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="108,84 129,96 129,72 108,60"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="129,120 150,132 150,108 129,96"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="150,60 171,72 192,60 171,48"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="192,132 213,120 213,96 192,108"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="129,72 150,84 171,72 150,60"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="129,96 150,108 150,84 129,72"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="150,132 171,144 171,120 150,108"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="171,144 192,132 192,108 171,120"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="171,72 192,84 213,72 192,60"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="192,108 213,96 213,72 192,84"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="150,84 171,96 192,84 171,72"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="150,108 171,120 171,96 150,84"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="171,120 192,108 192,84 171,96"/>
+</svg>

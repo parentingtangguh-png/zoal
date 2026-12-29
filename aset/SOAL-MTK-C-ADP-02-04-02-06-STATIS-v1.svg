@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 354" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-02-04-02-06</title>
+<desc>Piktogram berjudul "Berat Rumput untuk Pakan" dengan 6 baris: Domba, Kambing, Sapi, Kuda, Kerbau, dan Rusa. Keterangannya: 1 gambar = 5 kg.</desc>
+<rect x="0" y="0" width="320" height="354" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Berat Rumput untuk Pakan</text>
+<rect x="4" y="34" width="312" height="288" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="226" x2="316" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="274" x2="316" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="322" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="64" text-anchor="start" font-size="16" fill="#212121">Domba</text>
+<polygon points="101,54 109,54 112,65 98,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,54 131,54 134,65 120,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,54 153,54 156,65 142,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,54 175,54 178,65 164,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,54 197,54 200,65 186,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,54 219,54 222,65 208,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="112" text-anchor="start" font-size="16" fill="#212121">Kambing</text>
+<polygon points="101,102 109,102 112,113 98,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,102 131,102 134,113 120,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,102 153,102 156,113 142,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,102 175,102 178,113 164,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,102 197,102 200,113 186,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,102 219,102 222,113 208,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,102 241,102 244,113 230,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="160" text-anchor="start" font-size="16" fill="#212121">Sapi</text>
+<polygon points="101,150 109,150 112,161 98,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,150 131,150 134,161 120,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,150 153,150 156,161 142,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,150 175,150 178,161 164,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,150 197,150 200,161 186,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,150 219,150 222,161 208,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,150 241,150 244,161 230,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="255,150 263,150 266,161 252,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="277,150 285,150 288,161 274,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="281" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="299,150 307,150 310,161 296,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="303" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="208" text-anchor="start" font-size="16" fill="#212121">Kuda</text>
+<polygon points="101,198 109,198 112,209 98,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,198 131,198 134,209 120,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,198 153,198 156,209 142,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,198 175,198 178,209 164,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,198 197,198 200,209 186,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,198 219,198 222,209 208,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,198 241,198 244,209 230,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="255,198 263,198 266,209 252,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="277,198 285,198 288,209 274,209" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="281" cy="196" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="256" text-anchor="start" font-size="16" fill="#212121">Kerbau</text>
+<polygon points="101,246 109,246 112,257 98,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,246 131,246 134,257 120,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,246 153,246 156,257 142,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,246 175,246 178,257 164,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,246 197,246 200,257 186,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,246 219,246 222,257 208,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,246 241,246 244,257 230,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="255,246 263,246 266,257 252,257" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="244" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="304" text-anchor="start" font-size="16" fill="#212121">Rusa</text>
+<polygon points="101,294 109,294 112,305 98,305" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="292" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,294 131,294 134,305 120,305" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="292" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,294 153,294 156,305 142,305" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="292" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,294 175,294 178,305 164,305" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="292" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,294 197,294 200,305 186,305" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="292" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="160" y="344" text-anchor="middle" font-size="16" fill="#212121">1 gambar = 5 kg</text>
+</svg>

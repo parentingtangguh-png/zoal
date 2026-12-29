@@ -1,0 +1,121 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOAL-MTK-C-ADP-01-02-02-01</title><style>
+ *{box-sizing:border-box}body{margin:0;background:#fff;color:#212121;font-family:sans-serif}
+ main{padding:8px;max-width:496px;margin:auto;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .base{max-width:480px;margin:auto;pointer-events:none}.base svg{width:100%;height:auto;display:block}
+ button{font:inherit;color:inherit;outline:none;touch-action:pan-y pinch-zoom;cursor:pointer}
+ button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+ .sort{width:300px;display:grid;grid-template-columns:156px 128px;gap:16px;margin:12px auto}
+ .slots,.cards{display:flex;flex-direction:column;gap:8px}.slotrow{display:grid;grid-template-columns:24px 128px;gap:4px;align-items:center}
+ .slotrow span{font-size:18px}.direction{font-size:16px;margin-left:28px}
+ .slot,.card{width:128px;height:48px;border-radius:8px;font-size:18px;padding:0}
+ .slot{background:#f5f5f5;border:2px dashed #616161}.slot.filled{background:#fff;border:2px solid #212121}
+ .card{background:white;border:3px solid #1565c0;touch-action:none}.card[aria-pressed=true]{box-shadow:0 0 0 3px #212121}
+ .message{height:24px;line-height:24px}.actions{display:flex;justify-content:center;gap:8px}
+ .actions button{min-height:44px;padding:8px 18px;border:2px solid #1565c0;border-radius:8px;background:white}
+ .actions .finish{background:#1565c0;color:white}.actions .finish:focus-visible{outline-color:white}
+ </style></head><body><main><p class="sr">Gambar data berjudul "Berat Plastik Bekas (kg)" dengan 3 baris: Hadi, Nina, dan Yuni. Setiap baris berisi deretan gambar. Setiap 1 kg digambar satu kali. Alat interaktif: 3 kartu nama, yaitu Hadi, Nina, dan Yuni, dan 3 tempat bernomor 1 sampai 3 yang masih kosong. Tempat 1 untuk yang paling besar, dan tempat 3 untuk yang paling kecil.</p><p>Ketuk satu kartu, lalu ketuk tempat bernomor untuk meletakkannya. Kartu juga boleh digeser. Jika semua tempat sudah terisi, ketuk Selesai.</p><div class="base" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 188" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-01-02-02-01</title>
+<desc>Gambar data berjudul "Berat Plastik Bekas (kg)" dengan 3 baris: Hadi, Nina, dan Yuni. Setiap baris berisi deretan gambar. Setiap 1 kg digambar satu kali.</desc>
+<rect x="0" y="0" width="320" height="188" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Berat Plastik Bekas (kg)</text>
+<rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="64" text-anchor="start" font-size="16" fill="#212121">Hadi</text>
+<polygon points="101,54 109,54 112,65 98,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,54 131,54 134,65 120,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,54 153,54 156,65 142,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,54 175,54 178,65 164,65" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="52" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="112" text-anchor="start" font-size="16" fill="#212121">Nina</text>
+<polygon points="101,102 109,102 112,113 98,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,102 131,102 134,113 120,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,102 153,102 156,113 142,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,102 175,102 178,113 164,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,102 197,102 200,113 186,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,102 219,102 222,113 208,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,102 241,102 244,113 230,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="255,102 263,102 266,113 252,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="259" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="277,102 285,102 288,113 274,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="281" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="299,102 307,102 310,113 296,113" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="303" cy="100" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<text x="12" y="160" text-anchor="start" font-size="16" fill="#212121">Yuni</text>
+<polygon points="101,150 109,150 112,161 98,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="123,150 131,150 134,161 120,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="145,150 153,150 156,161 142,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="167,150 175,150 178,161 164,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="189,150 197,150 200,161 186,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="211,150 219,150 222,161 208,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<polygon points="233,150 241,150 244,161 230,161" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+<circle cx="237" cy="148" r="2" fill="#BDBDBD" stroke="#212121" stroke-width="1"/>
+</svg></div>
+ <div class="sort"><div><div class="direction">Paling besar</div><div class="slots" id="slots"></div><div class="direction">Paling kecil</div></div><div class="cards" id="cards" style="padding-top:18px"></div></div>
+ <div class="message" id="message" role="status"></div><div class="actions"><button id="reset">Ulangi</button><button class="finish" id="finish">Selesai</button></div></main><script>
+ const id="SOAL-MTK-C-ADP-01-02-02-01",data=[["K79", "Hadi"], ["K18", "Nina"], ["K52", "Yuni"]];
+ const message=document.getElementById('message'),N=data.length;
+ let slots=Array(N).fill(null),selected=null,locked=false,press=null,ghost=null;
+ const sb=[],cb=[];
+ function inside(b,x,y){let r=b.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;}
+ function bind(b,fn,drag=false){
+ b.addEventListener('pointerdown',e=>{if(locked||press||e.button!==0||!e.isPrimary)return;
+ if(document.activeElement instanceof HTMLElement)document.activeElement.blur();
+ press={b,fn,drag,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};b.setPointerCapture(e.pointerId);});
+ b.addEventListener('click',e=>{if(e.detail===0&&!locked)fn(true);});}
+ function clear(){if(ghost)ghost.remove();ghost=null;}
+ window.addEventListener('pointermove',e=>{if(!press||press.id!==e.pointerId||!press.drag)return;
+ if(!press.moved&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>6){press.moved=true;ghost=press.b.cloneNode(true);ghost.style.cssText='position:fixed;pointer-events:none;z-index:99;width:128px;height:48px;opacity:1';ghost.tabIndex=-1;ghost.setAttribute('aria-hidden','true');document.body.append(ghost);}
+ if(ghost){ghost.style.left=(e.clientX-64)+'px';ghost.style.top=(e.clientY-24)+'px';}});
+ window.addEventListener('pointerup',e=>{if(!press||press.id!==e.pointerId)return;const p=press;press=null;
+ if(p.moved){let i=sb.findIndex(b=>inside(b,e.clientX,e.clientY));if(i>=0)place(i,cb.indexOf(p.b),false);else if(inside(p.b,e.clientX,e.clientY))p.fn(false);}
+ else if(inside(p.b,e.clientX,e.clientY))p.fn(false);clear();});
+ window.addEventListener('pointercancel',e=>{if(press&&press.id===e.pointerId){press=null;clear();}});
+ function render(){sb.forEach((b,i)=>{const v=slots[i];b.textContent=v===null?'':data[v][1];b.classList.toggle('filled',v!==null);b.setAttribute('aria-label','Tempat '+(i+1)+(v===null?' kosong':' berisi '+data[v][1]));});
+ cb.forEach((b,i)=>{let used=slots.includes(i);b.style.visibility=used?'hidden':'visible';b.tabIndex=used?-1:0;b.setAttribute('aria-label','Kartu '+data[i][1]);b.setAttribute('aria-pressed',String(selected===i));});}
+ function place(i,v,k){slots[i]=v;selected=null;message.textContent='';render();if(k)sb[i].focus();}
+ for(let i=0;i<N;i++){const r=document.createElement('div');r.className='slotrow';const num=document.createElement('span');num.textContent=i+1;r.append(num);
+ const b=document.createElement('button');b.className='slot';r.append(b);document.getElementById('slots').append(r);sb.push(b);
+ bind(b,k=>{if(locked)return;if(selected!==null)place(i,selected,k);else if(slots[i]!==null){slots[i]=null;message.textContent='';render();if(k)b.focus();}});}
+ for(let i=0;i<N;i++){const wrap=document.createElement('div');wrap.style.height='48px';const b=document.createElement('button');b.className='card';b.textContent=data[i][1];wrap.append(b);document.getElementById('cards').append(wrap);cb.push(b);
+ bind(b,()=>{if(locked)return;selected=selected===i?null:i;render();},true);}
+ bind(document.getElementById('reset'),()=>{if(locked)return;slots.fill(null);selected=null;message.textContent='';render();});
+ bind(document.getElementById('finish'),()=>{if(locked)return;if(slots.includes(null)){message.textContent='Jawabanmu belum diisi.';return;}
+ locked=true;window.parent.postMessage({jenis:'jawaban_soal',id_soal:id,versi:1,jawaban:slots.map(v=>data[v][0])},'*');
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-disabled','true'));});
+ render();
+ </script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-ADP-01-02-02-01",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

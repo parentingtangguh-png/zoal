@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOAL-MTK-C-PGK-04-02-01-04</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:8px;background:#fff;color:#212121;font:16px sans-serif}
+main{max-width:480px;margin:auto}
+p{margin:0 0 8px}
+.sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#bidang{display:block;width:100%;height:auto;border:1px solid #757575;background:#fff;overflow:hidden;touch-action:pan-y pinch-zoom}
+#busur{touch-action:none;cursor:grab;outline:none}
+#busur:focus-visible .body{stroke:#212121;stroke-width:2;stroke-dasharray:5 4}
+.row{display:flex;justify-content:center;gap:8px;margin-top:8px}
+button{border:3px solid #1565c0;border-radius:8px;background:#fff;color:#212121;font:16px sans-serif;height:48px;width:144px;max-width:calc((100% - 8px)/2);padding:0;touch-action:manipulation}
+.move{width:56px;flex:0 1 56px;min-width:44px}
+button:focus{outline:none}button:focus-visible{outline:2px dashed #212121;outline-offset:2px}
+</style></head><body><main>
+<p class="sr">Sebuah segi lima. Salah satu sudutnya diberi tanda dan huruf A. Satu busur derajat dapat digeser dan diputar di atas gambar itu.</p>
+<p>Geser dan putar busur untuk mengukur sudutnya. Lalu ketik satu bilangan pada kotak jawaban.</p>
+<svg id="bidang" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460">
+<g aria-hidden="true"><svg x="0" y="0" width="360" height="270" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270"><title>SOAL-MTK-C-PGK-04-02-01-04</title><desc>Sebuah segi lima. Salah satu sudutnya diberi tanda dan huruf A.</desc><rect x="0" y="0" width="360" height="270" fill="#FFFFFF" /><polygon points="110,230 280,230 320,120 200,30 69,77" fill="#FFE0B2" stroke="#212121" stroke-width="4" /><polygon points="110,230 144,230 143,222 140,215 136,208 131,203 124,199 117,197 109,196 101,197" fill="#FB8C00" stroke="#212121" stroke-width="2" /><text x="92" y="254" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#212121">A</text></svg></g>
+<g id="busur" tabindex="0" role="application" aria-label="Busur derajat, geser dengan tombol panah" transform="translate(180 434) rotate(0)">
+<path class="body" d="M -146 0 A 146 146 0 0 1 146 0 L 146 18 L -146 18 Z" fill="#90CAF9" fill-opacity="0.4" stroke="#212121" stroke-width="2"/>
+<line x1="146" y1="0" x2="136" y2="0" stroke="#212121" stroke-width="2"/>
+<line x1="145.444" y1="-12.725" x2="139.467" y2="-12.202" stroke="#212121" stroke-width="1.5"/>
+<line x1="143.782" y1="-25.353" x2="133.934" y2="-23.616" stroke="#212121" stroke-width="2"/>
+<line x1="141.025" y1="-37.788" x2="135.23" y2="-36.235" stroke="#212121" stroke-width="1.5"/>
+<line x1="137.195" y1="-49.935" x2="127.798" y2="-46.515" stroke="#212121" stroke-width="2"/>
+<line x1="132.321" y1="-61.702" x2="126.883" y2="-59.167" stroke="#212121" stroke-width="1.5"/>
+<line x1="126.44" y1="-73" x2="117.779" y2="-68" stroke="#212121" stroke-width="2"/>
+<line x1="119.596" y1="-83.742" x2="114.681" y2="-80.301" stroke="#212121" stroke-width="1.5"/>
+<line x1="111.842" y1="-93.847" x2="104.182" y2="-87.419" stroke="#212121" stroke-width="2"/>
+<line x1="103.238" y1="-103.238" x2="98.995" y2="-98.995" stroke="#212121" stroke-width="1.5"/>
+<line x1="93.847" y1="-111.842" x2="87.419" y2="-104.182" stroke="#212121" stroke-width="2"/>
+<line x1="83.742" y1="-119.596" x2="80.301" y2="-114.681" stroke="#212121" stroke-width="1.5"/>
+<line x1="73" y1="-126.44" x2="68" y2="-117.779" stroke="#212121" stroke-width="2"/>
+<line x1="61.702" y1="-132.321" x2="59.167" y2="-126.883" stroke="#212121" stroke-width="1.5"/>
+<line x1="49.935" y1="-137.195" x2="46.515" y2="-127.798" stroke="#212121" stroke-width="2"/>
+<line x1="37.788" y1="-141.025" x2="36.235" y2="-135.23" stroke="#212121" stroke-width="1.5"/>
+<line x1="25.353" y1="-143.782" x2="23.616" y2="-133.934" stroke="#212121" stroke-width="2"/>
+<line x1="12.725" y1="-145.444" x2="12.202" y2="-139.467" stroke="#212121" stroke-width="1.5"/>
+<line x1="0" y1="-146" x2="0" y2="-136" stroke="#212121" stroke-width="2"/>
+<line x1="-12.725" y1="-145.444" x2="-12.202" y2="-139.467" stroke="#212121" stroke-width="1.5"/>
+<line x1="-25.353" y1="-143.782" x2="-23.616" y2="-133.934" stroke="#212121" stroke-width="2"/>
+<line x1="-37.788" y1="-141.025" x2="-36.235" y2="-135.23" stroke="#212121" stroke-width="1.5"/>
+<line x1="-49.935" y1="-137.195" x2="-46.515" y2="-127.798" stroke="#212121" stroke-width="2"/>
+<line x1="-61.702" y1="-132.321" x2="-59.167" y2="-126.883" stroke="#212121" stroke-width="1.5"/>
+<line x1="-73" y1="-126.44" x2="-68" y2="-117.779" stroke="#212121" stroke-width="2"/>
+<line x1="-83.742" y1="-119.596" x2="-80.301" y2="-114.681" stroke="#212121" stroke-width="1.5"/>
+<line x1="-93.847" y1="-111.842" x2="-87.419" y2="-104.182" stroke="#212121" stroke-width="2"/>
+<line x1="-103.238" y1="-103.238" x2="-98.995" y2="-98.995" stroke="#212121" stroke-width="1.5"/>
+<line x1="-111.842" y1="-93.847" x2="-104.182" y2="-87.419" stroke="#212121" stroke-width="2"/>
+<line x1="-119.596" y1="-83.742" x2="-114.681" y2="-80.301" stroke="#212121" stroke-width="1.5"/>
+<line x1="-126.44" y1="-73" x2="-117.779" y2="-68" stroke="#212121" stroke-width="2"/>
+<line x1="-132.321" y1="-61.702" x2="-126.883" y2="-59.167" stroke="#212121" stroke-width="1.5"/>
+<line x1="-137.195" y1="-49.935" x2="-127.798" y2="-46.515" stroke="#212121" stroke-width="2"/>
+<line x1="-141.025" y1="-37.788" x2="-135.23" y2="-36.235" stroke="#212121" stroke-width="1.5"/>
+<line x1="-143.782" y1="-25.353" x2="-133.934" y2="-23.616" stroke="#212121" stroke-width="2"/>
+<line x1="-145.444" y1="-12.725" x2="-139.467" y2="-12.202" stroke="#212121" stroke-width="1.5"/>
+<line x1="-146" y1="0" x2="-136" y2="0" stroke="#212121" stroke-width="2"/>
+<line x1="-146" y1="0" x2="146" y2="0" stroke="#1565C0" stroke-width="2"/>
+<text x="128" y="0" transform="rotate(90 128 0)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">0</text>
+<text x="126.055" y="-22.227" transform="rotate(80 126.055 -22.227)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">10</text>
+<text x="120.281" y="-43.779" transform="rotate(70 120.281 -43.779)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">20</text>
+<text x="110.851" y="-64" transform="rotate(60 110.851 -64)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">30</text>
+<text x="98.054" y="-82.277" transform="rotate(50 98.054 -82.277)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">40</text>
+<text x="82.277" y="-98.054" transform="rotate(40 82.277 -98.054)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">50</text>
+<text x="64" y="-110.851" transform="rotate(30 64 -110.851)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">60</text>
+<text x="43.779" y="-120.281" transform="rotate(20 43.779 -120.281)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">70</text>
+<text x="22.227" y="-126.055" transform="rotate(10 22.227 -126.055)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">80</text>
+<text x="0" y="-128" transform="rotate(0 0 -128)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">90</text>
+<text x="-22.227" y="-126.055" transform="rotate(-10 -22.227 -126.055)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">100</text>
+<text x="-43.779" y="-120.281" transform="rotate(-20 -43.779 -120.281)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">110</text>
+<text x="-64" y="-110.851" transform="rotate(-30 -64 -110.851)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">120</text>
+<text x="-82.277" y="-98.054" transform="rotate(-40 -82.277 -98.054)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">130</text>
+<text x="-98.054" y="-82.277" transform="rotate(-50 -98.054 -82.277)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">140</text>
+<text x="-110.851" y="-64" transform="rotate(-60 -110.851 -64)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">150</text>
+<text x="-120.281" y="-43.779" transform="rotate(-70 -120.281 -43.779)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">160</text>
+<text x="-126.055" y="-22.227" transform="rotate(-80 -126.055 -22.227)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">170</text>
+<text x="-128" y="0" transform="rotate(-90 -128 0)" text-anchor="middle" dominant-baseline="central" font-family="sans-serif" font-size="11" font-weight="bold" fill="#212121" stroke="white" stroke-width="3" stroke-linejoin="round" paint-order="stroke">180</text>
+<g fill="none" stroke="#C62828" stroke-width="1.5"><circle cx="0" cy="0" r="7"/><line x1="-7" y1="0" x2="7" y2="0"/><line x1="0" y1="-7" x2="0" y2="7"/></g>
+</g></svg>
+<div class="row"><button id="left">Putar ke kiri</button><button id="right">Putar ke kanan</button></div>
+<div class="row"><button class="move" id="m0" aria-label="Geser busur ke kiri"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><polygon points="20,0 0,10 20,20" fill="#212121"/></svg></button><button class="move" id="m1" aria-label="Geser busur ke atas"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><polygon points="0,20 10,0 20,20" fill="#212121"/></svg></button><button class="move" id="m2" aria-label="Geser busur ke bawah"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><polygon points="0,0 10,20 20,0" fill="#212121"/></svg></button><button class="move" id="m3" aria-label="Geser busur ke kanan"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><polygon points="0,0 20,10 0,20" fill="#212121"/></svg></button></div>
+<div class="row"><button id="reset">Ulangi</button></div>
+</main><script>
+const field=document.getElementById('bidang'), tool=document.getElementById('busur');
+const H=460, initialY=434;
+let x=180,y=initialY,angle=0,selected=false,gesture=null;
+function render(){
+ tool.setAttribute('transform','translate('+x+' '+y+') rotate('+angle+')');
+ tool.querySelector('.body').setAttribute('stroke-width',selected?'5':'2');
+}
+function bound(v,a,b){return Math.max(a,Math.min(b,Math.round(v)))}
+function position(a,b){x=bound(a,0,360);y=bound(b,0,H);render()}
+function local(e){
+ const p=field.createSVGPoint();p.x=e.clientX;p.y=e.clientY;
+ return p.matrixTransform(field.getScreenCTM().inverse());
+}
+document.addEventListener('pointerdown',()=>{
+ const active=document.activeElement;
+ if(active===tool||active?.matches('button'))active.blur();
+},true);
+tool.addEventListener('touchstart',e=>e.preventDefault(),{passive:false});
+field.addEventListener('pointerdown',e=>{
+ if(gesture||!e.isPrimary||e.button!==0)return;
+ const on=tool.contains(e.target);
+ if(!on&&!selected)return;
+ if(on)e.preventDefault();
+ const p=local(e);
+ gesture={id:e.pointerId,cx:e.clientX,cy:e.clientY,px:p.x,py:p.y,x,y,on,selected,drag:false};
+ field.setPointerCapture(e.pointerId);
+});
+function track(e){
+ const g=gesture;if(!g||g.id!==e.pointerId)return;
+ if(!g.drag&&Math.hypot(e.clientX-g.cx,e.clientY-g.cy)>=6){g.drag=true;selected=false;render()}
+ if(g.drag&&g.on){const p=local(e);position(g.x+p.x-g.px,g.y+p.y-g.py)}
+}
+field.addEventListener('pointermove',track);
+field.addEventListener('pointerup',e=>{
+ const g=gesture;if(!g||g.id!==e.pointerId)return;
+ track(e);
+ if(!g.drag){
+  if(g.selected){const p=local(e);selected=false;position(p.x,p.y)}
+  else if(g.on){selected=true;render()}
+ }
+ gesture=null;
+});
+function cancel(e){
+ if(!gesture||gesture.id!==e.pointerId)return;
+ const g=gesture;gesture=null;x=g.x;y=g.y;selected=g.selected;render();
+}
+field.addEventListener('pointercancel',cancel);
+field.addEventListener('lostpointercapture',cancel);
+function move(dx,dy){selected=false;position(x+dx,y+dy)}
+document.getElementById('left').onclick=()=>{selected=false;angle-=5;render()};
+document.getElementById('right').onclick=()=>{selected=false;angle+=5;render()};
+const directions=[[-2,0],[0,-2],[0,2],[2,0]];
+directions.forEach((d,i)=>document.getElementById('m'+i).onclick=()=>move(...d));
+tool.addEventListener('keydown',e=>{
+ const d={ArrowLeft:directions[0],ArrowUp:directions[1],ArrowDown:directions[2],ArrowRight:directions[3]}[e.key];
+ if(d){e.preventDefault();move(...d)}
+});
+document.getElementById('reset').onclick=()=>{gesture=null;x=180;y=initialY;angle=0;selected=false;render()};
+</script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-PGK-04-02-01-04",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

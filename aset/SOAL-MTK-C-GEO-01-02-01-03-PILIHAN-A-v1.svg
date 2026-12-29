@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-01-02-01-03</title>
+  <desc>Susunan kubus satuan berwarna hijau.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="108,102 129,114 129,90 108,78"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="129,42 150,54 171,42 150,30"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="108,54 129,66 150,54 129,42"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="108,78 129,90 129,66 108,54"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="129,114 150,126 150,102 129,90"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="150,54 171,66 192,54 171,42"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="192,126 213,114 213,90 192,102"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="129,66 150,78 171,66 150,54"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="129,90 150,102 150,78 129,66"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="150,102 171,90 171,66 150,78"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="150,102 171,114 192,102 171,90"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="171,138 192,126 192,102 171,114"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="171,66 192,78 213,66 192,54"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="171,90 192,102 192,78 171,66"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="192,102 213,90 213,66 192,78"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="129,114 150,126 171,114 150,102"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="129,138 150,150 150,126 129,114"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="150,150 171,138 171,114 150,126"/>
+</svg>

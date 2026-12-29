@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-03-01-01-03</title>
+  <desc>Bentuk dari petak persegi berwarna jingga.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="109" y="39" width="34" height="34"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="109" y="73" width="34" height="34"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="143" y="73" width="34" height="34"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="109" y="107" width="34" height="34"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="143" y="107" width="34" height="34"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="2" x="177" y="107" width="34" height="34"/>
+</svg>

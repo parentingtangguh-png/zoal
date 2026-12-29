@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-01-02-01-03</title>
+  <desc>Susunan kubus satuan berwarna hijau.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="97,102 118,114 118,90 97,78"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="118,42 139,54 160,42 139,30"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="97,54 118,66 139,54 118,42"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="97,78 118,90 118,66 97,54"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="118,90 139,78 139,54 118,66"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="118,90 139,102 160,90 139,78"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="118,114 139,126 139,102 118,90"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="139,54 160,66 181,54 160,42"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="139,78 160,90 160,66 139,54"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="139,102 160,114 181,102 160,90"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="139,126 160,138 160,114 139,102"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="160,66 181,78 202,66 181,54"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="160,90 181,102 181,78 160,66"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="181,102 202,90 202,66 181,78"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="181,102 202,114 223,102 202,90"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="202,138 223,126 223,102 202,114"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="160,114 181,126 202,114 181,102"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="160,138 181,150 181,126 160,114"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="181,150 202,138 202,114 181,126"/>
+</svg>

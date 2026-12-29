@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <title>SOAL-MTK-C-GEO-03-02-01-03</title>
+  <desc>Susunan kubus satuan berwarna hijau dengan panah bertulisan depan dan samping.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="240"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="111,89 137,104 163,89 137,74"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="85,104 111,119 137,104 111,89"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="85,134 111,149 111,119 85,104"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="111,119 137,134 163,119 137,104"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="111,149 137,164 137,134 111,119"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="137,104 163,119 163,89 137,74"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="163,119 189,104 189,74 163,89"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="163,119 189,134 215,119 189,104"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="189,164 215,149 215,119 189,134"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="137,44 163,59 189,44 163,29"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="137,74 163,89 163,59 137,44"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="163,89 189,74 189,44 163,59"/>
+  <polygon fill="#DCEDC8" stroke="#212121" stroke-width="2" points="137,134 163,149 189,134 163,119"/>
+  <polygon fill="#81C784" stroke="#212121" stroke-width="2" points="137,164 163,179 163,149 137,134"/>
+  <polygon fill="#43A047" stroke="#212121" stroke-width="2" points="163,179 189,164 189,134 163,149"/>
+  <line x1="76" y1="184" x2="106" y2="167" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="116,161 107,175 99,162"/>
+  <text x="72" y="201" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">depan</text>
+  <line x1="237" y1="191" x2="207" y2="174" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="197,168 214,169 206,182"/>
+  <text x="241" y="208" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">samping</text>
+</svg>

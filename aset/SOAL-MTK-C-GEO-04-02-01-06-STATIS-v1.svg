@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>SOAL-MTK-C-GEO-04-02-01-06</title>
+  <desc>Dua bangun datar. Bangun bertulisan Tini berwarna biru muda, dan bangun bertulisan Bayu berwarna hijau muda.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="220"/>
+  <polygon fill="#90CAF9" stroke="#212121" stroke-width="4" points="82,23 122,98 82,173 42,98"/>
+  <text x="82" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Tini</text>
+  <polygon fill="#C5E1A5" stroke="#212121" stroke-width="4" points="208,68 308,68 268,128 168,128"/>
+  <text x="238" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Bayu</text>
+</svg>

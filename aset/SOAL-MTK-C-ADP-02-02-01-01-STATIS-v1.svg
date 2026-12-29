@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 188" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-02-02-01-01</title>
+<desc>Gambar data berjudul "Lama Bermain di Taman (jam)" dengan 3 baris: Rani, Bayu, dan Sari. Setiap baris berisi deretan gambar. Setiap 1 jam digambar satu kali.</desc>
+<rect x="0" y="0" width="320" height="188" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Lama Bermain di Taman (jam)</text>
+<rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="64" text-anchor="start" font-size="16" fill="#212121">Rani</text>
+<circle cx="112" cy="58" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="112" y1="58" x2="112" y2="50" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="112" y1="58" x2="118" y2="61" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="148" cy="58" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="148" y1="58" x2="148" y2="50" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="148" y1="58" x2="154" y2="61" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="12" y="112" text-anchor="start" font-size="16" fill="#212121">Bayu</text>
+<circle cx="112" cy="106" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="112" y1="106" x2="112" y2="98" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="112" y1="106" x2="118" y2="109" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="148" cy="106" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="148" y1="106" x2="148" y2="98" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="148" y1="106" x2="154" y2="109" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="184" cy="106" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="184" y1="106" x2="184" y2="98" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="184" y1="106" x2="190" y2="109" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="220" cy="106" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="220" y1="106" x2="220" y2="98" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="106" x2="226" y2="109" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="256" cy="106" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="256" y1="106" x2="256" y2="98" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="256" y1="106" x2="262" y2="109" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="12" y="160" text-anchor="start" font-size="16" fill="#212121">Sari</text>
+<circle cx="112" cy="154" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="112" y1="154" x2="112" y2="146" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="112" y1="154" x2="118" y2="157" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="148" cy="154" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="148" y1="154" x2="148" y2="146" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="148" y1="154" x2="154" y2="157" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="184" cy="154" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="184" y1="154" x2="184" y2="146" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="184" y1="154" x2="190" y2="157" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<circle cx="220" cy="154" r="13" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="220" y1="154" x2="220" y2="146" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="154" x2="226" y2="157" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+</svg>

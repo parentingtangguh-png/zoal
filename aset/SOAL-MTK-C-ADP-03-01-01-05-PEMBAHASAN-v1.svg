@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 542" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-01-01-05</title>
+<desc>Bagian atas: Diagram batang berjudul "Hiasan di Aula" dengan 5 batang: Balon, Bunga, Daun, Ikan, dan Bola. Sumbu tegaknya "Banyak hiasan", dengan skala dari 0 sampai 10. Jarak antara dua garis skala bernilai 2. Bagian bawah, jawaban yang benar: gambar data berjudul "Hiasan di Aula" yang sudah terisi, yaitu Balon 9 gambar, Bunga 6 gambar, Daun 10 gambar, Ikan 7 gambar, dan Bola 8 gambar.</desc>
+<rect x="0" y="0" width="320" height="542" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="226" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Hiasan di Aula</text>
+<text x="8" y="45" text-anchor="start" font-size="13" fill="#212121">Banyak hiasan</text>
+<line x1="42" y1="156" x2="314" y2="156" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="132" x2="314" y2="132" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="108" x2="314" y2="108" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="84" x2="314" y2="84" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="60" x2="314" y2="60" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<text x="21" y="184" text-anchor="middle" font-size="12" fill="#212121">0</text>
+<text x="21" y="160" text-anchor="middle" font-size="12" fill="#212121">2</text>
+<text x="21" y="136" text-anchor="middle" font-size="12" fill="#212121">4</text>
+<text x="21" y="112" text-anchor="middle" font-size="12" fill="#212121">6</text>
+<text x="21" y="88" text-anchor="middle" font-size="12" fill="#212121">8</text>
+<text x="21" y="64" text-anchor="middle" font-size="12" fill="#212121">10</text>
+<rect x="55" y="72" width="32" height="108" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="109" y="108" width="32" height="72" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="163" y="60" width="32" height="120" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="217" y="96" width="32" height="84" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="271" y="84" width="32" height="96" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<line x1="42" y1="56" x2="42" y2="180" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="42" y1="180" x2="314" y2="180" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="71" y="198" text-anchor="middle" font-size="12" fill="#212121">Balon</text>
+<text x="125" y="198" text-anchor="middle" font-size="12" fill="#212121">Bunga</text>
+<text x="179" y="198" text-anchor="middle" font-size="12" fill="#212121">Daun</text>
+<text x="233" y="198" text-anchor="middle" font-size="12" fill="#212121">Ikan</text>
+<text x="287" y="198" text-anchor="middle" font-size="12" fill="#212121">Bola</text>
+<text x="178" y="218" text-anchor="middle" font-size="13" fill="#212121">Hiasan</text>
+
+<text x="160" y="248" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="281" text-anchor="middle" font-size="18" fill="#212121">Hiasan di Aula</text>
+<rect x="4" y="292" width="312" height="240" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="340" x2="316" y2="340" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="388" x2="316" y2="388" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="436" x2="316" y2="436" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="484" x2="316" y2="484" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="292" x2="88" y2="532" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="322" text-anchor="start" font-size="16" fill="#212121">Balon</text>
+<line x1="105" y1="320" x2="105" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="105" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="127" y1="320" x2="127" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="127" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="149" y1="320" x2="149" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="149" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="171" y1="320" x2="171" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="171" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="193" y1="320" x2="193" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="193" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="215" y1="320" x2="215" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="215" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="237" y1="320" x2="237" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="237" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="259" y1="320" x2="259" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="259" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<line x1="281" y1="320" x2="281" y2="325" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<ellipse cx="281" cy="314" rx="5" ry="6" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<text x="12" y="370" text-anchor="start" font-size="16" fill="#212121">Bunga</text>
+<circle cx="105" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="109" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="101" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="105" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="131" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="123" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="127" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="153" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="145" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="149" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="175" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="167" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="171" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="197" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="189" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="193" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="360" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="219" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="368" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="211" cy="364" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="215" cy="364" r="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<text x="12" y="418" text-anchor="start" font-size="16" fill="#212121">Daun</text>
+<polygon points="96,412 101,408 108,408 114,412 108,416 101,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="99" y1="412" x2="111" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="118,412 123,408 130,408 136,412 130,416 123,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="121" y1="412" x2="133" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="140,412 145,408 152,408 158,412 152,416 145,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="143" y1="412" x2="155" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="162,412 167,408 174,408 180,412 174,416 167,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="165" y1="412" x2="177" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="184,412 189,408 196,408 202,412 196,416 189,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="187" y1="412" x2="199" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="206,412 211,408 218,408 224,412 218,416 211,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="209" y1="412" x2="221" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="228,412 233,408 240,408 246,412 240,416 233,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="231" y1="412" x2="243" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="250,412 255,408 262,408 268,412 262,416 255,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="253" y1="412" x2="265" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="272,412 277,408 284,408 290,412 284,416 277,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="275" y1="412" x2="287" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<polygon points="294,412 299,408 306,408 312,412 306,416 299,416" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<line x1="297" y1="412" x2="309" y2="412" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="466" text-anchor="start" font-size="16" fill="#212121">Ikan</text>
+<polygon points="108,460 114,455 114,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="103" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="100" cy="459" r="1" fill="#424242"/>
+<polygon points="130,460 136,455 136,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="125" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="122" cy="459" r="1" fill="#424242"/>
+<polygon points="152,460 158,455 158,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="147" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="144" cy="459" r="1" fill="#424242"/>
+<polygon points="174,460 180,455 180,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="169" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="166" cy="459" r="1" fill="#424242"/>
+<polygon points="196,460 202,455 202,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="191" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="188" cy="459" r="1" fill="#424242"/>
+<polygon points="218,460 224,455 224,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="213" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="210" cy="459" r="1" fill="#424242"/>
+<polygon points="240,460 246,455 246,465" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<ellipse cx="235" cy="460" rx="7" ry="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<circle cx="232" cy="459" r="1" fill="#424242"/>
+<text x="12" y="514" text-anchor="start" font-size="16" fill="#212121">Bola</text>
+<circle cx="105" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="105" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="97" y1="508" x2="113" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="127" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="127" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="119" y1="508" x2="135" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="149" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="149" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="141" y1="508" x2="157" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="171" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="171" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="163" y1="508" x2="179" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="193" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="193" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="185" y1="508" x2="201" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="215" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="207" y1="508" x2="223" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="237" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="237" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="229" y1="508" x2="245" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="259" cy="508" r="8" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<ellipse cx="259" cy="508" rx="3" ry="8" fill="none" stroke="#212121" stroke-width="1"/>
+<line x1="251" y1="508" x2="267" y2="508" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+</svg>

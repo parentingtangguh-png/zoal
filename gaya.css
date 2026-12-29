@@ -461,3 +461,26 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
   .butir-ceklis[aria-invalid="true"] { outline-color: Highlight; }
   .ceklis .pilihan-kelas label:has(input:checked) { border-color: Highlight; }
 }
+
+
+/* Isian pecahan campuran dan pecahan pada teks. */
+.isian-campuran {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--jarak-kecil);
+  align-items: center;
+  max-width: 18rem;
+}
+.isian-campuran .isian { min-width: 0; gap: .25rem; font-size: min(1rem, 6.4vw); overflow-wrap: normal; }
+.isian-campuran .bulat-campuran { display: grid; grid-template-rows: 1fr auto 1fr; grid-column: 1; grid-row: 1 / 4; align-self: stretch; align-items: end; }
+.isian-campuran .atas-campuran { grid-column: 2; grid-row: 1; }
+.isian-campuran .garis-isian-pecahan { grid-column: 2; grid-row: 2; width: 100%; }
+.isian-campuran .bawah-campuran { grid-column: 2; grid-row: 3; }
+.campuran-visual { display: inline-flex; align-items: center; gap: .15em; }
+.pecahan-campuran-teks { display: inline-flex; vertical-align: middle; align-items: center; line-height: 1.1; white-space: nowrap; }
+.baris-persen { display: flex; align-items: center; gap: var(--jarak-kecil); min-width: 0; }
+.baris-persen input { flex: 1; width: 0; }
+@media (forced-colors: active) {
+  .isian-campuran .garis-isian-pecahan, .campuran-visual .pembilang { border-color: CanvasText; }
+  .isian-campuran input[aria-invalid="true"] { border: 3px double Highlight; }
+}

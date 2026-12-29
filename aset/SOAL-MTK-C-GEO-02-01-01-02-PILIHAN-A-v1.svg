@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>SOAL-MTK-C-GEO-02-01-01-02</title>
+  <desc>Bidang datar berwarna merah dengan garis petak, diletakkan terpisah.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="200"/>
+  <rect fill="#E57373" stroke="#212121" stroke-width="3" x="62" y="55" width="90" height="90"/>
+  <line x1="92" y1="57" x2="92" y2="143" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="122" y1="57" x2="122" y2="143" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="64" y1="85" x2="150" y2="85" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="64" y1="115" x2="150" y2="115" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#E57373" stroke="#212121" stroke-width="3" x="168" y="55" width="90" height="90"/>
+  <line x1="198" y1="57" x2="198" y2="143" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="228" y1="57" x2="228" y2="143" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="85" x2="256" y2="85" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="115" x2="256" y2="115" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+</svg>

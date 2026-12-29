@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-02-01-01-06</title>
+  <desc>Sebuah kotak berwarna kuning dengan garis petak pada bidang sisinya.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="143,30 160,40 177,30 160,20"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="92,120 109,130 109,110 92,100"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="126,40 143,50 160,40 143,30"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="160,40 177,50 194,40 177,30"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="211,130 228,120 228,100 211,110"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="92,100 109,110 109,90 92,80"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="109,50 126,60 143,50 126,40"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="109,130 126,140 126,120 109,110"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="143,50 160,60 177,50 160,40"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="177,50 194,60 211,50 194,40"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="194,140 211,130 211,110 194,120"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="211,110 228,100 228,80 211,90"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="92,60 109,70 126,60 109,50"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="92,80 109,90 109,70 92,60"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="109,110 126,120 126,100 109,90"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="126,60 143,70 160,60 143,50"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="126,140 143,150 143,130 126,120"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="160,60 177,70 194,60 177,50"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="177,150 194,140 194,120 177,130"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="194,120 211,110 211,90 194,100"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="194,60 211,70 228,60 211,50"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="211,90 228,80 228,60 211,70"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="109,70 126,80 143,70 126,60"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="109,90 126,100 126,80 109,70"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="126,120 143,130 143,110 126,100"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="143,70 160,80 177,70 160,60"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="143,150 160,160 160,140 143,130"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="160,160 177,150 177,130 160,140"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="177,130 194,120 194,100 177,110"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="177,70 194,80 211,70 194,60"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="194,100 211,90 211,70 194,80"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="126,80 143,90 160,80 143,70"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="126,100 143,110 143,90 126,80"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="143,130 160,140 160,120 143,110"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="160,140 177,130 177,110 160,120"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="160,80 177,90 194,80 177,70"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="177,110 194,100 194,80 177,90"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="143,90 160,100 177,90 160,80"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="143,110 160,120 160,100 143,90"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="160,120 177,110 177,90 160,100"/>
+</svg>

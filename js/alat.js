@@ -11,6 +11,7 @@ export function buatAlat(soal, { pemuat, sinyal, terimaJawaban }) {
   const contoh = bingkai.cloneNode(false);
   const alamat = pemuat.alamatAset(soal.alat.berkas);
   const mengirim = soal.alat.mengirim_jawaban;
+  const batasi = !mengirim && soal.pilihan.length > 0;
   const tampilan = window.visualViewport;
   let status = "dimuat", tinggi = 360, percobaan = 0;
   let dihentikan = false, sudahMenjawab = false;
@@ -20,7 +21,7 @@ export function buatAlat(soal, { pemuat, sinyal, terimaJawaban }) {
   function ukuran() {
     if (!aktif()) return;
     const layar = tampilan ? tampilan.height * tampilan.scale : window.innerHeight;
-    const nilai = mengirim ? tinggi : Math.min(tinggi, Math.max(1, Math.floor(layar - 16)));
+    const nilai = batasi ? Math.min(tinggi, Math.max(1, Math.floor(layar - 16))) : tinggi;
     const ukuranBaru = `${nilai}px`;
     if (bingkai.style.height !== ukuranBaru) bingkai.style.setProperty("height", ukuranBaru);
   }
@@ -164,7 +165,7 @@ export function buatAlat(soal, { pemuat, sinyal, terimaJawaban }) {
 
   tombol.addEventListener("click", mulaiLagi);
   window.addEventListener("online", daring);
-  if (!mengirim) {
+  if (batasi) {
     window.addEventListener("resize", ukuran);
     tampilan?.addEventListener("resize", ukuran);
   }

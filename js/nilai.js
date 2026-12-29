@@ -222,8 +222,54 @@ function nilaiPecahan(kunci, jawaban) {
   return hasil(b !== 0 && (!kunci.penyebut_tetap || b === kunci.penyebut) && a * kunci.penyebut === b * kunci.pembilang);
 }
 
+
+function nilaiRupiah(kunci, jawaban) {
+  if (!punya(kunci, "kunci") || !cacah(kunci.kunci) || typeof jawaban !== "string") return TIDAK_SAH;
+  if (/rp/i.test(jawaban)) return belum("Tanda Rp sudah tersedia. Tulis angkanya saja.", ["bilangan"]);
+  return nilaiBilangan(kunci, jawaban);
+}
+
+function nilaiPetak(kunci, jawaban) {
+  if (!punya(kunci, "kunci") || !cocok(/^[A-Z][1-9][0-9]?(?![\s\S])/, kunci.kunci) || typeof jawaban !== "string") return TIDAK_SAH;
+  const isi = jawaban.replace(POLA_RUANG, "");
+  if (!isi) return belum("Isi dahulu jawabanmu.", ["petak"]);
+  const m = /^([A-Za-z])([0-9]{1,2})(?![\s\S])/.exec(isi);
+  if (!m) return belum("Tulis satu huruf, lalu angkanya, misalnya A1.", ["petak"]);
+  return hasil(m[1].toUpperCase() === kunci.kunci[0] && Number(m[2]) === Number(kunci.kunci.slice(1)));
+}
+
+function nilaiDurasi(kunci, jawaban) {
+  if (!punya(kunci, "jam", "menit") || !cacah(kunci.jam) || kunci.jam < 1 || !cacah(kunci.menit) || kunci.menit < 1 || kunci.menit > 59) return TIDAK_SAH;
+  const baca = bacaKotak(jawaban, ["jam", "menit"]);
+  if (!baca.angka) return baca;
+  const [jam, menit] = baca.angka;
+  if (menit > 59) return belum("Kotak menit hanya diisi bilangan 0 sampai 59.", ["menit"]);
+  return hasil(jam === kunci.jam && menit === kunci.menit);
+}
+
+function nilaiPecahanCampuran(kunci, jawaban) {
+  if (!punya(kunci, "bulat", "pembilang", "penyebut", "syarat") ||
+      !cacah(kunci.bulat) || !cacah(kunci.pembilang) || kunci.pembilang < 1 ||
+      !cacah(kunci.penyebut) || kunci.pembilang >= kunci.penyebut ||
+      !["senilai", "campuran", "persis"].includes(kunci.syarat) ||
+      (kunci.syarat === "campuran" && kunci.bulat < 1)) return TIDAK_SAH;
+  const nama = ["bulat", "pembilang", "penyebut"];
+  if (!punya(jawaban, ...nama) || !nama.every(k => typeof jawaban[k] === "string")) return TIDAK_SAH;
+  const isi = { ...jawaban };
+  if (kunci.syarat !== "campuran" && !isi.bulat.replace(POLA_TEPI, "")) isi.bulat = "0";
+  const kosong = nama.slice(1).filter(k => !isi[k].replace(POLA_TEPI, ""));
+  if (kunci.syarat !== "campuran" && kosong.length) return belum("Isi dahulu kotak pembilang dan penyebut.", kosong);
+  const baca = bacaKotak(isi, nama, 4);
+  if (!baca.angka) return baca;
+  const [b, p, d] = baca.angka;
+  if (d === 0) return SALAH;
+  if (kunci.syarat === "persis") return hasil(b === kunci.bulat && p === kunci.pembilang && d === kunci.penyebut);
+  if (kunci.syarat === "campuran" && (b < 1 || p >= d)) return SALAH;
+  return hasil((b * d + p) * kunci.penyebut === (kunci.bulat * kunci.penyebut + kunci.pembilang) * d);
+}
+
 function nilaiIsianGanda(kunci, jawaban) {
-  if (!punya(kunci, "kotak") || !daftar(kunci.kotak, k => punya(k, "label", "kunci") && typeof k.label === "string" && k.label.trim() && cacah(k.kunci), 2) || kunci.kotak.length > 4 || !unik(kunci.kotak.map(k => k.label))) return TIDAK_SAH;
+  if (!punya(kunci, "kotak") || !daftar(kunci.kotak, k => punya(k, "label", "kunci") && typeof k.label === "string" && k.label.trim() && cacah(k.kunci), 1) || kunci.kotak.length > 6 || !unik(kunci.kotak.map(k => k.label))) return TIDAK_SAH;
   const nama = kunci.kotak.map((_, i) => `kotak-${i+1}`);
   const baca = bacaKotak(jawaban, nama);
   return baca.angka ? hasil(samaUrutan(baca.angka, kunci.kotak.map(k => k.kunci))) : baca;
@@ -231,7 +277,7 @@ function nilaiIsianGanda(kunci, jawaban) {
 
 function nilaiSusunanNilai(kunci, jawaban) {
   const tiga = ["ratusan","puluhan","satuan"], empat = ["ribuan", ...tiga];
-  if (!punya(kunci, "nilai", "satuan", "wajib_dua_besar") || !cacah(kunci.nilai) || !Array.isArray(kunci.satuan) || !(samaUrutan(kunci.satuan,tiga) || samaUrutan(kunci.satuan,empat)) || typeof kunci.wajib_dua_besar !== "boolean") return TIDAK_SAH;
+  if (!punya(kunci, "nilai", "satuan", "wajib_dua_besar") || !cacah(kunci.nilai) || !Array.isArray(kunci.satuan) || !(samaUrutan(kunci.satuan,tiga) || samaUrutan(kunci.satuan,empat) || samaUrutan(kunci.satuan,["puluhan_ribu",...empat]) || samaUrutan(kunci.satuan,["ratusan_ribu","puluhan_ribu",...empat])) || typeof kunci.wajib_dua_besar !== "boolean") return TIDAK_SAH;
   const satuan = kunci.satuan;
   const nama = [1,2].flatMap(i => satuan.map(s => `${s}-${i}`));
   const baca = bacaKotak(jawaban, nama);
@@ -257,6 +303,10 @@ export function nilaiJawaban(soal, jawaban) {
     switch (kunci.jenis) {
       case "pilih_satu": return nilaiPilihSatu(soal, kunci, jawaban);
       case "pilih_banyak": return nilaiPilihBanyak(soal, kunci, jawaban);
+      case "rupiah": return nilaiRupiah(kunci, jawaban);
+      case "petak": return nilaiPetak(kunci, jawaban);
+      case "durasi": return nilaiDurasi(kunci, jawaban);
+      case "pecahan_campuran": return nilaiPecahanCampuran(kunci, jawaban);
       case "persen": return nilaiPersen(kunci, jawaban);
       case "desimal": return nilaiDesimal(kunci, jawaban);
       case "pecahan": return nilaiPecahan(kunci, jawaban);

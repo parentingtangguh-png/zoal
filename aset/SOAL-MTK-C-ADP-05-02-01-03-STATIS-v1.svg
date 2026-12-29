@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-05-02-01-03</title>
+<desc>Enam sisi sebuah dadu, masing-masing dengan titik yang berbeda banyaknya.</desc>
+<rect x="0" y="0" width="320" height="196" fill="#FFFFFF"/>
+<rect x="38" y="22" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="70" cy="54" r="5" fill="#424242"/>
+<rect x="128" y="22" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="142" cy="36" r="5" fill="#424242"/>
+<circle cx="178" cy="72" r="5" fill="#424242"/>
+<rect x="218" y="22" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="232" cy="36" r="5" fill="#424242"/>
+<circle cx="250" cy="54" r="5" fill="#424242"/>
+<circle cx="268" cy="72" r="5" fill="#424242"/>
+<rect x="38" y="110" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="52" cy="124" r="5" fill="#424242"/>
+<circle cx="88" cy="124" r="5" fill="#424242"/>
+<circle cx="52" cy="160" r="5" fill="#424242"/>
+<circle cx="88" cy="160" r="5" fill="#424242"/>
+<rect x="128" y="110" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="142" cy="124" r="5" fill="#424242"/>
+<circle cx="178" cy="124" r="5" fill="#424242"/>
+<circle cx="160" cy="142" r="5" fill="#424242"/>
+<circle cx="142" cy="160" r="5" fill="#424242"/>
+<circle cx="178" cy="160" r="5" fill="#424242"/>
+<rect x="218" y="110" width="64" height="64" rx="8" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="232" cy="124" r="5" fill="#424242"/>
+<circle cx="268" cy="124" r="5" fill="#424242"/>
+<circle cx="232" cy="142" r="5" fill="#424242"/>
+<circle cx="268" cy="142" r="5" fill="#424242"/>
+<circle cx="232" cy="160" r="5" fill="#424242"/>
+<circle cx="268" cy="160" r="5" fill="#424242"/>
+</svg>

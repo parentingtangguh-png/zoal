@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120">
+  <title>SOAL-MTK-C-GEO-01-02-01-04</title>
+  <desc>Tiga bangun berwarna ungu dari kubus satuan, diletakkan terpisah.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="120"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="12,30 33,42 54,30 33,18"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="12,54 33,66 33,42 12,30"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="33,42 54,54 75,42 54,30"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="33,66 54,78 54,54 33,42"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="54,54 75,66 96,54 75,42"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="54,78 75,90 75,66 54,54"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="75,66 96,78 117,66 96,54"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="75,90 96,102 96,78 75,66"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="96,102 117,90 117,66 96,78"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="160,36 181,48 202,36 181,24"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="139,48 160,60 181,48 160,36"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="139,72 160,84 160,60 139,48"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="181,48 202,60 223,48 202,36"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="202,84 223,72 223,48 202,60"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="160,60 181,72 202,60 181,48"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="160,84 181,96 181,72 160,60"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="181,96 202,84 202,60 181,72"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="245,42 266,54 287,42 266,30"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="245,66 266,78 266,54 245,42"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="266,54 287,66 308,54 287,42"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="266,78 287,90 287,66 266,54"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="287,90 308,78 308,54 287,66"/>
+</svg>

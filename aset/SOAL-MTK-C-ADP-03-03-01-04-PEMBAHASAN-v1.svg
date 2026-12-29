@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 622" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-03-01-04</title>
+<desc>Bagian atas: Tabel frekuensi berjudul "Balon yang Dilepas" dengan kolom "Acara" dan "Frekuensi". Isinya 4 baris: Pentas, Lomba, Pasar, dan Pawai. Bagian bawah, jawaban yang benar: diagram batang berjudul "Balon yang Dilepas" yang sudah terisi, yaitu Pentas 120, Lomba 180, Pasar 80, dan Pawai 200.</desc>
+<rect x="0" y="0" width="320" height="622" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="244" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Balon yang Dilepas</text>
+<rect x="4" y="34" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="34" x2="164" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="60" text-anchor="start" font-size="16" fill="#212121">Acara</text>
+<text x="240" y="60" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="101" text-anchor="start" font-size="17" fill="#212121">Pentas</text>
+<text x="240" y="101" text-anchor="middle" font-size="19" fill="#212121">120</text>
+<text x="16" y="141" text-anchor="start" font-size="17" fill="#212121">Lomba</text>
+<text x="240" y="141" text-anchor="middle" font-size="19" fill="#212121">180</text>
+<text x="16" y="181" text-anchor="start" font-size="17" fill="#212121">Pasar</text>
+<text x="240" y="181" text-anchor="middle" font-size="19" fill="#212121">80</text>
+<text x="16" y="221" text-anchor="start" font-size="17" fill="#212121">Pawai</text>
+<text x="240" y="221" text-anchor="middle" font-size="19" fill="#212121">200</text>
+
+<text x="160" y="266" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="299" text-anchor="middle" font-size="18" fill="#212121">Balon yang Dilepas</text>
+<text x="8" y="321" text-anchor="start" font-size="13" fill="#212121">Banyak balon</text>
+<line x1="42" y1="552" x2="314" y2="552" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="528" x2="314" y2="528" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="504" x2="314" y2="504" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="480" x2="314" y2="480" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="456" x2="314" y2="456" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="432" x2="314" y2="432" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="408" x2="314" y2="408" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="384" x2="314" y2="384" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="360" x2="314" y2="360" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<line x1="42" y1="336" x2="314" y2="336" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/>
+<text x="21" y="580" text-anchor="middle" font-size="12" fill="#212121">0</text>
+<text x="21" y="556" text-anchor="middle" font-size="12" fill="#212121">20</text>
+<text x="21" y="532" text-anchor="middle" font-size="12" fill="#212121">40</text>
+<text x="21" y="508" text-anchor="middle" font-size="12" fill="#212121">60</text>
+<text x="21" y="484" text-anchor="middle" font-size="12" fill="#212121">80</text>
+<text x="21" y="460" text-anchor="middle" font-size="12" fill="#212121">100</text>
+<text x="21" y="436" text-anchor="middle" font-size="12" fill="#212121">120</text>
+<text x="21" y="412" text-anchor="middle" font-size="12" fill="#212121">140</text>
+<text x="21" y="388" text-anchor="middle" font-size="12" fill="#212121">160</text>
+<text x="21" y="364" text-anchor="middle" font-size="12" fill="#212121">180</text>
+<text x="21" y="340" text-anchor="middle" font-size="12" fill="#212121">200</text>
+<rect x="57" y="432" width="40" height="144" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="124" y="360" width="40" height="216" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="191" y="480" width="40" height="96" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<rect x="258" y="336" width="40" height="240" fill="#1E88E5" stroke="#212121" stroke-width="2"/>
+<line x1="42" y1="332" x2="42" y2="576" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="42" y1="576" x2="314" y2="576" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<text x="77" y="594" text-anchor="middle" font-size="14" fill="#212121">Pentas</text>
+<text x="144" y="594" text-anchor="middle" font-size="14" fill="#212121">Lomba</text>
+<text x="211" y="594" text-anchor="middle" font-size="14" fill="#212121">Pasar</text>
+<text x="278" y="594" text-anchor="middle" font-size="14" fill="#212121">Pawai</text>
+<text x="178" y="614" text-anchor="middle" font-size="13" fill="#212121">Acara</text>
+</svg>

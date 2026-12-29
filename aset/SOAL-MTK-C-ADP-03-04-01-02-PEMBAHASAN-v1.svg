@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 446" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-04-01-02</title>
+<desc>Bagian atas: Piktogram berjudul "Telur yang Terjual" dengan 3 baris: Bu Ani, Bu Siti, dan Bu Rina. Keterangannya: 1 gambar = 100 telur. Bagian bawah, jawaban yang benar: tabel frekuensi berjudul "Telur yang Terjual" yang sudah terisi, yaitu Bu Ani 600, Bu Siti 800, dan Bu Rina 300.</desc>
+<rect x="0" y="0" width="320" height="446" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="210" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Telur yang Terjual</text>
+<rect x="4" y="34" width="312" height="144" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="55" text-anchor="start" font-size="15" fill="#212121">Bu</text>
+<text x="12" y="73" text-anchor="start" font-size="15" fill="#212121">Ani</text>
+<ellipse cx="107" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="134" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="161" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="188" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="242" cy="58" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<text x="12" y="103" text-anchor="start" font-size="15" fill="#212121">Bu</text>
+<text x="12" y="121" text-anchor="start" font-size="15" fill="#212121">Siti</text>
+<ellipse cx="107" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="134" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="161" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="188" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="215" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="242" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="269" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="296" cy="106" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<text x="12" y="151" text-anchor="start" font-size="15" fill="#212121">Bu</text>
+<text x="12" y="169" text-anchor="start" font-size="15" fill="#212121">Rina</text>
+<ellipse cx="107" cy="154" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="134" cy="154" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<ellipse cx="161" cy="154" rx="7" ry="9" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<text x="160" y="200" text-anchor="middle" font-size="16" fill="#212121">1 gambar = 100 telur</text>
+
+<text x="160" y="232" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="265" text-anchor="middle" font-size="18" fill="#212121">Telur yang Terjual</text>
+<rect x="4" y="276" width="312" height="160" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="316" x2="316" y2="316" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="356" x2="316" y2="356" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="396" x2="316" y2="396" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="276" x2="164" y2="436" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="302" text-anchor="start" font-size="16" fill="#212121">Warung</text>
+<text x="240" y="302" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="343" text-anchor="start" font-size="17" fill="#212121">Bu Ani</text>
+<text x="240" y="343" text-anchor="middle" font-size="19" fill="#212121">600</text>
+<text x="16" y="383" text-anchor="start" font-size="17" fill="#212121">Bu Siti</text>
+<text x="240" y="383" text-anchor="middle" font-size="19" fill="#212121">800</text>
+<text x="16" y="423" text-anchor="start" font-size="17" fill="#212121">Bu Rina</text>
+<text x="240" y="423" text-anchor="middle" font-size="19" fill="#212121">300</text>
+</svg>

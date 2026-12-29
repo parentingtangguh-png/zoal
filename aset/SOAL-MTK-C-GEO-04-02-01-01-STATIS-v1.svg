@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>SOAL-MTK-C-GEO-04-02-01-01</title>
+  <desc>Dua bangun datar. Bangun bertulisan Lina berwarna merah, dan bangun bertulisan Agus berwarna kuning.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="220"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="4" points="82,33 142,163 22,163"/>
+  <text x="82" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Lina</text>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="4" points="238,33 298,83 278,163 198,163 178,83"/>
+  <text x="238" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Agus</text>
+</svg>

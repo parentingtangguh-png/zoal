@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <title>SOAL-MTK-C-GEO-03-02-01-05</title>
+  <desc>Tiga bentuk dari petak persegi berwarna ungu, bertulisan depan, atas, dan samping.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="140"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="20" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="44" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="20" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="44" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="68" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="20" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="44" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="68" y="80" width="24" height="24"/>
+  <text x="56" y="128" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">depan</text>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="124" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="148" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="172" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="124" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="148" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="172" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="124" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="148" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="172" y="80" width="24" height="24"/>
+  <text x="160" y="128" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">atas</text>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="276" y="32" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="252" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="276" y="56" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="228" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="252" y="80" width="24" height="24"/>
+  <rect fill="#BA68C8" stroke="#212121" stroke-width="2" x="276" y="80" width="24" height="24"/>
+  <text x="264" y="128" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">samping</text>
+</svg>

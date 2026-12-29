@@ -1,0 +1,66 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOAL-MTK-C-ADP-03-03-02-05</title><style>
+ *{box-sizing:border-box}body{margin:0;background:white;color:#212121;font-family:sans-serif}
+ main{max-width:496px;margin:auto;padding:8px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .base{max-width:480px;margin:auto;pointer-events:none}.base svg{display:block;width:100%;height:auto}
+ button{font:inherit;color:inherit;outline:none;touch-action:pan-y pinch-zoom;cursor:pointer}
+ button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+ .message{height:24px;line-height:24px}.actions{display:flex;justify-content:center;gap:8px}
+ .actions button{min-height:44px;padding:8px 18px;border:2px solid #1565c0;border-radius:8px;background:white}
+ .actions .finish{background:#1565c0;color:white}.actions .finish:focus-visible{outline-color:white}
+ 
+ .chart{max-width:480px;margin:8px auto;pointer-events:none}.chart svg{width:100%;height:auto;display:block}
+ .groups{width:304px;max-width:100%;margin:auto;display:grid;grid-template-columns:repeat(2, minmax(0,148px));gap:8px}
+ .group{text-align:center;font-size:16px}.gb{display:flex;gap:8px}.gb button{width:70px;height:44px;border:2px solid #1565c0;border-radius:8px;background:white}
+ </style></head><body><main><p class="sr">Catatan berjudul "Panjang Layang-layang" dengan 5 baris: Agus, Beni, Hadi, Joko, dan Putra. Setiap baris berisi nama dan hasil pengukuran dalam satuan cm. Alat interaktif: diagram batang berjudul "Panjang Layang-layang" dengan sumbu tegak "Panjang (cm)", skala dari 0 sampai 100, dan 5 batang yang belum dinaikkan, yaitu Agus, Beni, Hadi, Joko, dan Putra. Setiap batang mempunyai tombol "Naik" dan "Turun".</p><p>Ketuk Naik untuk menaikkan batang. Ketuk Turun untuk menurunkannya. Jika semua batang sudah sesuai, ketuk Selesai.</p><div class="base" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 218" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-03-02-05</title>
+<desc>Catatan berjudul "Panjang Layang-layang" dengan 5 baris: Agus, Beni, Hadi, Joko, dan Putra. Setiap baris berisi nama dan hasil pengukuran dalam satuan cm.</desc>
+<rect x="0" y="0" width="320" height="218" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Panjang Layang-layang</text>
+<rect x="20" y="36" width="280" height="172" rx="8" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<text x="40" y="64" text-anchor="start" font-size="18" fill="#212121">Agus: 75 cm</text>
+<text x="40" y="96" text-anchor="start" font-size="18" fill="#212121">Beni: 60 cm</text>
+<text x="40" y="128" text-anchor="start" font-size="18" fill="#212121">Hadi: 95 cm</text>
+<text x="40" y="160" text-anchor="start" font-size="18" fill="#212121">Joko: 80 cm</text>
+<text x="40" y="192" text-anchor="start" font-size="18" fill="#212121">Putra: 65 cm</text>
+</svg></div><div class="chart" aria-hidden="true" id="chart"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 346" font-family="sans-serif"><rect x="0" y="0" width="320" height="346" fill="#FFFFFF"/><text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Panjang Layang-layang</text><text x="8" y="45" text-anchor="start" font-size="13" fill="#212121">Panjang (cm)</text><line x1="42" y1="276" x2="314" y2="276" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="252" x2="314" y2="252" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="228" x2="314" y2="228" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="204" x2="314" y2="204" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="180" x2="314" y2="180" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="156" x2="314" y2="156" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="132" x2="314" y2="132" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="108" x2="314" y2="108" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="84" x2="314" y2="84" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><line x1="42" y1="60" x2="314" y2="60" stroke="#BDBDBD" stroke-width="1" stroke-linecap="round"/><text x="21" y="304" text-anchor="middle" font-size="12" fill="#212121">0</text><text x="21" y="280" text-anchor="middle" font-size="12" fill="#212121">10</text><text x="21" y="256" text-anchor="middle" font-size="12" fill="#212121">20</text><text x="21" y="232" text-anchor="middle" font-size="12" fill="#212121">30</text><text x="21" y="208" text-anchor="middle" font-size="12" fill="#212121">40</text><text x="21" y="184" text-anchor="middle" font-size="12" fill="#212121">50</text><text x="21" y="160" text-anchor="middle" font-size="12" fill="#212121">60</text><text x="21" y="136" text-anchor="middle" font-size="12" fill="#212121">70</text><text x="21" y="112" text-anchor="middle" font-size="12" fill="#212121">80</text><text x="21" y="88" text-anchor="middle" font-size="12" fill="#212121">90</text><text x="21" y="64" text-anchor="middle" font-size="12" fill="#212121">100</text><!--bars--><line x1="42" y1="56" x2="42" y2="300" stroke="#212121" stroke-width="2" stroke-linecap="round"/><line x1="42" y1="300" x2="314" y2="300" stroke="#212121" stroke-width="2" stroke-linecap="round"/><text x="71" y="318" text-anchor="middle" font-size="12" fill="#212121">Agus</text><text x="125" y="318" text-anchor="middle" font-size="12" fill="#212121">Beni</text><text x="179" y="318" text-anchor="middle" font-size="12" fill="#212121">Hadi</text><text x="233" y="318" text-anchor="middle" font-size="12" fill="#212121">Joko</text><text x="287" y="318" text-anchor="middle" font-size="12" fill="#212121">Putra</text><text x="178" y="338" text-anchor="middle" font-size="13" fill="#212121">Nama</text></svg></div><div class="groups" id="groups"></div>
+ <div class="message" role="status" id="message"></div><div class="actions"><button id="reset">Ulangi</button><button class="finish" id="finish">Selesai</button></div></main><script>
+ const id="SOAL-MTK-C-ADP-03-03-02-05";const message=document.getElementById('message');let locked=false;
+ function send(answer){if(locked)return;locked=true;window.parent.postMessage({jenis:"jawaban_soal",id_soal:id,versi:1,jawaban:answer},"*");document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-disabled','true'));}
+ let press=null,ghost=null;
+ function inside(b,x,y){const r=b.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;}
+ function bind(b,fn,drag=false){
+ b.addEventListener('pointerdown',e=>{if(locked||press||e.button!==0||!e.isPrimary)return;if(document.activeElement instanceof HTMLButtonElement)document.activeElement.blur();press={b,fn,drag,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};b.setPointerCapture(e.pointerId);});
+ b.addEventListener('click',e=>{if(e.detail===0&&!locked)fn(true);});}
+ function move(e){if(ghost){ghost.style.left=(e.clientX-64)+'px';ghost.style.top=(e.clientY-24)+'px';}}
+ window.addEventListener('pointermove',e=>{if(!press||press.id!==e.pointerId||!press.drag)return;
+ if(!press.moved&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>6){press.moved=true;ghost=press.b.cloneNode(true);ghost.style.cssText='position:fixed;pointer-events:none;z-index:99;width:128px;height:48px;opacity:1';ghost.tabIndex=-1;ghost.setAttribute('aria-hidden','true');document.body.append(ghost);}move(e);});
+ function clear(){if(ghost)ghost.remove();ghost=null;}
+ window.addEventListener('pointerup',e=>{if(!press||press.id!==e.pointerId)return;const p=press;press=null;if(p.moved){if(window.dropCard)window.dropCard(p.b,e,inside(p.b,e.clientX,e.clientY));}else if(inside(p.b,e.clientX,e.clientY))p.fn(false);clear();});
+ window.addEventListener('pointercancel',e=>{if(press&&press.id===e.pointerId){press=null;clear();}});
+ 
+ const rows=[["K92", "Agus", "55"], ["K71", "Beni", "109"], ["K61", "Hadi", "163"], ["K28", "Joko", "217"], ["K75", "Putra", "271"]];let vals=rows.map(()=>0);const svg=document.querySelector('#chart svg'),marker=Array.from(svg.childNodes).find(n=>n.nodeType===8&&n.textContent==='bars'),bars=rows.map(()=>null);
+ function draw(){vals.forEach((t,i)=>{if(!t){if(bars[i])bars[i].remove();bars[i]=null;return;}
+ if(!bars[i]){let b=document.createElementNS('http://www.w3.org/2000/svg','rect');b.setAttribute('x',rows[i][2]);b.setAttribute('width',32);b.setAttribute('fill','#1E88E5');b.setAttribute('stroke','#212121');b.setAttribute('stroke-width',2);svg.insertBefore(b,marker);bars[i]=b;}
+ bars[i].setAttribute('y',300-12*t);bars[i].setAttribute('height',12*t);});}
+ rows.forEach(([code,label],i)=>{const g=document.createElement('div');g.className='group';const l=document.createElement('div');l.textContent=label;g.append(l);const a=document.createElement('div');a.className='gb';
+ for(const [name,d] of [['Turun',-1],['Naik',1]]){let b=document.createElement('button');b.textContent=name;b.setAttribute('aria-label',name+' '+label);bind(b,()=>{if(locked)return;let v=Math.max(0,Math.min(20,vals[i]+d));if(v!==vals[i]){vals[i]=v;if(d>0)message.textContent='';draw();}});a.append(b);}g.append(a);document.getElementById('groups').append(g);});
+ bind(document.getElementById('reset'),()=>{if(locked)return;vals.fill(0);draw();message.textContent='';});
+ bind(document.getElementById('finish'),()=>{if(locked)return;if(vals.every(v=>v===0)){message.textContent='Jawabanmu belum diisi.';return;}send(Object.fromEntries(rows.map(([c],i)=>[c,vals[i]?5*vals[i]:null])));});
+ </script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-ADP-03-03-02-05",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

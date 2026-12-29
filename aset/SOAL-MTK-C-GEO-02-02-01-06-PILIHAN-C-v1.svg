@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <title>SOAL-MTK-C-GEO-02-02-01-06</title>
+  <desc>Sebuah bangun berwarna kuning dari kubus satuan.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="140"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="118,34 139,46 160,34 139,22"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="97,46 118,58 139,46 118,34"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="97,70 118,82 118,58 97,46"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="139,46 160,58 181,46 160,34"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="118,58 139,70 160,58 139,46"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="118,82 139,94 139,70 118,58"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="160,58 181,70 202,58 181,46"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="139,70 160,82 181,70 160,58"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="139,94 160,106 160,82 139,70"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="181,70 202,82 223,70 202,58"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="202,106 223,94 223,70 202,82"/>
+  <polygon fill="#FFF9C4" stroke="#212121" stroke-width="2" points="160,82 181,94 202,82 181,70"/>
+  <polygon fill="#FDD835" stroke="#212121" stroke-width="2" points="160,106 181,118 181,94 160,82"/>
+  <polygon fill="#F9A825" stroke="#212121" stroke-width="2" points="181,118 202,106 202,82 181,94"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>SOAL-MTK-C-GEO-03-02-01-02</title>
+  <desc>Susunan kubus satuan berwarna merah dengan panah bertulisan depan dan samping.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="200"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="111,54 137,69 163,54 137,39"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="85,99 111,114 111,84 85,69"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="137,69 163,84 189,69 163,54"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="85,39 111,54 137,39 111,24"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="85,69 111,84 111,54 85,39"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="111,84 137,69 137,39 111,54"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="111,84 137,99 163,84 137,69"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="111,114 137,129 137,99 111,84"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="137,129 163,114 163,84 137,99"/>
+  <polygon fill="#FFCDD2" stroke="#212121" stroke-width="2" points="163,84 189,99 215,84 189,69"/>
+  <polygon fill="#E57373" stroke="#212121" stroke-width="2" points="163,114 189,129 189,99 163,84"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="189,129 215,114 215,84 189,99"/>
+  <line x1="76" y1="149" x2="106" y2="132" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="116,126 107,140 99,127"/>
+  <text x="72" y="166" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">depan</text>
+  <line x1="237" y1="156" x2="207" y2="139" stroke="#C62828" stroke-width="4" stroke-linecap="round"/>
+  <polygon fill="#C62828" points="197,133 214,134 206,147"/>
+  <text x="241" y="173" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">samping</text>
+</svg>

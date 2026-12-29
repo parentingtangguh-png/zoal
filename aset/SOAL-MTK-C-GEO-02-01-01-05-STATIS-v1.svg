@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>SOAL-MTK-C-GEO-02-01-01-05</title>
+  <desc>Sebuah kotak berwarna ungu dengan garis petak pada bidang sisinya.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="200"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="135,35 152,45 169,35 152,25"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="84,125 101,135 101,115 84,105"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="118,45 135,55 152,45 135,35"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="152,45 169,55 186,45 169,35"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="84,105 101,115 101,95 84,85"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="101,55 118,65 135,55 118,45"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="101,135 118,145 118,125 101,115"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="135,55 152,65 169,55 152,45"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="169,55 186,65 203,55 186,45"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="220,145 237,135 237,115 220,125"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="84,65 101,75 118,65 101,55"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="84,85 101,95 101,75 84,65"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="101,115 118,125 118,105 101,95"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="118,65 135,75 152,65 135,55"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="118,145 135,155 135,135 118,125"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="152,65 169,75 186,65 169,55"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="186,65 203,75 220,65 203,55"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="203,155 220,145 220,125 203,135"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="220,125 237,115 237,95 220,105"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="101,75 118,85 135,75 118,65"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="101,95 118,105 118,85 101,75"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="118,125 135,135 135,115 118,105"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="135,75 152,85 169,75 152,65"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="135,155 152,165 152,145 135,135"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="169,75 186,85 203,75 186,65"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="186,165 203,155 203,135 186,145"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="203,135 220,125 220,105 203,115"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="203,75 220,85 237,75 220,65"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="220,105 237,95 237,75 220,85"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="118,85 135,95 152,85 135,75"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="118,105 135,115 135,95 118,85"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="135,135 152,145 152,125 135,115"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="152,85 169,95 186,85 169,75"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="152,165 169,175 169,155 152,145"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="169,175 186,165 186,145 169,155"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="186,145 203,135 203,115 186,125"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="186,85 203,95 220,85 203,75"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="203,115 220,105 220,85 203,95"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="135,95 152,105 169,95 152,85"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="135,115 152,125 152,105 135,95"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="152,145 169,155 169,135 152,125"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="169,155 186,145 186,125 169,135"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="169,95 186,105 203,95 186,85"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="186,125 203,115 203,95 186,105"/>
+  <polygon fill="#E1BEE7" stroke="#212121" stroke-width="2" points="152,105 169,115 186,105 169,95"/>
+  <polygon fill="#BA68C8" stroke="#212121" stroke-width="2" points="152,125 169,135 169,115 152,105"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="2" points="169,135 186,125 186,105 169,115"/>
+</svg>

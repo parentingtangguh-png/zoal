@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+  <title>SOAL-MTK-C-GEO-02-02-01-01</title>
+  <desc>Susunan kubus satuan berwarna jingga.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="160"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="108,95 134,110 134,80 108,65"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="108,35 134,50 160,35 134,20"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="108,65 134,80 134,50 108,35"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="134,80 160,65 160,35 134,50"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="134,80 160,95 186,80 160,65"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="134,110 160,125 160,95 134,80"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="160,95 186,110 212,95 186,80"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="160,125 186,140 186,110 160,95"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="186,140 212,125 212,95 186,110"/>
+</svg>

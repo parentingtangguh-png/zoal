@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-03-01-01-04</title>
+<desc>Bagian atas: Tabel frekuensi berjudul "Pakaian yang Disetrika" dengan kolom "Pakaian" dan "Frekuensi". Isinya 4 baris: Baju, Celana, Rok, dan Topi. Bagian bawah, jawaban yang benar: gambar data berjudul "Pakaian yang Disetrika" yang sudah terisi, yaitu Baju 9 gambar, Celana 7 gambar, Rok 3 gambar, dan Topi 5 gambar.</desc>
+<rect x="0" y="0" width="320" height="512" fill="#FFFFFF"/>
+
+
+
+<rect x="0" y="0" width="320" height="244" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Pakaian yang Disetrika</text>
+<rect x="4" y="34" width="312" height="200" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="74" x2="316" y2="74" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="114" x2="316" y2="114" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="154" x2="316" y2="154" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="194" x2="316" y2="194" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="164" y1="34" x2="164" y2="234" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="16" y="60" text-anchor="start" font-size="16" fill="#212121">Pakaian</text>
+<text x="240" y="60" text-anchor="middle" font-size="16" fill="#212121">Frekuensi</text>
+<text x="16" y="101" text-anchor="start" font-size="17" fill="#212121">Baju</text>
+<text x="240" y="101" text-anchor="middle" font-size="19" fill="#212121">9</text>
+<text x="16" y="141" text-anchor="start" font-size="17" fill="#212121">Celana</text>
+<text x="240" y="141" text-anchor="middle" font-size="19" fill="#212121">7</text>
+<text x="16" y="181" text-anchor="start" font-size="17" fill="#212121">Rok</text>
+<text x="240" y="181" text-anchor="middle" font-size="19" fill="#212121">3</text>
+<text x="16" y="221" text-anchor="start" font-size="17" fill="#212121">Topi</text>
+<text x="240" y="221" text-anchor="middle" font-size="19" fill="#212121">5</text>
+
+<text x="160" y="266" text-anchor="middle" font-size="18" fill="#212121">Jawaban yang benar</text>
+<text x="160" y="299" text-anchor="middle" font-size="18" fill="#212121">Pakaian yang Disetrika</text>
+<rect x="4" y="310" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="358" x2="316" y2="358" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="406" x2="316" y2="406" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="454" x2="316" y2="454" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="310" x2="88" y2="502" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="340" text-anchor="start" font-size="16" fill="#212121">Baju</text>
+<polygon points="102,326 110,326 116,330 113,334 111,333 111,342 101,342 101,333 99,334 96,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="126,326 134,326 140,330 137,334 135,333 135,342 125,342 125,333 123,334 120,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="150,326 158,326 164,330 161,334 159,333 159,342 149,342 149,333 147,334 144,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="174,326 182,326 188,330 185,334 183,333 183,342 173,342 173,333 171,334 168,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="198,326 206,326 212,330 209,334 207,333 207,342 197,342 197,333 195,334 192,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="222,326 230,326 236,330 233,334 231,333 231,342 221,342 221,333 219,334 216,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="246,326 254,326 260,330 257,334 255,333 255,342 245,342 245,333 243,334 240,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="270,326 278,326 284,330 281,334 279,333 279,342 269,342 269,333 267,334 264,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<polygon points="294,326 302,326 308,330 305,334 303,333 303,342 293,342 293,333 291,334 288,330" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<text x="12" y="388" text-anchor="start" font-size="16" fill="#212121">Celana</text>
+<polygon points="100,374 112,374 113,390 108,390 106,380 104,390 99,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="124,374 136,374 137,390 132,390 130,380 128,390 123,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="148,374 160,374 161,390 156,390 154,380 152,390 147,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="172,374 184,374 185,390 180,390 178,380 176,390 171,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="196,374 208,374 209,390 204,390 202,380 200,390 195,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="220,374 232,374 233,390 228,390 226,380 224,390 219,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<polygon points="244,374 256,374 257,390 252,390 250,380 248,390 243,390" fill="#8D6E63" stroke="#212121" stroke-width="1"/>
+<text x="12" y="436" text-anchor="start" font-size="16" fill="#212121">Rok</text>
+<polygon points="102,425 110,425 115,438 97,438" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="102" y="422" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="126,425 134,425 139,438 121,438" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="126" y="422" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="150,425 158,425 163,438 145,438" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="150" y="422" width="8" height="3" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<text x="12" y="484" text-anchor="start" font-size="16" fill="#212121">Topi</text>
+<ellipse cx="106" cy="482" rx="10" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="100,482 100,476 104,472 108,472 112,476 112,482" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="130" cy="482" rx="10" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="124,482 124,476 128,472 132,472 136,476 136,482" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="154" cy="482" rx="10" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="148,482 148,476 152,472 156,472 160,476 160,482" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="178" cy="482" rx="10" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="172,482 172,476 176,472 180,472 184,476 184,482" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<ellipse cx="202" cy="482" rx="10" ry="3" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="196,482 196,476 200,472 204,472 208,476 208,482" fill="#C62828" stroke="#212121" stroke-width="1"/>
+</svg>

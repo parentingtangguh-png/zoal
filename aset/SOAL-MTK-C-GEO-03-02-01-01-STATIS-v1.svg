@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120">
+  <title>SOAL-MTK-C-GEO-03-02-01-01</title>
+  <desc>Tiga bentuk dari petak persegi berwarna biru, bertulisan depan, atas, dan samping.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="120"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="32" y="36" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="32" y="60" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="56" y="60" width="24" height="24"/>
+  <text x="56" y="108" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">depan</text>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="136" y="36" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="160" y="36" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="136" y="60" width="24" height="24"/>
+  <text x="160" y="108" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">atas</text>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="264" y="36" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="240" y="60" width="24" height="24"/>
+  <rect fill="#64B5F6" stroke="#212121" stroke-width="2" x="264" y="60" width="24" height="24"/>
+  <text x="264" y="108" font-size="18" font-family="sans-serif" text-anchor="middle" fill="#212121">samping</text>
+</svg>

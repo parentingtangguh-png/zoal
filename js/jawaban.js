@@ -2,6 +2,7 @@ import { salin, cari, isiTeks } from "./bantu.js";
 import { buatGambar } from "./gambar.js";
 
 const TEMPLAT = {
+  rupiah: "tpl-isian-rupiah", petak: "tpl-isian-petak", durasi: "tpl-isian-durasi", pecahan_campuran: "tpl-isian-pecahan-campuran",
   bilangan: "tpl-isian-bilangan", rentang: "tpl-isian-bilangan", lambang: "tpl-isian-lambang",
   operasi: "tpl-isian-operasi", puluhan_satuan: "tpl-isian-puluhan-satuan", dua_susunan: "tpl-isian-dua-susunan",
   persen: "tpl-isian-persen", desimal: "tpl-isian-desimal", pecahan: "tpl-isian-pecahan",
@@ -87,7 +88,7 @@ export function buatJawaban(wadah, soal, pilihan) {
     if (jenis === "susunan_nilai") {
       for (const i of [1, 2]) {
         const tempat = cari(unsur, "wadah", `susunan-${i}`);
-        for (const nama of soal.jawaban.satuan) tambahKotak(tempat, nama[0].toUpperCase() + nama.slice(1), `${nama}-${i}`);
+        for (const nama of soal.jawaban.satuan) tambahKotak(tempat, nama[0].toUpperCase() + nama.slice(1).replaceAll("_", " "), `${nama}-${i}`);
       }
     }
     if (jenis === "lambang" && soal.jawaban.pilihan) {
@@ -101,7 +102,7 @@ export function buatJawaban(wadah, soal, pilihan) {
     }
     const [, , fase, elemen] = soal.id.split("-");
     if (["bilangan", "rentang", "isian_ganda", "susunan_nilai"].includes(jenis)) {
-      for (const input of unsur.querySelectorAll("input")) input.maxLength = fase === "A" || elemen === "ALJ" ? 4 : 11;
+      for (const input of unsur.querySelectorAll("input")) input.maxLength = fase === "A" || (fase === "B" && elemen === "ALJ") ? 4 : 11;
     }
     wadah.append(unsur);
     for (const input of wadah.querySelectorAll("input")) input.name = input.dataset.aksi;

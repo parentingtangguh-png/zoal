@@ -57,6 +57,8 @@
           <label><input type="radio" name="kelas" value="II"> Kelas II</label>
           <label><input type="radio" name="kelas" value="III"> Kelas III</label>
           <label><input type="radio" name="kelas" value="IV"> Kelas IV</label>
+          <label><input type="radio" name="kelas" value="V"> Kelas V</label>
+          <label><input type="radio" name="kelas" value="VI"> Kelas VI</label>
         </div>
       </fieldset>
       <h2>Materi</h2>
@@ -92,6 +94,8 @@
             <option value="II">Kelas II</option>
             <option value="III">Kelas III</option>
             <option value="IV">Kelas IV</option>
+            <option value="V">Kelas V</option>
+            <option value="VI">Kelas VI</option>
           </select>
         </label>
         <label>Tingkat kesulitan
@@ -305,6 +309,29 @@
     </div>
   </template>
 
+  <template id="tpl-isian-rupiah">
+    <label class="isian"><span>Jawabanmu</span><span class="baris-persen"><span>Rp</span><input type="text" data-aksi="bilangan" inputmode="numeric" autocomplete="off" maxlength="11"></span></label>
+  </template>
+  <template id="tpl-isian-petak">
+    <label class="isian">Jawabanmu
+      <input type="text" data-aksi="petak" inputmode="text" autocomplete="off" maxlength="6" autocapitalize="characters" autocorrect="off" spellcheck="false">
+    </label>
+  </template>
+  <template id="tpl-isian-durasi">
+    <div class="isian-berpasangan">
+      <label class="isian">Jam<input type="text" data-aksi="jam" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <label class="isian">Menit<input type="text" data-aksi="menit" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+    </div>
+  </template>
+  <template id="tpl-isian-pecahan-campuran">
+    <div class="isian-campuran">
+      <label class="isian bulat-campuran">Bilangan bulat<input type="text" data-aksi="bulat" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <label class="isian atas-campuran">Pembilang<input type="text" data-aksi="pembilang" inputmode="numeric" autocomplete="off" maxlength="4"></label>
+      <span class="garis-isian-pecahan" aria-hidden="true"></span>
+      <label class="isian bawah-campuran"><input type="text" data-aksi="penyebut" inputmode="numeric" autocomplete="off" maxlength="4"><span>Penyebut</span></label>
+    </div>
+  </template>
+
   <template id="tpl-alat">
     <div class="alat">
       <p role="status" data-isi="memuat">Alat sedang dimuat...</p>
@@ -439,6 +466,9 @@
     </li>
   </template>
 
+  <template id="tpl-pecahan-campuran">
+    <span class="pecahan-campuran-teks"><span class="campuran-visual" aria-hidden="true"><span data-isi="bulat"></span><span class="pecahan-visual"><span class="pembilang" data-isi="pembilang"></span><span class="penyebut" data-isi="penyebut"></span></span></span><span class="pembaca-layar" data-isi="baca"></span></span>
+  </template>
   <template id="tpl-pecahan">
     <span class="pecahan"><span class="pecahan-visual" aria-hidden="true"><span class="pembilang" data-isi="pembilang"></span><span class="penyebut" data-isi="penyebut"></span></span><span class="pembaca-layar" data-isi="baca"></span></span>
   </template>

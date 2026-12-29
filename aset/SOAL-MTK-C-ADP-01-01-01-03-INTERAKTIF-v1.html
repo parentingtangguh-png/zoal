@@ -1,0 +1,155 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SOAL-MTK-C-ADP-01-01-01-03</title><style>
+ *{box-sizing:border-box}body{margin:0;background:#fff;color:#212121;font-family:sans-serif}
+ main{padding:8px;max-width:496px;margin:auto;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .base{max-width:480px;margin:auto;pointer-events:none}.base svg{width:100%;height:auto;display:block}
+ button{font:inherit;color:inherit;outline:none;touch-action:pan-y pinch-zoom;cursor:pointer}
+ button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+ .sort{width:300px;display:grid;grid-template-columns:156px 128px;gap:16px;margin:12px auto}
+ .slots,.cards{display:flex;flex-direction:column;gap:8px}.slotrow{display:grid;grid-template-columns:24px 128px;gap:4px;align-items:center}
+ .slotrow span{font-size:18px}.direction{font-size:16px;margin-left:28px}
+ .slot,.card{width:128px;height:48px;border-radius:8px;font-size:18px;padding:0}
+ .slot{background:#f5f5f5;border:2px dashed #616161}.slot.filled{background:#fff;border:2px solid #212121}
+ .card{background:white;border:3px solid #1565c0;touch-action:none}.card[aria-pressed=true]{box-shadow:0 0 0 3px #212121}
+ .message{height:24px;line-height:24px}.actions{display:flex;justify-content:center;gap:8px}
+ .actions button{min-height:44px;padding:8px 18px;border:2px solid #1565c0;border-radius:8px;background:white}
+ .actions .finish{background:#1565c0;color:white}.actions .finish:focus-visible{outline-color:white}
+ </style></head><body><main><p class="sr">Piktogram berjudul "Botol Bekas yang Dikumpulkan" dengan 4 baris: Kelas III, Kelas IV, Kelas V, dan Kelas VI. Keterangannya: 1 gambar = 50 botol. Alat interaktif: 4 kartu nama, yaitu Kelas III, Kelas IV, Kelas V, dan Kelas VI, dan 4 tempat bernomor 1 sampai 4 yang masih kosong. Tempat 1 untuk yang paling sedikit, dan tempat 4 untuk yang paling banyak.</p><p>Ketuk satu kartu, lalu ketuk tempat bernomor untuk meletakkannya. Kartu juga boleh digeser. Jika semua tempat sudah terisi, ketuk Selesai.</p><div class="base" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-01-01-01-03</title>
+<desc>Piktogram berjudul "Botol Bekas yang Dikumpulkan" dengan 4 baris: Kelas III, Kelas IV, Kelas V, dan Kelas VI. Keterangannya: 1 gambar = 50 botol.</desc>
+<rect x="0" y="0" width="320" height="258" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Botol Bekas yang Dikumpulkan</text>
+<rect x="4" y="34" width="312" height="192" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="55" text-anchor="start" font-size="15" fill="#212121">Kelas</text>
+<text x="12" y="73" text-anchor="start" font-size="15" fill="#212121">III</text>
+<rect x="102" y="55" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="102,55 104,52 108,52 110,55" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="104" y="48" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="126" y="55" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="126,55 128,52 132,52 134,55" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="128" y="48" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="150" y="55" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="150,55 152,52 156,52 158,55" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="152" y="48" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="174" y="55" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="174,55 176,52 180,52 182,55" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="176" y="48" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<text x="12" y="103" text-anchor="start" font-size="15" fill="#212121">Kelas</text>
+<text x="12" y="121" text-anchor="start" font-size="15" fill="#212121">IV</text>
+<rect x="102" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="102,103 104,100 108,100 110,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="104" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="126" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="126,103 128,100 132,100 134,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="128" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="150" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="150,103 152,100 156,100 158,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="152" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="174" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="174,103 176,100 180,100 182,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="176" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="198" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="198,103 200,100 204,100 206,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="200" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="222" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="222,103 224,100 228,100 230,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="224" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="246" y="103" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="246,103 248,100 252,100 254,103" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="248" y="96" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<text x="12" y="151" text-anchor="start" font-size="15" fill="#212121">Kelas</text>
+<text x="12" y="169" text-anchor="start" font-size="15" fill="#212121">V</text>
+<rect x="102" y="151" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="102,151 104,148 108,148 110,151" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="104" y="144" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="126" y="151" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="126,151 128,148 132,148 134,151" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="128" y="144" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="150" y="151" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="150,151 152,148 156,148 158,151" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="152" y="144" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<text x="12" y="199" text-anchor="start" font-size="15" fill="#212121">Kelas</text>
+<text x="12" y="217" text-anchor="start" font-size="15" fill="#212121">VI</text>
+<rect x="102" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="102,199 104,196 108,196 110,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="104" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="126" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="126,199 128,196 132,196 134,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="128" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="150" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="150,199 152,196 156,196 158,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="152" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="174" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="174,199 176,196 180,196 182,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="176" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="198" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="198,199 200,196 204,196 206,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="200" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="222" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="222,199 224,196 228,196 230,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="224" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="246" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="246,199 248,196 252,196 254,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="248" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="270" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="270,199 272,196 276,196 278,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="272" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<rect x="294" y="199" width="8" height="13" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<polygon points="294,199 296,196 300,196 302,199" fill="#90CAF9" stroke="#212121" stroke-width="1"/>
+<rect x="296" y="192" width="4" height="4" fill="#1E88E5" stroke="#212121" stroke-width="1"/>
+<text x="160" y="248" text-anchor="middle" font-size="16" fill="#212121">1 gambar = 50 botol</text>
+</svg></div>
+ <div class="sort"><div><div class="direction">Paling sedikit</div><div class="slots" id="slots"></div><div class="direction">Paling banyak</div></div><div class="cards" id="cards" style="padding-top:18px"></div></div>
+ <div class="message" id="message" role="status"></div><div class="actions"><button id="reset">Ulangi</button><button class="finish" id="finish">Selesai</button></div></main><script>
+ const id="SOAL-MTK-C-ADP-01-01-01-03",data=[["K12", "Kelas III"], ["K31", "Kelas IV"], ["K90", "Kelas V"], ["K17", "Kelas VI"]];
+ const message=document.getElementById('message'),N=data.length;
+ let slots=Array(N).fill(null),selected=null,locked=false,press=null,ghost=null;
+ const sb=[],cb=[];
+ function inside(b,x,y){let r=b.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;}
+ function bind(b,fn,drag=false){
+ b.addEventListener('pointerdown',e=>{if(locked||press||e.button!==0||!e.isPrimary)return;
+ if(document.activeElement instanceof HTMLElement)document.activeElement.blur();
+ press={b,fn,drag,id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};b.setPointerCapture(e.pointerId);});
+ b.addEventListener('click',e=>{if(e.detail===0&&!locked)fn(true);});}
+ function clear(){if(ghost)ghost.remove();ghost=null;}
+ window.addEventListener('pointermove',e=>{if(!press||press.id!==e.pointerId||!press.drag)return;
+ if(!press.moved&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>6){press.moved=true;ghost=press.b.cloneNode(true);ghost.style.cssText='position:fixed;pointer-events:none;z-index:99;width:128px;height:48px;opacity:1';ghost.tabIndex=-1;ghost.setAttribute('aria-hidden','true');document.body.append(ghost);}
+ if(ghost){ghost.style.left=(e.clientX-64)+'px';ghost.style.top=(e.clientY-24)+'px';}});
+ window.addEventListener('pointerup',e=>{if(!press||press.id!==e.pointerId)return;const p=press;press=null;
+ if(p.moved){let i=sb.findIndex(b=>inside(b,e.clientX,e.clientY));if(i>=0)place(i,cb.indexOf(p.b),false);else if(inside(p.b,e.clientX,e.clientY))p.fn(false);}
+ else if(inside(p.b,e.clientX,e.clientY))p.fn(false);clear();});
+ window.addEventListener('pointercancel',e=>{if(press&&press.id===e.pointerId){press=null;clear();}});
+ function render(){sb.forEach((b,i)=>{const v=slots[i];b.textContent=v===null?'':data[v][1];b.classList.toggle('filled',v!==null);b.setAttribute('aria-label','Tempat '+(i+1)+(v===null?' kosong':' berisi '+data[v][1]));});
+ cb.forEach((b,i)=>{let used=slots.includes(i);b.style.visibility=used?'hidden':'visible';b.tabIndex=used?-1:0;b.setAttribute('aria-label','Kartu '+data[i][1]);b.setAttribute('aria-pressed',String(selected===i));});}
+ function place(i,v,k){slots[i]=v;selected=null;message.textContent='';render();if(k)sb[i].focus();}
+ for(let i=0;i<N;i++){const r=document.createElement('div');r.className='slotrow';const num=document.createElement('span');num.textContent=i+1;r.append(num);
+ const b=document.createElement('button');b.className='slot';r.append(b);document.getElementById('slots').append(r);sb.push(b);
+ bind(b,k=>{if(locked)return;if(selected!==null)place(i,selected,k);else if(slots[i]!==null){slots[i]=null;message.textContent='';render();if(k)b.focus();}});}
+ for(let i=0;i<N;i++){const wrap=document.createElement('div');wrap.style.height='48px';const b=document.createElement('button');b.className='card';b.textContent=data[i][1];wrap.append(b);document.getElementById('cards').append(wrap);cb.push(b);
+ bind(b,()=>{if(locked)return;selected=selected===i?null:i;render();},true);}
+ bind(document.getElementById('reset'),()=>{if(locked)return;slots.fill(null);selected=null;message.textContent='';render();});
+ bind(document.getElementById('finish'),()=>{if(locked)return;if(slots.includes(null)){message.textContent='Jawabanmu belum diisi.';return;}
+ locked=true;window.parent.postMessage({jenis:'jawaban_soal',id_soal:id,versi:1,jawaban:slots.map(v=>data[v][0])},'*');
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-disabled','true'));});
+ render();
+ </script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-ADP-01-01-01-03",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

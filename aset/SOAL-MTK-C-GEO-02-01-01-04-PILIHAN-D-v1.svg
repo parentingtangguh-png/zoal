@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <title>SOAL-MTK-C-GEO-02-01-01-04</title>
+  <desc>Bidang datar berwarna jingga dengan garis petak, diletakkan terpisah.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="180"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="56" y="34" width="96" height="48"/>
+  <line x1="80" y1="36" x2="80" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="104" y1="36" x2="104" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="128" y1="36" x2="128" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="58" y1="58" x2="150" y2="58" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="168" y="34" width="96" height="48"/>
+  <line x1="192" y1="36" x2="192" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="216" y1="36" x2="216" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="240" y1="36" x2="240" y2="80" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="58" x2="262" y2="58" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="56" y="98" width="96" height="48"/>
+  <line x1="80" y1="100" x2="80" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="104" y1="100" x2="104" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="128" y1="100" x2="128" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="58" y1="122" x2="150" y2="122" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <rect fill="#FFB74D" stroke="#212121" stroke-width="3" x="168" y="98" width="96" height="48"/>
+  <line x1="192" y1="100" x2="192" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="216" y1="100" x2="216" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="240" y1="100" x2="240" y2="144" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="122" x2="262" y2="122" stroke="#616161" stroke-width="1" stroke-linecap="round"/>
+</svg>

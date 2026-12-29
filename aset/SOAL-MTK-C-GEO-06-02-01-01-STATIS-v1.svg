@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 378">
+  <title>SOAL-MTK-C-GEO-06-02-01-01</title>
+  <desc>Peta berpetak dengan kolom A sampai E dan baris 1 sampai 5. Pada peta ada gambar pohon, kolam, sumur, dan rumah. Nama setiap gambar ditulis di bawah peta.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="378"/>
+  <rect fill="#FFFFFF" stroke="#212121" stroke-width="2" x="40" y="30" width="260" height="260"/>
+  <line x1="92" y1="30" x2="92" y2="290" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="82" x2="300" y2="82" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="144" y1="30" x2="144" y2="290" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="134" x2="300" y2="134" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="196" y1="30" x2="196" y2="290" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="186" x2="300" y2="186" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="248" y1="30" x2="248" y2="290" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="40" y1="238" x2="300" y2="238" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <text x="66" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">A</text>
+  <text x="118" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">B</text>
+  <text x="170" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">C</text>
+  <text x="222" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">D</text>
+  <text x="274" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">E</text>
+  <text x="27" y="62" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">1</text>
+  <text x="27" y="114" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">2</text>
+  <text x="27" y="166" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">3</text>
+  <text x="27" y="218" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">4</text>
+  <text x="27" y="270" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">5</text>
+  <rect fill="#8D6E63" stroke="#212121" stroke-width="2" x="218" y="164" width="8" height="15"/>
+  <circle fill="#43A047" stroke="#212121" stroke-width="2" cx="222" cy="154" r="13"/>
+  <ellipse fill="#1E88E5" stroke="#212121" stroke-width="2" cx="170" cy="212" rx="19" ry="11"/>
+  <rect fill="#BDBDBD" stroke="#212121" stroke-width="2" x="105" y="110" width="27" height="17"/>
+  <line x1="107" y1="110" x2="107" y2="97" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="129" y1="110" x2="129" y2="97" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="101,98 118,89 135,98"/>
+  <rect fill="#FFE0B2" stroke="#212121" stroke-width="2" x="261" y="160" width="27" height="19"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="255,160 274,141 293,160"/>
+  <rect fill="#8D6E63" stroke="#212121" stroke-width="2" x="28" y="323" width="4" height="9"/>
+  <circle fill="#43A047" stroke="#212121" stroke-width="2" cx="30" cy="318" r="8"/>
+  <text x="50" y="327" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">pohon</text>
+  <ellipse fill="#1E88E5" stroke="#212121" stroke-width="2" cx="180" cy="321" rx="11" ry="7"/>
+  <text x="200" y="327" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">kolam</text>
+  <rect fill="#BDBDBD" stroke="#212121" stroke-width="2" x="22" y="356" width="15" height="10"/>
+  <line x1="23" y1="356" x2="23" y2="348" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <line x1="37" y1="356" x2="37" y2="348" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="20,349 30,344 40,349"/>
+  <text x="50" y="361" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">sumur</text>
+  <rect fill="#FFE0B2" stroke="#212121" stroke-width="2" x="172" y="355" width="15" height="11"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="169,355 180,344 191,355"/>
+  <text x="200" y="361" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">rumah</text>
+</svg>

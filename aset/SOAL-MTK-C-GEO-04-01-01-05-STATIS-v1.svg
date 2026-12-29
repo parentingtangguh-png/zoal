@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220">
+  <title>SOAL-MTK-C-GEO-04-01-01-05</title>
+  <desc>Dua bangun datar. Bangun bertulisan Wati berwarna ungu, dan bangun bertulisan Hadi berwarna hijau muda.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="220"/>
+  <polygon fill="#8E24AA" stroke="#212121" stroke-width="4" points="32,48 132,48 132,148 32,148"/>
+  <text x="82" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Wati</text>
+  <polygon fill="#C5E1A5" stroke="#212121" stroke-width="4" points="238,23 278,98 238,173 198,98"/>
+  <text x="238" y="208" font-size="20" font-family="sans-serif" text-anchor="middle" fill="#212121">Hadi</text>
+</svg>

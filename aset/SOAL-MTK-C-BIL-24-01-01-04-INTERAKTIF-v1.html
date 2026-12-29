@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOAL-MTK-C-BIL-24-01-01-04</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#212121;font:16px sans-serif}
+main{padding:8px;text-align:center;user-select:none;-webkit-user-select:none}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+p{margin:0 0 8px}
+#cards{display:flex;flex-direction:column;align-items:center;gap:8px}
+button{font:inherit;cursor:pointer}
+.card{width:180px;height:52px;border:3px solid #1565c0;border-radius:8px;background:white;color:#212121;font-size:28px;touch-action:none}
+button,.card{outline:none}
+.card[aria-pressed=true]{box-shadow:0 0 0 3px #212121}
+button:focus-visible{outline:2px dashed #212121;outline-offset:-5px}
+#actions{display:flex;justify-content:center;gap:8px}
+#actions button{min-height:44px;min-width:80px;border:2px solid #1565c0;border-radius:8px;padding:8px;background:#fff;color:#212121;touch-action:pan-y pinch-zoom}
+#actions #done{background:#1565c0;color:white}
+#done:focus-visible{outline-color:white}
+#message{height:24px;line-height:24px;font-size:16px;margin:0}
+.dragging{position:relative;z-index:1;pointer-events:none}
+</style></head><body><main>
+<p class="sr">Alat interaktif: 4 kartu bilangan desimal yang tersusun ke bawah. Urutan awal dari atas ke bawah: 21,5; 20,8; 21,3; dan 19,6. Tempat kartu dapat ditukar.</p>
+<p>Ketuk satu kartu, lalu ketuk kartu lain untuk menukar tempatnya. Kartu juga boleh digeser. Jika sudah urut, ketuk Selesai.</p>
+<div>Terkecil</div><div id="cards"></div><div>Terbesar</div>
+<div id="message" role="status"></div>
+<div id="actions"><button id="reset" type="button">Ulangi</button><button id="done" type="button">Selesai</button></div>
+</main><script>
+const initial=[["B85", "21,5"], ["B32", "20,8"], ["B14", "21,3"], ["B67", "19,6"]];
+let order=initial.slice(), selected=null, acted=false, locked=false, press=null;
+const container=document.getElementById('cards'), message=document.getElementById('message');
+const reset=document.getElementById('reset'), done=document.getElementById('done');
+const buttons=new Map();
+for(const [code,value] of initial){
+ const b=document.createElement('button');b.type='button';b.className='card';b.textContent=value;buttons.set(code,b);
+}
+function labels(){
+ order.forEach(([code,value],i)=>{
+ const b=buttons.get(code);
+ b.setAttribute('aria-label','Kartu '+value+', tempat '+(i+1)+' dari '+order.length);
+ b.setAttribute('aria-pressed',String(selected===code));
+ });
+}
+function render(){
+ order.forEach(([code],i)=>{
+ const b=buttons.get(code);
+ if(container.children[i]!==b) container.insertBefore(b,container.children[i]||null);
+ });
+ labels();
+}
+function swap(a,b){
+ const i=order.findIndex(x=>x[0]===a),j=order.findIndex(x=>x[0]===b);
+ if(i<0||j<0||i===j)return;
+ [order[i],order[j]]=[order[j],order[i]];selected=null;acted=true;message.textContent='';render();
+}
+function activate(b,keyboard=false){
+ if(locked)return;
+ if(b===reset){order=initial.slice();selected=null;acted=false;message.textContent='';render();return;}
+ if(b===done){
+ if(!acted){message.textContent='Jawabanmu belum diisi.';return;}
+ locked=true;
+ window.parent.postMessage({jenis:'jawaban_soal',id_soal:'SOAL-MTK-C-BIL-24-01-01-04',versi:1,jawaban:order.map(x=>x[0])},'*');
+ for(const el of [...buttons.values(),reset,done])el.disabled=true;
+ return;
+ }
+ const code=[...buttons].find(x=>x[1]===b)?.[0];
+ if(!code)return;
+ if(selected===code)selected=null;
+ else if(selected){swap(selected,code);}
+ else selected=code;
+ labels();
+ if(keyboard)b.focus();
+}
+const root=document.querySelector('main');
+function inside(el,x,y){const r=el.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom;}
+function clearPress(){
+ if(press&&press.card){press.el.style.left='';press.el.style.top='';press.el.classList.remove('dragging');}
+ press=null;
+}
+window.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0||locked)return;
+ if(document.activeElement instanceof HTMLElement)document.activeElement.blur();
+ clearPress();
+ const el=e.target.closest('button');
+ if(!el||el.disabled||!root.contains(el))return;
+ e.preventDefault();
+ press={el,id:e.pointerId,x:e.clientX,y:e.clientY,rect:el.getBoundingClientRect(),card:el.classList.contains('card')};
+ el.setPointerCapture(e.pointerId);
+});
+window.addEventListener('pointermove',e=>{
+ if(!press||press.id!==e.pointerId||!press.card)return;
+ const dx=e.clientX-press.x,dy=e.clientY-press.y;
+ press.el.classList.add('dragging');press.el.style.left=dx+'px';press.el.style.top=dy+'px';
+});
+window.addEventListener('pointerup',e=>{
+ if(!press||press.id!==e.pointerId){return;}
+ const p=press;
+ const target=p.card?[...buttons.values()].find(b=>b!==p.el&&inside(b,e.clientX,e.clientY)):null;
+ const r=p.rect; const tap=e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;
+ clearPress();
+ if(tap){activate(p.el);return;}
+ if(target){
+ const code=b=>[...buttons].find(x=>x[1]===b)[0];
+ swap(code(p.el),code(target));
+ }
+});
+window.addEventListener('pointercancel',e=>{if(press&&press.id===e.pointerId)clearPress();});
+root.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(b&&e.detail===0)activate(b,true);
+});
+render();
+</script><script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-MTK-C-BIL-24-01-01-04",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body></html>

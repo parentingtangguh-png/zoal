@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 432">
+  <title>SOAL-MTK-C-GEO-06-01-01-04</title>
+  <desc>Peta berpetak dengan kolom A sampai H dan baris 1 sampai 8. Pada peta ada gambar gua, perahu, menara, pohon, dan batu. Nama setiap gambar ditulis di bawah peta.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="432"/>
+  <rect fill="#FFFFFF" stroke="#212121" stroke-width="2" x="30" y="30" width="280" height="280"/>
+  <line x1="65" y1="30" x2="65" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="65" x2="310" y2="65" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="100" y1="30" x2="100" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="100" x2="310" y2="100" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="135" y1="30" x2="135" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="135" x2="310" y2="135" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="170" y1="30" x2="170" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="170" x2="310" y2="170" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="205" y1="30" x2="205" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="205" x2="310" y2="205" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="240" y1="30" x2="240" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="240" x2="310" y2="240" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="275" y1="30" x2="275" y2="310" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <line x1="30" y1="275" x2="310" y2="275" stroke="#757575" stroke-width="1" stroke-linecap="round"/>
+  <text x="47" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">A</text>
+  <text x="82" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">B</text>
+  <text x="117" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">C</text>
+  <text x="152" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">D</text>
+  <text x="187" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">E</text>
+  <text x="222" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">F</text>
+  <text x="257" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">G</text>
+  <text x="292" y="22" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">H</text>
+  <text x="17" y="53" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">1</text>
+  <text x="17" y="88" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">2</text>
+  <text x="17" y="123" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">3</text>
+  <text x="17" y="158" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">4</text>
+  <text x="17" y="193" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">5</text>
+  <text x="17" y="228" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">6</text>
+  <text x="17" y="263" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">7</text>
+  <text x="17" y="298" font-size="16" font-family="sans-serif" text-anchor="middle" fill="#212121">8</text>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="174,304 178,287 187,280 196,287 200,304"/>
+  <polygon fill="#424242" stroke="#212121" stroke-width="1" points="182,304 183,293 187,289 191,293 192,304"/>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="279,156 305,156 300,164 284,164"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="2" points="291,153 291,139 302,153"/>
+  <polygon fill="#BDBDBD" stroke="#212121" stroke-width="2" points="74,270 78,249 86,249 90,270"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="76,249 82,244 88,249"/>
+  <rect fill="#8D6E63" stroke="#212121" stroke-width="2" x="149" y="120" width="5" height="10"/>
+  <circle fill="#43A047" stroke="#212121" stroke-width="2" cx="152" cy="113" r="9"/>
+  <polygon fill="#BDBDBD" stroke="#212121" stroke-width="2" points="245,57 248,46 256,39 265,43 269,57"/>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="19,351 22,337 30,331 38,337 41,351"/>
+  <polygon fill="#424242" stroke="#212121" stroke-width="1" points="26,351 27,342 30,339 33,342 34,351"/>
+  <text x="50" y="347" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">gua</text>
+  <polygon fill="#8D6E63" stroke="#212121" stroke-width="2" points="169,344 191,344 187,351 173,351"/>
+  <polygon fill="#FFFFFF" stroke="#212121" stroke-width="2" points="179,342 179,330 189,342"/>
+  <text x="200" y="347" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">perahu</text>
+  <polygon fill="#BDBDBD" stroke="#212121" stroke-width="2" points="23,386 27,368 33,368 37,386"/>
+  <polygon fill="#C62828" stroke="#212121" stroke-width="2" points="24,368 30,364 36,368"/>
+  <text x="50" y="381" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">menara</text>
+  <rect fill="#8D6E63" stroke="#212121" stroke-width="2" x="178" y="377" width="4" height="9"/>
+  <circle fill="#43A047" stroke="#212121" stroke-width="2" cx="180" cy="372" r="8"/>
+  <text x="200" y="381" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">pohon</text>
+  <polygon fill="#BDBDBD" stroke="#212121" stroke-width="2" points="20,418 22,408 29,402 37,406 40,418"/>
+  <text x="50" y="415" font-size="18" font-family="sans-serif" text-anchor="start" fill="#212121">batu</text>
+</svg>

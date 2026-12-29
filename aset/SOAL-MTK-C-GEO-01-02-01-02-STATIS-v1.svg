@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140">
+  <title>SOAL-MTK-C-GEO-01-02-01-02</title>
+  <desc>Dua bangun berwarna jingga dari kubus satuan, diletakkan terpisah.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="140"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="84,40 110,55 136,40 110,25"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="58,55 84,70 110,55 84,40"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="58,85 84,100 84,70 58,55"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="110,55 136,70 162,55 136,40"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="136,100 162,85 162,55 136,70"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="84,70 110,85 136,70 110,55"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="84,100 110,115 110,85 84,70"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="110,115 136,100 136,70 110,85"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="184,48 210,63 236,48 210,33"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="184,78 210,93 210,63 184,48"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="210,63 236,78 262,63 236,48"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="210,93 236,108 236,78 210,63"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="236,108 262,93 262,63 236,78"/>
+</svg>

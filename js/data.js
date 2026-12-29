@@ -20,9 +20,9 @@ const POLA_KODE = /^[A-Z]+[0-9]+(?![\s\S])/;
 const POLA_KELOMPOK = /^K[0-9]+(?![\s\S])/;
 const POLA_GAMBAR = /^D[0-9]+(?![\s\S])/;
 const LAMBANG = ["=", "<", ">", "+", "−"];
-const JENIS_IS = ["bilangan", "lambang", "operasi", "rentang", "puluhan_satuan", "dua_susunan", "persen", "desimal", "pecahan", "isian_ganda", "susunan_nilai"];
+const JENIS_IS = ["bilangan", "lambang", "operasi", "rentang", "puluhan_satuan", "dua_susunan", "persen", "desimal", "pecahan", "isian_ganda", "susunan_nilai", "rupiah", "petak", "durasi", "pecahan_campuran"];
 const JENIS_BENTUK = { PG: "pilih_satu", PGK: "pilih_banyak", UR: "urutan", TD: "tandai", SU: "susun", TM: "kelompok", BU: "banyak" };
-const ATURAN_JENIS = { pilih_satu: "N1", pilih_banyak: "N2", bilangan: "N1", lambang: "N1", rentang: "N4", puluhan_satuan: "N3", dua_susunan: "N6", urutan: "N3", tandai: "N6", susun: "N3", kelompok: "N3", banyak: "N3", persen: "N1", desimal: "N5", pecahan: "N5", isian_ganda: "N3", susunan_nilai: "N6", rubrik: "Rubrik ceklis" };
+const ATURAN_JENIS = { pilih_satu: "N1", pilih_banyak: "N2", bilangan: "N1", lambang: "N1", rentang: "N4", puluhan_satuan: "N3", dua_susunan: "N6", urutan: "N3", tandai: "N6", susun: "N3", kelompok: "N3", banyak: "N3", persen: "N1", desimal: "N5", pecahan: "N5", rupiah: "N1", petak: "N1", durasi: "N1", isian_ganda: "N3", susunan_nilai: "N6", rubrik: "Rubrik ceklis" };
 const PESAN = {
   luring: "Sambungan internet terputus. Periksa sambungan, lalu coba lagi.",
   waktu: "Waktu memuat data habis. Coba lagi saat sambungan lebih stabil.",
@@ -213,12 +213,12 @@ function periksaJawaban(soal, bagian) {
   if (j.jenis === "rubrik") wajib(["SU", "TD"].includes(soal.bentuk) && soal.aturan === "Rubrik ceklis", bagian, "rubrik tidak sesuai bentuk");
   else wajib(soal.aturan !== "Rubrik ceklis", bagian, "aturan rubrik memerlukan jenis rubrik");
   if (j.jenis === "tandai") wajib(["N1", "N6"].includes(soal.aturan), bagian, "aturan tanda tidak sah");
-  else if (j.jenis !== "operasi") wajib(soal.aturan === ATURAN_JENIS[j.jenis], `${bagian}.aturan`, "aturan tidak sesuai jenis jawaban");
+  else if (j.jenis !== "operasi" && j.jenis !== "pecahan_campuran") wajib(soal.aturan === ATURAN_JENIS[j.jenis], `${bagian}.aturan`, "aturan tidak sesuai jenis jawaban");
   const bidang = {
     operasi: ["diterima"], rentang: ["dari", "sampai", "sebenarnya"],
     puluhan_satuan: ["puluhan", "satuan"], dua_susunan: ["diterima", "wajib_puluhan"], tandai: ["diterima"],
     isian_ganda: ["kotak"], susunan_nilai: ["nilai", "satuan", "wajib_dua_besar"], rubrik: ["butir"],
-    pecahan: ["pembilang", "penyebut", "penyebut_tetap"],
+    pecahan: ["pembilang", "penyebut", "penyebut_tetap"], pecahan_campuran: ["bulat", "pembilang", "penyebut", "syarat"], durasi: ["jam", "menit"],
   };
   lengkap(j, bidang[j.jenis] ?? ["kunci"], bagian);
   const kodePilihan = soal.pilihan.map(p => p.kode);
@@ -229,6 +229,15 @@ function periksaJawaban(soal, bagian) {
   } else if (j.jenis === "bilangan" || j.jenis === "lambang") {
     wajib(j.jenis === "bilangan" ? bilangan(j.kunci) : LAMBANG.includes(j.kunci), `${bagian}.kunci`, "bilangan atau lambang tidak sah");
     if (j.jenis === "lambang" && milik(j, "pilihan")) wajib(samaNilai(j.pilihan, ["<", ">", "="]) && j.pilihan.includes(j.kunci), bagian, "pilihan lambang tidak sah");
+  } else if (j.jenis === "rupiah" || j.jenis === "petak" || j.jenis === "durasi") {
+    wajib(soal.aturan === "N1", bagian, "aturan tidak sah");
+    if (j.jenis === "rupiah") wajib(bilangan(j.kunci), bagian, "rupiah tidak sah");
+    if (j.jenis === "petak") wajib(cocok(/^[A-Z][1-9][0-9]?(?![\s\S])/, j.kunci), bagian, "petak tidak sah");
+    if (j.jenis === "durasi") wajib(bilangan(j.jam) && j.jam >= 1 && bilangan(j.menit) && j.menit >= 1 && j.menit <= 59, bagian, "durasi tidak sah");
+  } else if (j.jenis === "pecahan_campuran") {
+    wajib(bilangan(j.bulat) && bilangan(j.pembilang) && j.pembilang >= 1 && bilangan(j.penyebut) && j.pembilang < j.penyebut &&
+      ["senilai","campuran","persis"].includes(j.syarat) && soal.aturan === (j.syarat === "persis" ? "N1" : "N5") &&
+      (j.syarat !== "campuran" || j.bulat >= 1), bagian, "pecahan campuran tidak sah");
   } else if (j.jenis === "persen") {
     wajib(bilangan(j.kunci), bagian, "persen tidak sah");
   } else if (j.jenis === "desimal") {
@@ -236,9 +245,9 @@ function periksaJawaban(soal, bagian) {
   } else if (j.jenis === "pecahan") {
     wajib(bilangan(j.pembilang) && bilangan(j.penyebut) && j.penyebut > 0 && typeof j.penyebut_tetap === "boolean", bagian, "pecahan tidak sah");
   } else if (j.jenis === "isian_ganda") {
-    wajib(daftar(j.kotak) && j.kotak.length >= 2 && j.kotak.length <= 4 && j.kotak.every(k => punyaKotak(k)) && unik(j.kotak.map(k => k.label)), bagian, "kotak isian tidak sah");
+    wajib(daftar(j.kotak) && j.kotak.length >= 1 && j.kotak.length <= 6 && j.kotak.every(k => punyaKotak(k)) && unik(j.kotak.map(k => k.label)), bagian, "kotak isian tidak sah");
   } else if (j.jenis === "susunan_nilai") {
-    wajib(bilangan(j.nilai) && (samaNilai(j.satuan, ["ratusan","puluhan","satuan"]) || samaNilai(j.satuan, ["ribuan","ratusan","puluhan","satuan"])) && typeof j.wajib_dua_besar === "boolean", bagian, "susunan nilai tidak sah");
+    wajib(bilangan(j.nilai) && (samaNilai(j.satuan, ["ratusan","puluhan","satuan"]) || samaNilai(j.satuan, ["ribuan","ratusan","puluhan","satuan"]) || samaNilai(j.satuan, ["puluhan_ribu","ribuan","ratusan","puluhan","satuan"]) || samaNilai(j.satuan, ["ratusan_ribu","puluhan_ribu","ribuan","ratusan","puluhan","satuan"])) && typeof j.wajib_dua_besar === "boolean", bagian, "susunan nilai tidak sah");
   } else if (j.jenis === "rubrik") {
     wajib(Array.isArray(j.butir) && j.butir.length >= 2 && j.butir.every(teks) && unik(j.butir), bagian, "butir rubrik tidak sah");
   } else if (j.jenis === "operasi") {

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160">
+  <title>SOAL-MTK-C-GEO-02-01-01-04</title>
+  <desc>Sebuah kotak berwarna jingga dengan garis petak pada bidang sisinya.</desc>
+  <rect fill="#FFFFFF" x="0" y="0" width="320" height="160"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="97,92 118,104 118,80 97,68"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="118,32 139,44 160,32 139,20"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="97,44 118,56 139,44 118,32"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="97,68 118,80 118,56 97,44"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="118,104 139,116 139,92 118,80"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="139,44 160,56 181,44 160,32"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="118,56 139,68 160,56 139,44"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="118,80 139,92 139,68 118,56"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="139,116 160,128 160,104 139,92"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="160,56 181,68 202,56 181,44"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="202,128 223,116 223,92 202,104"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="139,68 160,80 181,68 160,56"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="139,92 160,104 160,80 139,68"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="160,128 181,140 181,116 160,104"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="181,140 202,128 202,104 181,116"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="181,68 202,80 223,68 202,56"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="202,104 223,92 223,68 202,80"/>
+  <polygon fill="#FFE0B2" stroke="#212121" stroke-width="2" points="160,80 181,92 202,80 181,68"/>
+  <polygon fill="#FFB74D" stroke="#212121" stroke-width="2" points="160,104 181,116 181,92 160,80"/>
+  <polygon fill="#FB8C00" stroke="#212121" stroke-width="2" points="181,116 202,104 202,80 181,92"/>
+</svg>
