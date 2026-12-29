@@ -42,7 +42,8 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan, p
     for (const [i, soal] of tp.soal.entries()) {
       const kartu = salin("tpl-butir");
       cari(kartu, "isi", "nomor").textContent = `Soal ${i + 1}`;
-      cari(kartu, "isi", "keterangan").textContent = `Kelas ${soal.kelas}, ${soal.kesulitan}`;
+      // Kelas sudah tertulis di bawah judul halaman apabila hanya satu.
+      cari(kartu, "isi", "keterangan").textContent = kelas ? soal.kesulitan : `Kelas ${soal.kelas}, ${soal.kesulitan}`;
       cari(kartu, "aksi", "buka").setAttribute("href", `#/soal/${soal.id}`);
       butir.push({ soal, kartu, penanda: cari(kartu, "isi", "status") });
       wadahSoal.append(kartu);
