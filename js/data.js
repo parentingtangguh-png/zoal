@@ -294,6 +294,7 @@ function periksaSoal(soal, idTp, bagian) {
   wajib(daftar(soal.pendampingan) && soal.pendampingan.every(k => PENDAMPINGAN.includes(k)), `${bagian}.pendampingan`, "kode pendampingan tidak sah");
   wajib(soal.konteks === null || teks(soal.konteks), `${bagian}.konteks`, "harus berupa teks atau null");
   for (const kunci of kunciTeks) wajib(teks(soal[kunci]), `${bagian}.${kunci}`, "teks kosong atau tidak sah");
+  wajib((soal.penjelasan_materi ?? null) === null || teks(soal.penjelasan_materi), `${bagian}.penjelasan_materi`, "harus berupa teks atau null");
   for (const kunci of ["dimensi", "elemen_proses"]) wajib(daftar(soal[kunci]) && soal[kunci].every(teks), `${bagian}.${kunci}`, "daftar teks tidak sah");
   if (soal.gambar !== null) periksaMedia(soal.gambar, soal, "STATIS", `${bagian}.gambar`);
   if (soal.alat !== null) periksaMedia(soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);

@@ -420,6 +420,7 @@ select, .isian input {
 .panduan { margin-block-start: var(--jarak-besar); }
 .contoh-jawaban { margin-block: var(--jarak); }
 .contoh-jawaban > p { margin-block: var(--jarak-kecil) var(--jarak); }
+.panduan h2 { font-size: var(--teks-isi); margin: var(--jarak) 0 0; }
 .panduan p, .panduan ul { color: var(--tinta-lembut); margin-block: var(--jarak-kecil) var(--jarak); }
 .soal-lain { display: flex; flex-wrap: wrap; gap: calc(var(--jarak-kecil) + var(--timbul)) var(--jarak-kecil); justify-content: space-between; margin-block-start: var(--jarak); }
 .soal-lain > a { flex: 1 1 10rem; }

@@ -33,6 +33,10 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   cari(unsur, "isi", "keterangan").textContent = `Kelas ${soal.kelas}, ${soal.kesulitan}`;
   for (const nama of ["konteks", "pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
+  isiTeks(cari(unsur, "isi", "tujuan"), soal.tujuan);
+  // Tidak semua soal memerlukan penjelasan, dan data tersimpan yang lama belum memuatnya.
+  if (soal.penjelasan_materi) isiTeks(cari(unsur, "isi", "penjelasan-materi"), soal.penjelasan_materi);
+  else cari(unsur, "wadah", "penjelasan-materi").remove();
   isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan);
   const kelas = simpanan.kelas();
   cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
