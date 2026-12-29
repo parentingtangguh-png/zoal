@@ -2,7 +2,7 @@ import { GalatData } from "./data.js";
 import { salin, cari, isiTeks, kelasDari, namaKelas } from "./bantu.js";
 
 const TEKS_STATUS = { belum: "Belum dikerjakan", benar: "Benar", salah: "Belum tepat" };
-const NAMA_SARINGAN = ["kelas", "kesulitan", "status"];
+const NAMA_SARINGAN = ["kesulitan", "status"];
 
 export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan }) {
   const indeks = await pemuat.ambilIndeks();
@@ -12,11 +12,11 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   if (!elemen) throw new GalatData("tidak-ada");
   const unsur = salin("tpl-daftar");
   const kelasMateri = kelasDari(elemen.tp.flatMap(t => t.soal));
-  const namaMateri = `${elemen.nama}, ${namaKelas(kelasMateri)}`;
-  const labelKelas = cari(unsur, "isi", "kelas-materi");
-  for (const opsi of [...cari(unsur, "aksi", "kelas").options]) {
-    if (opsi.value && !kelasMateri.includes(opsi.value)) opsi.remove();
-  }
+  // Kelas dipilih di Beranda dan dibawa oleh alamat; nilai yang tidak dikenal diabaikan.
+  const kelas = kelasMateri.includes(saringan.get("kelas")) ? saringan.get("kelas") : "";
+  const labelKelas = namaKelas(kelas ? [kelas] : kelasMateri);
+  const namaMateri = `${elemen.nama}, ${labelKelas}`;
+  cari(unsur, "isi", "kelas-materi").textContent = labelKelas;
   cari(unsur, "isi", "nama").textContent = elemen.nama;
   const jumlah = cari(unsur, "isi", "jumlah");
   const kosong = cari(unsur, "isi", "kosong");
@@ -49,7 +49,6 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   }
 
   function perbarui() {
-    const kelas = pilihan.get("kelas").value;
     const kesulitan = pilihan.get("kesulitan").value;
     const status = pilihan.get("status").value;
     let m = 0, n = 0;
@@ -71,8 +70,6 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
       if (bagian.hidden !== (tampil === 0)) bagian.hidden = tampil === 0;
       m += tampil;
     }
-    const label = namaKelas(kelas ? [kelas] : kelasMateri);
-    if (labelKelas.textContent !== label) labelKelas.textContent = label;
     const teks = `Menampilkan ${m} dari ${n} soal.`;
     if (jumlah.textContent !== teks) jumlah.textContent = teks;
     if (kosong.hidden !== (m !== 0)) kosong.hidden = m !== 0;
@@ -81,12 +78,12 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan })
   function ubah(peristiwa) {
     if (![...pilihan.values()].includes(peristiwa.target)) return;
     const baru = new URLSearchParams();
+    if (kelas) baru.set("kelas", kelas);
     for (const [nama, pilih] of pilihan) if (pilih.value) baru.set(nama, pilih.value);
     const kueri = baru.toString();
     const alamat = `#/materi/${fase.kode}/${elemen.kode}${kueri ? `?${kueri}` : ""}`;
     // Pertahankan penanda riwayat pengatur alamat.
     history.replaceState(history.state, "", alamat);
-    if (peristiwa.target === pilihan.get("kelas")) simpanan.ingatKelas(peristiwa.target.value);
     perbarui();
   }
 
