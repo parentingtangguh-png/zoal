@@ -426,7 +426,7 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
 .laporan-status[data-status="perlu-dibantu"]::before { transform: rotate(45deg) scale(.8); }
 .laporan-hitungan { margin: 0 0 var(--jarak-kecil); color: var(--tinta-lembut); }
 .laporan-kemampuan a { max-width: 100%; }
-.laporan-cara { margin-block-start: var(--jarak); }
+.laporan-cara { margin-block: var(--jarak); }
 .laporan-cara > :not(summary) { margin-inline: var(--jarak); }
 .laporan-cara dl { margin-block: 0 var(--jarak); }
 .laporan-cara dt { font-weight: 700; }
