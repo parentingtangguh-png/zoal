@@ -525,7 +525,9 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
 .laporan-rumusan { margin-block-end: var(--jarak-kecil); }
 .laporan-status { display: flex; align-items: center; gap: var(--jarak-kecil); margin: 0 0 .2rem; font-size: var(--teks-kecil); font-weight: var(--tebal); color: var(--tinta-lembut); }
 .laporan-status::before { content: ""; display: inline-block; inline-size: .8rem; block-size: .8rem; flex: 0 0 auto; border: 2px solid currentColor; }
-.laporan-status[data-status="belum-cukup"]::before { border-radius: 50%; }
+.laporan-status[data-status="belum-dimulai"]::before, .laporan-status[data-status="baru-dimulai"]::before { border-radius: 50%; }
+.laporan-status[data-status="baru-dimulai"] { color: var(--tinta); }
+.laporan-status[data-status="baru-dimulai"]::before { background: linear-gradient(to top, currentColor 50%, transparent 50%); }
 .laporan-status[data-status="menguasai"] { color: var(--hijau); }
 .laporan-status[data-status="menguasai"]::before { border-inline-start: 0; border-block-start: 0; inline-size: .5rem; transform: rotate(45deg); margin-inline: .15rem; }
 .laporan-status[data-status="sedang-belajar"] { color: var(--tinta); }

@@ -6,14 +6,17 @@ const STATUS = {
   "menguasai": "Sudah menguasai",
   "sedang-belajar": "Sedang belajar",
   "perlu-dibantu": "Perlu dibantu",
-  "belum-cukup": "Belum cukup data"
+  "baru-dimulai": "Baru dimulai",
+  "belum-dimulai": "Belum dimulai"
 };
 
 // Hanya untuk sesi halaman, bukan penyimpanan perangkat.
 let ingatan = { kelas: "", terbuka: new Set(), semua: new Set() };
 
 export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
-  if (dikerjakan < 3) return "belum-cukup";
+  if (!dikerjakan) return "belum-dimulai";
+  // Kemampuan yang soalnya kurang dari tiga dinilai setelah semua soalnya dikerjakan.
+  if (dikerjakan < Math.min(3, jumlah)) return "baru-dimulai";
   if (benar === jumlah) return "menguasai";
   if (2 * benar < dikerjakan) return "perlu-dibantu";
   return "sedang-belajar";
@@ -36,9 +39,10 @@ export function laporanTidakTersedia() {
   return unsur;
 }
 
-// Yang tampil dahulu. Jawaban salah selalu terlihat walaupun datanya belum cukup.
-function perluPerhatian({ status, salah }) {
-  return status === "sedang-belajar" || status === "perlu-dibantu" || (status === "belum-cukup" && salah.length > 0);
+// Yang tampil dahulu: semua yang sudah dikerjakan tetapi belum dikuasai.
+// Kemampuan yang punya jawaban salah tidak pernah berstatus menguasai, jadi selalu terlihat.
+function perluPerhatian({ status }) {
+  return status !== "menguasai" && status !== "belum-dimulai";
 }
 
 const idKemampuan = id => id.replace(/^SOAL-/, "IND-").slice(0, -3);
@@ -192,7 +196,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   }
 
   function perbaruiElemen(m) {
-    const ringkas = { "menguasai": 0, "sedang-belajar": 0, "perlu-dibantu": 0, "belum-cukup": 0 };
+    const ringkas = Object.fromEntries(Object.keys(STATUS).map(k => [k, 0]));
     const semua = [];
     for (const kemampuan of m.kemampuan) {
       const nilai = bacaKemampuan(kemampuan.soal, percobaan);
@@ -238,7 +242,8 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
       : "Tampilkan juga " + banyakLain + " kemampuan lain (" + rinci.join(", ") + ")");
     tampilkan(m.pesanSaringan, semuaLain && !m.saklar.checked
       ? (lain["menguasai"] === banyakLain ? "Semua kemampuan pada materi ini sudah dikuasai."
-        : "Belum ada kemampuan yang sedang belajar atau perlu dibantu pada materi ini.") : "");
+        : lain["belum-dimulai"] === banyakLain ? "Belum ada soal yang dikerjakan pada materi ini."
+        : "Semua kemampuan yang sudah dimulai pada materi ini sudah dikuasai.") : "");
   }
 
   function perbarui() {
