@@ -72,6 +72,8 @@ function buatWadah(mapel, buka) {
   let skemaBaru = false;
   // Jika penghapusan gagal, isi lama tidak boleh dihidupkan kembali.
   let gantiSeluruhnya = false;
+  // Soal yang sudah dihapus di memori, tetapi masih ada di penyimpanan karena belum dapat ditulis.
+  const belumTerhapus = new Set();
 
   function bacaUlang(hapusLunas = false) {
     try {
@@ -84,6 +86,7 @@ function buatWadah(mapel, buka) {
       if (hapusLunas && teks === null) gantiSeluruhnya = false;
       if (!skemaBaru && !gantiSeluruhnya) {
         dasar = isi;
+        for (const id of belumTerhapus) if (!buang(id)) belumTerhapus.delete(id);
         for (const [id, nilai] of Object.entries(tertunda)) {
           const tersimpan = dasar.soal[id];
           if (tersimpan?.[0] === nilai[0] && tahap(tersimpan) >= tahap(nilai)) delete tertunda[id];
@@ -97,6 +100,13 @@ function buatWadah(mapel, buka) {
     }
   }
 
+  // Mengembalikan apakah soal itu masih tercatat di isi terakhir yang dibaca.
+  function buang(id) {
+    const ada = dasar.soal[id] !== undefined;
+    delete dasar.soal[id];
+    return ada;
+  }
+
   function nilaiIsi(id) { return tertunda[id] ?? dasar.soal[id]; }
 
   function gabungan() {
@@ -104,13 +114,15 @@ function buatWadah(mapel, buka) {
   }
 
   function tersimpan() {
-    return terbaca && !skemaBaru && !gantiSeluruhnya && Object.keys(tertunda).length === 0;
+    return terbaca && !skemaBaru && !gantiSeluruhnya && belumTerhapus.size === 0 &&
+      Object.keys(tertunda).length === 0;
   }
 
   function sudahTersimpan(isi) {
     dasar = isi;
     tertunda = kamus();
     gantiSeluruhnya = false;
+    belumTerhapus.clear();
     terbaca = true;
     skemaBaru = false;
   }
@@ -140,6 +152,20 @@ function buatWadah(mapel, buka) {
         } catch { /* Percobaan tertunda tetap diingat. */ }
       }
       return berhasil;
+    },
+    hapusSoal(daftarId) {
+      for (const id of daftarId) {
+        delete tertunda[id];
+        buang(id);
+        belumTerhapus.add(id);
+      }
+      const penyimpanan = bacaUlang();
+      if (!penyimpanan || (skemaBaru && !gantiSeluruhnya)) return false;
+      const isi = gabungan();
+      try { penyimpanan.setItem(kunci, tulis(isi)); }
+      catch { return false; /* Penghapusan tetap berlaku di memori. */ }
+      sudahTersimpan(isi);
+      return true;
     },
     hapus() {
       dasar = kosong();
@@ -214,6 +240,19 @@ export function buatPercobaan(opsi = {}) {
     } catch { /* Percobaan tetap dapat dipakai tanpa pendengar. */ }
   }
 
+  // Hanya menghapus soal pada daftar ini. ID yang tidak dikenal dilewati.
+  function hapusSoal(daftarId) {
+    mulai();
+    const perMapel = new Map();
+    for (const id of Array.isArray(daftarId) ? daftarId : []) {
+      const mapel = mapelDari(id);
+      if (mapel !== null) perMapel.set(mapel, [...(perMapel.get(mapel) ?? []), id]);
+    }
+    if (perMapel.size === 0) return false;
+    const sasaran = [...perMapel.keys()].map((mapel) => wadah[mapel]);
+    return ubah(sasaran, () => sasaran.map((satu) => satu.hapusSoal(perMapel.get(satu.mapel))).every(Boolean));
+  }
+
   // Tanpa isian berarti semua; nilai yang tidak dikenal tidak menghapus apa pun.
   function hapusSemua(mapel) {
     mulai();
@@ -272,6 +311,7 @@ export function buatPercobaan(opsi = {}) {
       const nilai = wadah[mapel].nilaiIsi(id);
       return tanggalSah(tanggal) && nilai?.[0] === tanggal && nilai[2] === true;
     },
+    hapusSoal,
     hapusSemua,
     keadaan,
     pantau
