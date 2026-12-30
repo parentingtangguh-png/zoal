@@ -445,12 +445,21 @@ function periksaTp(mapel, tp, ringkasan) {
   return tp;
 }
 
+// Satu TP dapat memuat dua kelas. Soal diurutkan dan dinomori per kelas, supaya nomor yang dilihat anak selalu 1, 2, 3, dan seterusnya.
+// letak adalah tempat soal di dalam berkas TP. Dipakai juga oleh daftar soal dan laporan orang tua.
+export function urutkanSoal(daftar) {
+  return KELAS.flatMap(kelas => {
+    const sekelas = daftar.map((soal, letak) => ({ soal, letak })).filter(({ soal }) => soal.kelas === kelas);
+    return sekelas.map((data, i) => ({ ...data, nomor: i + 1, jumlah: sekelas.length }));
+  });
+}
+
 function buatPotret(mapel, indeks) {
   const tp = new Map(), soal = new Map();
   for (const fase of indeks.fase) {
     for (const elemen of fase.elemen) {
       const ringkasElemen = bekuDalam({ kode: elemen.kode, nama: elemen.nama });
-      const urutan = elemen.tp.flatMap(t => t.soal.map(s => s.id));
+      const urutan = elemen.tp.flatMap(t => urutkanSoal(t.soal).map(({ soal: s }) => s.id));
       const urutanKelas = new Map();
       for (const s of elemen.tp.flatMap(t => t.soal)) {
         if (!urutanKelas.has(s.kelas)) urutanKelas.set(s.kelas, []);
@@ -461,11 +470,11 @@ function buatPotret(mapel, indeks) {
       for (const t of elemen.tp) {
         tp.set(t.id, t);
         const ringkasTp = bekuDalam({ id: t.id, rumusan: t.rumusan });
-        for (const [i, s] of t.soal.entries()) {
+        for (const { soal: s, letak, nomor, jumlah } of urutkanSoal(t.soal)) {
           const teman = urutanKelas.get(s.kelas), k = posisiKelas.get(s.kelas) ?? 0;
           posisiKelas.set(s.kelas, k + 1);
           soal.set(s.id, bekuDalam({ tp: ringkasTp, elemen: ringkasElemen, fase: fase.kode,
-            nomor: i + 1, jumlah: t.soal.length, sebelumnya: urutan[posisi - 1] ?? null,
+            letak, nomor, jumlah, sebelumnya: urutan[posisi - 1] ?? null,
             berikutnya: urutan[posisi + 1] ?? null,
             sekelas: { sebelumnya: teman[k - 1] ?? null, berikutnya: teman[k + 1] ?? null } }));
           posisi += 1;
@@ -668,7 +677,7 @@ export function buatPemuat(opsi = {}) {
     const paket = await dapatPaket(kondisi, potret, awal.tp.id);
     const data = paket.potret.soal.get(idSoal);
     if (!data) throw galatId();
-    const soal = paket.tp.soal[data.nomor - 1];
+    const soal = paket.tp.soal[data.letak];
     wajib(soal?.id === idSoal, `${idSoal}.id`, "soal dan indeks tidak sesuai");
     return bekuDalam({ soal, mapel: mapel.kode, ...data });
   }

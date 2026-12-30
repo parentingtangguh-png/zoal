@@ -1,4 +1,5 @@
 import { salin, cari, isiTeks } from "./bantu.js";
+import { urutkanSoal } from "./data.js";
 
 const KELAS = ["I", "II", "III", "IV", "V", "VI"];
 const PESAN_TIDAK_TERSEDIA = "Laporan belum tersedia. Muat ulang halaman ini saat terhubung ke internet.";
@@ -55,11 +56,11 @@ const idKemampuan = id => id.replace(/^SOAL-/, "IND-").slice(0, -3);
 function kelompokTp(tp, kelas) {
   const soalPerKemampuan = new Map();
   // Nomor sama dengan nomor pada daftar soal dan halaman soal.
-  for (const [i, soal] of tp.soal.entries()) {
+  for (const { soal, nomor } of urutkanSoal(tp.soal)) {
     if (soal.kelas !== kelas) continue;
     const id = idKemampuan(soal.id);
     if (!soalPerKemampuan.has(id)) soalPerKemampuan.set(id, []);
-    soalPerKemampuan.get(id).push({ id: soal.id, nomor: i + 1 });
+    soalPerKemampuan.get(id).push({ id: soal.id, nomor });
   }
   const kemampuan = tp.indikator.filter(ind => soalPerKemampuan.has(ind.id)).map(ind => ({
     id: ind.id, rumusan: ind.rumusan, soal: soalPerKemampuan.get(ind.id), rincian: null
