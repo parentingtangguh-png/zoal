@@ -13,15 +13,13 @@ export function tingkatLencana({ benar, jumlah }) {
   return benar * 2 >= jumlah ? 2 : 1;
 }
 
-export function buatDeretLencana(namaKelas) {
-  const unsur = salin("tpl-lencana-kelas");
-  cari(unsur, "isi", "kelas").textContent = namaKelas;
-  const deret = cari(unsur, "wadah", "deret");
+export function buatDeretLencana() {
+  const unsur = salin("tpl-lencana-deret");
   const butir = LENCANA.map(({ kode, nama }) => {
     const satu = salin("tpl-lencana");
     satu.prepend(salin(`tpl-ikon-lencana-${kode}`));
     cari(satu, "isi", "nama").textContent = nama;
-    deret.append(satu);
+    unsur.append(satu);
     return { satu, status: cari(satu, "isi", "status") };
   });
   let sebelumnya = -1;

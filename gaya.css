@@ -197,12 +197,12 @@ legend { max-width: 100%; padding: 0; font-weight: var(--tebal); margin-block-en
 .mapel { margin-block-end: var(--jarak-besar); }
 .pilihan-mapel { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.6rem), 1fr)); max-width: 30rem; }
 .pilihan-mapel label { min-height: 56px; padding-inline: .4rem; text-align: center; }
-/* Kelas I-VI di Beranda: tiga per baris. */
-.beranda .kelas { container-type: inline-size; }
-.beranda .kelas .pilihan-kelas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; }
-.beranda .kelas .pilihan-kelas label { min-height: 56px; padding-inline: .1rem; text-align: center; }
+/* Kelas I-VI di Beranda dan Kemajuan: tiga per baris. */
+:is(.beranda, .halaman-kemajuan) .kelas { container-type: inline-size; }
+:is(.beranda, .halaman-kemajuan) .kelas .pilihan-kelas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; }
+:is(.beranda, .halaman-kemajuan) .kelas .pilihan-kelas label { min-height: 56px; padding-inline: .1rem; text-align: center; }
 @container (max-width: 12em) {
-  .beranda .kelas .pilihan-kelas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  :is(.beranda, .halaman-kemajuan) .kelas .pilihan-kelas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 input[type="radio"], input[type="checkbox"] {
   accent-color: var(--biru);
@@ -461,8 +461,12 @@ select, .isian input {
 .soal-lain { display: flex; flex-wrap: wrap; gap: calc(var(--jarak-kecil) + var(--timbul)) var(--jarak-kecil); justify-content: space-between; margin-block-start: var(--jarak); }
 .soal-lain > a { flex: 1 1 10rem; }
 .orang-tua h2, .halaman-kemajuan h2 { margin-block-start: var(--jarak-besar); }
-.daftar-kemajuan { display: grid; gap: var(--jarak); }
-.kemajuan { display: grid; gap: .3rem; padding: var(--jarak); border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--putih); }
+.daftar-kemajuan { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: .6rem; margin-block-end: var(--jarak); }
+.halaman-kemajuan .lipat { margin-block-start: .6rem; }
+.halaman-kemajuan :is(.mapel, .kelas) { margin-block-end: var(--jarak); }
+.halaman-kemajuan .lipat > p { margin-block: var(--jarak-kecil) var(--jarak); }
+.halaman-kemajuan .lipat > button { margin-block-end: calc(var(--jarak) + var(--timbul)); }
+.kemajuan { display: grid; gap: .3rem; padding: .6rem var(--jarak); border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--putih); }
 [data-isi="pesan-hapus"]:empty {
   position: absolute;
   width: 1px;
@@ -627,14 +631,23 @@ dialog::backdrop { background: color-mix(in srgb, var(--tinta) 35%, transparent)
 
 /* Lencana: yang sudah diraih kuning penuh, yang belum bergaris putus; keduanya selalu bernama. */
 .kemajuan[data-materi] > .lencana-materi:not(.ikon-materi) { grid-column: 1 / -1; }
-.kemajuan[data-materi] > .ikon-materi { grid-row: 1 / span 3; }
-.lencana-materi { display: grid; gap: var(--jarak); margin-block-start: var(--jarak-kecil); padding-block-start: var(--jarak); border-block-start: 2px solid var(--garis); }
-.lencana-kelas { display: flex; flex-wrap: wrap; align-items: center; gap: var(--jarak-kecil); }
-.lencana-judul { flex: 0 0 4.5rem; font-size: var(--teks-kecil); font-weight: var(--tebal); }
-.lencana-deret { flex: 1 1 min(100%, 15rem); min-inline-size: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 4.4rem), 1fr)); gap: .15rem; margin: 0; padding: 0; list-style: none; }
-.lencana { position: relative; display: grid; justify-items: center; align-content: start; gap: .2rem; margin: 0; text-align: center; font-size: var(--teks-kecil); line-height: 1.2; color: var(--tinta-lembut); overflow-wrap: anywhere; }
+.kemajuan[data-materi] { column-gap: .75rem; }
+.kemajuan[data-materi] > .ikon-materi { grid-row: 1 / span 3; inline-size: 2.6rem; block-size: 2.6rem; }
+.lencana-materi { container-type: inline-size; margin-block-start: .4rem; }
+.lencana-deret { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.lencana { position: relative; display: flex; align-items: center; gap: .3rem; margin: 0; font-size: var(--teks-kecil); line-height: 1.1; color: var(--tinta-lembut); }
+/* Tiap kata pada nama lencana di barisnya sendiri, supaya jarak ketiganya rata di layar sempit. */
+.lencana-nama { inline-size: min-content; overflow-wrap: normal; }
 .lencana[data-diraih="ya"] { color: var(--tinta); font-weight: var(--tebal); }
-.ikon-lencana { inline-size: 2.8rem; block-size: 2.8rem; flex: 0 0 auto; border: 2px dashed var(--bingkai); border-radius: 50%; background: var(--putih); color: var(--bingkai); fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.lencana .ikon-lencana { inline-size: 1.7rem; block-size: 1.7rem; }
+@container (max-width: 16em) {
+  .lencana { flex-direction: column; justify-content: flex-start; text-align: center; }
+}
+@container (max-width: 12em) {
+  .lencana-deret { grid-template-columns: minmax(0, 1fr); }
+  .lencana { flex-direction: row; text-align: start; }
+}
+.ikon-lencana { flex: 0 0 auto; border: 2px dashed var(--bingkai); border-radius: 50%; background: var(--putih); color: var(--bingkai); fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .ikon-lencana .isi { fill: currentColor; }
 :is(.lencana[data-diraih="ya"], .lencana-diraih) .ikon-lencana { border: 3px solid var(--tinta); background: var(--kuning); color: var(--tinta); }
 .lencana-diraih { display: flex; align-items: center; gap: var(--jarak); margin-block-end: var(--jarak); padding: var(--jarak); border: 2px solid var(--tinta); border-radius: var(--sudut); background: var(--putih); }
