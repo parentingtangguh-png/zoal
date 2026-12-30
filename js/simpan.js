@@ -1,31 +1,37 @@
-const KUNCI = "zoal.kemajuan";
-const POLA_ID = /^SOAL-MTK-[ABC]-(?:BIL|ALJ|PGK|GEO|ADP)(?:-[0-9]{2}){4}(?![\s\S])/;
+const KUNCI = { MTK: "zoal.kemajuan", BIN: "zoal.kemajuan.BIN" };
+const POLA_ID = {
+  MTK: /^SOAL-MTK-[ABC]-(?:BIL|ALJ|PGK|GEO|ADP)(?:-[0-9]{2}){4}(?![\s\S])/,
+  BIN: /^SOAL-BIN-[ABC]-(?:SIM|BAC|BIC|TUL)(?:-[0-9]{2}){4}(?![\s\S])/
+};
 const DAFTAR_KELAS = ["", "I", "II", "III", "IV", "V", "VI"];
 
-const idSah = (id) => typeof id === "string" && POLA_ID.test(id);
+const mapelDari = (id) => typeof id === "string" ?
+  Object.keys(POLA_ID).find((mapel) => POLA_ID[mapel].test(id)) ?? null : null;
 const hasilSah = (hasil) => hasil === "benar" || hasil === "salah";
 const kelasSah = (kelas) => DAFTAR_KELAS.includes(kelas);
 const objek = (nilai) => nilai !== null && typeof nilai === "object" && !Array.isArray(nilai);
 const kamus = () => Object.create(null);
-const kosong = () => ({ skema: 1, soal: kamus(), terakhir: null, kelas: "" });
+// Kelas berlaku untuk kedua mata pelajaran, jadi hanya disimpan bersama kemajuan MTK.
+const kosong = (mapel) => mapel === "MTK" ?
+  { skema: 1, soal: kamus(), terakhir: null, kelas: "" } : { skema: 1, soal: kamus(), terakhir: null };
 const tanpaPerubahan = () => ({ soal: kamus(), terakhir: undefined, kelas: undefined });
 
 // Hanya menerima bagian yang dikenal. null menandai skema yang lebih baru.
-function uraikan(teks) {
+function uraikan(mapel, teks) {
   let isi;
   if (typeof teks === "string") {
     try { isi = JSON.parse(teks); } catch { /* Teks rusak dianggap kosong. */ }
   }
-  const hasil = kosong();
+  const hasil = kosong(mapel);
   if (!objek(isi) || !Number.isInteger(isi.skema) || isi.skema <= 0) return hasil;
   if (isi.skema > 1) return null;
   if (objek(isi.soal)) {
     for (const [id, nilai] of Object.entries(isi.soal)) {
-      if (idSah(id) && hasilSah(nilai)) hasil.soal[id] = nilai;
+      if (mapelDari(id) === mapel && hasilSah(nilai)) hasil.soal[id] = nilai;
     }
   }
-  if (idSah(isi.terakhir)) hasil.terakhir = isi.terakhir;
-  if (kelasSah(isi.kelas)) hasil.kelas = isi.kelas;
+  if (mapelDari(isi.terakhir) === mapel) hasil.terakhir = isi.terakhir;
+  if (mapel === "MTK" && kelasSah(isi.kelas)) hasil.kelas = isi.kelas;
   return hasil;
 }
 
@@ -36,27 +42,25 @@ function isiSama(a, b) {
     daftar.every((id) => a.soal[id] === b.soal[id]);
 }
 
-export function buatSimpanan(opsi = {}) {
-  let dimulai = false;
-  let dasar = kosong();
+// Satu mata pelajaran: isinya, catatan tertunda, dan cara menyimpannya.
+function buatWadah(mapel, buka) {
+  const kunci = KUNCI[mapel];
+  let dasar = kosong(mapel);
   let tertunda = tanpaPerubahan();
   let terbaca = false;
   let skemaBaru = false;
   // Jika penghapusan gagal, isi lama tidak boleh dihidupkan kembali.
   let gantiSeluruhnya = false;
-  const paraPemantau = new Set();
 
-  function buka() {
-    const pembuka = opsi?.bukaPenyimpanan;
-    return pembuka === undefined ? globalThis.localStorage : pembuka();
-  }
-
-  function bacaUlang() {
+  function bacaUlang(hapusLunas = false) {
     try {
       const penyimpanan = buka();
-      const isi = uraikan(penyimpanan.getItem(KUNCI));
+      const teks = penyimpanan.getItem(kunci);
+      const isi = uraikan(mapel, teks);
       terbaca = true;
       skemaBaru = isi === null;
+      // Isi yang gagal dihapus ternyata sudah tidak ada.
+      if (hapusLunas && teks === null) gantiSeluruhnya = false;
       if (!skemaBaru && !gantiSeluruhnya) dasar = isi;
       return penyimpanan;
     } catch {
@@ -66,62 +70,24 @@ export function buatSimpanan(opsi = {}) {
     }
   }
 
-  function nilaiStatus(id) {
-    return idSah(id) ? tertunda.soal[id] ?? dasar.soal[id] ?? "belum" : "belum";
-  }
-
-  function nilaiTerakhir() { return tertunda.terakhir ?? dasar.terakhir; }
-  function nilaiKelas() { return tertunda.kelas ?? dasar.kelas; }
+  function status(id) { return tertunda.soal[id] ?? dasar.soal[id] ?? "belum"; }
+  function terakhir() { return tertunda.terakhir ?? dasar.terakhir; }
+  function kelas() { return tertunda.kelas ?? dasar.kelas; }
 
   function gabungan() {
-    return {
+    const isi = {
       skema: 1,
       soal: Object.assign(kamus(), dasar.soal, tertunda.soal),
-      terakhir: nilaiTerakhir(),
-      kelas: nilaiKelas()
+      terakhir: terakhir()
     };
+    if (mapel === "MTK") isi.kelas = kelas();
+    return isi;
   }
 
-  function nilaiKeadaan() {
-    return !terbaca || skemaBaru || gantiSeluruhnya ||
-      tertunda.terakhir !== undefined || tertunda.kelas !== undefined ||
-      Object.keys(tertunda.soal).length > 0 ? "tidak-tersimpan" : "tersimpan";
-  }
-
-  function potret() { return { isi: gabungan(), keadaan: nilaiKeadaan() }; }
-
-  function beriTahu(sebelum) {
-    if (sebelum.keadaan === nilaiKeadaan() && isiSama(sebelum.isi, gabungan())) return;
-    // Pemantau baru menunggu perubahan berikutnya; yang sudah berhenti dilewati.
-    for (const pemantau of [...paraPemantau]) {
-      if (!paraPemantau.has(pemantau)) continue;
-      try { pemantau.fungsi(); }
-      catch (galat) {
-        try { console.error("Pemantau simpanan gagal:", galat); } catch { /* Tetap lanjut. */ }
-      }
-    }
-  }
-
-  function segarkan() {
-    const sebelum = potret();
-    bacaUlang();
-    beriTahu(sebelum);
-  }
-
-  function mulai() {
-    if (dimulai) return;
-    dimulai = true;
-    bacaUlang();
-    try {
-      const pilihan = opsi?.sasaran;
-      const sasaran = pilihan === undefined ? globalThis.window : pilihan;
-      sasaran?.addEventListener("storage", (peristiwa) => {
-        if (peristiwa.key === KUNCI || peristiwa.key === null) segarkan();
-      });
-      sasaran?.addEventListener("pageshow", (peristiwa) => {
-        if (peristiwa.persisted === true) segarkan();
-      });
-    } catch { /* Simpanan tetap dapat dipakai tanpa pendengar. */ }
+  function tersimpan() {
+    return terbaca && !skemaBaru && !gantiSeluruhnya &&
+      tertunda.terakhir === undefined && tertunda.kelas === undefined &&
+      Object.keys(tertunda.soal).length === 0;
   }
 
   function sudahTersimpan(isi) {
@@ -137,18 +103,116 @@ export function buatSimpanan(opsi = {}) {
     const penyimpanan = bacaUlang();
     if (!penyimpanan || (skemaBaru && !gantiSeluruhnya)) return false;
     const isi = gabungan();
-    try { penyimpanan.setItem(KUNCI, JSON.stringify(isi)); }
+    try { penyimpanan.setItem(kunci, JSON.stringify(isi)); }
     catch { return false; }
     sudahTersimpan(isi);
     return true;
   }
 
-  function ubah(perubahan) {
-    const sebelum = potret();
-    perubahan();
-    const berhasil = tulis();
-    beriTahu(sebelum);
-    return berhasil;
+  return {
+    mapel, kunci, status, terakhir, kelas, gabungan, tersimpan,
+    bacaUlang() { bacaUlang(); },
+    pulihkan() { if (!tersimpan()) bacaUlang(true); },
+    catat(id, hasil) { tertunda.soal[id] = hasil; return tulis(); },
+    ingatTerakhir(id) { tertunda.terakhir = id; return tulis(); },
+    ingatKelas(nilai) { tertunda.kelas = nilai; return tulis(); },
+    hapus() {
+      dasar = kosong(mapel);
+      tertunda = tanpaPerubahan();
+      gantiSeluruhnya = true;
+      try {
+        const penyimpanan = buka();
+        try { penyimpanan.removeItem(kunci); }
+        catch { penyimpanan.setItem(kunci, JSON.stringify(dasar)); }
+        sudahTersimpan(dasar);
+        return true;
+      } catch { return false; /* Penghapusan tetap berlaku di memori. */ }
+    }
+  };
+}
+
+export function buatSimpanan(opsi = {}) {
+  const wadah = { MTK: buatWadah("MTK", buka), BIN: buatWadah("BIN", buka) };
+  const semua = Object.values(wadah);
+  const paraPemantau = new Set();
+  let dimulai = false;
+
+  function buka() {
+    const pembuka = opsi?.bukaPenyimpanan;
+    return pembuka === undefined ? globalThis.localStorage : pembuka();
+  }
+
+  function semuaTersimpan() { return semua.every((satu) => satu.tersimpan()); }
+
+  // Menjalankan perubahan, lalu memberi tahu pemantau satu kali jika ada yang berubah.
+  function ubah(sasaran, perubahan) {
+    const sebelum = semua.map((satu) => satu.gabungan());
+    const tersimpan = semuaTersimpan();
+    const hasil = perubahan();
+    // Penyimpanan sudah dapat dipakai lagi: mata pelajaran lain cukup dibaca ulang, tidak ditulis.
+    if (sasaran.some((satu) => satu.tersimpan())) {
+      for (const satu of semua) if (!sasaran.includes(satu)) satu.pulihkan();
+    }
+    if (tersimpan !== semuaTersimpan() ||
+      semua.some((satu, i) => !isiSama(sebelum[i], satu.gabungan()))) beriTahu();
+    return hasil;
+  }
+
+  function beriTahu() {
+    // Pemantau baru menunggu perubahan berikutnya; yang sudah berhenti dilewati.
+    for (const pemantau of [...paraPemantau]) {
+      if (!paraPemantau.has(pemantau)) continue;
+      try { pemantau.fungsi(); }
+      catch (galat) {
+        try { console.error("Pemantau simpanan gagal:", galat); } catch { /* Tetap lanjut. */ }
+      }
+    }
+  }
+
+  function segarkan(sasaran) {
+    if (sasaran.length > 0) ubah(sasaran, () => { for (const satu of sasaran) satu.bacaUlang(); });
+  }
+
+  function mulai() {
+    if (dimulai) return;
+    dimulai = true;
+    for (const satu of semua) satu.bacaUlang();
+    try {
+      const pilihan = opsi?.sasaran;
+      const sasaran = pilihan === undefined ? globalThis.window : pilihan;
+      sasaran?.addEventListener("storage", (peristiwa) => {
+        segarkan(semua.filter((satu) => peristiwa.key === null || peristiwa.key === satu.kunci));
+      });
+      sasaran?.addEventListener("pageshow", (peristiwa) => {
+        if (peristiwa.persisted === true) segarkan(semua);
+      });
+    } catch { /* Simpanan tetap dapat dipakai tanpa pendengar. */ }
+  }
+
+  // Tanpa isian berarti semua; nilai yang tidak dikenal tidak menghapus apa pun.
+  function hapusSemua(mapel) {
+    mulai();
+    const sasaran = semua.filter((satu) => mapel === undefined || mapel === satu.mapel);
+    if (sasaran.length === 0) return false;
+    return ubah(sasaran, () => sasaran.map((satu) => satu.hapus()).every(Boolean));
+  }
+
+  function keadaan() {
+    mulai();
+    return semuaTersimpan() ? "tersimpan" : "tidak-tersimpan";
+  }
+
+  function pantau(fungsi) {
+    mulai();
+    if (typeof fungsi !== "function") return () => {};
+    const pemantau = { fungsi };
+    paraPemantau.add(pemantau);
+    return () => { paraPemantau.delete(pemantau); };
+  }
+
+  function nilaiStatus(id) {
+    const mapel = mapelDari(id);
+    return mapel === null ? "belum" : wadah[mapel].status(id);
   }
 
   return {
@@ -158,8 +222,9 @@ export function buatSimpanan(opsi = {}) {
     },
     catat(id, hasil) {
       mulai();
-      if (!idSah(id) || !hasilSah(hasil)) return false;
-      return ubah(() => { tertunda.soal[id] = hasil; });
+      const mapel = mapelDari(id);
+      if (mapel === null || !hasilSah(hasil)) return false;
+      return ubah([wadah[mapel]], () => wadah[mapel].catat(id, hasil));
     },
     ringkas(daftarId) {
       mulai();
@@ -177,52 +242,28 @@ export function buatSimpanan(opsi = {}) {
       } catch { /* Masukan bukan daftar yang dapat dibaca. */ }
       return hasil;
     },
-    soalTerakhir() {
+    soalTerakhir(mapel = "MTK") {
       mulai();
-      return nilaiTerakhir();
+      return semua.find((satu) => satu.mapel === mapel)?.terakhir() ?? null;
     },
     ingatTerakhir(id) {
       mulai();
-      if (!idSah(id)) return false;
-      return ubah(() => { tertunda.terakhir = id; });
+      const mapel = mapelDari(id);
+      if (mapel === null) return false;
+      return ubah([wadah[mapel]], () => wadah[mapel].ingatTerakhir(id));
     },
     kelas() {
       mulai();
-      return nilaiKelas();
+      return wadah.MTK.kelas();
     },
     ingatKelas(kelas) {
       mulai();
       if (!kelasSah(kelas)) return false;
-      return ubah(() => { tertunda.kelas = kelas; });
+      return ubah([wadah.MTK], () => wadah.MTK.ingatKelas(kelas));
     },
-    hapusSemua() {
-      mulai();
-      const sebelum = potret();
-      dasar = kosong();
-      tertunda = tanpaPerubahan();
-      gantiSeluruhnya = true;
-      let berhasil = false;
-      try {
-        const penyimpanan = buka();
-        try { penyimpanan.removeItem(KUNCI); }
-        catch { penyimpanan.setItem(KUNCI, JSON.stringify(dasar)); }
-        berhasil = true;
-        sudahTersimpan(dasar);
-      } catch { /* Penghapusan tetap berlaku di memori. */ }
-      beriTahu(sebelum);
-      return berhasil;
-    },
-    keadaan() {
-      mulai();
-      return nilaiKeadaan();
-    },
-    pantau(fungsi) {
-      mulai();
-      if (typeof fungsi !== "function") return () => {};
-      const pemantau = { fungsi };
-      paraPemantau.add(pemantau);
-      return () => { paraPemantau.delete(pemantau); };
-    }
+    hapusSemua,
+    keadaan,
+    pantau
   };
 }
 

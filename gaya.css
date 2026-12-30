@@ -95,7 +95,7 @@ button, .tombol-utama, .tombol-sekunder {
   .pilihan:hover:not(:has(input:disabled)), .elemen a:hover, .butir a:hover { border-color: var(--biru); background: var(--biru-muda); }
 }
 :focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
-main:focus:not(:focus-visible), .hasil:focus:not(:focus-visible) { outline: none; }
+main:focus:not(:focus-visible), .hasil:focus:not(:focus-visible), .isi-mapel:focus:not(:focus-visible) { outline: none; }
 button:disabled, input:disabled, select:disabled, [aria-disabled="true"] {
   cursor: not-allowed;
   color: var(--tinta-lembut);
@@ -193,12 +193,16 @@ legend { max-width: 100%; padding: 0; font-weight: var(--tebal); margin-block-en
 .pilihan-kelas { row-gap: calc(var(--jarak-kecil) + var(--timbul)); padding-block-end: var(--timbul); }
 /* Lingkaran bawaan tidak digambar, tetapi tetap menerima ketukan, fokus, dan pembaca layar. */
 :is(.pilihan-kelas label, .pilihan) > input { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; margin: 0; opacity: 0; cursor: inherit; }
+/* Dua mata pelajaran berdampingan sama lebar, dan bersusun jika kata terpanjangnya tidak muat. */
+.mapel { margin-block-end: var(--jarak-besar); }
+.pilihan-mapel { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 6.6rem), 1fr)); max-width: 30rem; }
+.pilihan-mapel label { min-height: 56px; padding-inline: .4rem; text-align: center; }
 /* Kelas I-VI di Beranda: tiga per baris. */
 .beranda .kelas { container-type: inline-size; }
-.beranda .pilihan-kelas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; }
-.beranda .pilihan-kelas label { min-height: 56px; padding-inline: .1rem; text-align: center; }
+.beranda .kelas .pilihan-kelas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 30rem; }
+.beranda .kelas .pilihan-kelas label { min-height: 56px; padding-inline: .1rem; text-align: center; }
 @container (max-width: 12em) {
-  .beranda .pilihan-kelas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .beranda .kelas .pilihan-kelas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 input[type="radio"], input[type="checkbox"] {
   accent-color: var(--biru);
@@ -231,6 +235,10 @@ input[type="radio"], input[type="checkbox"] {
 [data-materi="PGK"] { --materi: #0B7A75; }
 [data-materi="GEO"] { --materi: #B45309; }
 [data-materi="ADP"] { --materi: #C2347A; }
+[data-materi="SIM"] { --materi: #0B7A75; }
+[data-materi="BAC"] { --materi: #1769D2; }
+[data-materi="BIC"] { --materi: #C2347A; }
+[data-materi="TUL"] { --materi: #B45309; }
 .ikon-materi { inline-size: 3.2rem; block-size: 3.2rem; flex: 0 0 auto; border-radius: var(--sudut); background: var(--materi); fill: none; stroke: var(--putih); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .ikon-materi text { fill: var(--putih); stroke: none; font-size: 25px; font-weight: 900; }
 :is(.elemen a, .kemajuan)[data-materi] { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--jarak); row-gap: .15rem; align-content: center; }
@@ -238,6 +246,8 @@ input[type="radio"], input[type="checkbox"] {
 :is(.elemen a, .kemajuan)[data-materi] > :not(.ikon-materi) { grid-column: 2; }
 .kepala-materi { display: flex; align-items: center; gap: var(--jarak); margin-block-end: var(--jarak); }
 .daftar-soal .kepala-materi :is(h1, p) { margin: 0; }
+/* "Mempresentasikan" harus muat utuh di samping ikon pada layar 320 piksel. */
+.kepala-materi[data-materi="BIC"] h1 { font-size: min(var(--teks-judul), max(7.4vw, var(--teks-kartu))); }
 .nama-elemen { font-size: var(--teks-kartu); font-weight: var(--judul); line-height: 1.25; color: var(--tinta); }
 .jumlah-elemen, .kemajuan-elemen, .keterangan, .keterangan-butir { color: var(--tinta-lembut); font-size: var(--teks-kecil); }
 progress { display: block; width: 100%; height: .85rem; margin-block-start: .3rem; appearance: none; background: var(--jalur); border: 0; border-radius: 999px; overflow: hidden; }
@@ -367,6 +377,19 @@ select, .isian input {
 .alat iframe { border: 0; width: 100%; max-width: 100%; display: block; background: var(--putih); }
 .alat iframe:not([src]) { display: none; }
 .jawaban { grid-template-columns: minmax(0, 1fr); }
+/* Bacaan anak dan naskah orang tua: baris pendek dan renggang, pergantian baris sesuai data. */
+.soal .teks-panjang { max-width: 30.5em; margin-block-end: 0; line-height: 1.65; white-space: pre-wrap; }
+.bacaan { margin-block-end: var(--jarak); padding: var(--jarak); border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--kertas); }
+.bacaan h2 { font-size: var(--teks-kartu); }
+.naskah { margin-block-end: var(--jarak); }
+.naskah > p { margin-block: var(--jarak-kecil) var(--jarak); }
+.soal .naskah > .teks-panjang { margin-block: var(--jarak); }
+.daftar-gambar { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--jarak); padding: 0; list-style: none; }
+.daftar-gambar > li { margin: 0; }
+.soal .nomor-gambar { margin-block-end: var(--jarak-kecil); font-weight: var(--tebal); }
+@media (min-width: 768px) { .daftar-gambar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.petunjuk-lisan { margin: 0; font-weight: var(--tebal); }
+.isian-kata input { font-size: var(--teks-bagian); }
 .pilihan {
   min-height: 56px;
   display: flex;

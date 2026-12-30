@@ -1,19 +1,29 @@
 import { salin, cari } from "./bantu.js";
 import { buatLaporan, laporanTidakTersedia } from "./laporan.js";
+import { buatBagianMapel } from "./mapel.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
-  const indeks = await pemuat.ambilIndeks();
-  if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   const unsur = salin("tpl-orang-tua");
+  const bagian = await buatBagianMapel({ sinyal, pemuat, buatIsi: pilihan => buatIsi({ ...pilihan, sinyal, simpanan, percobaan }) });
+  cari(unsur, "wadah", "mapel").replaceWith(bagian.unsur);
+  return { unsur, judul: "Untuk orang tua", selesai: bagian.selesai };
+}
+
+function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
+  const unsur = salin("tpl-orang-tua-isi");
+  // Setiap mata pelajaran punya paragraf pembuka sendiri.
+  for (const pembuka of unsur.querySelectorAll("[data-pembuka]")) {
+    if (pembuka.dataset.pembuka !== mapel) pembuka.remove();
+  }
   const wadah = cari(unsur, "wadah", "laporan");
   let laporan;
   try {
-    laporan = buatLaporan({ indeks, simpanan, percobaan, sinyal });
+    laporan = buatLaporan({ mapel, indeks, simpanan, percobaan, sinyal });
     wadah.append(laporan.unsur);
   } catch (galat) {
     laporan?.selesai();
     console.error(galat);
-    wadah.replaceChildren(laporanTidakTersedia());
+    wadah.replaceChildren(laporanTidakTersedia(mapel));
   }
-  return { unsur, judul: "Untuk orang tua", selesai() { laporan?.selesai(); } };
+  return { unsur, selesai() { laporan?.selesai(); } };
 }

@@ -1,7 +1,8 @@
-import { pemuat, GalatData } from "./data.js";
+import { pemuat } from "./data.js";
 import { simpanan } from "./simpan.js";
 import { percobaan } from "./percobaan.js";
 import { salin, cari } from "./bantu.js";
+import { uraikanGalat } from "./mapel.js";
 import * as beranda from "./beranda.js";
 import * as daftar from "./daftar.js";
 import * as soal from "./soal.js";
@@ -18,10 +19,6 @@ const RUTE = [
   { pola: /^\/kemajuan$/, nama: [], halaman: kemajuan, saring: false, menu: "#/kemajuan" },
 ];
 
-const JUDUL_GALAT = {
-  luring: "Internet terputus", waktu: "Waktu memuat habis", peladen: "Situs sedang sibuk",
-  "tidak-ada": "Tidak ditemukan", rusak: "Data tidak dapat dibaca"
-};
 const MAIN = document.getElementById("isi");
 const PEMBERITAHUAN = document.getElementById("pemberitahuan");
 const MENU = [...document.querySelectorAll("header nav a")];
@@ -89,7 +86,7 @@ function pasang(halaman, unsur, judul) {
   MAIN.replaceChildren(unsur);
   MAIN.inert = false;
   MAIN.removeAttribute("aria-busy");
-  document.title = `${judul} | Latihan Matematika SD`;
+  document.title = `${judul} | Latihan SD`;
   for (const tautan of MENU) {
     if (tautan.getAttribute("href") === halaman.alamat.menu) tautan.setAttribute("aria-current", "page");
     else tautan.removeAttribute("aria-current");
@@ -105,14 +102,8 @@ function tampilkanGalat(halaman, galat, alamatSalah = false) {
   if (alamatSalah) {
     judul = "Halaman tidak ditemukan";
     pesan = "Periksa alamatnya, atau kembali ke beranda.";
-  } else if (galat instanceof GalatData) {
-    kode = galat.kode;
-    judul = JUDUL_GALAT[kode] ?? "Terjadi kesalahan";
-    pesan = galat.message;
   } else {
-    judul = "Terjadi kesalahan";
-    pesan = "Halaman tidak dapat ditampilkan. Coba lagi.";
-    console.error(galat);
+    ({ kode, judul, pesan } = uraikanGalat(galat));
   }
   const unsur = salin("tpl-galat");
   cari(unsur, "isi", "judul").textContent = judul;

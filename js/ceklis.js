@@ -13,13 +13,15 @@ export function duaCaraSah(isi) {
     Array.isArray(isi.cara_2) && isi.cara_2.length > 0;
 }
 
-export function buatCeklis(soal, { nilai }) {
-  const unsur = salin("tpl-ceklis");
+// batal hanya diberikan untuk soal lisan dan tulis di kertas, yang ceklisnya dapat ditutup tanpa menilai.
+export function buatCeklis(soal, { nilai, batal }) {
+  const unsur = salin(batal ? "tpl-ceklis-BIN" : "tpl-ceklis");
   const form = cari(unsur, "aksi", "nilai");
   const wadah = cari(unsur, "wadah", "butir");
   const pesan = cari(unsur, "isi", "pesan-ceklis");
   const contoh = unsur.querySelector(".contoh-jawaban");
   const simpan = cari(unsur, "aksi", "simpan-penilaian");
+  const tutup = batal ? cari(unsur, "aksi", "belum-selesai") : null;
   const butir = [];
   let pengatur, selesai = false, terkunci = false;
   for (const [i, teks] of soal.jawaban.butir.entries()) {
@@ -59,14 +61,17 @@ export function buatCeklis(soal, { nilai }) {
     if (selesai || terkunci) return;
     nilai(butir.map(({ baris }) => baris.querySelector("input:checked")?.value ?? null));
   }
+  function tutupi() { if (!selesai && !terkunci) batal(); }
   function ubah() { if (!terkunci) bersihkan(); }
   form.addEventListener("submit", kirim);
   form.addEventListener("change", ubah);
+  tutup?.addEventListener("click", tutupi);
   function kunci() {
     terkunci = true;
     bersihkan();
     for (const radio of wadah.querySelectorAll("input")) radio.disabled = true;
     simpan.hidden = true;
+    if (tutup) tutup.hidden = true;
     contoh.hidden = true;
   }
   return { unsur, beriPesan, kunci, selesai() {
@@ -74,5 +79,6 @@ export function buatCeklis(soal, { nilai }) {
     clearTimeout(pengatur);
     form.removeEventListener("submit", kirim);
     form.removeEventListener("change", ubah);
+    tutup?.removeEventListener("click", tutupi);
   } };
 }

@@ -1,16 +1,21 @@
 import { GalatData } from "./data.js";
 import { salin, cari, isiTeks, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
+import { mapelDariElemen, ingatMapel } from "./mapel.js";
 
 const TEKS_STATUS = { belum: "Belum dikerjakan", benar: "Benar", salah: "Belum tepat" };
 const NAMA_SARINGAN = ["kesulitan", "status"];
 const PENANDA_BUKA = "zoalTpTerbuka";
 
 export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan, percobaan }) {
-  const indeks = await pemuat.ambilIndeks();
+  const mapel = mapelDariElemen(parameter.elemen);
+  if (!mapel) throw new GalatData("tidak-ada");
+  const indeks = await pemuat.ambilIndeks(mapel);
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   const fase = indeks.fase.find(f => f.kode === parameter.fase);
   const elemen = fase?.elemen.find(e => e.kode === parameter.elemen);
   if (!elemen) throw new GalatData("tidak-ada");
+  // "Semua materi" kembali ke mata pelajaran daftar ini.
+  ingatMapel(mapel);
   const unsur = salin("tpl-daftar");
   const kelasMateri = kelasDari(elemen.tp.flatMap(t => t.soal));
   // Kelas dipilih di Beranda dan dibawa oleh alamat; nilai yang tidak dikenal diabaikan.
@@ -155,7 +160,7 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan, p
     }
     const berisi = id => kelompok.find(k => k.butir.some(b => b.soal.id === id && milikKelas(b.soal)));
     const { belum, ulangi } = cariBerikutnya();
-    const terakhir = berisi(simpanan.soalTerakhir());
+    const terakhir = berisi(simpanan.soalTerakhir(mapel));
     const belumSelesai = terakhir && !terakhir.bagian.hasAttribute("data-selesai");
     const pilihanAwal = belumSelesai ? terakhir : berisi((belum ?? ulangi)?.id);
     if (pilihanAwal) pilihanAwal.bagian.open = true;

@@ -7,23 +7,64 @@ import { buatAlat } from "./alat.js";
 import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
 import { duaCaraSah, buatCeklis } from "./ceklis.js";
+import { ingatMapel } from "./mapel.js";
 
-function isiPendampingan(wadah, kode) {
-  const panduan = salin("tpl-kode-pendampingan");
+function isiPendampingan(wadah, kode, templat) {
+  const panduan = salin(templat);
   const penjelasan = new Map([...panduan.querySelectorAll("dt")].map(dt =>
     [dt.textContent.trim(), dt.nextElementSibling.textContent.trim()]));
   for (const k of kode) {
     const li = document.createElement("li");
-    li.textContent = `${k}: ${penjelasan.get(k)}`;
+    li.textContent = penjelasan.has(k) ? `${k}: ${penjelasan.get(k)}` : k;
     wadah.append(li);
   }
 }
 
+// Naskah hanya untuk orang tua: teksnya ada di halaman hanya selama panelnya terbuka.
+function buatNaskah(teks) {
+  const unsur = salin("tpl-naskah");
+  const tempat = cari(unsur, "isi", "naskah");
+  function sesuaikan() { tempat.textContent = unsur.open ? teks : ""; }
+  function tutup() {
+    unsur.open = false;
+    sesuaikan();
+  }
+  unsur.addEventListener("toggle", sesuaikan);
+  return { unsur, tutup, selesai() {
+    unsur.removeEventListener("toggle", sesuaikan);
+    tutup();
+  } };
+}
+
+function buatBacaan(teks) {
+  const unsur = salin("tpl-bacaan");
+  cari(unsur, "isi", "bacaan").textContent = teks;
+  return unsur;
+}
+
+// Satu gambar tampil langsung; beberapa gambar menjadi daftar bernomor menurut urutan data.
+function susunGambar(media) {
+  if (media.length < 2) return media.map(m => m.unsur);
+  const daftar = salin("tpl-daftar-gambar");
+  for (const [i, m] of media.entries()) {
+    const butir = salin("tpl-butir-gambar");
+    cari(butir, "isi", "nomor").textContent = `Gambar ${i + 1}`;
+    butir.append(m.unsur);
+    daftar.append(butir);
+  }
+  return [daftar];
+}
+
 export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }) {
-  const { soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya, sekelas } = await pemuat.ambilSoal(parameter.id);
-  const indeks = await pemuat.ambilIndeks();
+  const { mapel, soal, tp, fase, elemen, nomor, jumlah, sebelumnya, berikutnya, sekelas } = await pemuat.ambilSoal(parameter.id);
+  const indeks = await pemuat.ambilIndeks(mapel);
   if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
+  // Beranda kembali ke mata pelajaran soal ini.
+  ingatMapel(mapel);
   simpanan.ingatTerakhir(soal.id);
+  const bahasa = mapel === "BIN";
+  // Soal lisan dan tulis di kertas tidak punya isian: dikerjakan di luar layar, lalu dinilai orang tua.
+  const lisan = bahasa && soal.jawaban.jenis === "rubrik" && !soal.alat;
   const unsur = salin("tpl-soal");
   const judul = `Soal ${nomor}, ${elemen.nama}`;
   cari(unsur, "isi", "posisi").textContent = `Soal ${nomor} dari ${jumlah}`;
@@ -31,13 +72,19 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   batang.max = jumlah;
   batang.value = nomor;
   cari(unsur, "isi", "keterangan").textContent = `Kelas ${soal.kelas}, ${soal.kesulitan}`;
-  for (const nama of ["konteks", "pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
+  // Konteks Bahasa Indonesia dapat memberi petunjuk, jadi tidak dimasukkan ke halaman.
+  if (bahasa) cari(unsur, "isi", "konteks").remove();
+  else isiTeks(cari(unsur, "isi", "konteks"), soal.konteks);
+  for (const nama of ["pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
+  const naskah = soal.naskah ? buatNaskah(soal.naskah.teks) : null;
+  if (soal.bacaan) cari(unsur, "isi", "petunjuk").after(buatBacaan(soal.bacaan.teks));
+  if (naskah) cari(unsur, "isi", "petunjuk").after(naskah.unsur);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
   isiTeks(cari(unsur, "isi", "tujuan"), soal.tujuan);
   // Tidak semua soal memerlukan penjelasan, dan data tersimpan yang lama belum memuatnya.
-  if (soal.penjelasan_materi) isiTeks(cari(unsur, "isi", "penjelasan-materi"), soal.penjelasan_materi);
+  if (soal.penjelasan_materi && !(bahasa && /^\s*(?:Tidak ada\.?)?\s*$/.test(soal.penjelasan_materi))) isiTeks(cari(unsur, "isi", "penjelasan-materi"), soal.penjelasan_materi);
   else cari(unsur, "wadah", "penjelasan-materi").remove();
-  isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan);
+  isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan, bahasa ? "tpl-kode-pendampingan-BIN" : "tpl-kode-pendampingan");
   const kelas = simpanan.kelas();
   cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
   // Sesudah kelas dipilih, tautan ini tidak boleh membawa anak ke soal kelas lain.
@@ -53,19 +100,17 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   pertanyaan.tabIndex = -1;
   const form = cari(unsur, "aksi", "jawab");
   const tempatMedia = cari(unsur, "wadah", "media");
-  const gambar = [];
-  if (soal.gambar) {
-    const media = buatGambar(soal.gambar, { pemuat, sinyal });
-    gambar.push(media);
-    tempatMedia.append(media.unsur);
-  }
-  const dataGambar = [soal.gambar, ...soal.pilihan.map(p => p.gambar)].filter(Boolean);
-  if (soal.gambar && soal.pilihan.some(p => p.gambar) && dataGambar.every(g => g.lebar === soal.gambar.lebar)) {
+  // Matematika punya paling banyak satu gambar; Bahasa Indonesia punya daftar.
+  const gambarSoal = Array.isArray(soal.gambar) ? soal.gambar : [soal.gambar].filter(Boolean);
+  const gambar = gambarSoal.map(data => buatGambar(data, { pemuat, sinyal }));
+  tempatMedia.append(...susunGambar(gambar));
+  const dataGambar = [...gambarSoal, ...soal.pilihan.map(p => p.gambar)].filter(Boolean);
+  if (!bahasa && soal.gambar && soal.pilihan.some(p => p.gambar) && dataGambar.every(g => g.lebar === soal.gambar.lebar)) {
     unsur.dataset.gambarSetara = "";
     unsur.style.setProperty("--rasio-gambar-setara", String(Math.min(...dataGambar.map(g => g.lebar / g.tinggi))));
   }
   const mengirim = soal.alat?.mengirim_jawaban === true;
-  const jawaban = mengirim ? null : buatJawaban(cari(unsur, "wadah", "jawaban"), soal, { pemuat, sinyal, idPertanyaan: pertanyaan.id });
+  const jawaban = mengirim || lisan ? null : buatJawaban(cari(unsur, "wadah", "jawaban"), soal, { pemuat, sinyal, idPertanyaan: pertanyaan.id });
   if (jawaban) gambar.push(...jawaban.gambar);
   const pesan = cari(unsur, "isi", "pesan");
   const tombol = cari(unsur, "aksi", "periksa");
@@ -75,6 +120,10 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const idSekelas = indeks.fase.find(f => f.kode === fase).elemen.find(e => e.kode === elemen.kode)
     .tp.flatMap(t => t.soal).filter(s => s.kelas === soal.kelas).map(s => s.id);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
+  if (lisan) {
+    cari(unsur, "wadah", "jawaban").append(salin("tpl-petunjuk-lisan"));
+    tombol.textContent = "Sudah selesai";
+  }
   if (soal.alat) {
     cari(unsur, "isi", "petunjuk").hidden = true;
     if (mengirim) form.hidden = true;
@@ -97,13 +146,26 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     } else pesan.textContent = teks;
   }
 
+  function lepasCeklis() {
+    ceklis?.selesai();
+    ceklis = undefined;
+    wadahCeklis.replaceChildren();
+    if (lisan) form.hidden = false;
+  }
+
+  // Menutup ceklis tanpa menilai: tidak ada percobaan yang dicatat.
+  function batalMenilai() {
+    if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
+    lepasCeklis();
+    tombol.focus();
+  }
+
   function ulang() {
     if (!sudahDinilai || ditinggalkan || sinyal.aborted) return;
     hasil?.selesai();
     hasil = undefined;
-    ceklis?.selesai();
-    ceklis = undefined;
-    wadahCeklis.replaceChildren();
+    lepasCeklis();
+    naskah?.tutup();
     wadahHasil.replaceChildren();
     hapusPesan();
     jawaban?.kosongkan();
@@ -139,6 +201,26 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     hasil.unsur.scrollIntoView({ block: "start", behavior: gerak ? "auto" : "smooth" });
   }
 
+  function bukaCeklis(batal) {
+    if (ceklis) return;
+    ceklis = buatCeklis(soal, { batal, nilai: daftar => {
+      if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
+      const penilaian = nilaiJawaban(soal, daftar);
+      if (penilaian.hasil === "belum") ceklis.beriPesan(penilaian.pesan, penilaian.bagian);
+      else if (penilaian.hasil === "tidak-sah") {
+        ceklis.beriPesan("Jawaban tidak dapat dinilai. Muat ulang halaman ini.");
+        console.error(soal.id);
+      } else {
+        ceklis.kunci();
+        tampilkanHasil(penilaian);
+      }
+    } });
+    wadahCeklis.append(ceklis.unsur);
+    ceklis.unsur.focus({ preventScroll: true });
+    const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    ceklis.unsur.scrollIntoView({ block: "start", behavior: gerak ? "auto" : "smooth" });
+  }
+
   function terimaJawaban(isi) {
     if (sudahDinilai || ditinggalkan || sinyal.aborted || !mengirim) return;
     if (soal.jawaban.jenis === "rubrik") {
@@ -146,22 +228,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
         alat.gagalkan();
         console.error(soal.id);
       } else if (!ceklis) {
-        ceklis = buatCeklis(soal, { nilai: daftar => {
-          if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
-          const penilaian = nilaiJawaban(soal, daftar);
-          if (penilaian.hasil === "belum") ceklis.beriPesan(penilaian.pesan, penilaian.bagian);
-          else if (penilaian.hasil === "tidak-sah") {
-            ceklis.beriPesan("Jawaban tidak dapat dinilai. Muat ulang halaman ini.");
-            console.error(soal.id);
-          } else {
-            ceklis.kunci();
-            tampilkanHasil(penilaian);
-          }
-        } });
-        wadahCeklis.append(ceklis.unsur);
-        ceklis.unsur.focus({ preventScroll: true });
-        const gerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        ceklis.unsur.scrollIntoView({ block: "start", behavior: gerak ? "auto" : "smooth" });
+        bukaCeklis();
       }
       return;
     }
@@ -175,7 +242,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
 
   function periksa(peristiwa) {
     peristiwa.preventDefault();
-    if (sudahDinilai || ditinggalkan || sinyal.aborted || !jawaban) return;
+    if (sudahDinilai || ditinggalkan || sinyal.aborted || (!jawaban && !lisan)) return;
     if (alat?.keadaan() === "gagal") {
       beriPesan("Muat ulang alatnya dahulu. Jawaban belum dinilai.");
       return;
@@ -190,6 +257,12 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     }
     if (gambar.some(g => g.keadaan() === "dimuat")) {
       beriPesan("Tunggu sampai gambarnya tampil.");
+      return;
+    }
+    if (lisan) {
+      hapusPesan();
+      bukaCeklis(batalMenilai);
+      form.hidden = true;
       return;
     }
     const penilaian = nilaiJawaban(soal, jawaban.baca());
@@ -213,12 +286,13 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   form.addEventListener("input", berubah);
   form.addEventListener("change", berubah);
   const alamatLuring = [pemuat.alamatTp(tp.id), ...[
-    soal.gambar, ...soal.pilihan.map(p => p.gambar), soal.alat, soal.gambar_pembahasan
+    ...gambarSoal, ...soal.pilihan.map(p => p.gambar), soal.alat, soal.gambar_pembahasan
   ].filter(Boolean).map(media => pemuat.alamatAset(media.berkas))];
   simpanUntukLuring([...new Set(alamatLuring)]);
   return { unsur, judul, selesai() {
     ditinggalkan = true;
     clearTimeout(pengatur);
+    naskah?.selesai();
     form.removeEventListener("submit", periksa);
     form.removeEventListener("input", berubah);
     form.removeEventListener("change", berubah);

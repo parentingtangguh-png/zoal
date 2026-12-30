@@ -8,6 +8,11 @@ const POLA_KODE = /^[A-Z]+[0-9]+(?![\s\S])/;
 const POLA_PILIHAN = /^[A-E](?![\s\S])/;
 const POLA_KELOMPOK = /^K[0-9]+(?![\s\S])/;
 const POLA_GAMBAR = /^D[0-9]+(?![\s\S])/;
+const POLA_KIRI = /^L[0-9]+(?![\s\S])/;
+const POLA_KANAN = /^P[0-9]+(?![\s\S])/;
+const POLA_BAGIAN = /^B[0-9]+(?![\s\S])/;
+const POLA_BUKAN_KATA = /[^\p{L}\p{M}\p{N}]+/gu;
+const PANJANG_KATA = 200;
 const POLA_TEMPAT = /^T[1-9][0-9]*(?![\s\S])/;
 const POLA_TEPI = /^[\s\u200B-\u200F\u2060\uFEFF]+|[\s\u200B-\u200F\u2060\uFEFF]+$/g;
 const POLA_RUANG = /[\s\u200B-\u200F\u2060\uFEFF]/g;
@@ -295,6 +300,44 @@ function nilaiRubrik(kunci, jawaban) {
   return kosong.length ? belum("Pilih Ya atau Belum untuk setiap butir.", kosong) : hasil(jawaban.every(v => v === "ya"));
 }
 
+// Harus sama dengan rapikanKata di data.js.
+function rapikanKata(teks) {
+  return teks.normalize("NFKC").toLowerCase().replace(POLA_BUKAN_KATA, " ").replace(/^ | $/g, "");
+}
+
+function nilaiKata(kunci, jawaban) {
+  if (!punya(kunci, "diterima") || !daftar(kunci.diterima, v => typeof v === "string") || typeof jawaban !== "string") return TIDAK_SAH;
+  const diterima = kunci.diterima.map(rapikanKata);
+  if (diterima.includes("") || !unik(diterima)) return TIDAK_SAH;
+  if (jawaban.length > PANJANG_KATA) return belum("Tulis jawaban yang lebih pendek.", ["kata"]);
+  const rapi = rapikanKata(jawaban);
+  return rapi ? hasil(diterima.includes(rapi)) : belum("Tulis dahulu jawabanmu.", ["kata"]);
+}
+
+function nilaiPasangan(kunci, jawaban) {
+  const kode = kunciPeta(kunci, POLA_KIRI, v => cocok(POLA_KANAN, v));
+  if (!kode || !unik(kode.map(k => kunci.kunci[k]))) return TIDAK_SAH;
+  if (!petaJawabanSah(jawaban, kode, v => v === null || cocok(POLA_KANAN, v))) return TIDAK_SAH;
+  if (!unik(kode.map(k => jawaban[k]).filter(v => v !== null))) return TIDAK_SAH;
+  return hasil(kode.every(k => jawaban[k] === kunci.kunci[k]));
+}
+
+const NILAI_PERBAIKAN = {
+  kapital: v => v === true,
+  spasi: v => Number.isSafeInteger(v) && v >= 1,
+  tanda: v => v === null || cocok(POLA_KODE, v),
+  kata: v => cocok(POLA_KODE, v),
+};
+
+function nilaiPerbaikan(kunci, jawaban) {
+  if (!punya(kunci, "cara") || typeof kunci.cara !== "string" || !milik(NILAI_PERBAIKAN, kunci.cara)) return TIDAK_SAH;
+  const sahNilai = NILAI_PERBAIKAN[kunci.cara];
+  const kode = kunciPeta(kunci, POLA_BAGIAN, sahNilai);
+  if (!kode || !objek(jawaban)) return TIDAK_SAH;
+  const diubah = Reflect.ownKeys(jawaban);
+  if (!diubah.length || !diubah.every(k => cocok(POLA_BAGIAN, k) && sahNilai(jawaban[k]))) return TIDAK_SAH;
+  return hasil(samaHimpunan(diubah, kode) && kode.every(k => jawaban[k] === kunci.kunci[k]));
+}
 
 export function nilaiJawaban(soal, jawaban) {
   try {
@@ -324,6 +367,9 @@ export function nilaiJawaban(soal, jawaban) {
       case "susun": return nilaiSusun(kunci, jawaban);
       case "kelompok": return nilaiKelompok(kunci, jawaban);
       case "banyak": return nilaiBanyak(kunci, jawaban);
+      case "kata": return nilaiKata(kunci, jawaban);
+      case "pasangan": return nilaiPasangan(kunci, jawaban);
+      case "perbaikan": return nilaiPerbaikan(kunci, jawaban);
       default: return TIDAK_SAH;
     }
   } catch {

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 810" role="img">
+<title>SOAL-BIN-B-BIC-04-02-01-06</title>
+<desc>Tabel hasil panen kebun sekolah dengan empat kolom, yaitu tanaman, banyak, penanam, dan kegunaan, serta lima baris isi. Lihat tabelnya bersama orang tua.</desc>
+<text x="600" y="85" fill="#000000" font-family="sans-serif" font-size="48" text-anchor="middle">Hasil Panen Kebun Sekolah</text>
+<rect x="20" y="130" width="1160" height="660" fill="#ffffff"/>
+<rect x="20" y="130" width="1160" height="110" fill="#e6e6e6"/>
+<g fill="#000000" font-family="sans-serif" font-size="48">
+<g font-weight="bold">
+<text x="40" y="202">Tanaman</text><text x="330" y="202">Banyak</text><text x="560" y="202">Penanam</text><text x="830" y="202">Kegunaan</text>
+</g>
+<text x="40" y="312">Kangkung</text><text x="330" y="312">12 ikat</text><text x="560" y="312">Kelas III</text><text x="830" y="312">Dimasak</text>
+<text x="40" y="422">Cabai</text><text x="330" y="422">5 kg</text><text x="560" y="422">Kelas IV</text><text x="830" y="422">Dijual</text>
+<text x="40" y="532">Tomat</text><text x="330" y="532">8 kg</text><text x="560" y="532">Kelas V</text><text x="830" y="532">Dijual</text>
+<text x="40" y="642">Terung</text><text x="330" y="642">6 kg</text><text x="560" y="642">Kelas VI</text><text x="830" y="642">Dimasak</text>
+<text x="40" y="752">Bayam</text><text x="330" y="752">10 ikat</text><text x="560" y="752">Kelas III</text><text x="830" y="752">Dibagikan</text>
+</g>
+<g fill="none" stroke="#000000" stroke-width="4">
+<path d="M20 130H1180 M20 240H1180 M20 350H1180 M20 460H1180 M20 570H1180 M20 680H1180 M20 790H1180"/>
+<path d="M20 130V790 M310 130V790 M540 130V790 M810 130V790 M1180 130V790"/>
+</g>
+</svg>
