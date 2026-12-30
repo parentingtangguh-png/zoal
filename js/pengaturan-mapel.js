@@ -1,0 +1,89 @@
+// Semua yang berbeda antar-mata pelajaran ada di berkas ini. Berkas lain tidak boleh menyebut kode mata pelajaran.
+// Menambah mata pelajaran: satu isian di sini, satu isian pada MAPEL di sw.js, serta templat kode pendampingan
+// dan paragraf pembuka di index.html. Kunci penyimpanan yang sudah terbit tidak boleh diubah: isinya kemajuan anak.
+const RUBRIK = ["rubrik", "Rubrik ceklis"];
+
+export const PENGATURAN_MAPEL = [
+  {
+    kode: "MTK", nama: "Matematika",
+    elemen: { BIL: "Bilangan", ALJ: "Aljabar", PGK: "Pengukuran", GEO: "Geometri", ADP: "Analisis Data dan Peluang" },
+    folder: "",
+    kunciKemajuan: "zoal.kemajuan", kunciPercobaan: "zoal.percobaan",
+    // Kelas berlaku untuk semua mata pelajaran, jadi hanya disimpan bersama kemajuan satu mata pelajaran ini.
+    menyimpanKelas: true,
+    data: {
+      skema: "hitung",
+      bentuk: ["PG", "PGK", "IS", "UR", "TD", "SU", "TM", "BU"],
+      pendampingan: ["P0", "P1", "P2", "P3", "P4"],
+      banyakPilihan: [2, 5],
+      aset: { jenis: "STATIS|PILIHAN-[A-D]|PEMBAHASAN", akhiran: "svg", versi: "[0-9]+" },
+      // Data yang sudah terbit tidak memuat hal berikut, jadi tidak dituntut.
+      wajibIdentitas: false, wajibIndikator: false, wajibUkuranGambar: false, kelasMenurutFase: false
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan",
+      konteks: true, penjelasanSesudahMenjawab: false
+    },
+    hasil: {
+      // Kalimat penutup untuk anak yang belum benar. Pembahasan utuh hanya tampil sesudah jawaban benar.
+      penutupBelumBenar: /\s+(?:Tidak apa-apa jika belum tepat, coba lagi satu per satu|Coba lagi dengan tenang, kamu pasti bisa|Periksa sekali lagi pelan-pelan, kamu pasti bisa|Perhatikan sekali lagi dengan teliti, kamu pasti menemukannya)\.\s*$/,
+      saringan: "hitung", rubrikPerButir: false,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu satu per satu."
+    }
+  },
+  {
+    kode: "BIN", nama: "Bahasa Indonesia",
+    elemen: { SIM: "Menyimak", BAC: "Membaca dan Memirsa", BIC: "Berbicara dan Mempresentasikan", TUL: "Menulis" },
+    folder: "BIN/",
+    kunciKemajuan: "zoal.kemajuan.BIN", kunciPercobaan: "zoal.percobaan.BIN",
+    menyimpanKelas: false,
+    data: {
+      skema: "bacaan",
+      bentuk: ["PG", "IS", "UR", "TD", "TM", "PS", "PB", "LI", "TL", "BN", "TT"],
+      pendampingan: ["P0", "P5", "P6", "P7", "P8", "P9"],
+      // Kode pendampingan yang selalu disertai naskah untuk dibacakan orang tua.
+      kodeNaskah: "P5",
+      atributDaftar: ["dimensi", "komponen_bahasa"],
+      // Jenis jawaban dan aturan penilaian yang sah untuk setiap bentuk soal.
+      jawaban: {
+        PG: [["pilih_satu", "N1"]], IS: [["kata", "N7"]], UR: [["urutan", "N3"]], TD: [["tandai", "N3"]],
+        TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]], PB: [["perbaikan", "N3"], RUBRIK],
+        LI: [RUBRIK], TL: [RUBRIK], BN: [RUBRIK], TT: [RUBRIK]
+      },
+      banyakPilihan: [3, 4],
+      aset: { jenis: "STATIS(?:-G[1-9])?|PILIHAN-[A-D]", akhiran: "(?:jpg|svg)", versi: "[1-9][0-9]*" },
+      wajibIdentitas: true, wajibIndikator: true, wajibUkuranGambar: true, kelasMenurutFase: true
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan-BIN",
+      // Konteks dan penjelasan materi dapat mengarah ke jawaban.
+      konteks: false, penjelasanSesudahMenjawab: true
+    },
+    hasil: {
+      penutupBelumBenar: /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/,
+      saringan: "bacaan", rubrikPerButir: true,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
+    }
+  }
+];
+
+export const MAPEL_UTAMA = PENGATURAN_MAPEL[0].kode;
+
+// Menerima ID soal yang utuh saja. Data, kemajuan, dan percobaan memakai pola yang sama.
+const POLA_SOAL = new Map(PENGATURAN_MAPEL.map(({ kode, elemen }) =>
+  [kode, new RegExp(`^SOAL-${kode}-[ABC]-(?:${Object.keys(elemen).join("|")})(?:-[0-9]{2}){4}(?![\\s\\S])`)]));
+
+export function pengaturanMapel(kode) {
+  const hasil = PENGATURAN_MAPEL.find(m => m.kode === kode);
+  if (!hasil) throw new Error(`Mata pelajaran tidak dikenal: ${kode}.`);
+  return hasil;
+}
+
+export function polaSoal(kode) { return POLA_SOAL.get(kode); }
+
+// Kode mata pelajaran dari ID soal, atau null jika ID-nya tidak sah.
+export function mapelDariSoal(id) {
+  if (typeof id !== "string") return null;
+  for (const [kode, pola] of POLA_SOAL) if (pola.test(id)) return kode;
+  return null;
+}

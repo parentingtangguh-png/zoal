@@ -1,38 +1,27 @@
+import { PENGATURAN_MAPEL, MAPEL_UTAMA, polaSoal } from "./pengaturan-mapel.js";
+
 const FASE = ["A", "B", "C"];
-const ELEMEN = {
-  BIL: "Bilangan", ALJ: "Aljabar", PGK: "Pengukuran", GEO: "Geometri",
-  ADP: "Analisis Data dan Peluang",
-};
-const ELEMEN_BIN = {
-  SIM: "Menyimak", BAC: "Membaca dan Memirsa", BIC: "Berbicara dan Mempresentasikan",
-  TUL: "Menulis",
-};
 const KELAS = ["I", "II", "III", "IV", "V", "VI"];
 const KELAS_FASE = { A: ["I", "II"], B: ["III", "IV"], C: ["V", "VI"] };
-const BENTUK = ["PG", "PGK", "IS", "UR", "TD", "SU", "TM", "BU"];
-const BENTUK_BIN = ["PG", "IS", "UR", "TD", "TM", "PS", "PB", "LI", "TL", "BN", "TT"];
 const KESULITAN = ["Mudah", "Sedang", "Sulit"];
 const LEVEL = ["L1", "L2", "L3"];
-const PENDAMPINGAN = ["P0", "P1", "P2", "P3", "P4"];
-const PENDAMPINGAN_BIN = ["P0", "P5", "P6", "P7", "P8", "P9"];
 const AKHIR = "(?![\\s\\S])";
 
-// Semua yang berbeda antar-mata pelajaran ada di sini; mekanisme pemuatannya satu.
-function buatMapel(kode, elemen, bentuk, folder, gambar, versi, periksa) {
+// Mekanisme pemuatan satu untuk semua mata pelajaran; yang berbeda dibaca dari pengaturannya.
+const PERIKSA_SOAL = { hitung: periksaSoalHitung, bacaan: periksaSoalBacaan };
+function buatMapel({ kode, nama, elemen, folder, data }) {
   const bagianTp = `${kode}-[ABC]-(?:${Object.keys(elemen).join("|")})-[0-9]{2}`;
-  const bagianSoal = `SOAL-${bagianTp}(?:-[0-9]{2}){3}`;
+  const { jenis, akhiran, versi } = data.aset;
   return {
-    kode, elemen, bentuk, periksa,
+    ...data, kode, nama, elemen, periksa: PERIKSA_SOAL[data.skema],
     alamatIndeks: `data/${folder}indeks.json`, folderTp: `data/${folder}tp/`, folderAset: `aset/${folder}`,
     polaTp: new RegExp(`^TP-${bagianTp}${AKHIR}`),
     polaIndikator: new RegExp(`^IND-${bagianTp}(?:-[0-9]{2}){2}${AKHIR}`),
-    polaSoal: new RegExp(`^${bagianSoal}${AKHIR}`),
-    polaAset: new RegExp(`^(${bagianSoal})-(?:(${gambar[0]})-v(${versi})\\.${gambar[1]}|(INTERAKTIF)-v(${versi})\\.html)${AKHIR}`),
+    polaSoal: polaSoal(kode),
+    polaAset: new RegExp(`^(SOAL-${bagianTp}(?:-[0-9]{2}){3})-(?:(${jenis})-v(${versi})\\.${akhiran}|(INTERAKTIF)-v(${versi})\\.html)${AKHIR}`),
   };
 }
-const MTK = buatMapel("MTK", ELEMEN, BENTUK, "", ["STATIS|PILIHAN-[A-D]|PEMBAHASAN", "svg"], "[0-9]+", periksaSoal);
-const BIN = buatMapel("BIN", ELEMEN_BIN, BENTUK_BIN, "BIN/", ["STATIS(?:-G[1-9])?|PILIHAN-[A-D]", "(?:jpg|svg)"], "[1-9][0-9]*", periksaSoalBin);
-const SEMUA_MAPEL = [MTK, BIN];
+const SEMUA_MAPEL = PENGATURAN_MAPEL.map(buatMapel);
 const POLA_VERSI = /^[0-9a-f]{12}(?![\s\S])/;
 const POLA_KODE = /^[A-Z]+[0-9]+(?![\s\S])/;
 const POLA_KELOMPOK = /^K[0-9]+(?![\s\S])/;
@@ -44,13 +33,6 @@ const LAMBANG = ["=", "<", ">", "+", "−"];
 const JENIS_IS = ["bilangan", "lambang", "operasi", "rentang", "puluhan_satuan", "dua_susunan", "persen", "desimal", "pecahan", "isian_ganda", "susunan_nilai", "rupiah", "petak", "durasi", "pecahan_campuran"];
 const JENIS_BENTUK = { PG: "pilih_satu", PGK: "pilih_banyak", UR: "urutan", TD: "tandai", SU: "susun", TM: "kelompok", BU: "banyak" };
 const ATURAN_JENIS = { pilih_satu: "N1", pilih_banyak: "N2", bilangan: "N1", lambang: "N1", rentang: "N4", puluhan_satuan: "N3", dua_susunan: "N6", urutan: "N3", tandai: "N6", susun: "N3", kelompok: "N3", banyak: "N3", persen: "N1", desimal: "N5", pecahan: "N5", rupiah: "N1", petak: "N1", durasi: "N1", isian_ganda: "N3", susunan_nilai: "N6", rubrik: "Rubrik ceklis" };
-// Jenis dan aturan yang sah untuk setiap bentuk soal BIN.
-const RUBRIK_BIN = ["rubrik", "Rubrik ceklis"];
-const JAWABAN_BIN = {
-  PG: [["pilih_satu", "N1"]], IS: [["kata", "N7"]], UR: [["urutan", "N3"]], TD: [["tandai", "N3"]],
-  TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]], PB: [["perbaikan", "N3"], RUBRIK_BIN],
-  LI: [RUBRIK_BIN], TL: [RUBRIK_BIN], BN: [RUBRIK_BIN], TT: [RUBRIK_BIN],
-};
 const NILAI_PERBAIKAN = {
   kapital: nilai => nilai === true,
   spasi: nilai => Number.isSafeInteger(nilai) && nilai >= 1,
@@ -127,7 +109,7 @@ function bekuDalam(nilai, terlihat = new WeakSet()) {
 function periksaRingkas(mapel, soal, idTp, bagian) {
   lengkap(soal, ["id", "kelas", "bentuk", "kesulitan"], bagian);
   wajib(cocok(mapel.polaSoal, soal.id) && idTpSoal(soal.id) === idTp, `${bagian}.id`, "ID soal tidak sesuai TP");
-  for (const [k, nilai] of Object.entries({ kelas: mapel === BIN ? KELAS_FASE[soal.id.split("-")[2]] : KELAS, bentuk: mapel.bentuk, kesulitan: KESULITAN })) {
+  for (const [k, nilai] of Object.entries({ kelas: mapel.kelasMenurutFase ? KELAS_FASE[soal.id.split("-")[2]] : KELAS, bentuk: mapel.bentuk, kesulitan: KESULITAN })) {
     wajib(nilai.includes(soal[k]), `${bagian}.${k}`, "nilai tidak sah");
   }
 }
@@ -162,10 +144,10 @@ function samaNilai(a, b) {
 function periksaIndeks(mapel, indeks) {
   lengkap(indeks, ["skema", "versi_data", "jumlah_soal", "fase"], "indeks");
   wajib(indeks.skema === 1, "indeks.skema", "skema harus 1");
-  if (mapel === BIN) {
+  if (mapel.wajibIdentitas) {
     lengkap(indeks, ["mapel", "nama"], "indeks");
-    wajib(indeks.mapel === "BIN", "indeks.mapel", "mata pelajaran harus BIN");
-    wajib(indeks.nama === "Bahasa Indonesia", "indeks.nama", "nama mata pelajaran tidak sesuai");
+    wajib(indeks.mapel === mapel.kode, "indeks.mapel", `mata pelajaran harus ${mapel.kode}`);
+    wajib(indeks.nama === mapel.nama, "indeks.nama", "nama mata pelajaran tidak sesuai");
   }
   wajib(cocok(POLA_VERSI, indeks.versi_data), "indeks.versi_data", "versi tidak sah");
   wajib(bilangan(indeks.jumlah_soal), "indeks.jumlah_soal", "jumlah tidak sah");
@@ -200,7 +182,7 @@ function periksaIndeks(mapel, indeks) {
           soalDitemui.add(soal.id);
         }
         const adaIndikator = milik(tp, "indikator");
-        wajib(mapel !== BIN || adaIndikator, `${bt}.indikator`, "kunci tidak ada");
+        wajib(!mapel.wajibIndikator || adaIndikator, `${bt}.indikator`, "kunci tidak ada");
         if (denganIndikator === null) denganIndikator = adaIndikator;
         wajib(denganIndikator === adaIndikator, `${bt}.indikator`, "keberadaan indikator antar-TP tidak konsisten");
         if (adaIndikator) periksaIndikator(mapel, tp, `${bt}.indikator`);
@@ -220,7 +202,7 @@ function periksaMedia(mapel, media, soal, jenis, bagian) {
   if (jenis === "INTERAKTIF") {
     lengkap(media, ["mengirim_jawaban"], bagian);
     wajib(typeof media.mengirim_jawaban === "boolean", `${bagian}.mengirim_jawaban`, "harus berupa boolean");
-  } else if (mapel === BIN) {
+  } else if (mapel.wajibUkuranGambar) {
     lengkap(media, ["lebar", "tinggi"], bagian);
     for (const sisi of ["lebar", "tinggi"]) wajib(bilangan(media[sisi]) && media[sisi] >= 1, `${bagian}.${sisi}`, "harus bilangan bulat positif");
   }
@@ -230,7 +212,7 @@ function periksaPilihan(mapel, soal, bagian) {
   const pilihan = soal.pilihan;
   wajib(Array.isArray(pilihan), bagian, "harus berupa daftar");
   const pilihanWajib = ["PG", "PGK"].includes(soal.bentuk);
-  const [sedikit, banyak] = mapel === BIN ? [3, 4] : [2, 5];
+  const [sedikit, banyak] = mapel.banyakPilihan;
   wajib(pilihanWajib ? pilihan.length >= sedikit && pilihan.length <= banyak : pilihan.length === 0, bagian, "jumlah pilihan tidak sesuai bentuk");
   for (const [i, p] of pilihan.entries()) {
     const letak = `${bagian}[${i}]`;
@@ -266,10 +248,10 @@ function periksaJawaban(soal, bagian) {
   periksaIsiJawaban(soal, bagian);
 }
 
-function periksaJawabanBin(soal, bagian) {
+function periksaJawabanBacaan(mapel, soal, bagian) {
   const j = soal.jawaban;
   lengkap(j, ["jenis"], bagian);
-  wajib(JAWABAN_BIN[soal.bentuk].some(([jenis, aturan]) => j.jenis === jenis && soal.aturan === aturan), bagian, "jenis atau aturan tidak sesuai bentuk soal");
+  wajib(mapel.jawaban[soal.bentuk].some(([jenis, aturan]) => j.jenis === jenis && soal.aturan === aturan), bagian, "jenis atau aturan tidak sesuai bentuk soal");
   periksaIsiJawaban(soal, bagian);
   if (j.jenis === "tandai") wajib(j.diterima.length === 1, `${bagian}.diterima`, "harus tepat satu daftar");
 }
@@ -359,26 +341,26 @@ function periksaIsiJawaban(soal, bagian) {
   }
 }
 
-function periksaSoal(soal, idTp, bagian) {
+function periksaSoalHitung(mapel, soal, idTp, bagian) {
   const kunciTeks = ["aturan", "pertanyaan", "petunjuk", "kunci_tampil", "pembahasan", "panduan_orang_tua", "refleksi", "tujuan", "pengalaman_belajar"];
   lengkap(soal, ["id", "versi", "kelas", "bentuk", "level", "kesulitan", "pendampingan", "konteks", "gambar", "alat", "pilihan", "jawaban", "gambar_pembahasan", "dimensi", "elemen_proses", ...kunciTeks], bagian);
-  periksaRingkas(MTK, soal, idTp, bagian);
+  periksaRingkas(mapel, soal, idTp, bagian);
   wajib(bilangan(soal.versi) && soal.versi >= 1, `${bagian}.versi`, "versi soal tidak sah");
   wajib(LEVEL.includes(soal.level), `${bagian}.level`, "level tidak sah");
-  wajib(daftar(soal.pendampingan) && soal.pendampingan.every(k => PENDAMPINGAN.includes(k)), `${bagian}.pendampingan`, "kode pendampingan tidak sah");
+  wajib(daftar(soal.pendampingan) && soal.pendampingan.every(k => mapel.pendampingan.includes(k)), `${bagian}.pendampingan`, "kode pendampingan tidak sah");
   wajib(soal.konteks === null || teks(soal.konteks), `${bagian}.konteks`, "harus berupa teks atau null");
   for (const kunci of kunciTeks) wajib(teks(soal[kunci]), `${bagian}.${kunci}`, "teks kosong atau tidak sah");
   wajib((soal.penjelasan_materi ?? null) === null || teks(soal.penjelasan_materi), `${bagian}.penjelasan_materi`, "harus berupa teks atau null");
   for (const kunci of ["dimensi", "elemen_proses"]) wajib(daftar(soal[kunci]) && soal[kunci].every(teks), `${bagian}.${kunci}`, "daftar teks tidak sah");
-  if (soal.gambar !== null) periksaMedia(MTK, soal.gambar, soal, "STATIS", `${bagian}.gambar`);
-  if (soal.alat !== null) periksaMedia(MTK, soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);
+  if (soal.gambar !== null) periksaMedia(mapel, soal.gambar, soal, "STATIS", `${bagian}.gambar`);
+  if (soal.alat !== null) periksaMedia(mapel, soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);
   wajib(soal.alat === null || soal.gambar === null, bagian, "alat dan gambar utama tidak boleh bersamaan");
   const aktif = ["UR", "TD", "SU", "TM", "BU"].includes(soal.bentuk);
   wajib(aktif ? soal.alat !== null && soal.alat.mengirim_jawaban : soal.alat === null || !soal.alat.mengirim_jawaban, `${bagian}.alat`, "alat tidak sesuai bentuk soal");
   const perluGambar = ["TD", "SU", "TM", "BU"].includes(soal.bentuk);
   wajib(perluGambar === (soal.gambar_pembahasan !== null) || (soal.bentuk === "SU" && soal.aturan === "N3" && soal.gambar_pembahasan === null), `${bagian}.gambar_pembahasan`, "gambar pembahasan tidak sesuai bentuk soal");
-  if (soal.gambar_pembahasan !== null) periksaMedia(MTK, soal.gambar_pembahasan, soal, "PEMBAHASAN", `${bagian}.gambar_pembahasan`);
-  periksaPilihan(MTK, soal, `${bagian}.pilihan`);
+  if (soal.gambar_pembahasan !== null) periksaMedia(mapel, soal.gambar_pembahasan, soal, "PEMBAHASAN", `${bagian}.gambar_pembahasan`);
+  periksaPilihan(mapel, soal, `${bagian}.pilihan`);
   periksaJawaban(soal, `${bagian}.jawaban`);
 }
 
@@ -389,33 +371,33 @@ function periksaTeksSoal(nilai, bagian) {
   wajib(teks(nilai.teks), `${bagian}.teks`, "teks kosong atau tidak sah");
 }
 
-function periksaSoalBin(soal, idTp, bagian) {
+function periksaSoalBacaan(mapel, soal, idTp, bagian) {
   const kunciTeks = ["aturan", "konteks", "pertanyaan", "petunjuk", "kunci_tampil", "pembahasan", "panduan_orang_tua", "refleksi", "tujuan", "penjelasan_materi", "pengalaman_belajar"];
-  lengkap(soal, ["id", "versi", "kelas", "bentuk", "level", "kesulitan", "pendampingan", "bacaan", "naskah", "gambar", "alat", "pilihan", "jawaban", "dimensi", "komponen_bahasa", ...kunciTeks], bagian);
-  periksaRingkas(BIN, soal, idTp, bagian);
+  lengkap(soal, ["id", "versi", "kelas", "bentuk", "level", "kesulitan", "pendampingan", "bacaan", "naskah", "gambar", "alat", "pilihan", "jawaban", ...mapel.atributDaftar, ...kunciTeks], bagian);
+  periksaRingkas(mapel, soal, idTp, bagian);
   wajib(bilangan(soal.versi) && soal.versi >= 1, `${bagian}.versi`, "versi soal tidak sah");
   wajib(LEVEL.includes(soal.level), `${bagian}.level`, "level tidak sah");
   const damping = soal.pendampingan;
-  wajib(daftar(damping) && damping[0] === "P0" && damping.every(k => PENDAMPINGAN_BIN.includes(k)) && unik(damping), `${bagian}.pendampingan`, "kode pendampingan tidak sah");
+  wajib(daftar(damping) && damping[0] === "P0" && damping.every(k => mapel.pendampingan.includes(k)) && unik(damping), `${bagian}.pendampingan`, "kode pendampingan tidak sah");
   for (const kunci of kunciTeks) wajib(teks(soal[kunci]), `${bagian}.${kunci}`, "teks kosong atau tidak sah");
-  for (const kunci of ["dimensi", "komponen_bahasa"]) wajib(daftar(soal[kunci]) && soal[kunci].every(teks), `${bagian}.${kunci}`, "daftar teks tidak sah");
+  for (const kunci of mapel.atributDaftar) wajib(daftar(soal[kunci]) && soal[kunci].every(teks), `${bagian}.${kunci}`, "daftar teks tidak sah");
   for (const kunci of ["bacaan", "naskah"]) periksaTeksSoal(soal[kunci], `${bagian}.${kunci}`);
   wajib(soal.bacaan === null || soal.naskah === null, bagian, "bacaan dan naskah tidak boleh bersamaan");
-  wajib((soal.naskah !== null) === damping.includes("P5"), `${bagian}.naskah`, "naskah tidak sesuai kode pendampingan");
+  wajib((soal.naskah !== null) === damping.includes(mapel.kodeNaskah), `${bagian}.naskah`, "naskah tidak sesuai kode pendampingan");
   wajib(Array.isArray(soal.gambar) && soal.gambar.length <= 9, `${bagian}.gambar`, "daftar gambar tidak sah");
   for (const [i, gambar] of soal.gambar.entries()) {
-    periksaMedia(BIN, gambar, soal, soal.gambar.length === 1 ? "STATIS" : `STATIS-G${i + 1}`, `${bagian}.gambar[${i}]`);
+    periksaMedia(mapel, gambar, soal, soal.gambar.length === 1 ? "STATIS" : `STATIS-G${i + 1}`, `${bagian}.gambar[${i}]`);
   }
   wajib((soal.alat !== null) === (soal.aturan === "N3"), `${bagian}.alat`, "alat tidak sesuai aturan soal");
   if (soal.alat !== null) {
-    periksaMedia(BIN, soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);
+    periksaMedia(mapel, soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);
     wajib(soal.alat.mengirim_jawaban === true, `${bagian}.alat.mengirim_jawaban`, "alat harus mengirim jawaban");
     wajib(soal.gambar.length === 0, bagian, "alat dan gambar utama tidak boleh bersamaan");
   }
-  periksaPilihan(BIN, soal, `${bagian}.pilihan`);
+  periksaPilihan(mapel, soal, `${bagian}.pilihan`);
   wajib(soal.bacaan !== null || soal.naskah !== null || soal.gambar.length > 0 || soal.alat !== null ||
     soal.pilihan.some(p => p.gambar !== null), bagian, "soal tidak mempunyai bacaan, naskah, gambar, atau alat");
-  periksaJawabanBin(soal, `${bagian}.jawaban`);
+  periksaJawabanBacaan(mapel, soal, `${bagian}.jawaban`);
 }
 
 function periksaTp(mapel, tp, ringkasan) {
@@ -439,7 +421,7 @@ function periksaTp(mapel, tp, ringkasan) {
     rusak(`${bagian}.indikator`, "indikator TP berbeda dari indeks", { segarkan: true });
   }
   for (const [i, soal] of tp.soal.entries()) {
-    mapel.periksa(soal, tp.id, `${bagian}.soal[${i}]`);
+    mapel.periksa(mapel, soal, tp.id, `${bagian}.soal[${i}]`);
     for (const kunci of ["kelas", "bentuk", "kesulitan"]) if (soal[kunci] !== ringkasan.soal[i][kunci]) rusak(`${bagian}.soal[${i}].${kunci}`, "nilai berbeda dari indeks", { segarkan: true });
   }
   return tp;
@@ -487,7 +469,7 @@ function buatPotret(mapel, indeks) {
 
 function keadaanBaru() {
   const satu = mapel => ({ mapel, potret: null, janjiIndeks: null });
-  return { MTK: satu(MTK), BIN: satu(BIN) };
+  return Object.fromEntries(SEMUA_MAPEL.map(mapel => [mapel.kode, satu(mapel)]));
 }
 
 function galatId() { return galat("tidak-ada"); }
@@ -654,7 +636,7 @@ export function buatPemuat(opsi = {}) {
     return janji.get(id);
   }
 
-  async function ambilIndeks(mapel = "MTK") {
+  async function ambilIndeks(mapel = MAPEL_UTAMA) {
     if (!SEMUA_MAPEL.some(({ kode }) => kode === mapel)) throw galatId();
     return (await dapatIndeks(keadaan[mapel])).indeks;
   }

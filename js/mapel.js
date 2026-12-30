@@ -1,13 +1,11 @@
 import { GalatData } from "./data.js";
 import { salin, cari } from "./bantu.js";
+import { PENGATURAN_MAPEL } from "./pengaturan-mapel.js";
 
 const KUNCI = "zoal.mapel";
 const TUNDA_MEMUAT = 300;
 
-export const DAFTAR_MAPEL = [
-  { kode: "MTK", nama: "Matematika", elemen: ["BIL", "ALJ", "PGK", "GEO", "ADP"] },
-  { kode: "BIN", nama: "Bahasa Indonesia", elemen: ["SIM", "BAC", "BIC", "TUL"] }
-];
+export const DAFTAR_MAPEL = PENGATURAN_MAPEL.map(({ kode, nama, elemen }) => ({ kode, nama, elemen: Object.keys(elemen) }));
 
 const JUDUL_GALAT = {
   luring: "Internet terputus", waktu: "Waktu memuat habis", peladen: "Situs sedang sibuk",

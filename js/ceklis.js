@@ -15,7 +15,7 @@ export function duaCaraSah(isi) {
 
 // batal hanya diberikan untuk soal lisan dan tulis di kertas, yang ceklisnya dapat ditutup tanpa menilai.
 export function buatCeklis(soal, { nilai, batal }) {
-  const unsur = salin(batal ? "tpl-ceklis-BIN" : "tpl-ceklis");
+  const unsur = salin(batal ? "tpl-ceklis-lisan" : "tpl-ceklis");
   const form = cari(unsur, "aksi", "nilai");
   const wadah = cari(unsur, "wadah", "butir");
   const pesan = cari(unsur, "isi", "pesan-ceklis");

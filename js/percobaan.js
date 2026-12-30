@@ -1,12 +1,7 @@
-const KUNCI = { MTK: "zoal.percobaan", BIN: "zoal.percobaan.BIN" };
-const POLA_ID = {
-  MTK: /^SOAL-MTK-[ABC]-(?:BIL|ALJ|PGK|GEO|ADP)(?:-[0-9]{2}){4}(?![\s\S])/,
-  BIN: /^SOAL-BIN-[ABC]-(?:SIM|BAC|BIC|TUL)(?:-[0-9]{2}){4}(?![\s\S])/
-};
+import { PENGATURAN_MAPEL, pengaturanMapel, mapelDariSoal as mapelDari } from "./pengaturan-mapel.js";
+
 const POLA_TANGGAL = /^[0-9]{4}-[0-9]{2}-[0-9]{2}(?![\s\S])/;
 
-const mapelDari = (id) => typeof id === "string" ?
-  Object.keys(POLA_ID).find((mapel) => POLA_ID[mapel].test(id)) ?? null : null;
 const hasilSah = (hasil) => hasil === "benar" || hasil === "salah";
 const tanggalSah = (tanggal) => typeof tanggal === "string" && POLA_TANGGAL.test(tanggal);
 const objek = (nilai) => nilai !== null && typeof nilai === "object" && !Array.isArray(nilai);
@@ -65,7 +60,7 @@ function isiSama(a, b) {
 
 // Satu mata pelajaran: isinya, catatan tertunda, dan cara menyimpannya.
 function buatWadah(mapel, buka) {
-  const kunci = KUNCI[mapel];
+  const kunci = pengaturanMapel(mapel).kunciPercobaan;
   let dasar = kosong();
   let tertunda = kamus();
   let terbaca = false;
@@ -183,7 +178,7 @@ function buatWadah(mapel, buka) {
 }
 
 export function buatPercobaan(opsi = {}) {
-  const wadah = { MTK: buatWadah("MTK", buka), BIN: buatWadah("BIN", buka) };
+  const wadah = Object.fromEntries(PENGATURAN_MAPEL.map(({ kode }) => [kode, buatWadah(kode, buka)]));
   const semua = Object.values(wadah);
   const paraPemantau = new Set();
   let dimulai = false;

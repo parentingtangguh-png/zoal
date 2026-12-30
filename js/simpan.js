@@ -1,18 +1,14 @@
-const KUNCI = { MTK: "zoal.kemajuan", BIN: "zoal.kemajuan.BIN" };
-const POLA_ID = {
-  MTK: /^SOAL-MTK-[ABC]-(?:BIL|ALJ|PGK|GEO|ADP)(?:-[0-9]{2}){4}(?![\s\S])/,
-  BIN: /^SOAL-BIN-[ABC]-(?:SIM|BAC|BIC|TUL)(?:-[0-9]{2}){4}(?![\s\S])/
-};
+import { PENGATURAN_MAPEL, MAPEL_UTAMA, pengaturanMapel, mapelDariSoal as mapelDari } from "./pengaturan-mapel.js";
+
 const DAFTAR_KELAS = ["", "I", "II", "III", "IV", "V", "VI"];
 
-const mapelDari = (id) => typeof id === "string" ?
-  Object.keys(POLA_ID).find((mapel) => POLA_ID[mapel].test(id)) ?? null : null;
 const hasilSah = (hasil) => hasil === "benar" || hasil === "salah";
 const kelasSah = (kelas) => DAFTAR_KELAS.includes(kelas);
 const objek = (nilai) => nilai !== null && typeof nilai === "object" && !Array.isArray(nilai);
 const kamus = () => Object.create(null);
-// Kelas berlaku untuk kedua mata pelajaran, jadi hanya disimpan bersama kemajuan MTK.
-const kosong = (mapel) => mapel === "MTK" ?
+// Kelas berlaku untuk semua mata pelajaran, jadi hanya disimpan bersama kemajuan satu mata pelajaran.
+const PEMEGANG_KELAS = PENGATURAN_MAPEL.find(({ menyimpanKelas }) => menyimpanKelas).kode;
+const kosong = (mapel) => mapel === PEMEGANG_KELAS ?
   { skema: 1, soal: kamus(), terakhir: null, kelas: "" } : { skema: 1, soal: kamus(), terakhir: null };
 const tanpaPerubahan = () => ({ soal: kamus(), terakhir: undefined, kelas: undefined });
 
@@ -31,7 +27,7 @@ function uraikan(mapel, teks) {
     }
   }
   if (mapelDari(isi.terakhir) === mapel) hasil.terakhir = isi.terakhir;
-  if (mapel === "MTK" && kelasSah(isi.kelas)) hasil.kelas = isi.kelas;
+  if (mapel === PEMEGANG_KELAS && kelasSah(isi.kelas)) hasil.kelas = isi.kelas;
   return hasil;
 }
 
@@ -44,7 +40,7 @@ function isiSama(a, b) {
 
 // Satu mata pelajaran: isinya, catatan tertunda, dan cara menyimpannya.
 function buatWadah(mapel, buka) {
-  const kunci = KUNCI[mapel];
+  const kunci = pengaturanMapel(mapel).kunciKemajuan;
   let dasar = kosong(mapel);
   let tertunda = tanpaPerubahan();
   let terbaca = false;
@@ -93,7 +89,7 @@ function buatWadah(mapel, buka) {
       soal: Object.assign(kamus(), dasar.soal, tertunda.soal),
       terakhir: terakhir()
     };
-    if (mapel === "MTK") isi.kelas = kelas();
+    if (mapel === PEMEGANG_KELAS) isi.kelas = kelas();
     return isi;
   }
 
@@ -155,7 +151,7 @@ function buatWadah(mapel, buka) {
 }
 
 export function buatSimpanan(opsi = {}) {
-  const wadah = { MTK: buatWadah("MTK", buka), BIN: buatWadah("BIN", buka) };
+  const wadah = Object.fromEntries(PENGATURAN_MAPEL.map(({ kode }) => [kode, buatWadah(kode, buka)]));
   const semua = Object.values(wadah);
   const paraPemantau = new Set();
   let dimulai = false;
@@ -278,7 +274,7 @@ export function buatSimpanan(opsi = {}) {
       } catch { /* Masukan bukan daftar yang dapat dibaca. */ }
       return hasil;
     },
-    soalTerakhir(mapel = "MTK") {
+    soalTerakhir(mapel = MAPEL_UTAMA) {
       mulai();
       return semua.find((satu) => satu.mapel === mapel)?.terakhir() ?? null;
     },
@@ -290,12 +286,12 @@ export function buatSimpanan(opsi = {}) {
     },
     kelas() {
       mulai();
-      return wadah.MTK.kelas();
+      return wadah[PEMEGANG_KELAS].kelas();
     },
     ingatKelas(kelas) {
       mulai();
       if (!kelasSah(kelas)) return false;
-      return ubah([wadah.MTK], () => wadah.MTK.ingatKelas(kelas));
+      return ubah([wadah[PEMEGANG_KELAS]], () => wadah[PEMEGANG_KELAS].ingatKelas(kelas));
     },
     hapusSoal,
     hapusSemua,
