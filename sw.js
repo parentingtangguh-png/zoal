@@ -1,14 +1,23 @@
-const TERBITAN = "2d65c7a12240";
-const INTI = [["bingkai.html","0d17597e449fbd3129258844742db6f55fac97aae7fb01d602a9426577078373"],["gaya.css","32337a72f91c10db9fc78ccfce0e0ef09d127f41f3abcfb5da155b6108dd7363"],["huruf/nunito.woff2","392ceb65b76c2fb3b67c410d5944b2c95d2feec1bebc18ca5d6c8600b66b1789"],["ikon/ikon-180.png","0b345f75dbbb2f76127ffa99ea38df676f40e0f3ffa19461cbe2813a77d7a2a2"],["ikon/ikon-192.png","c10150d180e384f5018f71ff436b1d56ff88792288dcfe5bc067b28ab9291ca3"],["ikon/ikon-512.png","dd65537e94db595e705b7b167743ff338aa86271684e75d2744beb4f826cf3ab"],["ikon/ikon.svg","3f39e578abd1889b06fd6e02a979aca8ee2dd92f2185cc864c39bcb465c9bf89"],["index.html","5e0c3d97aa8dc3ed7a7f24a39c2db57e0f148dfc7af9712c70402ded0cb43d07"],["js/alat.js","c9b60e3c50e819b6f62d46d5e21f472c5d558817f5aafd8d51107d52436c77d8"],["js/bantu.js","d4ad767013f9c9442b836363e99a49c12f6eea939c00c6d1280ce7352d859d63"],["js/beranda.js","790ce79aa55f3c80c3f91a9a9d067ee456c2a6a8b7f5d93ad9dcb3fee7678166"],["js/ceklis.js","10774c8b5826f86f3dc3df462ebc27c732e849f68e9ffb1e7069376f9b9cf8d8"],["js/daftar.js","4a02201ec3687eed027221006e7980dac6d00f9724e7eedce97173569cd25c56"],["js/data.js","ec2e0536445edc750c7a1f5db80c55336f7bf7b91a7bd15ea64654eb6532f159"],["js/gambar.js","600f2970e5884bab4f39eb1c0b889362de42511dc29b6a5b2fc70c7d4071a942"],["js/hasil.js","b8437abd493c2520e4c92fba9b771a6d6a23a5b8e035e1772f9a994011c5d64b"],["js/jawaban.js","e7ae30092dcbf22828746ee8021923bc6e5e6964a7cfabe580fed45dd80ad929"],["js/kemajuan.js","4784cb87b3343136c31e76bce064f15d1e0ee7718d0afd11aadef45a308c2e6c"],["js/laporan.js","c618ed6b4a5e81295ba53a662d003e9a4ee4444d050fdcc03910973566d6a2d5"],["js/lencana.js","d6f8f6748f3b861a5c8c63f495ca95460b4a52ee72c0516b5761f5dff5c2595a"],["js/luring.js","28605498f687b146817088adcf7076d624a9fa70cc9a97db57ebfb0de88662cd"],["js/nilai.js","b2f9c540e550854e70d7c94a6383118a525171546f1e5c2a93ed710dba517084"],["js/orangtua.js","19a2a87716acddbec5cc04c2b611c7f46d4471943933b11b2d2c943bc8b58de3"],["js/percobaan.js","a0470a9496464ab1aa196472bc50c7946d36270f3a170f1e3079a85a9a7bea4a"],["js/simpan.js","a6cfc08864ae248490677885005723182a7c84912d16a79a3b6dad1d5e71675a"],["js/soal.js","7c7d6945254029a3fc61c2ea95153676a0dc33ce06535e96495c2d4e03304189"],["js/utama.js","807bf6e9479b94ab69df0770c51a48eb002e553477d177f05bc7e3378f62f565"],["situs.webmanifest","64cd476b7d2445c35c4d585ab33a3985c0c40be165cbd85dbca0a4129d861c43"]];
+const TERBITAN = "3e5dd56efc0d";
+const INTI = [["bingkai.html","0d17597e449fbd3129258844742db6f55fac97aae7fb01d602a9426577078373"],["gaya.css","979aba97f88b3a2864c341c5da8e40e0df64da1064c7a5df9207bc2af930d791"],["huruf/nunito.woff2","392ceb65b76c2fb3b67c410d5944b2c95d2feec1bebc18ca5d6c8600b66b1789"],["ikon/ikon-180.png","0b345f75dbbb2f76127ffa99ea38df676f40e0f3ffa19461cbe2813a77d7a2a2"],["ikon/ikon-192.png","c10150d180e384f5018f71ff436b1d56ff88792288dcfe5bc067b28ab9291ca3"],["ikon/ikon-512.png","dd65537e94db595e705b7b167743ff338aa86271684e75d2744beb4f826cf3ab"],["ikon/ikon.svg","3f39e578abd1889b06fd6e02a979aca8ee2dd92f2185cc864c39bcb465c9bf89"],["index.html","59b0f95057d388d185604c7f5859c83516849a62c9b4e14c8188079aa7f8bd20"],["js/alat.js","c9b60e3c50e819b6f62d46d5e21f472c5d558817f5aafd8d51107d52436c77d8"],["js/bantu.js","d4ad767013f9c9442b836363e99a49c12f6eea939c00c6d1280ce7352d859d63"],["js/beranda.js","7cd1eb3cc1de2c6c60ec1d89e481530231acab437dc6703dcb9da27c29dc1323"],["js/ceklis.js","97ce911f2a2b5037735e676259e3ea403e73f84e3c3b1791662a64accfd2bb23"],["js/daftar.js","29ee643ab5745f2905d2b81a9f26960db437be268ef2b2d9a43841d5595a44b6"],["js/data.js","12b3736890db1c459ba58273d49d340323edf692a56130ee688fefde075592c8"],["js/gambar.js","600f2970e5884bab4f39eb1c0b889362de42511dc29b6a5b2fc70c7d4071a942"],["js/hasil.js","6fdc3fb807414489de3d55d4cf91fee5ef43976bebf7dbd880cb3732f64273f3"],["js/jawaban.js","daab8a7dc9f4bcaae1ead18678c83c124c64c160b6ec5df4ce309c05cdde013a"],["js/kemajuan.js","0217c0f6c5990c504cde7802d2132c7f1b049131fa5eba1b0c7f6fbad5a93b74"],["js/laporan.js","d2134ba8be69f551cb7f60143a56fd8d908d81388ca3e00fbe46bcba0bc603fb"],["js/lencana.js","d6f8f6748f3b861a5c8c63f495ca95460b4a52ee72c0516b5761f5dff5c2595a"],["js/luring.js","28605498f687b146817088adcf7076d624a9fa70cc9a97db57ebfb0de88662cd"],["js/mapel.js","5cdb36e98b3b2d7e8a4c208c3fc223251567f8be5671d02008ff9725781477c0"],["js/nilai.js","fdb6f3a09a8835598eedb2a58bdc344d3467d1898cde39cdd087474974ebd4fc"],["js/orangtua.js","2a3f2a6ad0b5d1d192bf634ca315b2f511d6fa2261b60bf7b04450518e7b7717"],["js/percobaan.js","e8c4dbcb9100b3b10e494a070d521749f0e1733b11583756af6d6de9ddae6d98"],["js/simpan.js","3eccaa0fafd61177bf7537ccbe5b2b9e8b9bc5091d02060bb1e0d58a2b456821"],["js/soal.js","c17c9d4dbc6b4eae02e8ff40cc17c380565de2d5c4db2e03b4632d3f9124e81b"],["js/utama.js","69ea488845f4c3b9e96199cb8a4cd76b3f838c250ae2576f6f4a4c60876d20cf"],["situs.webmanifest","dff277b88c339d40b98b1f0f8b31839b93f03033d9420659734e947e8647efba"]];
 const AKAR = new URL(self.registration.scope);
 const NAMA_INTI = "zoal-inti-" + TERBITAN;
 const NAMA_INDEKS = "zoal-indeks";
-const ALAMAT_INDEKS = new URL("data/indeks.json", AKAR).href;
 const ALAMAT_INDEX = new URL("index.html", AKAR).href;
 const DAFTAR_INTI = new Set(INTI.map(([nama]) => new URL(nama, AKAR).href));
 const VERSI = /^[0-9a-f]{12}(?![\s\S])/;
-const MIME = { json: "application/json", svg: "image/svg+xml", html: "text/html" };
-let antreIndeks = Promise.resolve();
+const MIME = { json: "application/json", jpg: "image/jpeg", svg: "image/svg+xml", html: "text/html" };
+// Setiap mata pelajaran punya indeks, awalan simpanan isi, dan antrean sendiri, jadi tidak saling menghapus atau menunggu.
+const MTK = {
+  indeks: new URL("data/indeks.json", AKAR).href, awalan: "zoal-isi-",
+  isi: /^(?:data\/tp\/[^/]+\.(json)|aset\/[^/]+\.(svg|html))$/,
+  sah: () => true, milik: nama => /^zoal-isi-[0-9a-f]{12}$/.test(nama), antre: Promise.resolve()
+};
+const BIN = {
+  indeks: new URL("data/BIN/indeks.json", AKAR).href, awalan: "zoal-isi-BIN-",
+  isi: /^(?:data\/BIN\/tp\/[^/]+\.(json)|aset\/BIN\/[^/]+\.(jpg|svg|html))$/,
+  sah: indeks => indeks.mapel === "BIN", milik: nama => nama.startsWith("zoal-isi-BIN-"), antre: Promise.resolve()
+};
 
 function relatif(alamat) {
   const url = new URL(alamat, AKAR);
@@ -23,9 +32,12 @@ function isiVersi(alamat) {
     const { url, nama } = data;
     const versi = url.searchParams.get("v");
     if (!VERSI.test(versi ?? "") || url.search !== "?v=" + versi) return null;
-    const cocok = /^(?:data\/tp\/[^/]+\.(json)|aset\/[^/]+\.(svg|html))$/.exec(nama);
-    if (!cocok || /%2f|%5c/i.test(nama)) return null;
-    return { alamat: url.href, nama: "zoal-isi-" + versi, tipe: MIME[cocok[1] || cocok[2]] };
+    if (/%2f|%5c/i.test(nama)) return null;
+    for (const mapel of [MTK, BIN]) {
+      const cocok = mapel.isi.exec(nama);
+      if (cocok) return { mapel, alamat: url.href, nama: mapel.awalan + versi, tipe: MIME[cocok[1] || cocok[2]] };
+    }
+    return null;
   } catch { return null; }
 }
 
@@ -42,19 +54,27 @@ async function simpanIsi(data, respons) {
   } catch {}
 }
 
-function simpanIndeks(respons) {
+function simpanIndeks(mapel, respons) {
   const pekerjaan = async () => {
     try {
       if (respons.status !== 200) return;
       const isi = await respons.clone().json();
-      if (!isi || typeof isi.versi_data !== "string" || !VERSI.test(isi.versi_data)) return;
-      await (await caches.open(NAMA_INDEKS)).put(ALAMAT_INDEKS, respons);
-      const pertahankan = "zoal-isi-" + isi.versi_data;
-      await Promise.all((await caches.keys()).filter(n => n.startsWith("zoal-isi-") && n !== pertahankan).map(n => caches.delete(n)));
+      if (!isi || typeof isi.versi_data !== "string" || !VERSI.test(isi.versi_data) || !mapel.sah(isi)) return;
+      await (await caches.open(NAMA_INDEKS)).put(mapel.indeks, respons);
+      const pertahankan = mapel.awalan + isi.versi_data;
+      await Promise.all((await caches.keys()).filter(n => mapel.milik(n) && n !== pertahankan).map(n => caches.delete(n)));
     } catch {}
   };
-  antreIndeks = antreIndeks.then(pekerjaan, pekerjaan);
-  return antreIndeks;
+  mapel.antre = mapel.antre.then(pekerjaan, pekerjaan);
+  return mapel.antre;
+}
+
+// Pada kunjungan pertama indeks BIN dimuat sebelum pekerja layanan aktif, jadi belum tersimpan.
+async function lengkapiIndeksBin() {
+  try {
+    if (!(await simpanan(NAMA_INDEKS, BIN.indeks)))
+      await simpanIndeks(BIN, await fetch(BIN.indeks, { cache: "no-cache" }));
+  } catch {}
 }
 
 async function sha256(respons) {
@@ -77,7 +97,7 @@ self.addEventListener("install", event => {
       try { await caches.delete(NAMA_INTI); } catch {}
       throw galat;
     }
-    try { await simpanIndeks(await fetch(ALAMAT_INDEKS, { cache: "reload" })); } catch {}
+    try { await simpanIndeks(MTK, await fetch(MTK.indeks, { cache: "reload" })); } catch {}
     await self.skipWaiting();
   })());
 });
@@ -89,9 +109,9 @@ self.addEventListener("activate", event => {
   })());
 });
 
-function layaniIndeks(event) {
+function layaniIndeks(event, mapel) {
   const jaringan = fetch(event.request, { cache: "no-cache" }).then(respons => ({
-    respons, simpan: simpanIndeks(respons.clone())
+    respons, simpan: simpanIndeks(mapel, respons.clone())
   }));
   // Pengisian simpanan berlanjut meski halaman sudah mendapat salinan lama.
   event.waitUntil(jaringan.then(hasil => hasil.simpan).catch(() => {}));
@@ -102,7 +122,7 @@ function layaniIndeks(event) {
     try {
       const respons = await Promise.race([hasilJaringan.catch(() => null), waktu]);
       if (respons?.status === 200) return respons;
-      return await simpanan(NAMA_INDEKS, ALAMAT_INDEKS) ?? respons ?? await hasilJaringan;
+      return await simpanan(NAMA_INDEKS, mapel.indeks) ?? respons ?? await hasilJaringan;
     } finally { clearTimeout(pengatur); }
   })());
 }
@@ -128,7 +148,8 @@ self.addEventListener("fetch", event => {
   if (nama === "" || nama === "index.html" || DAFTAR_INTI.has(url.href)) {
     const alamat = nama === "" || nama === "index.html" ? ALAMAT_INDEX : url.href;
     event.respondWith((async () => await simpanan(NAMA_INTI, alamat) ?? await fetch(event.request))());
-  } else if (nama === "data/indeks.json") layaniIndeks(event);
+  } else if (nama === "data/indeks.json") layaniIndeks(event, MTK);
+  else if (nama === "data/BIN/indeks.json") layaniIndeks(event, BIN);
   else {
     const isi = isiVersi(url.href);
     if (isi) layaniIsi(event, isi);
@@ -139,13 +160,14 @@ self.addEventListener("message", event => {
   const pesan = event.data;
   if (!pesan || pesan.jenis !== "simpan" || !Array.isArray(pesan.alamat)) return;
   event.waitUntil((async () => {
-    for (const alamat of pesan.alamat.slice(0, 20)) {
-      if (typeof alamat !== "string") continue;
-      const data = isiVersi(alamat);
-      if (!data) continue;
+    const isi = pesan.alamat.slice(0, 20).map(alamat => typeof alamat === "string" ? isiVersi(alamat) : null).filter(Boolean);
+    // Berjalan bersamaan, supaya indeks yang lambat atau gagal tidak menahan penyimpanan isi.
+    const indeks = isi.some(data => data.mapel === BIN) ? lengkapiIndeksBin() : null;
+    for (const data of isi) {
       try {
         if (!(await simpanan(data.nama, data.alamat))) await simpanIsi(data, await fetch(data.alamat));
       } catch {}
     }
+    await indeks;
   })());
 });

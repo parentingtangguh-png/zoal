@@ -10,8 +10,13 @@ const STATUS = {
   "belum-dimulai": "Belum dimulai"
 };
 
-// Hanya untuk sesi halaman, bukan penyimpanan perangkat.
-let ingatan = { kelas: "", terbuka: new Set(), semua: new Set() };
+// Hanya untuk sesi halaman, bukan penyimpanan perangkat. Setiap mata pelajaran punya ingatan sendiri.
+const ingatan = new Map();
+
+// Matematika memakai templat yang sudah ada; mata pelajaran lain diberi kode di belakangnya.
+function salinKodePendampingan(mapel) {
+  return salin("tpl-kode-pendampingan" + (mapel === "MTK" ? "" : "-" + mapel));
+}
 
 export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
   if (!dikerjakan) return "belum-dimulai";
@@ -22,7 +27,7 @@ export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
   return "sedang-belajar";
 }
 
-export function laporanTidakTersedia() {
+export function laporanTidakTersedia(mapel = "MTK") {
   // Tetap dapat ditampilkan apabila templat laporan bermasalah.
   const unsur = document.createElement("section");
   unsur.className = "laporan";
@@ -34,7 +39,7 @@ export function laporanTidakTersedia() {
   pesan.textContent = PESAN_TIDAK_TERSEDIA;
   unsur.append(judul, pengantar);
   // Penjelasan kode tetap berguna walaupun laporannya tidak ada.
-  try { unsur.append(salin("tpl-kode-pendampingan")); } catch { /* Pesan tetap tampil. */ }
+  try { unsur.append(salinKodePendampingan(mapel)); } catch { /* Pesan tetap tampil. */ }
   unsur.append(pesan);
   return unsur;
 }
@@ -97,18 +102,18 @@ function teks(unsur, nilai) {
   if (unsur.textContent !== nilai) unsur.textContent = nilai;
 }
 
-export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
+export function buatLaporan({ mapel = "MTK", indeks, simpanan, percobaan, sinyal }) {
   const fase = indeks.fase;
   const semuaTp = fase.flatMap(f => f.elemen.flatMap(e => e.tp));
   if (semuaTp.some(tp => !Array.isArray(tp.indikator))) {
-    return { unsur: laporanTidakTersedia(), selesai() {} };
+    return { unsur: laporanTidakTersedia(mapel), selesai() {} };
   }
   const semuaKelas = new Set(semuaTp.flatMap(tp => tp.soal.map(soal => soal.kelas)));
   const kelasTersedia = KELAS.filter(k => semuaKelas.has(k));
   const disimpan = simpanan.kelas();
   let kelas = kelasTersedia.includes(disimpan) ? disimpan : kelasTersedia[0];
   const unsur = salin("tpl-laporan");
-  cari(unsur, "wadah", "kode-pendampingan").replaceWith(salin("tpl-kode-pendampingan"));
+  cari(unsur, "wadah", "kode-pendampingan").replaceWith(salinKodePendampingan(mapel));
   const peringatan = cari(unsur, "isi", "peringatan-laporan");
   const sisa = cari(unsur, "isi", "sisa-laporan");
   const wadahKelas = cari(unsur, "wadah", "kelas-laporan");
@@ -124,10 +129,10 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   }
 
   function ingatElemen() {
-    ingatan = {
+    ingatan.set(mapel, {
       kelas, terbuka: new Set(materi.filter(m => m.bagian.open).map(m => m.kode)),
       semua: new Set(materi.filter(m => m.saklar.checked).map(m => m.kode))
-    };
+    });
   }
 
   function selesai() {
@@ -144,7 +149,7 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
   function gagal(galat) {
     selesai();
     console.error(galat);
-    unsur.replaceChildren(...laporanTidakTersedia().childNodes);
+    unsur.replaceChildren(...laporanTidakTersedia(mapel).childNodes);
   }
 
   function buatRincian(m) {
@@ -342,8 +347,9 @@ export function buatLaporan({ indeks, simpanan, percobaan, sinyal }) {
       radio.push(input);
       wadahKelas.append(pilihan);
     }
-    const samaKelas = ingatan.kelas === kelas;
-    buatElemen(new Set(samaKelas ? ingatan.terbuka : []), new Set(samaKelas ? ingatan.semua : []));
+    const lama = ingatan.get(mapel);
+    const samaKelas = lama?.kelas === kelas;
+    buatElemen(new Set(samaKelas ? lama.terbuka : []), new Set(samaKelas ? lama.semua : []));
     wadahKelas.addEventListener("change", pilih);
     berhenti = percobaan.pantau(pantau);
     document.addEventListener("visibilitychange", terlihat);

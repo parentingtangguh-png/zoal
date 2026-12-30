@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat memperbaiki</title>
+<style>
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #172033; background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 12px; font-size: 1rem; line-height: 1.5; overflow-wrap: break-word; word-break: normal; }
+main { width: 100%; max-width: 48rem; margin: 0 auto; }
+#petunjuk { margin: 0 0 12px; }
+#app[hidden] { display: none; }
+#failed { margin: 0; }
+.paragraph { margin: 0 0 10px; line-height: 44px; overflow-wrap: break-word; word-break: normal; }
+#text-flow { position: relative; }
+.part { padding: 13px 0; border: 0; border-radius: 2px; background: transparent; background-clip: content-box; color: inherit; font: inherit; text-align: inherit; vertical-align: baseline; touch-action: pan-y; cursor: pointer; overflow-wrap: break-word; word-break: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.part.short { padding: 13px 10px; margin: 0 -10px; }
+.part.open { box-shadow: inset 0 0 0 2px #34425c; }
+.part.changed { text-decoration-line: underline; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+.part.empty-start { padding: 6px 8px; border: 1px solid #8a96a7; border-radius: 6px; background: #f7f9fc; font-size: .875em; }
+:focus { outline: none; }
+.keyboard-mode .part:focus-visible, .keyboard-mode .panel button:focus-visible, .keyboard-mode .controls button:focus-visible { outline: 3px solid #1456c0; outline-offset: 2px; }
+.panel > button { margin-top: 8px; }
+.panel { position: absolute; z-index: 1; left: 0; right: 0; padding: 10px; margin: 0; border: 2px solid #8a96a7; border-radius: 10px; background: #f7f9fc; line-height: 1.35; }
+.panel-title { margin: 0 0 8px; font-weight: 700; }
+.panel-options { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.panel button { min-width: 44px; min-height: 44px; padding: 7px 10px; border: 2px solid #34425c; border-radius: 7px; background: #fff; color: #172033; font: inherit; cursor: pointer; overflow-wrap: break-word; }
+.panel button[aria-pressed="true"] { border-width: 4px; text-decoration: underline; text-decoration-thickness: 2px; }
+.gap-button { padding: 0 !important; }
+.char-cell { display: inline-flex; min-height: 44px; align-items: center; white-space: pre-wrap; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.controls button { min-width: 44px; min-height: 44px; padding: 8px 16px; border: 2px solid #34425c; border-radius: 8px; background: #fff; color: #172033; font: inherit; cursor: pointer; }
+.controls button:disabled { opacity: .6; cursor: default; }
+#status { min-height: 1.5em; margin: 10px 0 0; overflow-wrap: break-word; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<p id="failed" hidden>Alat ini belum dapat dibuka.</p>
+<section id="app" hidden>
+<p id="petunjuk"></p>
+<div id="text-flow"></div>
+<div class="controls"><button type="button" id="reset">Ulangi</button><button type="button" id="finish">Selesai</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script type="application/json" id="data-soal">{"id_soal": "SOAL-BIN-B-TUL-02-01-01-02", "versi": 1, "petunjuk": "Ketuk kata yang huruf pertamanya belum tepat. Ketuk sekali lagi jika kamu ingin mengembalikannya. Setelah yakin, ketuk Selesai.", "keterangan": "Alat memperbaiki berisi satu teks pendek. Setiap kata dapat ditekan.", "cara": "kapital", "bagian": [{"kode": "B470", "teks": "Hari", "akhir_paragraf": false}, {"kode": "B554", "teks": "ini", "akhir_paragraf": false}, {"kode": "B643", "teks": "dua", "akhir_paragraf": false}, {"kode": "B834", "teks": "anak", "akhir_paragraf": false}, {"kode": "B442", "teks": "tidak", "akhir_paragraf": false}, {"kode": "B340", "teks": "masuk", "akhir_paragraf": false}, {"kode": "B420", "teks": "sekolah.", "akhir_paragraf": false}, {"kode": "B200", "teks": "Mereka", "akhir_paragraf": false}, {"kode": "B66", "teks": "bernama", "akhir_paragraf": false}, {"kode": "B179", "teks": "bima", "akhir_paragraf": false}, {"kode": "B539", "teks": "dan", "akhir_paragraf": false}, {"kode": "B491", "teks": "sinta.", "akhir_paragraf": false}, {"kode": "B357", "teks": "Keduanya", "akhir_paragraf": false}, {"kode": "B284", "teks": "sakit", "akhir_paragraf": false}, {"kode": "B520", "teks": "batuk.", "akhir_paragraf": true}]}</script>
+<script>
+(function () {
+  "use strict";
+  var failed = document.getElementById("failed");
+  var app = document.getElementById("app");
+  var data;
+  var valid = true;
+  try { data = JSON.parse(document.getElementById("data-soal").textContent); } catch (e) { valid = false; }
+  function own(obj, key) { return Object.prototype.hasOwnProperty.call(obj, key); }
+  function textOk(value) { return typeof value === "string" && value.trim().length > 0; }
+  var validWays = {kapital:true, tanda:true, spasi:true, kata:true};
+  if (!data || typeof data !== "object" || Array.isArray(data)) valid = false;
+  if (valid && (!textOk(data.id_soal) || !Number.isInteger(data.versi) || data.versi < 1 ||
+      !textOk(data.petunjuk) || !textOk(data.keterangan) || !textOk(data.cara) || !own(validWays, data.cara) ||
+      !Array.isArray(data.bagian) || data.bagian.length < 2 || data.bagian.length > 150)) valid = false;
+  var seen = Object.create(null);
+  var bankSeenText = Object.create(null);
+  var bankCodes = Object.create(null);
+  if (valid && (data.cara === "tanda" || data.cara === "kata")) {
+    if (!Array.isArray(data.bank) || data.bank.length < 1 || data.bank.length > 20) valid = false;
+    if (data.cara === "tanda" && typeof data.boleh_kosong !== "boolean") valid = false;
+    if (valid) {
+      for (var b = 0; b < data.bank.length; b++) {
+        var option = data.bank[b];
+        if (!option || typeof option !== "object" || Array.isArray(option) || !textOk(option.kode) ||
+            !/^[A-Z]+[0-9]+$/.test(option.kode) || seen[option.kode] || !textOk(option.teks) || bankSeenText[option.teks] ||
+            (data.cara === "tanda" && ["kiri","kanan","keduanya"].indexOf(option.rapat) < 0)) { valid = false; break; }
+        seen[option.kode] = true;
+        bankCodes[option.kode] = option;
+        bankSeenText[option.teks] = true;
+      }
+    }
+  }
+  var paragraphStart = true;
+  if (valid) {
+    for (var i = 0; i < data.bagian.length; i++) {
+      var part = data.bagian[i];
+      if (!part || typeof part !== "object" || Array.isArray(part) || !textOk(part.kode) ||
+          !/^[A-Z]+[0-9]+$/.test(part.kode) || seen[part.kode] ||
+          typeof part.akhir_paragraf !== "boolean") { valid = false; break; }
+      if (data.cara === "tanda") {
+        if (typeof part.teks !== "string" || (part.teks.trim().length === 0 && !paragraphStart) ||
+            !own(part, "tanda") || (part.tanda !== null && !bankCodes[part.tanda])) { valid = false; break; }
+      } else {
+        if (!textOk(part.teks)) { valid = false; break; }
+        if (data.cara === "kata" && (!own(part, "sesudah") || typeof part.sesudah !== "string")) { valid = false; break; }
+      }
+      seen[part.kode] = true;
+      paragraphStart = part.akhir_paragraf;
+    }
+  }
+  if (valid && data.bagian[data.bagian.length - 1].akhir_paragraf !== true) valid = false;
+  if (!valid) { failed.hidden = false; return; }
+  app.hidden = false;
+  var flow = document.getElementById("text-flow");
+  var status = document.getElementById("status");
+  var states = data.bagian.map(function (part) {
+    return {text:part.teks, tanda:data.cara === "tanda" ? part.tanda : null, spaceAt:null, wordCode:null};
+  });
+  var initial = data.bagian.map(function (part) { return {text:part.teks, tanda:data.cara === "tanda" ? part.tanda : null}; });
+  var openIndex = -1;
+  var locked = false;
+  var pointerState = null;
+  var recentPointerTime = 0;
+  function rememberPointer() { recentPointerTime = Date.now(); }
+  document.addEventListener("pointerdown", function (event) { document.body.classList.remove("keyboard-mode"); rememberPointer(event); }, true);
+  document.addEventListener("pointerup", rememberPointer, true);
+  document.getElementById("petunjuk").textContent = data.petunjuk;
+  app.setAttribute("aria-label", data.keterangan);
+  function announce(text) { status.textContent = text; }
+  function firstLetterIndex(text) {
+    return text.search(/[A-Za-z\u00C0-\u024F]/);
+  }
+  function isUpperFirst(text) {
+    var index = firstLetterIndex(text);
+    if (index < 0) return false;
+    var letter = text.charAt(index);
+    return letter !== letter.toLowerCase() && letter === letter.toUpperCase();
+  }
+  function upperFirst(text, upper) {
+    var index = firstLetterIndex(text);
+    if (index < 0) return text;
+    var letter = text.charAt(index);
+    var next = upper ? letter.toUpperCase() : letter.toLowerCase();
+    return text.slice(0, index) + next + text.slice(index + 1);
+  }
+  function wordText(index) {
+    var state = states[index];
+    if (!state.wordCode) return state.text;
+    var option = bankCodes[state.wordCode];
+    var replacement = option ? option.teks : state.text;
+    if (isUpperFirst(state.text)) replacement = upperFirst(replacement, true);
+    return replacement;
+  }
+  function currentText(index) {
+    var part = data.bagian[index];
+    var state = states[index];
+    if (data.cara === "kapital") return state.text;
+    if (data.cara === "kata") return wordText(index);
+    if (data.cara === "spasi" && state.spaceAt !== null) {
+      return state.text.slice(0, state.spaceAt) + " " + state.text.slice(state.spaceAt);
+    }
+    return part.teks;
+  }
+  function signSuffix(index, code) {
+    var part = data.bagian[index];
+    if (part.teks.length === 0 && code === null) return "";
+    if (code === null) return " ";
+    var option = bankCodes[code];
+    if (!option) return "";
+    var before = option.rapat === "kanan" && part.teks.length > 0 ? " " : "";
+    var after = option.rapat === "kiri" ? " " : "";
+    return before + option.teks + after;
+  }
+  function partChanged(index) {
+    if (data.cara === "kapital") return states[index].text !== initial[index].text;
+    if (data.cara === "tanda") return signSuffix(index, states[index].tanda) !== signSuffix(index, initial[index].tanda);
+    if (data.cara === "spasi") return states[index].spaceAt !== null;
+    if (data.cara === "kata") return wordText(index) !== initial[index].text;
+    return false;
+  }
+  function positionPanel(index) {
+    var panel = flow.querySelector(".panel");
+    if (!panel || index < 0) { flow.style.minHeight = ""; return; }
+    var target = flow.querySelector('[data-part-index="' + index + '"]');
+    if (!target) { flow.style.minHeight = ""; return; }
+    var rects = target.getClientRects();
+    if (!rects.length) return;
+    var targetRect = rects[rects.length - 1];
+    var flowTop = flow.getBoundingClientRect().top;
+    var top = targetRect.bottom - flowTop;
+    panel.style.top = top + "px";
+    flow.style.minHeight = (top + panel.getBoundingClientRect().height + 10) + "px";
+  }
+  function render(focusIndex, focusPanel) {
+    flow.textContent = "";
+    flow.style.minHeight = "";
+    var paragraph = document.createElement("div");
+    paragraph.className = "paragraph";
+    data.bagian.forEach(function (part, index) {
+      var button = document.createElement("span");
+      button.setAttribute("role", "button");
+      button.tabIndex = 0;
+      button.className = "part" + (partChanged(index) ? " changed" : "") +
+        (part.teks.length > 0 && part.teks.length <= 2 ? " short" : "") +
+        (data.cara === "tanda" && part.teks.length === 0 ? " empty-start" : "") +
+        (openIndex === index && data.cara !== "kapital" ? " open" : "");
+      button.setAttribute("aria-pressed", partChanged(index) ? "true" : "false");
+      var displayText = data.cara === "tanda" && part.teks.length === 0 ? "Awal paragraf" : currentText(index);
+      if (data.cara === "kata") displayText += part.sesudah;
+      button.textContent = displayText;
+      button.setAttribute("aria-label", displayText + (partChanged(index) ? ". Diubah." : ". Belum diubah.") + " Dapat ditekan.");
+      button.setAttribute("data-part-index", String(index));
+      button.addEventListener("pointerdown", function (event) {
+        document.body.classList.remove("keyboard-mode");
+        if (locked || event.button !== 0) return;
+        pointerState = {id:event.pointerId, index:index};
+      });
+      button.addEventListener("pointerup", function (event) {
+        if (locked || !pointerState || pointerState.id !== event.pointerId) return;
+        var same = pointerState.index === index;
+        pointerState = null;
+        if (event.button === 0 && same) activatePart(index);
+      });
+      button.addEventListener("pointercancel", function (event) {
+        if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+      });
+      button.addEventListener("click", function (event) {
+        if (locked) return;
+        if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+        document.body.classList.remove("keyboard-mode");
+        activatePart(index);
+      });
+      button.addEventListener("keydown", function (event) {
+        document.body.classList.add("keyboard-mode");
+        if (locked || event.repeat) return;
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          activatePart(index);
+        } else if (event.key === "Escape" && openIndex >= 0) {
+          event.preventDefault();
+          closePanel();
+        }
+      });
+      paragraph.appendChild(button);
+      if (data.cara === "tanda") appendSign(paragraph, index);
+      if (part.akhir_paragraf) {
+        flow.appendChild(paragraph);
+        paragraph = document.createElement("div");
+        paragraph.className = "paragraph";
+      } else if (data.cara !== "tanda") {
+        paragraph.appendChild(document.createTextNode(" "));
+      }
+    });
+    if (paragraph.childNodes.length) flow.appendChild(paragraph);
+    if (openIndex >= 0 && data.cara !== "kapital") flow.appendChild(makePanel(openIndex));
+    if (openIndex >= 0) positionPanel(openIndex);
+    if (focusIndex !== undefined) {
+      var target = flow.querySelector('[data-part-index="' + focusIndex + '"]');
+      if (focusPanel) target = flow.querySelector(".panel button");
+      if (target) target.focus();
+    }
+  }
+  window.addEventListener("resize", function () { if (openIndex >= 0) positionPanel(openIndex); });  function appendSign(paragraph, index) {
+    var suffix = signSuffix(index, states[index].tanda);
+    if (suffix.length) paragraph.appendChild(document.createTextNode(suffix));
+    if (!data.bagian[index].akhir_paragraf && states[index].tanda === null &&
+        data.bagian[index].teks.length === 0) paragraph.appendChild(document.createTextNode(" "));
+  }
+  function activatePart(index) {
+    if (locked) return;
+    if (data.cara === "kapital") {
+      var text = states[index].text;
+      var letterIndex = firstLetterIndex(text);
+      if (letterIndex >= 0) {
+        var letter = text.charAt(letterIndex);
+        var makeUpper = letter === letter.toLowerCase();
+        states[index].text = upperFirst(text, makeUpper);
+        announce("Bagian " + (index + 1) + (partChanged(index) ? " diubah." : " dikembalikan."));
+      } else {
+        announce("Bagian " + (index + 1) + " tidak berubah.");
+      }
+      render(index);
+      return;
+    }
+    openIndex = index;
+    render(index, true);
+    announce("Pilihan untuk bagian " + (index + 1) + " dibuka.");
+  }
+  function makePanel(index) {
+    var panel = document.createElement("div");
+    panel.className = "panel";
+    panel.setAttribute("role", "group");
+    panel.setAttribute("aria-label", "Pilihan perbaikan untuk bagian " + (index + 1));
+    var title = document.createElement("p");
+    title.className = "panel-title";
+    title.textContent = "Pilihan";
+    panel.appendChild(title);
+    var options = document.createElement("div");
+    options.className = "panel-options";
+    panel.appendChild(options);
+    if (data.cara === "tanda") {
+      data.bank.forEach(function (option) {
+        var button = optionButton(option.teks + (states[index].tanda === option.kode ? " - terpasang" : ""),
+          states[index].tanda === option.kode, function () {
+            states[index].tanda = option.kode;
+            closePanel();
+            announce("Tanda dipasang.");
+          });
+        options.appendChild(button);
+      });
+      if (data.boleh_kosong) {
+        options.appendChild(optionButton("Tanpa tanda" + (states[index].tanda === null ? " - terpasang" : ""),
+          states[index].tanda === null, function () {
+            states[index].tanda = null;
+            closePanel();
+            announce("Tanda dihapus.");
+          }));
+      }
+      options.appendChild(optionButton("Kembalikan seperti semula", false, function () {
+        states[index].tanda = initial[index].tanda;
+        closePanel();
+        announce("Tanda dikembalikan seperti semula.");
+      }));
+    } else if (data.cara === "kata") {
+      data.bank.forEach(function (option) {
+        var selected = states[index].wordCode === option.kode;
+        options.appendChild(optionButton(option.teks + (selected ? " - terpasang" : ""), selected, function () {
+          states[index].wordCode = option.kode;
+          closePanel();
+          announce("Kata diganti.");
+        }));
+      });
+      options.appendChild(optionButton("Kembalikan kata semula", false, function () {
+        states[index].wordCode = null;
+        closePanel();
+        announce("Kata dikembalikan seperti semula.");
+      }));
+    } else if (data.cara === "spasi") {
+      var text = states[index].text;
+      for (var i = 0; i < text.length; i++) {
+        var cell = document.createElement("span");
+        cell.className = "char-cell";
+        cell.textContent = text.charAt(i);
+        options.appendChild(cell);
+        if (i < text.length - 1) {
+          (function (position) {
+            options.appendChild(optionButton("\u00b7", states[index].spaceAt === position + 1, function () {
+              states[index].spaceAt = position + 1;
+              closePanel();
+              announce("Spasi dipasang.");
+            }, "Sisipkan spasi setelah karakter " + (position + 1)));
+          })(i);
+        }
+      }
+      options.appendChild(optionButton("Hapus spasi", states[index].spaceAt === null, function () {
+        states[index].spaceAt = null;
+        closePanel();
+        announce("Spasi dihapus.");
+      }));
+    }
+    var close = document.createElement("button");
+    close.type = "button";
+    close.textContent = "Tutup";
+    close.addEventListener("click", function () { closePanel(); });
+    close.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") { event.preventDefault(); closePanel(); }
+    });
+    panel.appendChild(close);
+    return panel;
+  }
+  function optionButton(label, pressed, action, ariaLabel) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.textContent = label;
+    button.setAttribute("aria-pressed", pressed ? "true" : "false");
+    if (ariaLabel) button.setAttribute("aria-label", ariaLabel);
+    button.addEventListener("click", function () { if (!locked) action(); });
+    return button;
+  }
+  function closePanel() {
+    var index = openIndex;
+    openIndex = -1;
+    render(index);
+    announce("Panel ditutup.");
+  }
+  document.addEventListener("pointerup", function (event) {
+    if (pointerState && pointerState.id === event.pointerId &&
+        !(event.target.closest && event.target.closest(".part"))) pointerState = null;
+  });
+  document.addEventListener("pointercancel", function (event) {
+    if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+  });
+  document.addEventListener("keydown", function (event) {
+    document.body.classList.add("keyboard-mode");
+    if (event.key === "Escape" && openIndex >= 0) {
+      event.preventDefault();
+      closePanel();
+    }
+  });
+  document.getElementById("reset").addEventListener("click", function () {
+    if (locked) return;
+    states = data.bagian.map(function (part) { return {text:part.teks, tanda:data.cara === "tanda" ? part.tanda : null, spaceAt:null, wordCode:null}; });
+    openIndex = -1;
+    render(0);
+    announce("Perubahan dibatalkan.");
+  });
+  document.getElementById("finish").addEventListener("click", function () {
+    if (locked) return;
+    var answer = {};
+    data.bagian.forEach(function (part, index) {
+      if (!partChanged(index)) return;
+      if (data.cara === "kapital") answer[part.kode] = true;
+      else if (data.cara === "tanda") answer[part.kode] = states[index].tanda;
+      else if (data.cara === "spasi") answer[part.kode] = states[index].spaceAt;
+      else if (data.cara === "kata") answer[part.kode] = states[index].wordCode;
+    });
+    if (Object.keys(answer).length === 0) { announce("Jawabanmu belum diisi."); return; }
+    window.parent.postMessage({jenis:"jawaban_soal", id_soal:data.id_soal, versi:data.versi, jawaban:answer}, "*");
+    locked = true;
+    openIndex = -1;
+    render();
+    document.getElementById("reset").disabled = true;
+    document.getElementById("finish").disabled = true;
+    announce("Jawaban dikirim.");
+  });
+  render();
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-BIN-B-TUL-02-01-01-02",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>
+
+
+
+

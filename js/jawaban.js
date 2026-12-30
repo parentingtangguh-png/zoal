@@ -6,7 +6,7 @@ const TEMPLAT = {
   bilangan: "tpl-isian-bilangan", rentang: "tpl-isian-bilangan", lambang: "tpl-isian-lambang",
   operasi: "tpl-isian-operasi", puluhan_satuan: "tpl-isian-puluhan-satuan", dua_susunan: "tpl-isian-dua-susunan",
   persen: "tpl-isian-persen", desimal: "tpl-isian-desimal", pecahan: "tpl-isian-pecahan",
-  isian_ganda: "tpl-isian-ganda", susunan_nilai: "tpl-isian-susunan-nilai"
+  isian_ganda: "tpl-isian-ganda", susunan_nilai: "tpl-isian-susunan-nilai", kata: "tpl-isian-kata"
 };
 
 function pasangLambang(unsur, isian, jenis) {

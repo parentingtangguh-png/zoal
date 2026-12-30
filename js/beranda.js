@@ -1,9 +1,15 @@
 import { salin, cari, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
+import { buatBagianMapel } from "./mapel.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan }) {
-  const indeks = await pemuat.ambilIndeks();
-  if (sinyal.aborted) throw new DOMException("Halaman ditinggalkan.", "AbortError");
   const unsur = salin("tpl-beranda");
+  const bagian = await buatBagianMapel({ sinyal, pemuat, buatIsi: pilihan => buatIsi({ ...pilihan, simpanan }) });
+  cari(unsur, "wadah", "mapel").replaceWith(bagian.unsur);
+  return { unsur, judul: "Pilih latihan", selesai: bagian.selesai };
+}
+
+function buatIsi({ mapel, indeks, simpanan }) {
+  const unsur = salin("tpl-beranda-isi");
   const wadahKelas = cari(unsur, "wadah", "kelas");
   const radio = [...wadahKelas.querySelectorAll('input[type="radio"][name="kelas"]')];
   const wadah = cari(unsur, "wadah", "fase");
@@ -69,7 +75,7 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
       const alamat = m.alamat + (kelas ? `?kelas=${encodeURIComponent(kelas)}` : "");
       if (m.tautan.getAttribute("href") !== alamat) m.tautan.setAttribute("href", alamat);
     }
-    const id = simpanan.soalTerakhir();
+    const id = simpanan.soalTerakhir(mapel);
     const ada = semuaId.has(id);
     if (lanjut.hidden === ada) lanjut.hidden = !ada;
     if (ada) {
@@ -88,7 +94,7 @@ export async function siapkan({ sinyal, pemuat, simpanan }) {
   perbarui();
   const berhenti = simpanan.pantau(perbarui);
   wadahKelas.addEventListener("change", pilih);
-  return { unsur, judul: "Pilih latihan", selesai() {
+  return { unsur, selesai() {
     berhenti();
     wadahKelas.removeEventListener("change", pilih);
   } };

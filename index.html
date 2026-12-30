@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Latihan Matematika SD</title>
-  <meta name="description" content="Latihan Matematika untuk anak sekolah dasar bersama orang tua.">
+  <title>Latihan SD</title>
+  <meta name="description" content="Latihan Matematika dan Bahasa Indonesia untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#1769D2">
   <link rel="manifest" href="situs.webmanifest">
   <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
@@ -19,7 +19,7 @@
   <a class="lewati" href="#isi">Langsung ke isi</a>
   <header class="kepala">
     <div class="kepala-dalam">
-      <a class="nama-situs" href="#/">Latihan Matematika SD</a>
+      <a class="nama-situs" href="#/">Latihan SD</a>
       <nav aria-label="Menu utama">
         <a href="#/">Beranda</a>
         <a href="#/orang-tua">Orang tua</a>
@@ -47,9 +47,39 @@
     </section>
   </template>
 
+  <template id="tpl-galat-mapel">
+    <section class="galat" role="alert">
+      <h2 data-isi="judul"></h2>
+      <p data-isi="pesan"></p>
+      <div class="baris-aksi">
+        <button type="button" data-aksi="ulang">Coba lagi</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="tpl-bagian-mapel">
+    <div class="bagian-mapel">
+      <fieldset class="mapel">
+        <legend>Mata pelajaran</legend>
+        <div class="pilihan-kelas pilihan-mapel" data-wadah="pilihan-mapel"></div>
+      </fieldset>
+      <div class="isi-mapel" data-wadah="isi-mapel" tabindex="-1"></div>
+    </div>
+  </template>
+
+  <template id="tpl-tombol-mapel">
+    <label><input type="radio" name="mapel" data-aksi="pilih-mapel"> <span data-isi="nama"></span></label>
+  </template>
+
   <template id="tpl-beranda">
     <section class="beranda">
       <h1>Pilih latihan</h1>
+      <div data-wadah="mapel"></div>
+    </section>
+  </template>
+
+  <template id="tpl-beranda-isi">
+    <div>
       <a class="tombol-utama lanjut" data-aksi="lanjut" hidden>Lanjutkan soal terakhir</a>
       <fieldset class="kelas" data-wadah="kelas">
         <legend>Kelas</legend>
@@ -64,7 +94,7 @@
       </fieldset>
       <h2>Materi</h2>
       <div class="daftar-fase" data-wadah="fase"></div>
-    </section>
+    </div>
   </template>
 
   <template id="tpl-fase">
@@ -188,6 +218,21 @@
       </form>
     </section>
   </template>
+  <template id="tpl-ceklis-BIN">
+    <section class="ceklis" tabindex="-1" aria-labelledby="judul-ceklis">
+      <h2 id="judul-ceklis">Penilaian oleh orang tua</h2>
+      <p>Nilailah pekerjaan anak. Pilih Ya atau Belum untuk setiap butir, lalu simpan penilaiannya.</p>
+      <form data-aksi="nilai" novalidate>
+        <div data-wadah="butir"></div>
+        <details class="contoh-jawaban lipat tenang"><summary><span class="tp-isi">Lihat contoh jawaban</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary><p data-isi="contoh"></p></details>
+        <p class="pesan-isian" role="alert" data-isi="pesan-ceklis"></p>
+        <div class="baris-aksi">
+          <button type="submit" data-aksi="simpan-penilaian">Simpan penilaian</button>
+          <button type="button" class="tombol-sekunder" data-aksi="belum-selesai">Belum selesai</button>
+        </div>
+      </form>
+    </section>
+  </template>
   <template id="tpl-ceklis-butir">
     <fieldset class="butir-ceklis"><legend data-isi="butir"></legend>
       <div class="pilihan-kelas">
@@ -195,6 +240,29 @@
         <label><input type="radio" value="belum"> Belum</label>
       </div>
     </fieldset>
+  </template>
+
+  <template id="tpl-naskah">
+    <details class="naskah lipat tenang">
+      <summary><span class="tp-isi">Naskah untuk orang tua</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <p>Bacakan naskah ini kepada anak. Jangan perlihatkan layarnya. Cara membacakannya ada di Panduan untuk orang tua.</p>
+      <p class="teks-panjang" data-isi="naskah"></p>
+    </details>
+  </template>
+  <template id="tpl-bacaan">
+    <section class="bacaan" aria-labelledby="judul-bacaan">
+      <h2 id="judul-bacaan">Bacaan</h2>
+      <p class="teks-panjang" data-isi="bacaan"></p>
+    </section>
+  </template>
+  <template id="tpl-daftar-gambar">
+    <ol class="daftar-gambar" role="list"></ol>
+  </template>
+  <template id="tpl-butir-gambar">
+    <li><p class="nomor-gambar" data-isi="nomor"></p></li>
+  </template>
+  <template id="tpl-petunjuk-lisan">
+    <p class="petunjuk-lisan">Kerjakan dengan suaramu atau di kertas, sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu panggil orang tuamu.</p>
   </template>
 
   <template id="tpl-gambar">
@@ -311,6 +379,11 @@
       <input type="text" data-aksi="desimal" inputmode="decimal" autocomplete="off" maxlength="9">
     </label>
   </template>
+  <template id="tpl-isian-kata">
+    <label class="isian isian-kata">Jawabanmu
+      <input type="text" data-aksi="kata" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="200">
+    </label>
+  </template>
   <template id="tpl-isian-pecahan">
     <div class="isian-pecahan">
       <label class="isian"><span>Pembilang</span><input type="text" data-aksi="pembilang" inputmode="numeric" autocomplete="off" maxlength="4"></label>
@@ -383,9 +456,16 @@
   <template id="tpl-orang-tua">
     <section class="orang-tua">
       <h1>Untuk orang tua</h1>
-      <p>Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
-      <div data-wadah="laporan"></div>
+      <div data-wadah="mapel"></div>
     </section>
+  </template>
+
+  <template id="tpl-orang-tua-isi">
+    <div>
+      <p data-pembuka="MTK">Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
+      <p data-pembuka="BIN">Ikuti panduan pada setiap soal. Pada soal membaca, anak membaca sendiri teksnya. Pada soal menyimak, Anda yang membacakan naskahnya. Beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
+      <div data-wadah="laporan"></div>
+    </div>
   </template>
 
   <template id="tpl-halaman-kemajuan">
@@ -393,20 +473,26 @@
       <h1>Kemajuan</h1>
       <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
       <p>Setiap materi di setiap kelas punya tiga lencana: Mulai (1 soal benar), Setengah jalan (separuh soal benar), dan Tuntas (semua soal benar).</p>
+      <div data-wadah="mapel"></div>
+    </section>
+  </template>
+
+  <template id="tpl-kemajuan-isi">
+    <div>
       <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
       <h2>Hapus kemajuan</h2>
-      <p>Semua catatan latihan di perangkat ini akan hilang, termasuk lencana dan laporan untuk orang tua.</p>
-      <button type="button" class="tombol-peringatan" data-aksi="hapus">Hapus semua kemajuan</button>
+      <p data-isi="keterangan-hapus"></p>
+      <button type="button" class="tombol-peringatan" data-aksi="hapus"></button>
       <p role="status" data-isi="pesan-hapus"></p>
-      <dialog data-isi="dialog" aria-label="Hapus semua kemajuan?">
-        <h2>Hapus semua kemajuan?</h2>
+      <dialog data-isi="dialog">
+        <h2 data-isi="judul-dialog"></h2>
         <p>Catatan yang sudah dihapus tidak dapat dikembalikan.</p>
         <div class="baris-aksi">
           <button type="button" class="tombol-sekunder" data-aksi="batal">Batal</button>
           <button type="button" class="tombol-peringatan" data-aksi="ya-hapus">Hapus</button>
         </div>
       </dialog>
-    </section>
+    </div>
   </template>
 
   <template id="tpl-kode-pendampingan">
@@ -423,6 +509,26 @@
         <dd>Orang tua tidak membilang, menghitung, atau mengukur lebih dahulu bersama anak.</dd>
         <dt>P4</dt>
         <dd>Orang tua boleh membacakan judul dan nama kategori, tetapi tidak membacakan banyak data, nilai data, atau hasil ukurnya.</dd>
+      </dl>
+    </details>
+  </template>
+
+  <template id="tpl-kode-pendampingan-BIN">
+    <details class="laporan-cara lipat tenang">
+      <summary><span class="tp-isi">Kode pendampingan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <dl>
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan petunjuk dan pertanyaan serta menjelaskan maksudnya, tetapi tidak memberi tahu jawaban atau langkah sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
+        <dt>P5</dt>
+        <dd>Orang tua membacakan naskah sesuai dengan ketentuan pada soal, tanpa memperlihatkannya kepada anak dan tanpa menekankan bagian yang memuat jawaban.</dd>
+        <dt>P6</dt>
+        <dd>Bacaannya dibaca sendiri oleh anak dan tidak dibacakan orang tua. Isi bacaan tidak dijelaskan sebelum anak menjawab.</dd>
+        <dt>P7</dt>
+        <dd>Kata atau kalimat yang harus dibaca nyaring tidak dicontohkan lebih dahulu.</dd>
+        <dt>P8</dt>
+        <dd>Orang tua menjadi pendengar atau lawan bicara. Orang tua tidak menyarankan isi, kata, atau cara berbicara yang dinilai.</dd>
+        <dt>P9</dt>
+        <dd>Orang tua tidak menyebutkan ejaan, tanda baca, atau kalimat yang harus ditulis, dan tidak memperbaiki tulisan sebelum anak selesai. Pada soal dikte, orang tua membacakan naskahnya menurut P5, tetapi tidak mengeja kata dan tidak menyebutkan huruf kapital atau tanda bacanya. Pada soal menulis huruf, orang tua menyebutkan huruf kapital atau huruf kecil karena itu bagian dari perintahnya.</dd>
       </dl>
     </details>
   </template>
@@ -521,6 +627,18 @@
   </template>
   <template id="tpl-ikon-ADP">
     <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M7 40h34M13 33V24M24 33V10M35 33V18"/></svg>
+  </template>
+  <template id="tpl-ikon-SIM">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M15 20a9.5 9.5 0 0 1 19 0c0 7-7 8-7 14a5.5 5.5 0 0 1-10.5 2"/><path d="M20.5 20.5a4 4 0 0 1 8 0c0 3-3 4-4.5 6"/></svg>
+  </template>
+  <template id="tpl-ikon-BAC">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 15c-4-3-9-4-17-4v24c8 0 13 1 17 4 4-3 9-4 17-4V11c-8 0-13 1-17 4ZM24 15v24"/></svg>
+  </template>
+  <template id="tpl-ikon-BIC">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M11 10h26a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4H23l-9 7v-7h-3a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4ZM16 21.5h.01M24 21.5h.01M32 21.5h.01"/></svg>
+  </template>
+  <template id="tpl-ikon-TUL">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M9 39l2.5-9.5L32 9l7 7-20.5 20.5ZM27 14l7 7"/></svg>
   </template>
 
   <template id="tpl-kemajuan">
