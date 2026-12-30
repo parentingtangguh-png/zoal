@@ -479,19 +479,28 @@
   <template id="tpl-halaman-kemajuan">
     <section class="halaman-kemajuan">
       <h1>Kemajuan</h1>
-      <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
-      <p>Setiap materi di setiap kelas punya tiga lencana: Mulai (1 soal benar), Setengah jalan (separuh soal benar), dan Tuntas (semua soal benar).</p>
       <div data-wadah="mapel"></div>
     </section>
   </template>
 
   <template id="tpl-kemajuan-isi">
     <div>
-      <ul class="daftar-kemajuan" data-wadah="kemajuan"></ul>
-      <h2>Hapus kemajuan</h2>
-      <p data-isi="keterangan-hapus"></p>
-      <button type="button" class="tombol-peringatan" data-aksi="hapus"></button>
-      <p role="status" data-isi="pesan-hapus"></p>
+      <fieldset class="kelas">
+        <legend>Kelas</legend>
+        <div class="pilihan-kelas" data-wadah="kelas-kemajuan"></div>
+      </fieldset>
+      <ul class="daftar-kemajuan" data-wadah="kemajuan" role="list"></ul>
+      <details class="lipat tenang">
+        <summary><span class="tp-isi">Tentang lencana dan catatan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+        <p>Setiap materi di setiap kelas punya tiga lencana: Mulai (1 soal benar), Setengah jalan (separuh soal benar), dan Tuntas (semua soal benar).</p>
+        <p>Kemajuan hanya tersimpan di peramban ini. Anak-anak yang memakai peramban yang sama berbagi satu catatan.</p>
+      </details>
+      <details class="lipat tenang">
+        <summary><span class="tp-isi">Hapus kemajuan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+        <p data-isi="keterangan-hapus"></p>
+        <button type="button" class="tombol-peringatan" data-aksi="hapus"></button>
+        <p role="status" data-isi="pesan-hapus"></p>
+      </details>
       <dialog data-isi="dialog">
         <h2 data-isi="judul-dialog"></h2>
         <p>Catatan yang sudah dihapus tidak dapat dikembalikan.</p>
@@ -657,11 +666,11 @@
       <div class="lencana-materi" data-wadah="lencana"></div>
     </li>
   </template>
-  <template id="tpl-lencana-kelas">
-    <div class="lencana-kelas">
-      <span class="lencana-judul" data-isi="kelas"></span>
-      <ul class="lencana-deret" data-wadah="deret"></ul>
-    </div>
+  <template id="tpl-kemajuan-kelas">
+    <label><input type="radio" name="kelas-kemajuan" data-aksi="pilih-kelas"><span data-isi="kelas"></span></label>
+  </template>
+  <template id="tpl-lencana-deret">
+    <ul class="lencana-deret" aria-label="Lencana" role="list"></ul>
   </template>
   <template id="tpl-lencana">
     <li class="lencana">

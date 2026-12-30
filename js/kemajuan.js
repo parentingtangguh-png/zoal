@@ -15,34 +15,58 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
   const nama = namaMapel(mapel);
   const lain = DAFTAR_MAPEL.filter(m => m.kode !== mapel).map(m => m.nama).join(" dan ");
   const daftar = cari(unsur, "wadah", "kemajuan");
-  const materi = [];
-  for (const fase of indeks.fase) {
-    for (const elemen of fase.elemen) {
+  const wadahKelas = cari(unsur, "wadah", "kelas-kemajuan");
+  const semuaElemen = indeks.fase.flatMap(f => f.elemen).map(e => ({ nama: e.nama, kode: e.kode, soal: e.tp.flatMap(tp => tp.soal) }));
+  const kelasTersedia = kelasDari(semuaElemen.flatMap(e => e.soal));
+  // Kelas dipakai bersama dengan Beranda dan laporan. Setelah catatan dihapus, kelas yang sedang dilihat tetap tampil.
+  let kelas = kelasTersedia.includes(simpanan.kelas()) ? simpanan.kelas() : kelasTersedia[0];
+  let materi = [];
+
+  // Hanya materi pada kelas terpilih yang dibuat, supaya halamannya pendek.
+  function buatDaftar() {
+    materi = [];
+    const kartu = [];
+    for (const elemen of semuaElemen) {
+      const ids = elemen.soal.filter(s => s.kelas === kelas).map(s => s.id);
+      if (!ids.length) continue;
       const baris = salin("tpl-kemajuan");
-      const soal = elemen.tp.flatMap(tp => tp.soal);
-      const ids = soal.map(s => s.id);
-      const kelas = kelasDari(soal);
-      const materiKelas = `${elemen.nama}, ${namaKelas(kelas)}`;
-      cari(baris, "isi", "nama").textContent = materiKelas;
+      cari(baris, "isi", "nama").textContent = elemen.nama;
       hiasiMateri(baris, elemen.kode);
       const batang = cari(baris, "isi", "batang");
-      batang.setAttribute("aria-label", `Kemajuan ${materiKelas}`);
+      batang.setAttribute("aria-label", `Kemajuan ${elemen.nama}, ${namaKelas([kelas])}`);
       batang.max = ids.length;
-      const lencana = kelas.map(k => ({ ids: soal.filter(s => s.kelas === k).map(s => s.id), deret: buatDeretLencana(namaKelas([k])) }));
-      cari(baris, "wadah", "lencana").append(...lencana.map(l => l.deret.unsur));
+      const lencana = buatDeretLencana();
+      cari(baris, "wadah", "lencana").append(lencana.unsur);
       materi.push({ ids, batang, lencana, keterangan: cari(baris, "isi", "keterangan") });
-      daftar.append(baris);
+      kartu.push(baris);
     }
+    daftar.replaceChildren(...kartu);
+    perbarui();
   }
   function perbarui() {
     for (const { ids, batang, lencana, keterangan } of materi) {
-      const { benar, salah } = simpanan.ringkas(ids);
-      const k = benar + salah;
-      const teks = k === 0 ? "Belum dikerjakan" : `${k} dari ${ids.length} sudah dikerjakan, ${benar} benar`;
+      const ringkasan = simpanan.ringkas(ids);
+      const k = ringkasan.benar + ringkasan.salah;
+      const teks = k === 0 ? "Belum dikerjakan" : `${k} dari ${ids.length} dikerjakan, ${ringkasan.benar} benar`;
       if (keterangan.textContent !== teks) keterangan.textContent = teks;
       if (batang.value !== k) batang.value = k;
-      for (const l of lencana) l.deret.perbarui(simpanan.ringkas(l.ids));
+      lencana.perbarui(ringkasan);
     }
+  }
+  function pilihKelas(peristiwa) {
+    const pilihan = peristiwa.target;
+    if (dihentikan || !pilihan.checked || pilihan.value === kelas || !kelasTersedia.includes(pilihan.value)) return;
+    kelas = pilihan.value;
+    buatDaftar();
+    simpanan.ingatKelas(kelas);
+  }
+  for (const k of kelasTersedia) {
+    const pilihan = salin("tpl-kemajuan-kelas");
+    const input = cari(pilihan, "aksi", "pilih-kelas");
+    input.value = k;
+    input.checked = k === kelas;
+    cari(pilihan, "isi", "kelas").textContent = namaKelas([k]);
+    wadahKelas.append(pilihan);
   }
 
   const hapus = cari(unsur, "aksi", "hapus");
@@ -107,8 +131,9 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
       : `Kemajuan ${nama} belum dapat dihapus dari perangkat ini. Coba lagi.`;
   }
 
-  perbarui();
+  buatDaftar();
   const berhenti = simpanan.pantau(perbarui);
+  wadahKelas.addEventListener("change", pilihKelas);
   hapus.addEventListener("click", buka);
   batal.addEventListener("click", batalkan);
   ya.addEventListener("click", konfirmasi);
@@ -122,6 +147,7 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
     dihentikan = true;
     tutup(false);
     berhenti();
+    wadahKelas.removeEventListener("change", pilihKelas);
     hapus.removeEventListener("click", buka);
     batal.removeEventListener("click", batalkan);
     ya.removeEventListener("click", konfirmasi);
