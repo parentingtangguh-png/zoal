@@ -56,7 +56,11 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
   function pilihKelas(peristiwa) {
     const pilihan = peristiwa.target;
     if (dihentikan || !pilihan.checked || pilihan.value === kelas || !kelasTersedia.includes(pilihan.value)) return;
+    // Tanpa showModal, kelas dapat diganti saat dialog terbuka: tutup dahulu supaya kelas lain tidak terhapus.
+    tutup(false);
+    pesan.textContent = "";
     kelas = pilihan.value;
+    perbaruiTeksHapus();
     buatDaftar();
     simpanan.ingatKelas(kelas);
   }
@@ -74,12 +78,17 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
   const ya = cari(unsur, "aksi", "ya-hapus");
   const dialog = cari(unsur, "isi", "dialog");
   const pesan = cari(unsur, "isi", "pesan-hapus");
-  cari(unsur, "isi", "keterangan-hapus").textContent = `Semua catatan latihan ${nama} di perangkat ini akan hilang, termasuk lencana dan laporan untuk orang tua. Catatan ${lain} tidak ikut terhapus.`;
-  hapus.textContent = `Hapus kemajuan ${nama}`;
-  dialog.setAttribute("aria-label", `Hapus kemajuan ${nama}?`);
-  cari(unsur, "isi", "judul-dialog").textContent = `Hapus kemajuan ${nama}?`;
+  const keteranganHapus = cari(unsur, "isi", "keterangan-hapus");
+  const judulDialog = cari(unsur, "isi", "judul-dialog");
   dialog.hidden = true;
   let terbuka = false, menghapus = false, dihentikan = false;
+
+  function perbaruiTeksHapus() {
+    const sasaran = `${nama} ${namaKelas([kelas])}`;
+    keteranganHapus.textContent = `Catatan latihan ${sasaran} di perangkat ini akan hilang, termasuk lencana dan laporan untuk orang tua. Catatan kelas lain dan catatan ${lain} tidak ikut terhapus.`;
+    judulDialog.textContent = `Hapus kemajuan ${sasaran}?`;
+    dialog.setAttribute("aria-label", judulDialog.textContent);
+  }
 
   function buka() {
     if (terbuka || dihentikan || sinyal.aborted) return;
@@ -122,15 +131,18 @@ function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
   function konfirmasi() {
     if (!terbuka || menghapus || dihentikan || sinyal.aborted) return;
     menghapus = true;
-    const kemajuanTerhapus = simpanan.hapusSemua(mapel);
-    const percobaanTerhapus = percobaan.hapusSemua(mapel);
+    const sasaran = `${nama} ${namaKelas([kelas])}`;
+    const ids = materi.flatMap(m => m.ids);
+    const kemajuanTerhapus = simpanan.hapusSoal(ids);
+    const percobaanTerhapus = percobaan.hapusSoal(ids);
     const berhasil = kemajuanTerhapus && percobaanTerhapus;
     tutup();
     pesan.textContent = berhasil
-      ? `Kemajuan ${nama} sudah dihapus.`
-      : `Kemajuan ${nama} belum dapat dihapus dari perangkat ini. Coba lagi.`;
+      ? `Kemajuan ${sasaran} sudah dihapus.`
+      : `Kemajuan ${sasaran} belum dapat dihapus dari perangkat ini. Coba lagi.`;
   }
 
+  perbaruiTeksHapus();
   buatDaftar();
   const berhenti = simpanan.pantau(perbarui);
   wadahKelas.addEventListener("change", pilihKelas);
