@@ -2,12 +2,13 @@ import { salin, cari, isiTeks, namaKelas } from "./bantu.js";
 import { tingkatLencana, buatPerayaan } from "./lencana.js";
 import { buatGambar } from "./gambar.js";
 import { buatJawaban } from "./jawaban.js";
-import { buatHasil, buatCobaLagi } from "./hasil.js";
+import { buatHasil, buatCobaLagi, menyebutKunci } from "./hasil.js";
 import { buatAlat } from "./alat.js";
 import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
 import { duaCaraSah, buatCeklis } from "./ceklis.js";
 import { ingatMapel } from "./mapel.js";
+import { buatKetikan } from "./ketikan.js";
 
 function isiPendampingan(wadah, kode, templat) {
   const panduan = salin(templat);
@@ -81,9 +82,20 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   if (naskah) cari(unsur, "isi", "petunjuk").after(naskah.unsur);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
   isiTeks(cari(unsur, "isi", "tujuan"), soal.tujuan);
+  // Pada Bahasa Indonesia, penjelasan dapat mengarah ke jawaban. Teksnya baru ada di halaman sesudah anak menjawab.
+  let tempatPenjelasan;
+  const penjelasanMenyebutKunci = bahasa && Boolean(soal.penjelasan_materi) && menyebutKunci(soal, soal.penjelasan_materi);
+  function tampilkanPenjelasan(boleh) {
+    if (!tempatPenjelasan) return;
+    if (boleh) isiTeks(tempatPenjelasan, soal.penjelasan_materi);
+    else tempatPenjelasan.textContent = penjelasanMenyebutKunci
+      ? "Penjelasan ini tampil sesudah anak menjawab dengan benar." : "Penjelasan ini tampil sesudah anak menjawab.";
+  }
   // Tidak semua soal memerlukan penjelasan, dan data tersimpan yang lama belum memuatnya.
-  if (soal.penjelasan_materi && !(bahasa && /^\s*(?:Tidak ada\.?)?\s*$/.test(soal.penjelasan_materi))) isiTeks(cari(unsur, "isi", "penjelasan-materi"), soal.penjelasan_materi);
-  else cari(unsur, "wadah", "penjelasan-materi").remove();
+  if (soal.penjelasan_materi && !(bahasa && /^\s*(?:Tidak ada\.?)?\s*$/.test(soal.penjelasan_materi))) {
+    tempatPenjelasan = cari(unsur, "isi", "penjelasan-materi");
+    tampilkanPenjelasan(!bahasa);
+  } else cari(unsur, "wadah", "penjelasan-materi").remove();
   isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan, bahasa ? "tpl-kode-pendampingan-BIN" : "tpl-kode-pendampingan");
   const kelas = simpanan.kelas();
   cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
@@ -119,6 +131,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   // Lencana dihitung per materi dan kelas, sama seperti di halaman Kemajuan.
   const idSekelas = indeks.fase.find(f => f.kode === fase).elemen.find(e => e.kode === elemen.kode)
     .tp.flatMap(t => t.soal).filter(s => s.kelas === soal.kelas).map(s => s.id);
+  // Hanya soal tulis yang petunjuknya membolehkan mengetik. Di luar form supaya tetap terbaca saat orang tua menilai.
+  const ketikan = lisan && /\bmengetiknya\b/.test(soal.petunjuk) ? buatKetikan(soal.id) : null;
+  if (ketikan) form.before(ketikan.unsur);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (lisan) {
     cari(unsur, "wadah", "jawaban").append(salin("tpl-petunjuk-lisan"));
@@ -157,6 +172,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   function batalMenilai() {
     if (sudahDinilai || ditinggalkan || sinyal.aborted) return;
     lepasCeklis();
+    ketikan?.kunci(false);
     tombol.focus();
   }
 
@@ -169,7 +185,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     wadahHasil.replaceChildren();
     hapusPesan();
     jawaban?.kosongkan();
+    if (penjelasanMenyebutKunci) tampilkanPenjelasan(false);
     jawaban?.bukaKunci();
+    ketikan?.kunci(false);
     tombol.hidden = false;
     sudahDinilai = false;
     alat?.mulaiLagi();
@@ -189,6 +207,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     // Dibaca sesudah dicatat: benar berarti laporan baru dapat berubah besok.
     const habis = percobaan.habisHariIni(soal.id);
     if (penilaian.hasil === "salah") banyakSalah++;
+    if (bahasa && (penilaian.hasil === "benar" || !penjelasanMenyebutKunci)) tampilkanPenjelasan(true);
     hasil = penilaian.hasil === "benar"
       ? buatHasil(soal, { pemuat, sinyal, ulang, habis })
       : buatCobaLagi(soal, { ulang, habis, bantuan: habis || banyakSalah > 1 });
@@ -261,6 +280,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     }
     if (lisan) {
       hapusPesan();
+      ketikan?.kunci(true);
       bukaCeklis(batalMenilai);
       form.hidden = true;
       return;
@@ -293,6 +313,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     ditinggalkan = true;
     clearTimeout(pengatur);
     naskah?.selesai();
+    ketikan?.selesai();
     form.removeEventListener("submit", periksa);
     form.removeEventListener("input", berubah);
     form.removeEventListener("change", berubah);
