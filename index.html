@@ -261,6 +261,14 @@
   <template id="tpl-butir-gambar">
     <li><p class="nomor-gambar" data-isi="nomor"></p></li>
   </template>
+  <template id="tpl-ketikan">
+    <div class="ketikan">
+      <label class="isian">Ketik di sini jika tidak menulis di kertas
+        <textarea data-aksi="ketikan" rows="4" maxlength="5000" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-describedby="keterangan-ketikan"></textarea>
+      </label>
+      <p id="keterangan-ketikan">Tulisan ini tidak disimpan dan hilang saat halaman ditutup.</p>
+    </div>
+  </template>
   <template id="tpl-petunjuk-lisan">
     <p class="petunjuk-lisan">Kerjakan dengan suaramu atau di kertas, sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu minta orang tuamu untuk menilai.</p>
   </template>

@@ -32,6 +32,11 @@ function kesalahanBahasa(soal, semula) {
   return !kunci || menyebut(rapikan(teks), kunci) ? null : teks;
 }
 
+// Penjelasan materi Bahasa Indonesia yang menyebut kunci baru boleh tampil sesudah jawaban benar.
+export function menyebutKunci(soal, teks) {
+  return soal.jawaban.jenis !== "rubrik" && kesalahanBahasa(soal, teks) !== teks;
+}
+
 // Bagian akhir pembahasan, hanya jika tidak menyebut kuncinya. Selain itu null.
 export function kesalahanUmum(soal) {
   const letak = soal.pembahasan.indexOf(AWAL_KESALAHAN);

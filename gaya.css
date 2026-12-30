@@ -388,6 +388,10 @@ select, .isian input {
 .daftar-gambar > li { margin: 0; }
 .soal .nomor-gambar { margin-block-end: var(--jarak-kecil); font-weight: var(--tebal); }
 @media (min-width: 768px) { .daftar-gambar { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ketikan { margin-block: var(--jarak); }
+.ketikan textarea { width: 100%; min-width: 0; min-height: 7rem; padding: .55rem; border: 2px solid var(--bingkai); border-radius: var(--sudut); background: var(--putih); color: var(--tinta); font: inherit; font-size: max(16px, var(--teks-isi)); font-weight: var(--biasa); line-height: 1.6; resize: vertical; }
+.ketikan textarea[readonly] { background: var(--kertas); }
+.ketikan p { margin-block: var(--jarak-kecil) 0; }
 .petunjuk-lisan { margin: 0; font-weight: var(--tebal); }
 .isian-kata input { font-size: var(--teks-bagian); }
 .pilihan {
