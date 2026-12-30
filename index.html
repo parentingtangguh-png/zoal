@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan SD</title>
-  <meta name="description" content="Latihan Matematika dan Bahasa Indonesia untuk anak sekolah dasar bersama orang tua.">
+  <meta name="description" content="Latihan Matematika, Bahasa Indonesia, dan Pendidikan Pancasila untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#1769D2">
   <link rel="manifest" href="situs.webmanifest">
   <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
@@ -269,6 +269,9 @@
       <p id="keterangan-ketikan">Tulisan ini tidak disimpan dan hilang saat halaman ditutup.</p>
     </div>
   </template>
+  <template id="tpl-petunjuk-praktik">
+    <p class="petunjuk-lisan">Lakukan kegiatannya sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu minta orang tuamu untuk menilai.</p>
+  </template>
   <template id="tpl-petunjuk-lisan">
     <p class="petunjuk-lisan">Kerjakan dengan suaramu atau di kertas, sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu minta orang tuamu untuk menilai.</p>
   </template>
@@ -472,6 +475,7 @@
     <div>
       <p data-pembuka="MTK">Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <p data-pembuka="BIN">Ikuti panduan pada setiap soal. Pada soal membaca, anak membaca sendiri teksnya. Pada soal menyimak, Anda yang membacakan naskahnya. Beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
+      <p data-pembuka="PPA">Anda boleh membacakan teks, pertanyaan, dan pilihannya. Pada soal lisan, tulisan, dan praktik, Anda yang menilai dengan ceklis. Yang dinilai hanya hal yang terlihat atau terdengar, bukan agama, keyakinan, atau keadaan keluarga. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <div data-wadah="laporan"></div>
     </div>
   </template>
@@ -546,6 +550,23 @@
         <dd>Orang tua menjadi pendengar atau lawan bicara. Orang tua tidak menyarankan isi, kata, atau cara berbicara yang dinilai.</dd>
         <dt>P9</dt>
         <dd>Orang tua tidak menyebutkan ejaan, tanda baca, atau kalimat yang harus ditulis, dan tidak memperbaiki tulisan sebelum anak selesai. Pada soal dikte, orang tua membacakan naskahnya menurut P5, tetapi tidak mengeja kata dan tidak menyebutkan huruf kapital atau tanda bacanya. Pada soal menulis huruf, orang tua menyebutkan huruf kapital atau huruf kecil karena itu bagian dari perintahnya.</dd>
+      </dl>
+    </details>
+  </template>
+  <template id="tpl-kode-pendampingan-PPA">
+    <details class="laporan-cara lipat tenang">
+      <summary><span class="tp-isi">Kode pendampingan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <dl>
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan teks, petunjuk, dan pertanyaan serta menjelaskan maksudnya, tetapi tidak memberi tahu jawaban sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
+        <dt>P5</dt>
+        <dd>Orang tua membacakan naskah sesuai dengan ketentuan pada soal, tanpa memperlihatkannya kepada anak dan tanpa menekankan bagian yang memuat jawaban.</dd>
+        <dt>P8</dt>
+        <dd>Orang tua menjadi pendengar atau lawan bicara. Orang tua tidak menyarankan isi, kata, atau cara berbicara yang dinilai.</dd>
+        <dt>P10</dt>
+        <dd>Orang tua mengamati saat anak melakukan tindakan. Orang tua boleh menjelaskan petunjuk, tetapi tidak mengerjakan bagian anak atau menyebutkan tindakan yang dinilai. Kegiatan dihentikan jika tidak aman atau anak tidak bersedia.</dd>
+        <dt>P11</dt>
+        <dd>Orang tua tidak menyarankan isi tulisan. Ejaan tidak dinilai. Orang tua boleh menuliskan ucapan anak yang sulit menulis, tanpa mengubah isinya.</dd>
       </dl>
     </details>
   </template>
@@ -656,6 +677,18 @@
   </template>
   <template id="tpl-ikon-TUL">
     <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M9 39l2.5-9.5L32 9l7 7-20.5 20.5ZM27 14l7 7"/></svg>
+  </template>
+  <template id="tpl-ikon-PAN">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M9 9h30v15c0 9-7 13-15 16C16 37 9 33 9 24Z"/><path d="M24 15v18M9.5 23h29"/></svg>
+  </template>
+  <template id="tpl-ikon-UUD">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M12 7h18l7 7v27H12ZM18 20h12M18 27h12M18 34h7"/></svg>
+  </template>
+  <template id="tpl-ikon-BTI">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="6"/><circle cx="33" cy="16" r="6"/><path d="M5 38c1-8 5-11 11-11s8 3 8.5 5c1-3 4-5 8.5-5 6 0 9 3 10 11"/></svg>
+  </template>
+  <template id="tpl-ikon-NKR">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 42S10 29 10 19a14 14 0 0 1 28 0c0 10-14 23-14 23Z"/><circle cx="24" cy="19" r="5"/></svg>
   </template>
 
   <template id="tpl-kemajuan">

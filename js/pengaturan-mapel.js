@@ -64,6 +64,38 @@ export const PENGATURAN_MAPEL = [
       saringan: "bacaan", rubrikPerButir: true,
       petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
     }
+  },
+  {
+    kode: "PPA", nama: "Pendidikan Pancasila",
+    elemen: { PAN: "Pancasila", UUD: "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945", BTI: "Bhinneka Tunggal Ika", NKR: "Negara Kesatuan Republik Indonesia" },
+    folder: "PPA/",
+    kunciKemajuan: "zoal.kemajuan.PPA", kunciPercobaan: "zoal.percobaan.PPA",
+    menyimpanKelas: false,
+    data: {
+      skema: "bacaan",
+      bentuk: ["PG", "UR", "TD", "TM", "PS", "LI", "TL", "PR"],
+      pendampingan: ["P0", "P5", "P8", "P10", "P11"],
+      kodeNaskah: "P5",
+      atributDaftar: ["dimensi", "ranah_kompetensi"],
+      jawaban: {
+        PG: [["pilih_satu", "N1"]], UR: [["urutan", "N3"]], TD: [["tandai", "N3"]],
+        TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]], LI: [RUBRIK], TL: [RUBRIK], PR: [RUBRIK]
+      },
+      banyakPilihan: [3, 4],
+      aset: { jenis: "STATIS(?:-G[1-9])?|PILIHAN-[A-D]", akhiran: "(?:jpg|svg)", versi: "[1-9][0-9]*" },
+      wajibIdentitas: true, wajibIndikator: true, wajibUkuranGambar: true, kelasMenurutFase: true
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan-PPA",
+      // Kalimat di atas tombol untuk bentuk soal yang tidak dikerjakan dengan suara atau di kertas.
+      petunjukRubrik: { PR: "tpl-petunjuk-praktik" },
+      konteks: false, penjelasanSesudahMenjawab: true
+    },
+    hasil: {
+      penutupBelumBenar: /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/,
+      saringan: "bacaan", rubrikPerButir: true,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
+    }
   }
 ];
 

@@ -239,6 +239,10 @@ input[type="radio"], input[type="checkbox"] {
 [data-materi="BAC"] { --materi: #1769D2; }
 [data-materi="BIC"] { --materi: #C2347A; }
 [data-materi="TUL"] { --materi: #B45309; }
+[data-materi="PAN"] { --materi: #C2347A; }
+[data-materi="UUD"] { --materi: #1769D2; }
+[data-materi="BTI"] { --materi: #7A45C6; }
+[data-materi="NKR"] { --materi: #0B7A75; }
 .ikon-materi { inline-size: 3.2rem; block-size: 3.2rem; flex: 0 0 auto; border-radius: var(--sudut); background: var(--materi); fill: none; stroke: var(--putih); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .ikon-materi text { fill: var(--putih); stroke: none; font-size: 25px; font-weight: 900; }
 :is(.elemen a, .kemajuan)[data-materi] { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--jarak); row-gap: .15rem; align-content: center; }

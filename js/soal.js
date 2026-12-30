@@ -137,7 +137,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   if (ketikan) form.before(ketikan.unsur);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (lisan) {
-    cari(unsur, "wadah", "jawaban").append(salin("tpl-petunjuk-lisan"));
+    cari(unsur, "wadah", "jawaban").append(salin(tampilan.petunjukRubrik?.[soal.bentuk] ?? "tpl-petunjuk-lisan"));
     tombol.textContent = "Sudah selesai";
   }
   if (soal.alat) {
