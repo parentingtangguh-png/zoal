@@ -1,4 +1,4 @@
-import { GalatData } from "./data.js";
+import { GalatData, urutkanSoal } from "./data.js";
 import { salin, cari, isiTeks, kelasDari, namaKelas, hiasiMateri } from "./bantu.js";
 import { mapelDariElemen, ingatMapel } from "./mapel.js";
 
@@ -45,9 +45,9 @@ export async function siapkan({ parameter, saringan, sinyal, pemuat, simpanan, p
     isiTeks(cari(bagian, "isi", "rumusan"), tp.rumusan);
     const wadahSoal = cari(bagian, "wadah", "soal");
     const butir = [];
-    for (const [i, soal] of tp.soal.entries()) {
+    for (const { soal, nomor } of urutkanSoal(tp.soal)) {
       const kartu = salin("tpl-butir");
-      cari(kartu, "isi", "nomor").textContent = `Soal ${i + 1}`;
+      cari(kartu, "isi", "nomor").textContent = `Soal ${nomor}`;
       // Kelas sudah tertulis di bawah judul halaman apabila hanya satu.
       cari(kartu, "isi", "keterangan").textContent = kelas ? soal.kesulitan : `Kelas ${soal.kelas}, ${soal.kesulitan}`;
       cari(kartu, "aksi", "buka").setAttribute("href", `#/soal/${soal.id}`);
