@@ -5,6 +5,22 @@
   font-weight: 200 1000;
   font-display: swap;
 }
+@font-face {
+  font-family: "Nunito Tambahan";
+  src: url("huruf/nunito-tambahan.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0100-017F, U+1E00-1EFF;
+}
+/* Naskah Arab. Ketebalan apa pun memakai satu berkas, supaya harakatnya tidak ditebalkan oleh peramban. */
+@font-face {
+  font-family: "Arab Zoal";
+  src: url("huruf/arab.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+  size-adjust: 165%;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF;
+}
 :root {
   color-scheme: light;
   --kertas: #F3F8FF;
@@ -39,7 +55,7 @@
   --judul: 800;
   --ketuk: 48px;
   --kotak: 24px;
-  font-family: "Nunito Zoal", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  font-family: "Nunito Zoal", "Nunito Tambahan", "Arab Zoal", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
   font-size: 112.5%;
   line-height: 1.5;
   color: var(--tinta);
@@ -239,6 +255,11 @@ input[type="radio"], input[type="checkbox"] {
 [data-materi="BAC"] { --materi: #1769D2; }
 [data-materi="BIC"] { --materi: #C2347A; }
 [data-materi="TUL"] { --materi: #B45309; }
+[data-materi="QHD"] { --materi: #0B7A75; }
+[data-materi="AKD"] { --materi: #7A45C6; }
+[data-materi="AKH"] { --materi: #C2347A; }
+[data-materi="FIK"] { --materi: #1769D2; }
+[data-materi="SPI"] { --materi: #B45309; }
 .ikon-materi { inline-size: 3.2rem; block-size: 3.2rem; flex: 0 0 auto; border-radius: var(--sudut); background: var(--materi); fill: none; stroke: var(--putih); stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
 .ikon-materi text { fill: var(--putih); stroke: none; font-size: 25px; font-weight: 900; }
 :is(.elemen a, .kemajuan)[data-materi] { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: var(--jarak); row-gap: .15rem; align-content: center; }
@@ -381,6 +402,11 @@ select, .isian input {
 .soal .teks-panjang { max-width: 30.5em; margin-block-end: 0; line-height: 1.65; white-space: pre-wrap; }
 .bacaan { margin-block-end: var(--jarak); padding: var(--jarak); border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--kertas); }
 .bacaan h2 { font-size: var(--teks-kartu); }
+/* Setiap baris mengikuti arah hurufnya sendiri; jaraknya cukup untuk harakat atas dan bawah. */
+.soal [data-arab] { unicode-bidi: plaintext; text-align: start; line-height: 2.7; white-space: pre-wrap; }
+.soal .baris-teks { display: block; line-height: 1.65; }
+.soal .baris-teks[data-arab] { font-size: 1.25em; line-height: 2.6; }
+.soal .baris-teks:not([data-arab]) + .baris-teks[data-arab] { margin-block-start: var(--jarak-kecil); }
 .naskah { margin-block-end: var(--jarak); }
 .naskah > p { margin-block: var(--jarak-kecil) var(--jarak); }
 .soal .naskah > .teks-panjang { margin-block: var(--jarak); }

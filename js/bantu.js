@@ -32,8 +32,26 @@ export function hiasiMateri(unsur, kode) {
   unsur.prepend(salin(`tpl-ikon-${kode}`));
 }
 
+// Huruf Arab memerlukan arah dan jarak baris sendiri.
+export function tandaiArab(unsur, teks) {
+  if (/[\u0600-\u06ff]/.test(teks)) unsur.dataset.arab = "";
+}
+
+// Bacaan atau naskah yang memuat huruf Arab: satu unsur untuk setiap baris, karena baris Arab dan baris Latin berbeda jaraknya.
+export function isiBaris(unsur, teks) {
+  if (!/[\u0600-\u06ff]/.test(teks)) { unsur.textContent = teks; return; }
+  unsur.replaceChildren(...teks.split("\n").map(isi => {
+    const baris = document.createElement("span");
+    baris.className = "baris-teks";
+    baris.textContent = isi;
+    tandaiArab(baris, isi);
+    return baris;
+  }));
+}
+
 export function isiTeks(unsur, teks) {
   const tulisan = String(teks ?? "");
+  tandaiArab(unsur, tulisan);
   const hasil = document.createDocumentFragment();
   function tulis(wadah, bagian) {
     let awal = 0;

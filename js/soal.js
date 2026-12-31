@@ -1,4 +1,4 @@
-import { salin, cari, isiTeks, namaKelas } from "./bantu.js";
+import { salin, cari, isiTeks, isiBaris, namaKelas } from "./bantu.js";
 import { tingkatLencana, buatPerayaan } from "./lencana.js";
 import { buatGambar } from "./gambar.js";
 import { buatJawaban } from "./jawaban.js";
@@ -23,10 +23,10 @@ function isiPendampingan(wadah, kode, templat) {
 }
 
 // Naskah hanya untuk orang tua: teksnya ada di halaman hanya selama panelnya terbuka.
-function buatNaskah(teks) {
-  const unsur = salin("tpl-naskah");
+function buatNaskah(teks, templat = "tpl-naskah") {
+  const unsur = salin(templat);
   const tempat = cari(unsur, "isi", "naskah");
-  function sesuaikan() { tempat.textContent = unsur.open ? teks : ""; }
+  function sesuaikan() { isiBaris(tempat, unsur.open ? teks : ""); }
   function tutup() {
     unsur.open = false;
     sesuaikan();
@@ -40,7 +40,7 @@ function buatNaskah(teks) {
 
 function buatBacaan(teks) {
   const unsur = salin("tpl-bacaan");
-  cari(unsur, "isi", "bacaan").textContent = teks;
+  isiBaris(cari(unsur, "isi", "bacaan"), teks);
   return unsur;
 }
 
@@ -78,7 +78,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   if (!tampilan.konteks) cari(unsur, "isi", "konteks").remove();
   else isiTeks(cari(unsur, "isi", "konteks"), soal.konteks);
   for (const nama of ["pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
-  const naskah = soal.naskah ? buatNaskah(soal.naskah.teks) : null;
+  const naskah = soal.naskah ? buatNaskah(soal.naskah.teks, tampilan.templatNaskah) : null;
   if (soal.bacaan) cari(unsur, "isi", "petunjuk").after(buatBacaan(soal.bacaan.teks));
   if (naskah) cari(unsur, "isi", "petunjuk").after(naskah.unsur);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
@@ -137,7 +137,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   if (ketikan) form.before(ketikan.unsur);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (lisan) {
-    cari(unsur, "wadah", "jawaban").append(salin("tpl-petunjuk-lisan"));
+    cari(unsur, "wadah", "jawaban").append(salin(tampilan.petunjukRubrik?.[soal.bentuk] ?? "tpl-petunjuk-lisan"));
     tombol.textContent = "Sudah selesai";
   }
   if (soal.alat) {

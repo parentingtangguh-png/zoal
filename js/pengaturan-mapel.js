@@ -64,6 +64,41 @@ export const PENGATURAN_MAPEL = [
       saringan: "bacaan", rubrikPerButir: true,
       petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
     }
+  },
+  {
+    kode: "PAI", nama: "Pendidikan Agama Islam",
+    elemen: { QHD: "Al-Qur’an Hadis", AKD: "Akidah", AKH: "Akhlak", FIK: "Fikih", SPI: "Sejarah Peradaban Islam" },
+    folder: "PAI/",
+    kunciKemajuan: "zoal.kemajuan.PAI", kunciPercobaan: "zoal.percobaan.PAI",
+    menyimpanKelas: false,
+    data: {
+      skema: "bacaan",
+      bentuk: ["PG", "UR", "TM", "PS", "LI", "TL", "BN", "TT", "PR"],
+      pendampingan: ["P0", "P7", "P8", "P9", "P10", "P11", "P12", "P13", "P14"],
+      // Naskah Arab untuk orang tua. Anak melafalkan dari ingatan, jadi naskahnya tidak dibacakan.
+      kodeNaskah: "P12",
+      atributDaftar: ["dimensi", "ranah_kompetensi"],
+      jawaban: {
+        PG: [["pilih_satu", "N1"]], UR: [["urutan", "N3"]], TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]],
+        LI: [RUBRIK], TL: [RUBRIK], BN: [RUBRIK], TT: [RUBRIK], PR: [RUBRIK]
+      },
+      banyakPilihan: [3, 4],
+      aset: { jenis: "STATIS(?:-G[1-9])?|PILIHAN-[A-D]", akhiran: "(?:jpg|svg)", versi: "[1-9][0-9]*" },
+      wajibIdentitas: true, wajibIndikator: true, wajibUkuranGambar: true, kelasMenurutFase: true,
+      // Alat Mengelompokkan dan Memasangkan hanya memuat teks; gambarnya tampil bernomor di atas alat (kisi-kisi PAI, bagian gambar 11).
+      gambarDiAtasAlat: true
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan-PAI",
+      templatNaskah: "tpl-naskah-orang-tua",
+      petunjukRubrik: { PR: "tpl-petunjuk-praktik" },
+      konteks: false, penjelasanSesudahMenjawab: true
+    },
+    hasil: {
+      penutupBelumBenar: /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/,
+      saringan: "bacaan", rubrikPerButir: true,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
+    }
   }
 ];
 

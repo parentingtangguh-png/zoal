@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat memasangkan</title>
+<style>
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #172033; background: #fff; }
+* { box-sizing: border-box; }
+:focus { outline: none; }
+body { margin: 0; padding: 12px; font-size: 1rem; line-height: 1.45; overflow-wrap: break-word; word-break: normal; }
+main { width: 100%; max-width: 48rem; margin: 0 auto; }
+#petunjuk { margin: 0 0 12px; }
+#app[hidden] { display: none; }
+#failed { margin: 0; }
+.left-list { display: grid; gap: 10px; }
+.left-zone, .choice-zone { min-width: 0; border: 2px solid #aab4c3; border-radius: 10px; background: #fff; touch-action: pan-y; }
+.left-zone { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 10px; }
+.left-zone.selected, .choice.selected { border: 3px solid #1456c0; }
+.left-zone:focus, .choice-zone:focus { outline: none; }
+.keyboard-mode .left-zone:focus-visible, .keyboard-mode .choice-zone:focus-visible, .keyboard-mode .choice:focus-visible, .keyboard-mode .controls button:focus-visible { outline: 3px solid #1456c0; outline-offset: 2px; }
+.left-text { min-width: 0; padding: 8px 2px; overflow-wrap: break-word; }
+.slot { min-height: 52px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 4px; border: 2px dashed #c5ccd6; border-radius: 8px; touch-action: pan-y; }
+.slot-empty { min-width: 0; padding: 8px; color: #47536a; }
+.unpair { min-width: 44px; min-height: 44px; padding: 6px 10px; border: 1px solid #34425c; border-radius: 6px; background: #fff; color: inherit; font: inherit; }
+.choice-zone { margin-top: 14px; padding: 10px; }
+.choice-zone h2 { margin: 0 0 8px; font-size: 1rem; }
+.choice-list { display: flex; flex-wrap: wrap; gap: 8px; min-height: 52px; }
+.choice { display: grid; grid-template-columns: minmax(0,1fr) 44px; gap: 6px; align-items: center; min-width: 110px; max-width: 100%; min-height: 52px; padding: 3px 4px 3px 10px; border: 2px solid #7e8999; border-radius: 8px; background: #fff; color: inherit; font: inherit; text-align: left; touch-action: pan-y; }
+.choice-content { min-width: 0; overflow-wrap: break-word; word-break: normal; }
+.handle { display: grid; place-items: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; border: 0; border-left: 1px solid #d1d8e2; background: #f5f7fa; color: #27334a; font-size: 20px; touch-action: none; cursor: grab; }
+.choice.dragging { position: relative; z-index: 2; opacity: .92; will-change: transform; }
+.drop-target { border-color: #34425c; box-shadow: 0 0 0 3px #34425c; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.controls button { min-width: 44px; min-height: 44px; padding: 8px 16px; border: 2px solid #34425c; border-radius: 8px; background: #fff; color: #172033; font: inherit; cursor: pointer; }
+.controls button:disabled { opacity: .6; cursor: default; }
+#status { min-height: 1.5em; margin: 10px 0 0; overflow-wrap: break-word; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+@font-face { font-family: "Arab Zoal"; src: url(data:font/woff2;base64,d09GMgABAAAAABA4AA8AAAAAGwgAAA/hAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGlAbgwgcgwIGYABiEQgKpxiiIQE2AiQDgSoLWAAEIAWBJAcgDAcbMxdRlHLaIoi+SLCpKF2O/kFPYaRoyh5CrrWb4o8xy74xeCk0Hl7Z43dVvSQzXnqW4sl9APEloXnou8S/O7N74HkeoWDpVKsmGG+kwWoY8dZugD/XvzwyDQzbtcYWJ4cF6tThrbqwOrCrs+uEjn7bvoAGyK9BWIWf//+cry1SXOv+gBwIiyD0jOl7Kb3cpKFPSdp+QMwUgwVSYw1MkkB94wZCip05FN5uWTkbOYLd+MDFMozb3FL76qttDsIYkw/qJwwjKDghbjwRHz6IL1/8BPS+dwXAlnFEuH9Ay0sKdtyjRUsYn7XoJcGYAECWMWgSt7IQxuedmAxLC0DhztQoizWhNVWj4kyvWnpww/CumWG2q3LiLOkwNDLkKVGlQUvtSXoZYJgxJplhniVW2WCDbfY45IRzrrjqtocoDkcJqKj5VORRpoHKiLyPyo48gEpyKwDVs3UyqtcVtS8Gm7oUlQPN7pISwl/qLzpLzck3SnuxBKi18ZC6EP+UfMGJ5mvKl1wHTFKGoDd5KORoa03lixHUhFwK/yGwM2+eQ132hpIpoiUUpaenzDnHCk6UQG1pZzEhPXJImYcF29tzljrW+EpBrQEeq0UZKhiyWZAFSTMDosBECKwtznFLAWAj3HCL0xade8FLmYMg6p81EhI2rYy0P5kUIwfmNQc/GYWRsDLDzG6NqJgKkaRBD2MsQtTIKf1VChp60u6W7LnBlpYY2cgNSj3y8BoFYfYlrdDIGogGQ4g51TG+fLoL6syaNVqRnPUHKApPVN60I6d5qRJ5pkzzVEE8502VfBJ1Wpe3aqRLvgUM5G2VLxQY6Fj36UXaI99dQDetjihViN2llhgQxzIQIiwVkKCEIjDu8pWV3acH9/Ae27OVRbIMuinzct3rrd4sAL/uIJJRsnjBCMWBiQX8lbGK+NxkuDiFZgIwDtA+kqUDN8r1Q2BhOqJeT3EcPrDnRCzhMoRqa3GpVpuTKcpIUSbiuFgBVoYVp+NwC7BKBDoRh8HQSQMgBLmhDz5ATH4U5AkEbiMnNgPgaQgAfT4fcuLjjwOBII/f78qinvD5BqoRCK+/IGBr3o/8PPEhhLEw4Dp26lTpizviQ1bymU7W9FH8zK3IF9BFYvaTzNnpMG0PfQdli0YQcjVXHjoV5Jn1X6u352yaFCHuDWN7/UGefYF94GtEjPJLybjFZpjLI/u6FubaPKSiI87MOVM7yNPfhiBsc8ydUjbTfVIWnWjBeQcmAHArbTtEIm26eBUA5a5qAIRoV9N0vnde6wXApwD42RyK3oTwnpwdNBvoRtYCj99foL5K3lsK8fXzYtJ1K68ox0+1ILTbETJw/qAMAEKl1QKBVM7eapN4U2IRCrfZ1WnyHnfdlSDP5cv9S95EKEhWPGs//yL7XISYJFAhN0KcVIuZ9g1enxqSFbpc5FwhaiTDpI7EB70Cp7/o/k2KTpYwzLmP+pKdd/6MyWyw8TnygafXAHolyN0/08v0fcGVAfeZh+ZJmyAzNHDEsT2W0OBHvN3bgcKj/kfzhueWdXecBYbO+AUHLWF0S+7mAfua8S+GsmahP0m8/2r0dtk20lNl22UuFz4XzMseDHjkR3ghM/RgjtC72gtCTeVAboYzC7uPG7Qg/1slIIUksXAmULh6FchBAxvVfHxJMNMBMnS1vRCbhK4MEHKiHb2jQ/TTvYzdM1WZN3U78BpLD1xLf0kNdnj8/sYv5gHw2tOnkNrVC5Z0n+oXkH3/xchIA80viU74fAWerjYGwM3kAw/v7vHagBcxRRCU9uSz2XnKliCP4DlR9zxQeCrQMXA3FPZLtOmR4Y61ckPFp0OLY3b4nrZ2qTUptgUlQR9sDly5Mq9kF8w+2Gy+g79HgSAo6/Cmwk9DV+GNVOzMUdAm6NPjJPaC9HiZcW+YVzxnHtoq8ScTXN3Ds5VdeTtg2zJzoW6j7osR8n2ymDx94mE6sWHnPGKef+7u3R17P7oOcp/wAeO/79hZvz/ynp8nUxelPOheVTiL6LkFApSkMeUPqciKW/3+lRjp4GybhS0HTYaZSDwSANbR2fgEghCNh57fRmn2ep5OAHjpYfUE9aSrSn0aytpMLCwEdyP4P9neIM8+JHJizwC4/Thp02Fu1cXDCG+QJ0CdOiSoPfQcOVEIHp8/rvVefnaZPKdun9JNXLp2qaf6Kwltsa3fltiWKasslO9jpRw9KOK1SmueRYRdCgv5meFKstbW7U69SM8HqexwNWRcZmES47TxpigizRCtd72Mr6PUA0O4UrZZoi7tjksoyTRxujdrvjlinrfn5JgqpktYoQoP+xwRcTHKIaydXk2zXV36F+Fz/qWMpXet6HCy+bO7jXCpWmICFpWwx5Qq4ZKmD1qPxPVXtsqVY2z2qFJes0ilsdGQ8KqTeyXWBJVyFGhcsTH/4AZ9KeH/GmRUkRjffYKAP+Aa7kcg9qV9IGeamEOA5EdXIae1s8/5dcqAJTsCHdoBdxwNjahE8GUTBC+jkf+zylDUt7zIo4INo1DfEQ3sEFjucMLcldLPARuzlD2mlNc2ZmWO8Jtduqr3taJtwmxpPU2nliIQVF11OHxGPeZUNuhAVFNiekUurERwnLVFjTZd8YbA7HBsi/CXoM8WnNAtcgtEcuUoQHXrkfDQSWNjiM5UxG2QRdIXF5NOVk6uytvp5mJLPyjcojsRZ9W80cTAwrEaBFyYJijyhISHHRmg00i13Baxlc4qRhsH7ui/IMgLFpc10LS4PIos5hP4EnpsgvF6E9DFupZA7hDVG7QSpV0s/O9AYX2DWZ8eYpzcwdi++fa9prf49d37agr3VBoTJ1P7ZMYIIg4lyU1e6TIbq9pS+ukL8k5QtiS8Z0uWr2kp5XW2Y2BJh8fC9EjLWmcdGGG144Nvx47bNEVR0bCDCDQGHhp2h6hJisBRqUZg1bpS9phCYWlbJO0U5FR15GmyFhzfoD2ZG2NRhFoRpg2xUxuv32t4i9eGF1KzTGN2czWI8B8owsRsk0wj4WtyYKjdR5Mq8uzpCsUoUJON4zn6wfhafk7t2R16G1FhW+Vu07freU5FzpgeWzDnqepN0djjMJhCglWjtOR25PNmCA2aCL17l6TMbcz4Tlk+PO5P6RA3GLUSuUOk+n/eVV+vz8z762dZbLQvCbekE4JfBE86tcX0qIgxBAYTHhLmI2Uxw3EKmh6omCsKrRJslM1IF7NJuyXyX0dO//xMj/R3a+727NB82i8uyEtli5brV0Wl2mqjovD9+weGPDAUKmYFpoDXIM5r5VDWFcQX05kwQlzfcsMKY0FSMAweWpJsm04ecQhR08W/PJ/8bWpU89W55R9afoztNh/EbsYm4oCijzvDarlbkraLe2PRi7+hvzDtGS99b/+8PvT1LzrK7ruF/2nwPJPN2aEw14CmjFw8W20qEtuzD2cOKRRTbPZWhSKrHdEpHmsuK3eJ9gys2pozW3/0+bcLl/65/FOiEZ0KpK4rJRWm98ubwvoZq7tX1o/rLCP1BpMnE3Iy54twBKbVlgOqqk2DkrzcJGG2q4hvEi9OSVUopoC0D/8UWG33dLQz9l5Rs9jN3Z+7M8WR4WekKo/dXmnNkTls2xatyopj1eB4eBsvT3EOj8GEs3R4lmiI80YVn4Fhy63urAqBUDEqGlRXiXAw4K9xHca4BpPfOEO0c2wcdb4URV8puCx6KjhPXxIBu42BwcKIyzOC0r+Pu6eRoksIBViHqXQyYxGrwMLh0l+9pocGw4Nplos8Z3VOUVxDVkVdWidgnV9/H87Kg4xSDjVEw0TNUDTiSJ7OLO9gLML0xozm5nHpB3iveC/pe5jRRO0uOAY2iK4kDCaExvjUGxq+Hs+3CNUmDCrDBJa/YTq47mTbByW8ncoxiz0xnZGvs8yurM5J1w12FY/DGy/Yn/2csEqteUmlvtnfTAKbp/S5CsWUIyeKWsI1UXAeKAT+5r/NYSQQeGmgC4qU5khGvaAt5aiocjC4s5eUZ+jmdVW41wiMAl1Oq4r1V/kiXgu5dorDTHXwYhojQ0sPxu2LCsMCFnycMKI+uvypXNUtqFUpJXZr7qvrV5gXsfsG98FQxDYsSC3my4m93elFF/LGa9c0VyeLMgp5y3G9xWYmpyTdIKTF8LMmCZbEKgaHAgEluFE7kmxOvdrZLUj6FQpSdLwGcqvSQDCuTlMoRptXZP+IdDivGlbNka3D3ffVzFq7dixL43oly+KcoUR8KD+Hv8xQ2Nq9U2XT7eZsyvg8kWIhWTLP8ByP5RWx6CgjQ+uWu12vEp4BxV0/Bh8OTfYz10Vdkp29ActxrLd/IN3beDy/cUOxW7wrc6XUFkqlI5LzpctNZUsX3VA37sGWp9qiiGCunlHxA7g0NIKzoz0Ec+FSoV4nXsainJlD9za0a9rQEi9dLSgRFNnHY4ye3rwL7gmaOVvqZjEi/3HK4/KbRHJeKUWbAKiSWvHRWQvj1SsZ4IWqYhvBgLJQpTTaglpjG+lnyWpARaERwfQ7LB02GL8I7cbkMy5FjTpOFOlVcuXoWlQTrumKiViTk2wMD/v6zzFabDRgwCV9XOP2EAtiXmV36USbqppcPIsiNef3NY5eZCdh60BYxiL5LCzDuE8z14x/vXJSQo02oUtiQ76dUpaih3Cr0JI+5eiNtOiF0eLiKuNowkyqt07g5RrKNuctIghiGlRVrkwJ4cT3AD7VD1bXK3xQcp9mrjqYlv/xaSP46QgGx52SxU70WLwDizfZpjQV2iabajXTG+9qbC9fqrNvyGGhjHjCmycso7MkIl0U48nstirsQHFeW3XFLWVkT9Jv5YQ6QiES+K6E/UbiuYQv2OzPE84lBgCa/6Owzy1j0x9ayevYL5BwJCpKM6N3WmK3TGbBkUAfMWyS+5syZJzgDAvfJvsMgFAueEnCJhFAxS/2/O/SrIzK+T9k4aGi/v9tEW7rLM6hGlF/WV22mF76xU3Phoz9iS+uShiQMruavQze9626lDAFwOB/9eBV/+v1D1eH1kp56f8w1o96iiJqz6bbj16doSEh9U/c5pZ3LwL4HeyLA5oIc9L4SQ88VV7Ib2IUFP59EaWAoYTfRofBnk9cSr6dN7UZNuFtXA057Nn3g3uIF3uZg+VpPy9Xq3wHUGIAgOAXHkH16XX898RRevZl+nUJ1cM6g4crelXLcdXK9auIUaQsRU2MFTWs5Df8/B6nnRq38MRL2lg5VmrUiOlHzSpAq8wXs/GSZNk636FvCfS5kTlaVCxnXG9/kxRuyk9ivPdlHMZwArvHMyDvHaeVoLu/elwprg2WwD5VhTSPmBqWNgccxRgzX1zYRymZMhzbSJgQqXpooSUqdbpeTNhZmTba6Z1poYc/jlXlchWQlWLdaES6IFmeKkkvBtQ6aIWkp6oyCBWEMicX9veh1prvK7InMRkA) format("woff2"); size-adjust: 190%; unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF; }
+.left-text { font-family: "Arab Zoal", Arial, Helvetica, sans-serif; white-space: pre-line; unicode-bidi: plaintext; text-align: start; line-height: 2.8; }
+</style>
+</head>
+<body>
+<main>
+<p id="failed" hidden>Alat ini belum dapat dibuka.</p>
+<section id="app" hidden>
+<p id="petunjuk"></p>
+<div id="left-list" class="left-list"></div>
+<section id="choice-zone" class="choice-zone" tabindex="0" role="group">
+<h2 id="choice-heading"></h2>
+<div id="choice-list" class="choice-list"></div>
+</section>
+<div class="controls"><button type="button" id="reset">Ulangi</button><button type="button" id="finish">Selesai</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script type="application/json" id="data-soal">{"id_soal": "SOAL-PAI-A-QHD-02-03-01-03", "versi": 1, "petunjuk": "Pilih pasangan untuk setiap bagian, lalu ketuk Selesai. Kamu boleh menggeser pilihan pada pegangannya, atau mengetuk pilihan lalu mengetuk bagiannya. Ada satu pilihan yang tidak terpakai.", "keterangan": "Alat memasangkan berisi tiga bagian dan empat pilihan.", "kiri": [{"kode": "L80", "teks": "مَهَدَ"}, {"kode": "L54", "teks": "بَعَدَ"}, {"kode": "L64", "teks": "نَسَهَ"}], "pilihan": [{"kode": "P70", "teks": "ن س ه"}, {"kode": "P25", "teks": "م ع د"}, {"kode": "P58", "teks": "م ه د"}, {"kode": "P15", "teks": "ب ع د"}]}</script>
+<script>
+(function () {
+  "use strict";
+  var failed = document.getElementById("failed");
+  var app = document.getElementById("app");
+  var data;
+  var valid = true;
+  try { data = JSON.parse(document.getElementById("data-soal").textContent); } catch (e) { valid = false; }
+  function textOk(value) { return typeof value === "string" && value.trim().length > 0; }
+  if (!data || typeof data !== "object" || Array.isArray(data)) valid = false;
+  if (valid && (!textOk(data.id_soal) || !Number.isInteger(data.versi) || data.versi < 1 ||
+      !textOk(data.petunjuk) || !textOk(data.keterangan) || !Array.isArray(data.kiri) ||
+      data.kiri.length < 2 || data.kiri.length > 3 || !Array.isArray(data.pilihan) ||
+      data.pilihan.length !== data.kiri.length + 1)) valid = false;
+  var seen = Object.create(null);
+  if (valid) {
+    for (var i = 0; i < data.kiri.length; i++) {
+      var left = data.kiri[i];
+      if (!left || typeof left !== "object" || Array.isArray(left) || !textOk(left.kode) ||
+          !/^[A-Z]+[0-9]+$/.test(left.kode) || seen[left.kode] || !textOk(left.teks)) { valid = false; break; }
+      seen[left.kode] = true;
+    }
+  }
+  if (valid) {
+    for (var j = 0; j < data.pilihan.length; j++) {
+      var choice = data.pilihan[j];
+      if (!choice || typeof choice !== "object" || Array.isArray(choice) || !textOk(choice.kode) ||
+          !/^[A-Z]+[0-9]+$/.test(choice.kode) || seen[choice.kode] || !textOk(choice.teks)) { valid = false; break; }
+      seen[choice.kode] = true;
+    }
+  }
+  if (!valid) { failed.hidden = false; return; }
+  app.hidden = false;
+  var leftList = document.getElementById("left-list");
+  var choiceZone = document.getElementById("choice-zone");
+  var choiceList = document.getElementById("choice-list");
+  var status = document.getElementById("status");
+  var assignment = {};
+  var owner = {};
+  data.kiri.forEach(function (item) { assignment[item.kode] = null; });
+  data.pilihan.forEach(function (item) { owner[item.kode] = null; });
+  var selected = null;
+  var locked = false;
+  var dragState = null;
+  var pointerState = null;
+  var recentPointerTime = 0;
+  function rememberPointer(event) {
+    recentPointerTime = Date.now();
+  }
+  document.addEventListener("pointerdown", function (event) { document.body.classList.remove("keyboard-mode"); rememberPointer(event); }, true);
+  document.addEventListener("pointerup", rememberPointer, true);
+  document.getElementById("petunjuk").textContent = data.petunjuk;
+  document.getElementById("choice-heading").textContent = "Pilihan";
+  app.setAttribute("aria-label", data.keterangan);
+  choiceZone.setAttribute("role", "button");
+  choiceZone.setAttribute("aria-pressed", "false");
+  choiceZone.setAttribute("aria-label", data.keterangan + " Daftar pilihan.");
+
+  function announce(message) { status.textContent = message; }
+  function render(focusId) {
+    leftList.textContent = "";
+    choiceList.textContent = "";
+    data.kiri.forEach(function (item, index) {
+      var zone = document.createElement("div");
+      zone.className = "left-zone" + (selected && selected.kind === "left" && selected.code === item.kode ? " selected" : "");
+      zone.tabIndex = 0;
+      zone.setAttribute("role", "button");
+      zone.setAttribute("aria-pressed", selected && selected.kind === "left" && selected.code === item.kode ? "true" : "false");
+      zone.setAttribute("aria-label", "Bagian " + (index + 1) + ". " + item.teks + ". " +
+        (selected && selected.kind === "left" && selected.code === item.kode ? "Dipilih." : "Belum dipilih.") + " Dapat ditekan.");
+      zone.setAttribute("data-left-code", item.kode);
+      zone.setAttribute("data-focus-id", "left-" + item.kode);
+      var label = document.createElement("span");
+      label.className = "left-text";
+      label.textContent = item.teks;
+      var slot = document.createElement("div");
+      slot.className = "slot";
+      slot.setAttribute("aria-label", "Tempat pasangan untuk " + item.teks);
+      var pairedCode = assignment[item.kode];
+      if (pairedCode === null) {
+        var empty = document.createElement("span");
+        empty.className = "slot-empty";
+        empty.textContent = "Tempat pasangan kosong";
+        slot.appendChild(empty);
+      } else {
+        var pairedItem = data.pilihan.find(function (p) { return p.kode === pairedCode; });
+        if (pairedItem) slot.appendChild(makeChoice(pairedItem, true, item.kode));
+        var unpair = document.createElement("button");
+        unpair.type = "button";
+        unpair.className = "unpair";
+        unpair.textContent = "Lepas";
+        unpair.disabled = locked;
+        unpair.setAttribute("aria-label", "Lepas pilihan dari bagian " + (index + 1));
+        unpair.setAttribute("aria-pressed", "false");
+        unpair.addEventListener("click", function (event) {
+          event.stopPropagation();
+          if (locked) return;
+          assignment[item.kode] = null;
+          owner[pairedCode] = null;
+          selected = null;
+          render("left-" + item.kode);
+          announce("Pasangan dilepas.");
+        });
+        slot.appendChild(unpair);
+      }
+      zone.appendChild(label);
+      zone.appendChild(slot);
+      zone.addEventListener("pointerdown", function (event) {
+        document.body.classList.remove("keyboard-mode");
+        if (locked || event.button !== 0 || event.target.closest(".choice,.unpair")) return;
+        pointerState = {id:event.pointerId, type:"left", code:item.kode};
+      });
+      zone.addEventListener("pointerup", function (event) {
+        if (locked || event.target.closest(".choice,.unpair") || !pointerState || pointerState.id !== event.pointerId) return;
+        var same = pointerState.type === "left" && pointerState.code === item.kode;
+        pointerState = null;
+        if (event.button === 0 && same) tapLeft(item.kode);
+      });
+      zone.addEventListener("pointercancel", function (event) {
+        if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+      });
+      zone.addEventListener("click", function (event) {
+        if (locked || event.target.closest(".choice,.unpair")) return;
+        if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+        document.body.classList.remove("keyboard-mode");
+        tapLeft(item.kode);
+      });
+      zone.addEventListener("keydown", function (event) {
+        document.body.classList.add("keyboard-mode");
+        if (locked || event.repeat || event.target !== zone) return;
+        if (event.key === "Enter" || event.key === " ") { event.preventDefault(); tapLeft(item.kode); }
+        else if (event.key === "Escape" && selected) { selected = null; render("left-" + item.kode); announce("Pilihan dibatalkan."); }
+      });
+      leftList.appendChild(zone);
+    });
+    data.pilihan.forEach(function (item) {
+      if (owner[item.kode] === null) choiceList.appendChild(makeChoice(item, false, null));
+    });
+    if (focusId) {
+      var target = document.querySelector('[data-focus-id="' + focusId + '"]');
+      if (target) target.focus();
+    }
+  }
+  function makeChoice(item, paired, leftCode) {
+    var choice = document.createElement("div");
+    choice.className = "choice" + (selected && selected.kind === "choice" && selected.code === item.kode ? " selected" : "");
+    choice.tabIndex = 0;
+    choice.setAttribute("role", "button");
+    choice.setAttribute("aria-pressed", selected && selected.kind === "choice" && selected.code === item.kode ? "true" : "false");
+    choice.setAttribute("aria-label", item.teks + ". " +
+      (selected && selected.kind === "choice" && selected.code === item.kode ? "Dipilih." : "Belum dipilih.") + " Dapat ditekan.");
+    choice.setAttribute("data-choice-code", item.kode);
+    choice.setAttribute("data-focus-id", "choice-" + item.kode);
+    var content = document.createElement("span");
+    content.className = "choice-content";
+    content.textContent = item.teks;
+    var handle = document.createElement("span");
+    handle.className = "handle";
+    handle.setAttribute("aria-hidden", "true");
+    handle.textContent = "\u2630";
+    choice.appendChild(content);
+    choice.appendChild(handle);
+    choice.addEventListener("pointerdown", function (event) {
+      document.body.classList.remove("keyboard-mode");
+      if (locked || event.target.closest(".handle") || event.button !== 0) return;
+      pointerState = {id:event.pointerId, type:"choice", code:item.kode};
+    });
+    choice.addEventListener("pointerup", function (event) {
+      if (locked || event.target.closest(".handle") || !pointerState || pointerState.id !== event.pointerId) return;
+      var same = pointerState.type === "choice" && pointerState.code === item.kode;
+      pointerState = null;
+      if (event.button === 0 && same) tapChoice(item.kode);
+    });
+    choice.addEventListener("pointercancel", function (event) {
+      if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+    });
+    choice.addEventListener("click", function (event) {
+      if (locked) return;
+      if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+      document.body.classList.remove("keyboard-mode");
+      tapChoice(item.kode);
+    });
+    choice.addEventListener("keydown", function (event) {
+      document.body.classList.add("keyboard-mode");
+      if (locked || event.repeat) return;
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); tapChoice(item.kode); }
+      else if (event.key === "Escape" && selected) { selected = null; render("choice-" + item.kode); announce("Pilihan dibatalkan."); }
+    });
+    handle.addEventListener("pointerdown", function (event) {
+      document.body.classList.remove("keyboard-mode");
+      if (locked || dragState || event.button !== 0) return;
+      dragState = {code:item.kode, pointerId:event.pointerId, fromLeft:leftCode, x:event.clientX, y:event.clientY, card:choice};
+      choice.classList.add("dragging");
+      choice.style.pointerEvents = "none";
+      try { handle.setPointerCapture(event.pointerId); } catch (e) {}
+      event.preventDefault();
+    });
+    handle.addEventListener("pointermove", function (event) {
+      if (!dragState || dragState.code !== item.kode || dragState.pointerId !== event.pointerId) return;
+      choice.style.transform = "translate(" + (event.clientX - dragState.x) + "px, " + (event.clientY - dragState.y) + "px)";
+      updateDrop(event.clientX, event.clientY);
+      event.preventDefault();
+    });
+    handle.addEventListener("pointerup", function (event) {
+      if (!dragState || dragState.code !== item.kode || dragState.pointerId !== event.pointerId) return;
+      var target = findDropTarget(event.clientX, event.clientY);
+      var fromLeft = dragState.fromLeft;
+      clearDrag();
+      if (event.button !== 0 || !target) return;
+      if (target.classList.contains("choice-zone")) {
+        if (fromLeft === null) tapChoice(item.kode);
+        else unpairChoice(item.kode);
+      } else {
+        var leftTarget = target.getAttribute("data-left-code");
+        if (leftTarget === fromLeft) tapChoice(item.kode);
+        else pair(item.kode, leftTarget);
+      }
+      event.stopPropagation();
+    });
+    handle.addEventListener("pointercancel", function (event) {
+      if (dragState && dragState.pointerId === event.pointerId) clearDrag();
+    });
+    return choice;
+  }
+  function findDropTarget(x, y) {
+    var nodes = document.elementsFromPoint ? document.elementsFromPoint(x, y) : [document.elementFromPoint(x, y)];
+    for (var i = 0; i < nodes.length; i++) {
+      if (nodes[i].closest) {
+        var left = nodes[i].closest(".left-zone");
+        if (left && leftList.contains(left)) return left;
+        var pool = nodes[i].closest(".choice-zone");
+        if (pool) return pool;
+      }
+    }
+    return null;
+  }
+  function updateDrop(x, y) {
+    var target = findDropTarget(x, y);
+    document.querySelectorAll(".drop-target").forEach(function (node) { node.classList.remove("drop-target"); });
+    if (target) target.classList.add("drop-target");
+  }
+  function clearDrag() {
+    if (!dragState) return;
+    dragState.card.style.transform = "";
+    dragState.card.style.pointerEvents = "";
+    dragState.card.classList.remove("dragging");
+    document.querySelectorAll(".drop-target").forEach(function (node) { node.classList.remove("drop-target"); });
+    dragState = null;
+  }
+  function tapLeft(code) {
+    if (locked) return;
+    if (!selected) { selected = {kind:"left", code:code}; render("left-" + code); announce("Bagian kiri dipilih."); return; }
+    if (selected.kind === "left" && selected.code === code) { selected = null; render("left-" + code); announce("Pilihan dibatalkan."); return; }
+    if (selected.kind === "choice") { pair(selected.code, code); return; }
+    selected = {kind:"left", code:code};
+    render("left-" + code);
+    announce("Bagian kiri dipilih.");
+  }
+  function tapChoice(code) {
+    if (locked) return;
+    if (!selected) { selected = {kind:"choice", code:code}; render("choice-" + code); announce("Pilihan dipilih."); return; }
+    if (selected.kind === "choice" && selected.code === code) { selected = null; render("choice-" + code); announce("Pilihan dibatalkan."); return; }
+    if (selected.kind === "left") { pair(code, selected.code); return; }
+    selected = {kind:"choice", code:code};
+    render("choice-" + code);
+    announce("Pilihan dipilih.");
+  }
+  function pair(choiceCode, leftCode) {
+    if (locked || !assignment.hasOwnProperty(leftCode) || !owner.hasOwnProperty(choiceCode)) return;
+    var oldLeft = owner[choiceCode];
+    if (oldLeft !== null && oldLeft !== leftCode) assignment[oldLeft] = null;
+    var oldChoice = assignment[leftCode];
+    if (oldChoice !== null && oldChoice !== choiceCode) owner[oldChoice] = null;
+    assignment[leftCode] = choiceCode;
+    owner[choiceCode] = leftCode;
+    selected = null;
+    render("left-" + leftCode);
+    announce("Pasangan ditempatkan.");
+  }
+  function unpairChoice(code) {
+    var leftCode = owner[code];
+    if (leftCode === null) return;
+    assignment[leftCode] = null;
+    owner[code] = null;
+    selected = null;
+    render("left-" + leftCode);
+    announce("Pilihan dikembalikan ke daftar.");
+  }
+  document.addEventListener("pointerup", function (event) {
+    if (pointerState && pointerState.id === event.pointerId &&
+        !(event.target.closest && event.target.closest(".left-zone,.choice,.choice-zone"))) pointerState = null;
+  });
+  document.addEventListener("pointercancel", function (event) {
+    if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+    if (dragState && dragState.pointerId === event.pointerId) clearDrag();
+  });
+  document.addEventListener("keydown", function () { document.body.classList.add("keyboard-mode"); });
+  choiceZone.addEventListener("pointerdown", function (event) {
+    document.body.classList.remove("keyboard-mode");
+    if (!event.target.closest(".choice") && !locked && event.button === 0) pointerState = {id:event.pointerId, type:"pool"};
+  });
+  choiceZone.addEventListener("pointerup", function (event) {
+    if (event.target.closest(".choice") || !pointerState || pointerState.id !== event.pointerId) return;
+    pointerState = null;
+    if (event.button === 0 && selected && selected.kind === "choice") unpairChoice(selected.code);
+  });
+  choiceZone.addEventListener("click", function (event) {
+    if (event.target.closest(".choice") || !selected || selected.kind !== "choice" || locked) return;
+    if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+    unpairChoice(selected.code);
+  });
+  choiceZone.addEventListener("keydown", function (event) {
+    document.body.classList.add("keyboard-mode");
+    if (locked || event.repeat || event.target !== choiceZone) return;
+    if ((event.key === "Enter" || event.key === " ") && selected && selected.kind === "choice") {
+      event.preventDefault();
+      unpairChoice(selected.code);
+    } else if (event.key === "Escape" && selected) {
+      selected = null;
+      render("zone-pending");
+      announce("Pilihan dibatalkan.");
+    }
+  });
+  document.getElementById("reset").addEventListener("click", function () {
+    if (locked) return;
+    data.kiri.forEach(function (item) { assignment[item.kode] = null; });
+    data.pilihan.forEach(function (item) { owner[item.kode] = null; });
+    selected = null;
+    render("left-" + data.kiri[0].kode);
+    announce("Keadaan awal dipulihkan.");
+  });
+  document.getElementById("finish").addEventListener("click", function () {
+    if (locked) return;
+    var changed = data.kiri.some(function (item) { return assignment[item.kode] !== null; });
+    if (!changed) { announce("Jawabanmu belum diisi."); return; }
+    var answer = {};
+    data.kiri.forEach(function (item) { answer[item.kode] = assignment[item.kode]; });
+    window.parent.postMessage({jenis:"jawaban_soal", id_soal:data.id_soal, versi:data.versi, jawaban:answer}, "*");
+    locked = true;
+    selected = null;
+    render();
+    document.getElementById("reset").disabled = true;
+    document.getElementById("finish").disabled = true;
+    announce("Jawaban dikirim.");
+  });
+  render();
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-PAI-A-QHD-02-03-01-03",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>

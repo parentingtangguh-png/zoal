@@ -392,7 +392,7 @@ function periksaSoalBacaan(mapel, soal, idTp, bagian) {
   if (soal.alat !== null) {
     periksaMedia(mapel, soal.alat, soal, "INTERAKTIF", `${bagian}.alat`);
     wajib(soal.alat.mengirim_jawaban === true, `${bagian}.alat.mengirim_jawaban`, "alat harus mengirim jawaban");
-    wajib(soal.gambar.length === 0, bagian, "alat dan gambar utama tidak boleh bersamaan");
+    wajib(mapel.gambarDiAtasAlat || soal.gambar.length === 0, bagian, "alat dan gambar utama tidak boleh bersamaan");
   }
   periksaPilihan(mapel, soal, `${bagian}.pilihan`);
   wajib(soal.bacaan !== null || soal.naskah !== null || soal.gambar.length > 0 || soal.alat !== null ||
