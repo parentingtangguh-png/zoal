@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat menandai</title>
+<style>
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #172033; background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 12px; font-size: 1rem; line-height: 1.5; overflow-wrap: break-word; word-break: normal; }
+main { width: 100%; max-width: 44rem; margin: 0 auto; }
+#petunjuk { margin: 0 0 12px; }
+#app[hidden] { display: none; }
+#failed { margin: 0; }
+.reading { margin: 0 0 12px; line-height: 44px; overflow-wrap: break-word; word-break: normal; }
+.section { padding: 13px 0; border-radius: 2px; background-clip: content-box; cursor: pointer; touch-action: pan-y; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.section.short { padding: 13px 10px; margin: 0 -10px; }
+.section.marked { background-color: #e8efff; text-decoration-line: underline; text-decoration-thickness: 3px; text-underline-offset: 3px; }
+:focus { outline: none; }
+.keyboard-mode .section:focus-visible, .keyboard-mode .controls button:focus-visible { outline: 3px solid #1456c0; outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.controls button { min-width: 44px; min-height: 44px; padding: 8px 16px; border: 2px solid #34425c; border-radius: 8px; background: #fff; color: #172033; font: inherit; cursor: pointer; }
+.controls button:disabled { opacity: .6; cursor: default; }
+#status { min-height: 1.5em; margin: 10px 0 0; overflow-wrap: break-word; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<p id="failed" hidden>Alat ini belum dapat dibuka.</p>
+<section id="app" hidden>
+<p id="petunjuk"></p>
+<div id="reading"></div>
+<div class="controls"><button type="button" id="reset">Ulangi</button><button type="button" id="finish">Selesai</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script type="application/json" id="data-soal">{"id_soal": "SOAL-PPA-C-UUD-02-02-02-03", "versi": 1, "petunjuk": "Ketuk satu kalimat untuk menandainya, lalu ketuk Selesai. Ketuk sekali lagi untuk membatalkan tanda.", "keterangan": "Teks tujuh kalimat yang kalimatnya dapat ditandai.", "bagian": [{"kode": "S93", "teks": "Kemudian dari pada itu untuk membentuk suatu Pemerintah Negara Indonesia", "akhir_paragraf": false}, {"kode": "S98", "teks": "yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia", "akhir_paragraf": false}, {"kode": "S55", "teks": "dan untuk memajukan kesejahteraan umum,", "akhir_paragraf": false}, {"kode": "S73", "teks": "mencerdaskan kehidupan bangsa,", "akhir_paragraf": false}, {"kode": "S71", "teks": "dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial,", "akhir_paragraf": false}, {"kode": "S26", "teks": "maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-Undang Dasar Negara Indonesia,", "akhir_paragraf": false}, {"kode": "S95", "teks": "yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat …", "akhir_paragraf": true}]}</script>
+<script>
+(function () {
+  "use strict";
+  var failed = document.getElementById("failed");
+  var app = document.getElementById("app");
+  var data;
+  var valid = true;
+  try { data = JSON.parse(document.getElementById("data-soal").textContent); } catch (e) { valid = false; }
+  function own(obj, key) { return Object.prototype.hasOwnProperty.call(obj, key); }
+  function textOk(value) { return typeof value === "string" && value.trim().length > 0; }
+  if (!data || typeof data !== "object" || Array.isArray(data)) valid = false;
+  if (valid && (!textOk(data.id_soal) || !Number.isInteger(data.versi) || data.versi < 1 ||
+      !textOk(data.petunjuk) || !textOk(data.keterangan) || !Array.isArray(data.bagian) ||
+      data.bagian.length < 2 || data.bagian.length > 60)) valid = false;
+  var seen = Object.create(null);
+  if (valid) {
+    for (var i = 0; i < data.bagian.length; i++) {
+      var part = data.bagian[i];
+      if (!part || typeof part !== "object" || Array.isArray(part) || !textOk(part.kode) ||
+          !/^[A-Z]+[0-9]+$/.test(part.kode) || seen[part.kode] || !textOk(part.teks) ||
+          typeof part.akhir_paragraf !== "boolean") { valid = false; break; }
+      seen[part.kode] = true;
+    }
+  }
+  if (valid && data.bagian[data.bagian.length - 1].akhir_paragraf !== true) valid = false;
+  if (!valid) { failed.hidden = false; return; }
+  app.hidden = false;
+  var reading = document.getElementById("reading");
+  var status = document.getElementById("status");
+  var marked = Object.create(null);
+  var initial = Object.create(null);
+  var locked = false;
+  var pointerState = null;
+  var recentPointerTime = 0;
+  document.addEventListener("pointerdown", function () { document.body.classList.remove("keyboard-mode"); recentPointerTime = Date.now(); }, true);
+  document.addEventListener("pointerup", function () { recentPointerTime = Date.now(); }, true);
+  document.getElementById("petunjuk").textContent = data.petunjuk;
+  reading.setAttribute("aria-label", data.keterangan);
+  data.bagian.forEach(function (part) { marked[part.kode] = false; initial[part.kode] = false; });
+
+  function announce(message) { status.textContent = message; }
+  function setMarked(index) {
+    if (locked) return;
+    var part = data.bagian[index];
+    marked[part.kode] = !marked[part.kode];
+    render(index);
+    announce("Bagian " + (index + 1) + (marked[part.kode] ? " ditandai." : " belum ditandai."));
+  }
+  function render(focusIndex) {
+    reading.textContent = "";
+    var paragraph = document.createElement("p");
+    paragraph.className = "reading";
+    paragraph.setAttribute("role", "group");
+    paragraph.setAttribute("aria-label", data.keterangan);
+    data.bagian.forEach(function (part, index) {
+      var button = document.createElement("span");
+      button.setAttribute("role", "button");
+      button.tabIndex = 0;
+      button.className = "section" + (part.teks.length <= 2 ? " short" : "") + (marked[part.kode] ? " marked" : "");
+      button.setAttribute("aria-pressed", marked[part.kode] ? "true" : "false");
+      button.setAttribute("aria-label", part.teks + (marked[part.kode] ? ". Ditandai." : ". Belum ditandai."));
+      button.setAttribute("data-index", String(index));
+      button.textContent = part.teks;
+      button.addEventListener("pointerdown", function (event) {
+        document.body.classList.remove("keyboard-mode");
+        if (locked || event.button !== 0) return;
+        pointerState = { id: event.pointerId, index: index };
+      });
+      button.addEventListener("pointerup", function (event) {
+        if (locked || !pointerState || pointerState.id !== event.pointerId) return;
+        var from = pointerState.index;
+        pointerState = null;
+        if (event.button === 0 && from === index) setMarked(index);
+      });
+      button.addEventListener("pointercancel", function (event) {
+        if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+      });
+      button.addEventListener("click", function (event) {
+        if (locked) return;
+        if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+        document.body.classList.remove("keyboard-mode");
+        setMarked(index);
+      });
+      button.addEventListener("keydown", function (event) {
+        document.body.classList.add("keyboard-mode");
+        if (locked || event.repeat) return;
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          setMarked(index);
+        }
+      });
+      paragraph.appendChild(button);
+      if (part.akhir_paragraf) {
+        reading.appendChild(paragraph);
+        paragraph = document.createElement("p");
+        paragraph.className = "reading";
+        paragraph.setAttribute("role", "group");
+        paragraph.setAttribute("aria-label", data.keterangan);
+      } else {
+        paragraph.appendChild(document.createTextNode(" "));
+      }
+    });
+    if (paragraph.childNodes.length) reading.appendChild(paragraph);
+    if (focusIndex !== undefined) {
+      var target = reading.querySelector('[data-index="' + focusIndex + '"]');
+      if (target) target.focus();
+    }
+  }
+  document.addEventListener("pointerup", function (event) {
+    if (pointerState && pointerState.id === event.pointerId && !(event.target.closest && event.target.closest(".section"))) pointerState = null;
+  });
+  document.addEventListener("pointercancel", function (event) {
+    if (pointerState && pointerState.id === event.pointerId) pointerState = null;
+  });
+  document.addEventListener("keydown", function () { document.body.classList.add("keyboard-mode"); });
+  document.getElementById("reset").addEventListener("click", function () {
+    if (locked) return;
+    data.bagian.forEach(function (part) { marked[part.kode] = false; });
+    render(0);
+    announce("Semua tanda dibatalkan.");
+  });
+  document.getElementById("finish").addEventListener("click", function () {
+    if (locked) return;
+    var changed = data.bagian.some(function (part) { return marked[part.kode] !== initial[part.kode]; });
+    if (!changed) { announce("Jawabanmu belum diisi."); return; }
+    var answer = data.bagian.filter(function (part) { return marked[part.kode]; }).map(function (part) { return part.kode; }).sort();
+    window.parent.postMessage({jenis:"jawaban_soal", id_soal:data.id_soal, versi:data.versi, jawaban:answer}, "*");
+    locked = true;
+    render();
+    document.getElementById("reset").disabled = true;
+    document.getElementById("finish").disabled = true;
+    announce("Jawaban dikirim.");
+  });
+  render();
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height +
+      parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-PPA-C-UUD-02-02-02-03",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>
+
+
