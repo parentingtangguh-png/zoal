@@ -1,4 +1,4 @@
-import { salin, cari, isiTeks, namaKelas } from "./bantu.js";
+import { salin, cari, isiTeks, isiBaris, namaKelas } from "./bantu.js";
 import { tingkatLencana, buatPerayaan } from "./lencana.js";
 import { buatGambar } from "./gambar.js";
 import { buatJawaban } from "./jawaban.js";
@@ -8,6 +8,7 @@ import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
 import { duaCaraSah, buatCeklis } from "./ceklis.js";
 import { ingatMapel } from "./mapel.js";
+import { pengaturanMapel } from "./pengaturan-mapel.js";
 import { buatKetikan } from "./ketikan.js";
 
 function isiPendampingan(wadah, kode, templat) {
@@ -22,10 +23,10 @@ function isiPendampingan(wadah, kode, templat) {
 }
 
 // Naskah hanya untuk orang tua: teksnya ada di halaman hanya selama panelnya terbuka.
-function buatNaskah(teks) {
-  const unsur = salin("tpl-naskah");
+function buatNaskah(teks, templat = "tpl-naskah") {
+  const unsur = salin(templat);
   const tempat = cari(unsur, "isi", "naskah");
-  function sesuaikan() { tempat.textContent = unsur.open ? teks : ""; }
+  function sesuaikan() { isiBaris(tempat, unsur.open ? teks : ""); }
   function tutup() {
     unsur.open = false;
     sesuaikan();
@@ -39,7 +40,7 @@ function buatNaskah(teks) {
 
 function buatBacaan(teks) {
   const unsur = salin("tpl-bacaan");
-  cari(unsur, "isi", "bacaan").textContent = teks;
+  isiBaris(cari(unsur, "isi", "bacaan"), teks);
   return unsur;
 }
 
@@ -63,9 +64,9 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   // Beranda kembali ke mata pelajaran soal ini.
   ingatMapel(mapel);
   simpanan.ingatTerakhir(soal.id);
-  const bahasa = mapel === "BIN";
+  const { tampilan } = pengaturanMapel(mapel);
   // Soal lisan dan tulis di kertas tidak punya isian: dikerjakan di luar layar, lalu dinilai orang tua.
-  const lisan = bahasa && soal.jawaban.jenis === "rubrik" && !soal.alat;
+  const lisan = soal.jawaban.jenis === "rubrik" && !soal.alat;
   const unsur = salin("tpl-soal");
   const judul = `Soal ${nomor}, ${elemen.nama}`;
   cari(unsur, "isi", "posisi").textContent = `Soal ${nomor} dari ${jumlah}`;
@@ -73,18 +74,18 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   batang.max = jumlah;
   batang.value = nomor;
   cari(unsur, "isi", "keterangan").textContent = `Kelas ${soal.kelas}, ${soal.kesulitan}`;
-  // Konteks Bahasa Indonesia dapat memberi petunjuk, jadi tidak dimasukkan ke halaman.
-  if (bahasa) cari(unsur, "isi", "konteks").remove();
+  // Konteks yang dapat memberi petunjuk tidak dimasukkan ke halaman.
+  if (!tampilan.konteks) cari(unsur, "isi", "konteks").remove();
   else isiTeks(cari(unsur, "isi", "konteks"), soal.konteks);
   for (const nama of ["pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
-  const naskah = soal.naskah ? buatNaskah(soal.naskah.teks) : null;
+  const naskah = soal.naskah ? buatNaskah(soal.naskah.teks, tampilan.templatNaskah) : null;
   if (soal.bacaan) cari(unsur, "isi", "petunjuk").after(buatBacaan(soal.bacaan.teks));
   if (naskah) cari(unsur, "isi", "petunjuk").after(naskah.unsur);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
   isiTeks(cari(unsur, "isi", "tujuan"), soal.tujuan);
-  // Pada Bahasa Indonesia, penjelasan dapat mengarah ke jawaban. Teksnya baru ada di halaman sesudah anak menjawab.
+  // Pada sebagian mata pelajaran, penjelasan dapat mengarah ke jawaban. Teksnya baru ada di halaman sesudah anak menjawab.
   let tempatPenjelasan;
-  const penjelasanMenyebutKunci = bahasa && Boolean(soal.penjelasan_materi) && menyebutKunci(soal, soal.penjelasan_materi);
+  const penjelasanMenyebutKunci = tampilan.penjelasanSesudahMenjawab && Boolean(soal.penjelasan_materi) && menyebutKunci(soal, soal.penjelasan_materi);
   function tampilkanPenjelasan(boleh) {
     if (!tempatPenjelasan) return;
     if (boleh) isiTeks(tempatPenjelasan, soal.penjelasan_materi);
@@ -92,11 +93,11 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
       ? "Penjelasan ini tampil sesudah anak menjawab dengan benar." : "Penjelasan ini tampil sesudah anak menjawab.";
   }
   // Tidak semua soal memerlukan penjelasan, dan data tersimpan yang lama belum memuatnya.
-  if (soal.penjelasan_materi && !(bahasa && /^\s*(?:Tidak ada\.?)?\s*$/.test(soal.penjelasan_materi))) {
+  if (soal.penjelasan_materi && !(tampilan.penjelasanSesudahMenjawab && /^\s*(?:Tidak ada\.?)?\s*$/.test(soal.penjelasan_materi))) {
     tempatPenjelasan = cari(unsur, "isi", "penjelasan-materi");
-    tampilkanPenjelasan(!bahasa);
+    tampilkanPenjelasan(!tampilan.penjelasanSesudahMenjawab);
   } else cari(unsur, "wadah", "penjelasan-materi").remove();
-  isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan, bahasa ? "tpl-kode-pendampingan-BIN" : "tpl-kode-pendampingan");
+  isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan, tampilan.templatPendampingan);
   const kelas = simpanan.kelas();
   cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
   // Sesudah kelas dipilih, tautan ini tidak boleh membawa anak ke soal kelas lain.
@@ -112,12 +113,12 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   pertanyaan.tabIndex = -1;
   const form = cari(unsur, "aksi", "jawab");
   const tempatMedia = cari(unsur, "wadah", "media");
-  // Matematika punya paling banyak satu gambar; Bahasa Indonesia punya daftar.
+  // Menurut skema datanya, gambar berupa satu objek atau daftar.
   const gambarSoal = Array.isArray(soal.gambar) ? soal.gambar : [soal.gambar].filter(Boolean);
   const gambar = gambarSoal.map(data => buatGambar(data, { pemuat, sinyal }));
   tempatMedia.append(...susunGambar(gambar));
   const dataGambar = [...gambarSoal, ...soal.pilihan.map(p => p.gambar)].filter(Boolean);
-  if (!bahasa && soal.gambar && soal.pilihan.some(p => p.gambar) && dataGambar.every(g => g.lebar === soal.gambar.lebar)) {
+  if (soal.gambar && !Array.isArray(soal.gambar) && soal.pilihan.some(p => p.gambar) && dataGambar.every(g => g.lebar === soal.gambar.lebar)) {
     unsur.dataset.gambarSetara = "";
     unsur.style.setProperty("--rasio-gambar-setara", String(Math.min(...dataGambar.map(g => g.lebar / g.tinggi))));
   }
@@ -136,7 +137,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   if (ketikan) form.before(ketikan.unsur);
   let sudahDinilai = false, ditinggalkan = false, banyakSalah = 0, hasil, pengatur, alat, ceklis;
   if (lisan) {
-    cari(unsur, "wadah", "jawaban").append(salin("tpl-petunjuk-lisan"));
+    cari(unsur, "wadah", "jawaban").append(salin(tampilan.petunjukRubrik?.[soal.bentuk] ?? "tpl-petunjuk-lisan"));
     tombol.textContent = "Sudah selesai";
   }
   if (soal.alat) {
@@ -207,7 +208,7 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     // Dibaca sesudah dicatat: benar berarti laporan baru dapat berubah besok.
     const habis = percobaan.habisHariIni(soal.id);
     if (penilaian.hasil === "salah") banyakSalah++;
-    if (bahasa && (penilaian.hasil === "benar" || !penjelasanMenyebutKunci)) tampilkanPenjelasan(true);
+    if (tampilan.penjelasanSesudahMenjawab && (penilaian.hasil === "benar" || !penjelasanMenyebutKunci)) tampilkanPenjelasan(true);
     hasil = penilaian.hasil === "benar"
       ? buatHasil(soal, { pemuat, sinyal, ulang, habis })
       : buatCobaLagi(soal, { ulang, habis, bantuan: habis || banyakSalah > 1 });

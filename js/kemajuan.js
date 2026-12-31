@@ -13,7 +13,7 @@ export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
 function buatIsi({ mapel, indeks, sinyal, simpanan, percobaan }) {
   const unsur = salin("tpl-kemajuan-isi");
   const nama = namaMapel(mapel);
-  const lain = DAFTAR_MAPEL.filter(m => m.kode !== mapel).map(m => m.nama).join(" dan ");
+  const lain = DAFTAR_MAPEL.filter(m => m.kode !== mapel).map(m => m.nama).join(", ").replace(/, (?=[^,]*$)/, DAFTAR_MAPEL.length > 3 ? ", dan " : " dan ");
   const daftar = cari(unsur, "wadah", "kemajuan");
   const wadahKelas = cari(unsur, "wadah", "kelas-kemajuan");
   const semuaElemen = indeks.fase.flatMap(f => f.elemen).map(e => ({ nama: e.nama, kode: e.kode, soal: e.tp.flatMap(tp => tp.soal) }));

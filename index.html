@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan SD</title>
-  <meta name="description" content="Latihan Matematika dan Bahasa Indonesia untuk anak sekolah dasar bersama orang tua.">
+  <meta name="description" content="Latihan Matematika, Bahasa Indonesia, dan Pendidikan Agama Islam untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#1769D2">
   <link rel="manifest" href="situs.webmanifest">
   <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
@@ -218,7 +218,7 @@
       </form>
     </section>
   </template>
-  <template id="tpl-ceklis-BIN">
+  <template id="tpl-ceklis-lisan">
     <section class="ceklis" tabindex="-1" aria-labelledby="judul-ceklis">
       <h2 id="judul-ceklis">Penilaian oleh orang tua</h2>
       <p>Nilailah pekerjaan anak. Pilih Ya atau Belum untuk setiap butir, lalu simpan penilaiannya.</p>
@@ -249,6 +249,13 @@
       <p class="teks-panjang" data-isi="naskah"></p>
     </details>
   </template>
+  <template id="tpl-naskah-orang-tua">
+    <details class="naskah lipat tenang">
+      <summary><span class="tp-isi">Naskah untuk orang tua</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <p>Naskah ini hanya untuk Anda. Pakailah untuk mencocokkan bacaan anak, dan jangan perlihatkan layarnya. Ketentuannya ada di Panduan untuk orang tua.</p>
+      <p class="teks-panjang" data-isi="naskah"></p>
+    </details>
+  </template>
   <template id="tpl-bacaan">
     <section class="bacaan" aria-labelledby="judul-bacaan">
       <h2 id="judul-bacaan">Bacaan</h2>
@@ -268,6 +275,9 @@
       </label>
       <p id="keterangan-ketikan">Tulisan ini tidak disimpan dan hilang saat halaman ditutup.</p>
     </div>
+  </template>
+  <template id="tpl-petunjuk-praktik">
+    <p class="petunjuk-lisan">Lakukan kegiatannya sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu minta orang tuamu untuk menilai.</p>
   </template>
   <template id="tpl-petunjuk-lisan">
     <p class="petunjuk-lisan">Kerjakan dengan suaramu atau di kertas, sesuai dengan petunjuk. Setelah selesai, tekan tombol ini, lalu minta orang tuamu untuk menilai.</p>
@@ -472,6 +482,7 @@
     <div>
       <p data-pembuka="MTK">Bacakan soal bila perlu, lalu beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <p data-pembuka="BIN">Ikuti panduan pada setiap soal. Pada soal membaca, anak membaca sendiri teksnya. Pada soal menyimak, Anda yang membacakan naskahnya. Beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
+      <p data-pembuka="PAI">Anda boleh membacakan teks, pertanyaan, dan pilihannya, kecuali jika panduan soal menyebutkan lain. Pada soal membaca, hafalan, lisan, tulisan, dan praktik, Anda yang menilai dengan ceklis. Yang dinilai hanya hal yang terlihat atau terdengar, bukan keyakinan, niat, atau ibadah keluarga. Jika Anda ragu pada bacaan Arab, guru mengaji atau anggota keluarga lain boleh membantu. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <div data-wadah="laporan"></div>
     </div>
   </template>
@@ -546,6 +557,31 @@
         <dd>Orang tua menjadi pendengar atau lawan bicara. Orang tua tidak menyarankan isi, kata, atau cara berbicara yang dinilai.</dd>
         <dt>P9</dt>
         <dd>Orang tua tidak menyebutkan ejaan, tanda baca, atau kalimat yang harus ditulis, dan tidak memperbaiki tulisan sebelum anak selesai. Pada soal dikte, orang tua membacakan naskahnya menurut P5, tetapi tidak mengeja kata dan tidak menyebutkan huruf kapital atau tanda bacanya. Pada soal menulis huruf, orang tua menyebutkan huruf kapital atau huruf kecil karena itu bagian dari perintahnya.</dd>
+      </dl>
+    </details>
+  </template>
+  <template id="tpl-kode-pendampingan-PAI">
+    <details class="laporan-cara lipat tenang">
+      <summary><span class="tp-isi">Kode pendampingan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <dl>
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan teks, petunjuk, dan pertanyaan serta menjelaskan maksudnya, tetapi tidak memberi tahu jawaban sebelum anak menjawab. Penjelasan jawaban diberikan sesudahnya.</dd>
+        <dt>P7</dt>
+        <dd>Huruf, kata, atau kalimat yang harus dibaca nyaring tidak dicontohkan lebih dahulu.</dd>
+        <dt>P8</dt>
+        <dd>Orang tua menjadi pendengar atau lawan bicara. Orang tua tidak menyarankan isi, kata, atau cara berbicara yang dinilai.</dd>
+        <dt>P9</dt>
+        <dd>Orang tua tidak menyebutkan ejaan yang harus ditulis dan tidak memperbaiki tulisan sebelum anak selesai. Pada PAI, ejaan berarti sambungan huruf, titik, dan harakat.</dd>
+        <dt>P10</dt>
+        <dd>Orang tua mengamati saat anak melakukan tindakan. Orang tua boleh menjelaskan petunjuk, tetapi tidak mengerjakan bagian anak atau menyebutkan tindakan yang dinilai. Kegiatan dihentikan jika tidak aman atau anak tidak bersedia.</dd>
+        <dt>P11</dt>
+        <dd>Orang tua tidak menyarankan isi tulisan. Ejaan tidak dinilai. Orang tua boleh menuliskan ucapan anak yang sulit menulis, tanpa mengubah isinya.</dd>
+        <dt>P12</dt>
+        <dd>Naskah Arab hanya dilihat orang tua. Orang tua tidak membacakannya, kecuali kata atau ayat awal yang disebut pada petunjuk, dan tidak membetulkan sebelum anak selesai.</dd>
+        <dt>P13</dt>
+        <dd>Orang tua tidak membunyikan huruf atau kata Arab yang ditanyakan dan tidak menunjuk pasangan atau jawaban yang sesuai. Tulisan Latin, nama huruf, dan nama bacaan pada pertanyaan serta pilihan boleh dibacakan semuanya secara berurutan.</dd>
+        <dt>P14</dt>
+        <dd>Orang tua boleh membacakan setiap kartu, potongan, dan pilihan berbahasa Arab apa adanya menurut letaknya di layar, tanpa menyebut urutan atau pasangan yang benar. Teks Latinnya disertakan pada soal.</dd>
       </dl>
     </details>
   </template>
@@ -656,6 +692,21 @@
   </template>
   <template id="tpl-ikon-TUL">
     <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M9 39l2.5-9.5L32 9l7 7-20.5 20.5ZM27 14l7 7"/></svg>
+  </template>
+  <template id="tpl-ikon-QHD">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 13c-4-4-10-4-16-3v26c6-1 12-1 16 3 4-4 10-4 16-3V10c-6-1-12-1-16 3ZM24 13v26"/></svg>
+  </template>
+  <template id="tpl-ikon-AKD">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 7l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z"/></svg>
+  </template>
+  <template id="tpl-ikon-AKH">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 40S8 30 8 19a8.5 8.5 0 0 1 16-4 8.5 8.5 0 0 1 16 4c0 11-16 21-16 21Z"/></svg>
+  </template>
+  <template id="tpl-ikon-FIK">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 7s12 13 12 21a12 12 0 0 1-24 0C12 20 24 7 24 7ZM18 29a6 6 0 0 0 6 6"/></svg>
+  </template>
+  <template id="tpl-ikon-SPI">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 9a15 15 0 1 0 15 15A15 15 0 0 0 24 9ZM24 16v9l6 4"/></svg>
   </template>
 
   <template id="tpl-kemajuan">

@@ -1,5 +1,6 @@
 import { salin, cari, isiTeks } from "./bantu.js";
 import { urutkanSoal } from "./data.js";
+import { MAPEL_UTAMA, pengaturanMapel } from "./pengaturan-mapel.js";
 
 const KELAS = ["I", "II", "III", "IV", "V", "VI"];
 const PESAN_TIDAK_TERSEDIA = "Laporan belum tersedia. Muat ulang halaman ini saat terhubung ke internet.";
@@ -14,9 +15,8 @@ const STATUS = {
 // Hanya untuk sesi halaman, bukan penyimpanan perangkat. Setiap mata pelajaran punya ingatan sendiri.
 const ingatan = new Map();
 
-// Matematika memakai templat yang sudah ada; mata pelajaran lain diberi kode di belakangnya.
 function salinKodePendampingan(mapel) {
-  return salin("tpl-kode-pendampingan" + (mapel === "MTK" ? "" : "-" + mapel));
+  return salin(pengaturanMapel(mapel).tampilan.templatPendampingan);
 }
 
 export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
@@ -28,7 +28,7 @@ export function nilaiKemampuan({ jumlah, dikerjakan, benar }) {
   return "sedang-belajar";
 }
 
-export function laporanTidakTersedia(mapel = "MTK") {
+export function laporanTidakTersedia(mapel = MAPEL_UTAMA) {
   // Tetap dapat ditampilkan apabila templat laporan bermasalah.
   const unsur = document.createElement("section");
   unsur.className = "laporan";
@@ -103,7 +103,7 @@ function teks(unsur, nilai) {
   if (unsur.textContent !== nilai) unsur.textContent = nilai;
 }
 
-export function buatLaporan({ mapel = "MTK", indeks, simpanan, percobaan, sinyal }) {
+export function buatLaporan({ mapel = MAPEL_UTAMA, indeks, simpanan, percobaan, sinyal }) {
   const fase = indeks.fase;
   const semuaTp = fase.flatMap(f => f.elemen.flatMap(e => e.tp));
   if (semuaTp.some(tp => !Array.isArray(tp.indikator))) {

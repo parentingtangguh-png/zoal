@@ -1,18 +1,16 @@
 import { salin, cari, isiTeks } from "./bantu.js";
 import { buatGambar } from "./gambar.js";
+import { pengaturanMapel, mapelDariSoal } from "./pengaturan-mapel.js";
 
 const AWAL_KESALAHAN = "Kesalahan yang mungkin terjadi: ";
-// Kalimat penutup untuk anak yang belum benar. Pembahasan utuh hanya tampil sesudah jawaban benar.
-const PENUTUP_BELUM_BENAR = /\s+(?:Tidak apa-apa jika belum tepat, coba lagi satu per satu|Coba lagi dengan tenang, kamu pasti bisa|Periksa sekali lagi pelan-pelan, kamu pasti bisa|Perhatikan sekali lagi dengan teliti, kamu pasti menemukannya)\.\s*$/;
 // Anak kalimat yang menyebutkan sebagian jawaban atau aturannya, misalnya "padahal banyak puluhannya 8".
 const PENJELAS_JAWABAN = /, padahal (?:banyak \p{L}+nya [0-9]+|seharusnya [^,.]+)(?=[,.])/gu;
-// Bahasa Indonesia: penutup untuk anak yang belum benar, dan anak kalimat yang sebagian menyebut jawabannya.
-const PENUTUP_BELUM_BENAR_BIN = /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/;
+// Anak kalimat dari mata pelajaran berbacaan yang sebagian menyebut jawabannya.
 // Titik di dalam tanda petik atau di tengah bilangan bukan akhir kalimat, kecuali petiknya menutup kalimat.
 const PADAHAL = /,?\s+padahal\s(?:"[^"]*"|\.(?!\s|$)|[^".])*?(?:\.(?=\s|$)|"[^"]*[.!?]"(?=\s+\p{Lu}|\s*$)|$)/gu;
 const TANPA_PADAHAL = ["urutan", "tandai", "kelompok", "pasangan", "perbaikan", "kata"];
-const bahasaIndonesia = soal => soal.id.startsWith("SOAL-BIN-");
-const rubrikBahasa = soal => bahasaIndonesia(soal) && soal.jawaban.jenis === "rubrik";
+const pengaturanHasil = soal => pengaturanMapel(mapelDariSoal(soal.id)).hasil;
+const rubrikPerButir = soal => pengaturanHasil(soal).rubrikPerButir && soal.jawaban.jenis === "rubrik";
 const hanyaKata = teks => ` ${teks.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim()} `;
 const rapikan = teks => teks.replace(/[\s*]+/g, " ").trim().toLowerCase();
 
@@ -24,7 +22,7 @@ function menyebut(isi, kunci) {
   return false;
 }
 
-function kesalahanBahasa(soal, semula) {
+function kesalahanBacaan(soal, semula) {
   const { jenis, diterima } = soal.jawaban;
   const teks = TANPA_PADAHAL.includes(jenis) ? semula.replace(PADAHAL, ".") : semula;
   if (jenis === "kata" && diterima.some(kata => hanyaKata(teks).includes(hanyaKata(kata)))) return null;
@@ -32,9 +30,9 @@ function kesalahanBahasa(soal, semula) {
   return !kunci || menyebut(rapikan(teks), kunci) ? null : teks;
 }
 
-// Penjelasan materi Bahasa Indonesia yang menyebut kunci baru boleh tampil sesudah jawaban benar.
+// Penjelasan materi yang menyebut kunci baru boleh tampil sesudah jawaban benar.
 export function menyebutKunci(soal, teks) {
-  return soal.jawaban.jenis !== "rubrik" && kesalahanBahasa(soal, teks) !== teks;
+  return soal.jawaban.jenis !== "rubrik" && kesalahanBacaan(soal, teks) !== teks;
 }
 
 // Bagian akhir pembahasan, hanya jika tidak menyebut kuncinya. Selain itu null.
@@ -42,7 +40,7 @@ export function kesalahanUmum(soal) {
   const letak = soal.pembahasan.indexOf(AWAL_KESALAHAN);
   if (letak < 0) return null;
   const teks = soal.pembahasan.slice(letak + AWAL_KESALAHAN.length).replace(PENJELAS_JAWABAN, "");
-  if (bahasaIndonesia(soal)) return kesalahanBahasa(soal, teks);
+  if (pengaturanHasil(soal).saringan === "bacaan") return kesalahanBacaan(soal, teks);
   const isi = rapikan(teks);
   const kunci = rapikan(soal.kunci_tampil).replace(/^[a-e]\. /, "").replace(/\.$/, "");
   // Menyebut kedua tanda sekaligus tidak menunjukkan tanda yang benar.
@@ -64,13 +62,13 @@ function pasangTombol(unsur, ulang) {
 export function buatHasil(soal, { pemuat, sinyal, ulang, habis }) {
   const unsur = salin("tpl-hasil");
   isiTeks(cari(unsur, "isi", "kunci"), soal.kunci_tampil);
-  if (rubrikBahasa(soal)) {
+  if (rubrikPerButir(soal)) {
     unsur.querySelector("h2").textContent = "Semua butir sudah tercapai";
     // Isinya sudah diawali "Contoh jawaban yang memenuhi".
     const kunci = cari(unsur, "isi", "kunci");
     kunci.parentElement.replaceChildren(kunci);
   }
-  isiTeks(cari(unsur, "isi", "pembahasan"), soal.pembahasan.replace(bahasaIndonesia(soal) ? PENUTUP_BELUM_BENAR_BIN : PENUTUP_BELUM_BENAR, ""));
+  isiTeks(cari(unsur, "isi", "pembahasan"), soal.pembahasan.replace(pengaturanHasil(soal).penutupBelumBenar, ""));
   isiTeks(cari(unsur, "isi", "refleksi"), soal.refleksi);
   cari(unsur, "isi", "catatan-laporan").hidden = !habis;
   let gambar;
@@ -89,13 +87,11 @@ export function buatHasil(soal, { pemuat, sinyal, ulang, habis }) {
 export function buatCobaLagi(soal, { ulang, habis, bantuan }) {
   const unsur = salin("tpl-coba-lagi");
   const wadah = cari(unsur, "wadah", "bantuan");
-  if (rubrikBahasa(soal)) unsur.querySelector("h2").textContent = "Belum semua butir tercapai, coba lagi";
+  if (rubrikPerButir(soal)) unsur.querySelector("h2").textContent = "Belum semua butir tercapai, coba lagi";
   if (bantuan) {
     const teks = kesalahanUmum(soal);
     if (teks !== null) isiTeks(cari(unsur, "isi", "kesalahan"), teks[0].toUpperCase() + teks.slice(1));
-    else isiTeks(cari(unsur, "isi", "kesalahan"), bahasaIndonesia(soal)
-      ? "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
-      : "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu satu per satu.");
+    else isiTeks(cari(unsur, "isi", "kesalahan"), pengaturanHasil(soal).petunjukUmum);
     cari(unsur, "isi", "judul-bantuan").textContent = teks !== null ? "Kesalahan yang mungkin terjadi" : "Petunjuk";
   } else wadah.remove();
   cari(unsur, "isi", "catatan-laporan").hidden = !habis;
