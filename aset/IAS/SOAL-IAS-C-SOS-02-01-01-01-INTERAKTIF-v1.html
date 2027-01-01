@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alat mengurutkan</title>
+<style>
+:root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #172033; background: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 12px; font-size: 1rem; line-height: 1.5; overflow-wrap: break-word; word-break: normal; }
+main { width: 100%; max-width: 42rem; margin: 0 auto; }
+#petunjuk { margin: 0 0 14px; overflow-wrap: break-word; word-break: normal; }
+#app { display: block; }
+#app[hidden] { display: none; }
+#failed { margin: 0; }
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; touch-action: pan-y; }
+li.card { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; gap: 8px; align-items: stretch; min-height: 64px; padding: 0; border: 2px solid #aab4c3; border-radius: 10px; background: #fff; overflow: visible; touch-action: pan-y; overflow-wrap: break-word; word-break: normal; }
+.place { display: grid; place-items: center; min-width: 0; padding: 8px 2px; color: #27334a; background: #eef2f7; font-weight: 700; overflow-wrap: normal; }
+.card-content { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; justify-items: stretch; min-width: 0; padding: 10px 2px; text-align: center; white-space: pre-wrap; overflow-wrap: break-word; word-break: normal; }
+.image-box { display: grid; place-items: center; justify-self: center; width: min(100%, 384px); aspect-ratio: 3 / 2; }
+.image-box img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.handle { display: grid; place-items: center; width: 44px; height: 44px; min-width: 44px; min-height: 44px; align-self: center; justify-self: center; border: 0; border-left: 1px solid #d1d8e2; background: #f5f7fa; color: #27334a; font-size: 1.25rem; touch-action: none; cursor: grab; }
+li.card:focus { outline: none; }
+.keyboard-mode li.card:focus-visible { outline: 3px solid #1456c0; outline-offset: 2px; }
+li.card.selected { border: 3px solid #1456c0; }
+li.card.dragging { position: relative; z-index: 2; border-style: dashed; opacity: .92; will-change: transform; }
+li.card.drop-target { border: 5px solid #34425c; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.controls button { min-width: 44px; min-height: 44px; padding: 8px 16px; border: 2px solid #34425c; border-radius: 8px; background: #fff; color: #172033; font: inherit; cursor: pointer; }
+.keyboard-mode .controls button:focus-visible { outline: 3px solid #1456c0; outline-offset: 2px; }
+.controls button:disabled { opacity: .6; cursor: default; }
+#status { min-height: 1.5em; margin: 10px 0 0; overflow-wrap: break-word; word-break: normal; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<main>
+<p id="failed" hidden>Alat ini belum dapat dibuka.</p>
+<section id="app" hidden>
+<p id="petunjuk"></p>
+<ol id="cards"></ol>
+<div class="controls">
+<button type="button" id="reset">Ulangi</button>
+<button type="button" id="finish">Selesai</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+</main>
+<script type="application/json" id="data-soal">{"id_soal": "SOAL-IAS-C-SOS-02-01-01-01", "versi": 1, "petunjuk": "Pindahkan kartu ke urutan yang benar, lalu ketuk Selesai. Kamu boleh menggeser kartu pada pegangannya, atau mengetuk kartu lalu mengetuk tempat tujuannya.", "keterangan": "Alat mengurutkan berisi tiga kartu.", "benda": [{"kode": "Q64", "teks": "Desa tidak memiliki sekolah"}, {"kode": "Q54", "teks": "Warga membangun sekolah"}, {"kode": "Q25", "teks": "Bu Sari mengajar di teras rumah"}]}</script>
+<script>
+(function () {
+  "use strict";
+  var failed = document.getElementById("failed");
+  var app = document.getElementById("app");
+  var data;
+  var valid = true;
+  try { data = JSON.parse(document.getElementById("data-soal").textContent); } catch (e) { valid = false; }
+  function owns(obj, key) { return Object.prototype.hasOwnProperty.call(obj, key); }
+  function isString(value) { return typeof value === "string"; }
+  function hasText(value) { return isString(value) && value.trim().length > 0; }
+  if (!data || typeof data !== "object" || Array.isArray(data)) valid = false;
+  if (valid && (!hasText(data.id_soal) || !Number.isInteger(data.versi) || data.versi < 1 ||
+      !hasText(data.petunjuk) || !hasText(data.keterangan) || !Array.isArray(data.benda) ||
+      data.benda.length < 3 || data.benda.length > 5)) valid = false;
+  var type = null;
+  var seen = Object.create(null);
+  if (valid) {
+    for (var i = 0; i < data.benda.length; i++) {
+      var item = data.benda[i];
+      if (!item || typeof item !== "object" || Array.isArray(item) || !hasText(item.kode) ||
+          !/^[A-Z]+[0-9]+$/.test(item.kode) || seen[item.kode]) { valid = false; break; }
+      seen[item.kode] = true;
+      var hasTextValue = owns(item, "teks");
+      var hasImage = owns(item, "gambar");
+      if (hasTextValue === hasImage) { valid = false; break; }
+      var itemType = hasTextValue ? "text" : "image";
+      if (type && itemType !== type) { valid = false; break; }
+      type = itemType;
+      if (hasTextValue && (!hasText(item.teks) || owns(item, "keterangan"))) { valid = false; break; }
+      if (hasImage && (!hasText(item.gambar) || item.gambar.indexOf("data:image/jpeg;base64,") !== 0 ||
+          item.gambar.slice("data:image/jpeg;base64,".length).trim().length === 0 || !hasText(item.keterangan))) {
+        valid = false;
+        break;
+      }
+    }
+  }
+  if (!valid) {
+    failed.hidden = false;
+    return;
+  }
+  app.hidden = false;
+  var list = document.getElementById("cards");
+  var status = document.getElementById("status");
+  var initial = data.benda.slice();
+  var items = data.benda.slice();
+  var selected = -1;
+  var locked = false;
+  var dragState = null;
+  var cardPointer = null;
+  var recentPointerTime = 0;
+  document.addEventListener("pointerdown", function () { recentPointerTime = Date.now(); }, true);
+  document.addEventListener("pointerup", function () { recentPointerTime = Date.now(); }, true);
+  document.getElementById("petunjuk").textContent = data.petunjuk;
+  list.setAttribute("aria-label", data.keterangan);
+
+  function announce(text) { status.textContent = text; }
+  function cardText(item) { return type === "text" ? item.teks : item.keterangan; }
+  function cardIndex(target) {
+    var card = target && target.closest ? target.closest("li.card") : null;
+    if (!card || !list.contains(card)) return -1;
+    return Number(card.getAttribute("data-index"));
+  }
+  function updateDropTarget(index) {
+    var cards = list.children;
+    for (var i = 0; i < cards.length; i++) cards[i].classList.toggle("drop-target", i === index);
+    if (dragState) dragState.to = index;
+  }
+  function clearDragVisual() {
+    if (dragState && dragState.card) {
+      dragState.card.style.transform = "";
+      dragState.card.classList.remove("dragging");
+    }
+    updateDropTarget(-1);
+  }
+  function findDropIndex(x, y) {
+    var bounds = list.getBoundingClientRect();
+    if (x < bounds.left || x > bounds.right || y < bounds.top || y > bounds.bottom) return -1;
+    var bestIndex = -1;
+    var bestDistance = Infinity;
+    for (var i = 0; i < list.children.length; i++) {
+      var rect = list.children[i].getBoundingClientRect();
+      var center = dragState && i === dragState.from ?
+        (dragState.origin.top + dragState.origin.bottom) / 2 : (rect.top + rect.bottom) / 2;
+      var distance = Math.abs(y - center);
+      if (distance < bestDistance) {
+        bestDistance = distance;
+        bestIndex = i;
+      }
+    }
+    return bestIndex;
+  }
+  function render(focusIndex) {
+    list.textContent = "";
+    for (var i = 0; i < items.length; i++) {
+      (function (index) {
+        var item = items[index];
+        var li = document.createElement("li");
+        li.className = "card" + (index === selected ? " selected" : "");
+        li.tabIndex = 0;
+        li.setAttribute("role", "button");
+        li.setAttribute("aria-pressed", index === selected ? "true" : "false");
+        li.setAttribute("aria-label", "Tempat " + (index + 1) + ". " + cardText(item) + ". Dapat ditekan.");
+        li.setAttribute("data-index", String(index));
+        var place = document.createElement("span");
+        place.className = "place";
+        place.setAttribute("aria-hidden", "true");
+        place.textContent = String(index + 1);
+        var content = document.createElement("span");
+        content.className = "card-content";
+        if (type === "text") {
+          content.textContent = item.teks;
+        } else {
+          var box = document.createElement("span");
+          box.className = "image-box";
+          var image = document.createElement("img");
+          image.src = item.gambar;
+          image.alt = item.keterangan;
+          box.appendChild(image);
+          content.appendChild(box);
+        }
+        var handle = document.createElement("span");
+        handle.className = "handle";
+        handle.setAttribute("aria-hidden", "true");
+        handle.textContent = "\u2630";
+        li.appendChild(place);
+        li.appendChild(content);
+        li.appendChild(handle);
+        li.addEventListener("pointerdown", function (event) {
+          document.body.classList.remove("keyboard-mode");
+          if (event.target.closest(".handle") || locked || event.button !== 0) return;
+          cardPointer = { id: event.pointerId, index: index, button: event.button };
+        });
+        li.addEventListener("pointerup", function (event) {
+          if (event.target.closest(".handle") || locked || !cardPointer ||
+              cardPointer.id !== event.pointerId || cardPointer.button !== 0) return;
+          var from = cardPointer.index;
+          var to = cardIndex(event.target);
+          cardPointer = null;
+          if (event.button !== 0 || from !== index || to !== index) return;
+          tap(index);
+        });
+        li.addEventListener("pointercancel", function (event) {
+          if (cardPointer && cardPointer.id === event.pointerId) cardPointer = null;
+        });
+        li.addEventListener("click", function (event) {
+          if (locked) return;
+          if (event.detail !== 0 && Date.now() - recentPointerTime < 700) return;
+          document.body.classList.remove("keyboard-mode");
+          tap(index);
+        });
+        li.addEventListener("keydown", function (event) {
+          document.body.classList.add("keyboard-mode");
+          if (locked || event.repeat) return;
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            tap(index);
+          } else if ((event.key === "ArrowUp" || event.key === "ArrowDown") && selected >= 0) {
+            event.preventDefault();
+            move(selected, selected + (event.key === "ArrowUp" ? -1 : 1), true, true);
+          } else if (event.key === "Escape" && selected >= 0) {
+            event.preventDefault();
+            selected = -1;
+            render(index);
+            announce("Pilihan dibatalkan.");
+          }
+        });
+        handle.addEventListener("pointerdown", function (event) {
+          document.body.classList.remove("keyboard-mode");
+          if (locked || event.button !== 0) return;
+          dragState = {
+            from: index,
+            to: index,
+            pointerId: event.pointerId,
+            x: event.clientX,
+            y: event.clientY,
+            card: li,
+            origin: li.getBoundingClientRect(),
+            handle: handle
+          };
+          li.classList.add("dragging");
+          updateDropTarget(index);
+          try { handle.setPointerCapture(event.pointerId); } catch (e) {}
+          event.preventDefault();
+        });
+        handle.addEventListener("pointermove", function (event) {
+          if (!dragState || dragState.pointerId !== event.pointerId) return;
+          var dx = event.clientX - dragState.x;
+          var dy = event.clientY - dragState.y;
+          dragState.card.style.transform = "translateY(" + dy + "px)";
+          updateDropTarget(findDropIndex(event.clientX, event.clientY));
+          event.preventDefault();
+        });
+        handle.addEventListener("pointerup", function (event) {
+          if (!dragState || dragState.pointerId !== event.pointerId) return;
+          var from = dragState.from;
+          var to = findDropIndex(event.clientX, event.clientY);
+          clearDragVisual();
+          dragState = null;
+          if (event.button !== 0 || to < 0) return;
+          if (to === from) {
+            tap(from);
+          } else {
+            move(from, to, false);
+          }
+          event.stopPropagation();
+        });
+        handle.addEventListener("pointercancel", function (event) {
+          if (!dragState || dragState.pointerId !== event.pointerId) return;
+          clearDragVisual();
+          dragState = null;
+        });
+        list.appendChild(li);
+      })(i);
+    }
+    if (focusIndex !== undefined && list.children[focusIndex]) list.children[focusIndex].focus();
+  }
+  document.addEventListener("pointerup", function (event) {
+    if (cardPointer && cardPointer.id === event.pointerId &&
+        !(event.target.closest && event.target.closest("li.card"))) cardPointer = null;
+  });
+  document.addEventListener("pointercancel", function (event) {
+    if (cardPointer && cardPointer.id === event.pointerId) cardPointer = null;
+    if (dragState && dragState.pointerId === event.pointerId) {
+      clearDragVisual();
+      dragState = null;
+    }
+  });
+  document.addEventListener("keydown", function () { document.body.classList.add("keyboard-mode"); });
+  function tap(index) {
+    if (selected < 0) {
+      selected = index;
+      render(index);
+      announce("Kartu tempat " + (index + 1) + " dipilih.");
+    } else if (selected === index) {
+      selected = -1;
+      render(index);
+      announce("Pilihan dibatalkan.");
+    } else {
+      var from = selected;
+      selected = -1;
+      move(from, index, true);
+    }
+  }
+  function move(from, to, shouldFocus, keepSelected) {
+    if (from < 0 || from >= items.length || to < 0 || to >= items.length) return;
+    if (from !== to) {
+      var moved = items.splice(from, 1)[0];
+      items.splice(to, 0, moved);
+    }
+    selected = keepSelected ? to : -1;
+    render(shouldFocus ? to : undefined);
+    announce("Kartu dipindahkan ke tempat " + (to + 1) + ".");
+  }
+  document.getElementById("reset").addEventListener("click", function () {
+    if (locked) return;
+    selected = -1;
+    items = initial.slice();
+    render(0);
+    announce("Urutan awal dipulihkan.");
+  });
+  document.getElementById("finish").addEventListener("click", function () {
+    if (locked) return;
+    var unchanged = items.every(function (item, index) { return item.kode === initial[index].kode; });
+    if (unchanged) {
+      announce("Jawabanmu belum diisi.");
+      return;
+    }
+    var answer = items.map(function (item) { return item.kode; });
+    window.parent.postMessage({
+      jenis: "jawaban_soal",
+      id_soal: data.id_soal,
+      versi: data.versi,
+      jawaban: answer
+    }, "*");
+    locked = true;
+    selected = -1;
+    render();
+    document.getElementById("reset").disabled = true;
+    document.getElementById("finish").disabled = true;
+    announce("Jawaban dikirim.");
+  });
+  render();
+})();
+</script>
+<script>
+(() => {
+  const badan = document.body;
+  let sebelumnya;
+  function kirim() {
+    const gaya = getComputedStyle(badan);
+    const tinggi = Math.ceil(badan.getBoundingClientRect().height + parseFloat(gaya.marginTop) + parseFloat(gaya.marginBottom));
+    if (tinggi === sebelumnya) return;
+    sebelumnya = tinggi;
+    window.parent.postMessage({jenis:"tinggi_alat",id_soal:"SOAL-IAS-C-SOS-02-01-01-01",tinggi},"*");
+  }
+  kirim();
+  new ResizeObserver(kirim).observe(badan);
+})();
+</script>
+</body>
+</html>
