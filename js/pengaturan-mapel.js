@@ -99,6 +99,37 @@ export const PENGATURAN_MAPEL = [
       saringan: "bacaan", rubrikPerButir: true,
       petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
     }
+  },
+  {
+    kode: "IAS", nama: "IPAS",
+    elemen: { SNS: "Sains", SOS: "Sosial" },
+    folder: "IAS/",
+    kunciKemajuan: "zoal.kemajuan.IAS", kunciPercobaan: "zoal.percobaan.IAS",
+    menyimpanKelas: true,
+    data: {
+      skema: "bacaan",
+      bentuk: ["PG", "UR", "TM", "PS", "LI", "TL", "PR"],
+      pendampingan: ["P0", "P8", "P10", "P11"],
+      atributDaftar: ["dimensi", "ranah_kompetensi"],
+      jawaban: {
+        PG: [["pilih_satu", "N1"]], UR: [["urutan", "N3"]], TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]],
+        LI: [RUBRIK], TL: [RUBRIK], PR: [RUBRIK]
+      },
+      banyakPilihan: [4, 4],
+      aset: { jenis: "STATIS(?:-G[1-9])?", akhiran: "(?:jpg|svg)", versi: "[1-9][0-9]*" },
+      wajibIdentitas: true, wajibIndikator: true, wajibUkuranGambar: true, kelasMenurutFase: true,
+      gambarDiAtasAlat: true
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan-IAS",
+      petunjukRubrik: { PR: "tpl-petunjuk-praktik" },
+      konteks: false, penjelasanSesudahMenjawab: true
+    },
+    hasil: {
+      penutupBelumBenar: /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/,
+      saringan: "bacaan", rubrikPerButir: true,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
+    }
   }
 ];
 
