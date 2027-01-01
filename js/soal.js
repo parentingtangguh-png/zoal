@@ -6,6 +6,7 @@ import { buatHasil, buatCobaLagi, menyebutKunci } from "./hasil.js";
 import { buatAlat } from "./alat.js";
 import { nilaiJawaban } from "./nilai.js";
 import { simpanUntukLuring } from "./luring.js";
+import { buatSuara } from "./suara.js";
 import { duaCaraSah, buatCeklis } from "./ceklis.js";
 import { ingatMapel } from "./mapel.js";
 import { pengaturanMapel } from "./pengaturan-mapel.js";
@@ -80,7 +81,11 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   for (const nama of ["pertanyaan", "petunjuk"]) isiTeks(cari(unsur, "isi", nama), soal[nama]);
   const naskah = soal.naskah ? buatNaskah(soal.naskah.teks, tampilan.templatNaskah) : null;
   if (soal.bacaan) cari(unsur, "isi", "petunjuk").after(buatBacaan(soal.bacaan.teks));
+  const alamatSuara = pemuat.alamatSuara(mapel, soal);
+  const suara = alamatSuara ? buatSuara(alamatSuara) : null;
   if (naskah) cari(unsur, "isi", "petunjuk").after(naskah.unsur);
+  // Di luar panel naskah, supaya anak dapat mendengarkan tanpa melihat naskahnya.
+  if (suara) cari(unsur, "isi", "petunjuk").after(suara.unsur);
   isiTeks(cari(unsur, "isi", "panduan"), soal.panduan_orang_tua);
   isiTeks(cari(unsur, "isi", "tujuan"), soal.tujuan);
   // Pada sebagian mata pelajaran, penjelasan dapat mengarah ke jawaban. Teksnya baru ada di halaman sesudah anak menjawab.
@@ -309,11 +314,13 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
   const alamatLuring = [pemuat.alamatTp(tp.id), ...[
     ...gambarSoal, ...soal.pilihan.map(p => p.gambar), soal.alat, soal.gambar_pembahasan
   ].filter(Boolean).map(media => pemuat.alamatAset(media.berkas))];
+  if (alamatSuara) alamatLuring.push(alamatSuara);
   simpanUntukLuring([...new Set(alamatLuring)]);
   return { unsur, judul, selesai() {
     ditinggalkan = true;
     clearTimeout(pengatur);
     naskah?.selesai();
+    suara?.selesai();
     ketikan?.selesai();
     form.removeEventListener("submit", periksa);
     form.removeEventListener("input", berubah);

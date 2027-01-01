@@ -142,6 +142,8 @@ export const PENGATURAN_MAPEL = [
       bentuk: ["PG", "IS", "UR", "TD", "TM", "PS", "LI", "TL", "PR"],
       pendampingan: ["P0", "P5", "P6", "P8", "P9", "P10"],
       kodeNaskah: "P5",
+      // Setiap naskah mempunyai audio dengan versi ini. Data soal tidak menyebutkannya.
+      versiSuara: "v1",
       atributDaftar: ["dimensi", "keterampilan_berbahasa"],
       jawaban: {
         PG: [["pilih_satu", "N1"]], IS: [["kata", "N7"]], TD: [["tandai", "N3"]], UR: [["urutan", "N3"]], TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]],

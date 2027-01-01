@@ -412,6 +412,9 @@ select, .isian input {
 .soal .baris-teks { display: block; line-height: 1.65; }
 .soal .baris-teks[data-arab] { font-size: 1.25em; line-height: 2.6; }
 .soal .baris-teks:not([data-arab]) + .baris-teks[data-arab] { margin-block-start: var(--jarak-kecil); }
+.suara { margin-block-end: var(--jarak); }
+.suara > p { margin-block: var(--jarak-kecil) 0; }
+.suara > p:empty { display: none; }
 .naskah { margin-block-end: var(--jarak); }
 .naskah > p { margin-block: var(--jarak-kecil) var(--jarak); }
 .soal .naskah > .teks-panjang { margin-block: var(--jarak); }
