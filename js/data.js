@@ -674,12 +674,23 @@ export function buatPemuat(opsi = {}) {
     return alamat.href;
   }
 
+  // Audio naskah, atau null pada mata pelajaran yang tidak memakainya.
+  function alamatSuara(kode, soal) {
+    const mapel = SEMUA_MAPEL.find(m => m.kode === kode);
+    if (!mapel.versiSuara || soal.naskah === null) return null;
+    const { potret } = keadaan[kode];
+    wajib(potret !== null, "aset.versi_data", "indeks belum termuat");
+    const alamat = new URL(`${mapel.folderAset}${encodeURIComponent(soal.id)}-SUARA-${mapel.versiSuara}.mp3`, dasar);
+    alamat.searchParams.set("v", potret.indeks.versi_data);
+    return alamat.href;
+  }
+
   function muatUlang() {
     // Permintaan lama tidak dapat mengisi simpanan baru.
     keadaan = keadaanBaru();
   }
 
-  return { ambilIndeks, ambilTp, ambilSoal, alamatAset, alamatTp, muatUlang };
+  return { ambilIndeks, ambilTp, ambilSoal, alamatAset, alamatSuara, alamatTp, muatUlang };
 }
 
 export const pemuat = buatPemuat();

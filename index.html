@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src blob:; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan SD</title>
   <meta name="description" content="Latihan Matematika, Bahasa Indonesia, Pendidikan Agama Islam, IPAS, dan Bahasa Inggris untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#1769D2">
@@ -242,6 +242,13 @@
     </fieldset>
   </template>
 
+  <template id="tpl-suara">
+    <div class="suara tenang">
+      <button type="button" class="tombol-sekunder" data-aksi="dengarkan">Dengarkan</button>
+      <p>Suara buatan komputer, untuk membantu jika orang tua belum bisa membacakan naskahnya sendiri. Boleh diputar dua kali.</p>
+      <p role="status" data-isi="pesan-suara"></p>
+    </div>
+  </template>
   <template id="tpl-naskah">
     <details class="naskah lipat tenang">
       <summary><span class="tp-isi">Naskah untuk orang tua</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
