@@ -130,6 +130,39 @@ export const PENGATURAN_MAPEL = [
       saringan: "bacaan", rubrikPerButir: true,
       petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
     }
+  },
+  {
+    kode: "ING", nama: "Bahasa Inggris",
+    elemen: { LSP: "Menyimak dan Berbicara", RVW: "Membaca dan Memirsa", WPR: "Menulis dan Mempresentasikan" },
+    folder: "ING/",
+    kunciKemajuan: "zoal.kemajuan.ING", kunciPercobaan: "zoal.percobaan.ING",
+    menyimpanKelas: true,
+    data: {
+      skema: "bacaan",
+      bentuk: ["PG", "IS", "UR", "TD", "TM", "PS", "LI", "TL", "PR"],
+      pendampingan: ["P0", "P5", "P6", "P8", "P9", "P10"],
+      kodeNaskah: "P5",
+      atributDaftar: ["dimensi", "keterampilan_berbahasa"],
+      jawaban: {
+        PG: [["pilih_satu", "N1"]], IS: [["kata", "N7"]], TD: [["tandai", "N3"]], UR: [["urutan", "N3"]], TM: [["kelompok", "N3"]], PS: [["pasangan", "N3"]],
+        LI: [RUBRIK], TL: [RUBRIK], PR: [RUBRIK]
+      },
+      banyakPilihan: [4, 4],
+      aset: { jenis: "STATIS(?:-G[1-9])?|PILIHAN-[A-D]", akhiran: "(?:jpg|svg)", versi: "[1-9][0-9]*" },
+      wajibIdentitas: true, wajibIndikator: true, wajibUkuranGambar: true, kelasMenurutFase: true,
+      gambarDiAtasAlat: true
+    },
+    tampilan: {
+      templatPendampingan: "tpl-kode-pendampingan-ING",
+      petunjukRubrik: { PR: "tpl-petunjuk-praktik" },
+      // Konteks memuat tokoh yang diperankan anak dan keadaannya, jadi harus tampil.
+      konteks: true, penjelasanSesudahMenjawab: true
+    },
+    hasil: {
+      penutupBelumBenar: /\s+Tidak apa-apa jika belum[^.!?]*[.!?]\s*$/,
+      saringan: "bacaan", rubrikPerButir: true,
+      petunjukUmum: "Baca lagi soalnya pelan-pelan, lalu periksa jawabanmu."
+    }
   }
 ];
 

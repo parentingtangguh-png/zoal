@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan SD</title>
-  <meta name="description" content="Latihan Matematika, Bahasa Indonesia, Pendidikan Agama Islam, dan IPAS untuk anak sekolah dasar bersama orang tua.">
+  <meta name="description" content="Latihan Matematika, Bahasa Indonesia, Pendidikan Agama Islam, IPAS, dan Bahasa Inggris untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#1769D2">
   <link rel="manifest" href="situs.webmanifest">
   <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
@@ -484,6 +484,7 @@
       <p data-pembuka="BIN">Ikuti panduan pada setiap soal. Pada soal membaca, anak membaca sendiri teksnya. Pada soal menyimak, Anda yang membacakan naskahnya. Beri anak waktu untuk menjawab sendiri. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <p data-pembuka="PAI">Anda boleh membacakan teks, pertanyaan, dan pilihannya, kecuali jika panduan soal menyebutkan lain. Pada soal membaca, hafalan, lisan, tulisan, dan praktik, Anda yang menilai dengan ceklis. Yang dinilai hanya hal yang terlihat atau terdengar, bukan keyakinan, niat, atau ibadah keluarga. Jika Anda ragu pada bacaan Arab, guru mengaji atau anggota keluarga lain boleh membantu. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <p data-pembuka="IAS">Anda boleh membacakan teks, pertanyaan, dan pilihannya. Pada soal lisan, tulisan, dan praktik, Anda yang menilai dengan ceklis. Yang dinilai hanya hal yang terlihat atau terdengar. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
+      <p data-pembuka="ING">Pada soal menyimak, Anda yang membacakan naskahnya. Arti dan cara membacanya ada di bawah naskah. Pada soal membaca, anak membaca sendiri bahan bahasa Inggrisnya. Pada soal berbicara, menulis, dan praktik, Anda yang menilai dengan ceklis. Kunci dan pembahasan muncul setelah jawaban anak benar.</p>
       <div data-wadah="laporan"></div>
     </div>
   </template>
@@ -598,6 +599,25 @@
         <dd>Orang tua mengamati, menjaga keamanan, dan tidak mengerjakan bagian anak.</dd>
         <dt>P11</dt>
         <dd>Orang tua tidak menyarankan isi tulisan. Ejaan tidak dinilai.</dd>
+      </dl>
+    </details>
+  </template>
+  <template id="tpl-kode-pendampingan-ING">
+    <details class="laporan-cara lipat tenang">
+      <summary><span class="tp-isi">Kode pendampingan</span><span class="tp-tanda" aria-hidden="true"><span class="tp-buka">Buka</span><span class="tp-tutup">Tutup</span></span></summary>
+      <dl>
+        <dt>P0</dt>
+        <dd>Berlaku untuk semua soal. Orang tua boleh membacakan petunjuk dan pertanyaan serta menjelaskan maksudnya, tetapi tidak memberi tahu jawaban.</dd>
+        <dt>P5</dt>
+        <dd>Orang tua membacakan naskah tanpa memperlihatkannya dan tanpa menekankan bagian yang memuat jawaban.</dd>
+        <dt>P6</dt>
+        <dd>Bahan dibaca sendiri oleh anak. Isinya tidak dibacakan dan tidak dijelaskan, termasuk artinya, sebelum anak menjawab.</dd>
+        <dt>P8</dt>
+        <dd>Orang tua menjadi pendengar atau lawan bicara dan tidak menyarankan isi atau kata.</dd>
+        <dt>P9</dt>
+        <dd>Orang tua tidak menyebutkan ejaan atau kalimat yang harus ditulis dan tidak memperbaiki tulisan sebelum anak selesai.</dd>
+        <dt>P10</dt>
+        <dd>Orang tua mengamati, menjaga keamanan, dan tidak memperagakan gerakan yang dinilai.</dd>
       </dl>
     </details>
   </template>
@@ -729,6 +749,15 @@
   </template>
   <template id="tpl-ikon-SOS">
     <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 7a17 17 0 1 0 0 34 17 17 0 0 0 0-34ZM7 24h34M24 7c-10 10-10 24 0 34 10-10 10-24 0-34Z"/></svg>
+  </template>
+  <template id="tpl-ikon-LSP">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M7 11h34v22H22l-9 8v-8H7ZM15 19h18M15 26h12"/></svg>
+  </template>
+  <template id="tpl-ikon-RVW">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M24 13c-4-4-10-5-17-5v29c7 0 13 1 17 5 4-4 10-5 17-5V8c-7 0-13 1-17 5ZM24 13v29"/></svg>
+  </template>
+  <template id="tpl-ikon-WPR">
+    <svg class="ikon-materi" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path d="M9 39l3-11L32 8l8 8-20 20ZM28 12l8 8M9 39h30"/></svg>
   </template>
 
   <template id="tpl-kemajuan">
