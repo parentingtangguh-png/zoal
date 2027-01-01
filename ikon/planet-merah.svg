@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<defs><clipPath id="b"><circle cx="100" cy="100" r="92"/></clipPath></defs>
+<g clip-path="url(#b)"><circle cx="100" cy="100" r="92" fill="#BC4468"/><path d="M0 62Q50 44 100 62T200 60V84Q150 100 100 84T0 86Z" fill="#A53660"/><path d="M0 128Q60 112 110 130T200 124V142Q150 156 100 146T0 150Z" fill="#C4574F"/><circle cx="62" cy="40" r="11" fill="#A53660"/><circle cx="140" cy="112" r="15" fill="#983058"/><circle cx="84" cy="168" r="9" fill="#983058"/><path d="M200 0V200H60A110 110 0 0 0 160 10Z" fill="#1B1560" fill-opacity=".3"/></g>
+</svg>
