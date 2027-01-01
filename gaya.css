@@ -242,7 +242,8 @@ input[type="radio"], input[type="checkbox"] {
   margin: 0;
 }
 .daftar-elemen, .daftar-kemajuan, .daftar-butir { list-style: none; padding: 0; margin: 0; }
-.daftar-elemen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--jarak); }
+/* 16.4rem: "Mempresentasikan" muat utuh di samping ikon. */
+.daftar-elemen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.4rem), 1fr)); gap: var(--jarak); }
 .daftar-elemen > li, .daftar-butir > li, .daftar-kemajuan > li { margin: 0; }
 .elemen a, .butir a {
   display: flex;
@@ -753,17 +754,26 @@ body::after {
 /* Di layar sempit planet bercincin mengisi ruang kosong di samping judul. */
 #isi { position: relative; }
 @media (max-width: 719px) {
-  #isi::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: url("ikon/planet-cincin.svg") right -1.2rem top .3rem / min(7.6rem, 27vw) auto no-repeat; animation: mengorbit 2.4s cubic-bezier(.2, .8, .2, 1) backwards; }
+  #isi::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: url("ikon/planet-cincin.svg") right -1.8rem top -.3rem / min(7.6rem, 27vw) auto no-repeat; animation: mengorbit 2.4s cubic-bezier(.2, .8, .2, 1) backwards; }
 }
 /* Tulisan yang berdiri langsung di atas langit menutup bintang di belakangnya, supaya bintang tidak terbaca sebagai titik. */
-#isi :is(h1, h2, h3, p, legend, .kembali):not(:is(.soal, .lipat, .elemen, .kemajuan, .galat, .tuntas, .laporan-kosong, .laporan-peringatan, dialog) *, .tuntas, .laporan-peringatan) { inline-size: fit-content; max-inline-size: 100%; background-color: var(--langit, var(--malam)); }
+#isi :is(h1, h2, h3, p, legend, .kembali):not(:is(.soal, .lipat, .elemen, .kemajuan, .galat, .tuntas, .laporan-kosong, .laporan-peringatan, dialog) *, .tuntas, .laporan-peringatan) { inline-size: fit-content; max-inline-size: 100%; background-color: var(--langit, var(--malam)); box-shadow: 0 0 0 .4rem var(--langit, var(--malam)); }
 .saringan label { background-color: var(--langit, var(--malam)); }
+.kepala-materi { inline-size: fit-content; max-inline-size: 100%; background-color: var(--langit, var(--malam)); }
 footer { background: var(--langit, var(--malam)); }
 @media (min-width: 720px) {
   body::after {
+    background-image: url("ikon/planet-cincin.svg"), url("ikon/cakrawala.svg");
+    background-size: clamp(12rem, 24vw, 24rem) auto, 100% 7rem;
+    background-position: right 3vw top 5rem, center bottom;
+  }
+}
+/* Bulan dan planet merah hanya jika ada ruang kosong di kiri isi halaman. */
+@media (min-width: 1180px) {
+  body::after {
     background-image: url("ikon/planet-cincin.svg"), url("ikon/bulan.svg"), url("ikon/planet-merah.svg"), url("ikon/cakrawala.svg");
     background-size: clamp(12rem, 24vw, 24rem) auto, 4rem auto, clamp(6rem, 11vw, 11rem) auto, 100% 7rem;
-    background-position: right 3vw top 5rem, left 3vw top 9rem, left -2.5rem top 30rem, center bottom;
+    background-position: right 3vw top 5rem, left 1.5vw top 9rem, left -2.5rem top 30rem, center bottom;
   }
 }
 .kepala { background: rgb(28 26 82 / .85); }
@@ -933,3 +943,26 @@ dialog[open] { animation: menyala .25s ease-out; }
   :is(button, .tombol-utama, .tombol-sekunder, .pilihan-kelas label, .elemen a, .butir a, .pilihan):hover { transform: none; }
 }
 @media (forced-colors: active) { body::before, body::after, #isi::before, :is(button, .tombol-utama, .tombol-sekunder, .pilihan-kelas label)::before, :is(button, .tombol-utama, .tombol-sekunder, .pilihan-kelas label)::after { display: none; } }
+
+/* Layar sangat sempit atau huruf diperbesar: ikon mengecil, lalu pindah ke atas, supaya kata panjang tidak terpotong. */
+.daftar-elemen, .daftar-kemajuan, .daftar-soal, .hasil { container-type: inline-size; }
+@container (max-width: 16.3em) {
+  :is(.elemen a, .kemajuan)[data-materi] { column-gap: .5rem; padding-inline: .7rem; }
+  :is(.elemen a, .kemajuan, .kepala-materi)[data-materi] > .ikon-materi { inline-size: 2.3rem; block-size: 2.3rem; }
+  .nama-elemen { font-size: var(--teks-isi); }
+  .lencana-diraih { gap: .6rem; padding: .7rem; }
+  .lencana-diraih .ikon-lencana { inline-size: 2.7rem; block-size: 2.7rem; }
+  .lencana-diraih::before { inline-size: 4.1rem; }
+}
+@container (max-width: 15em) {
+  .kepala-materi { gap: .6rem; }
+  .kepala-materi[data-materi] h1 { font-size: var(--teks-kartu); }
+}
+@container (max-width: 13.5em) {
+  :is(.elemen a, .kemajuan)[data-materi] { grid-template-columns: minmax(0, 1fr); }
+  :is(.elemen a, .kemajuan)[data-materi] > .ikon-materi { grid-row: auto; justify-self: start; }
+  :is(.elemen a, .kemajuan)[data-materi] > :not(.ikon-materi) { grid-column: 1; }
+  .kepala-materi { flex-direction: column; align-items: flex-start; }
+  .lencana-diraih { flex-direction: column; align-items: flex-start; }
+  .lencana-diraih::before { margin-block: 0 auto; }
+}
