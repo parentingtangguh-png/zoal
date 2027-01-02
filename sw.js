@@ -1,6 +1,6 @@
 // Situs ini sudah pindah. Perangkat yang masih menyimpan versi lama diarahkan ke alamat baru.
 // Kemajuan anak di localStorage tidak disentuh. Untuk kembali, pulihkan index.html dan sw.js dari commit 29b67e3.
-const BARU = "https://zoal-uji.pages.dev/";
+const BARU = "https://zoalzede.pages.dev/";
 
 self.addEventListener("install", event => event.waitUntil(self.skipWaiting()));
 
