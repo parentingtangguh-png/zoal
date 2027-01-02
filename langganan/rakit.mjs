@@ -15,8 +15,10 @@ if (simulator) KONFIGURASI = { apiKey: "uji", authDomain: "127.0.0.1:9099", proj
 if (Object.values(KONFIGURASI).some(x => x.includes("BELUM-DIISI"))) throw new Error("js/pengaturan-firebase.js belum diisi.");
 if (SIMULATOR !== null) throw new Error("Simulator masih menyala.");
 
-const daftar = ["index.html", "pengelola.html", "bingkai.html", "gaya.css", "situs.webmanifest",
-  ...["js", "huruf", "ikon"].flatMap(f => readdirSync(join(akar, f)).map(n => `${f}/${n}`))];
+const daftar = ["index.html", "pengelola.html", "beli.html", "bingkai.html", "gaya.css", "beli.css", "situs.webmanifest",
+  ...["js", "huruf", "ikon", "beli"].flatMap(f => readdirSync(join(akar, f)).map(n => `${f}/${n}`))];
+// Tanpa nomor, tombol WhatsApp di halaman penjualan tidak sampai ke penjual.
+if (!simulator && !/^const NOMOR = "62\d{8,13}";$/m.test(readFileSync(join(akar, "js/beli.js"), "utf8"))) throw new Error("Nomor WhatsApp di js/beli.js belum diisi.");
 const berkas = new Map(daftar.map(nama => [nama, readFileSync(join(akar, nama))]));
 for (const nama of ["index.html", "pengelola.html"]) {
   const teks = berkas.get(nama).toString();
@@ -29,7 +31,7 @@ if (simulator) berkas.set("js/pengaturan-firebase.js", Buffer.from(`export const
 export const SIMULATOR = { auth: "http://127.0.0.1:9099", firestore: ["127.0.0.1", 8085] };
 `));
 const sha = isi => createHash("sha256").update(isi).digest("hex");
-const bukanInti = nama => nama.endsWith(".txt") || nama === "pengelola.html" || nama === "js/pengelola.js";
+const bukanInti = nama => nama.endsWith(".txt") || nama === "pengelola.html" || nama === "js/pengelola.js" || /^(js\/)?beli[./]/.test(nama);
 const inti = [...berkas].filter(([nama]) => !bukanInti(nama)).map(([nama, isi]) => [nama, sha(isi)]).sort((a, b) => a[0] < b[0] ? -1 : 1);
 const templat = readFileSync(join(akar, "langganan/sw-templat.js"), "utf8");
 const terbitan = sha(JSON.stringify(inti) + templat).slice(0, 12);
