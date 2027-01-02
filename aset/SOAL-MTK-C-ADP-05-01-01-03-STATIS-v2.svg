@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-05-01-01-03</title>
+<desc>Beberapa kartu yang sama besar. Setiap kartu berisi satu gambar: apel, pisang, jeruk, semangka, atau anggur.</desc>
+<rect x="0" y="0" width="320" height="210" fill="#FFFFFF"/>
+<rect x="19" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="40" y1="31" x2="42" y2="25" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="42,27 50,24 49,31" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="31" cy="34" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="37" cy="34" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="43" cy="34" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="49" cy="34" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="34" cy="40" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="40" cy="40" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="46" cy="40" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="37" cy="46" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="43" cy="46" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="40" cy="51" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="79" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="100" cy="39" r="14" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+<circle cx="100" cy="39" r="10" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<line x1="90" y1="39" x2="110" y2="39" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="95" y1="31" x2="105" y2="47" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="95" y1="47" x2="105" y2="31" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<rect x="139" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="145,34 150,45 160,50 170,46 175,33 166,41 158,42 150,37" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="199" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="220" cy="39" r="14" fill="#FB8C00" stroke="#212121" stroke-width="2"/>
+<circle cx="220" cy="39" r="10" fill="#FFE0B2" stroke="#212121" stroke-width="2"/>
+<line x1="210" y1="39" x2="230" y2="39" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="215" y1="31" x2="225" y2="47" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<line x1="215" y1="47" x2="225" y2="31" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<rect x="259" y="11" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="265,34 270,45 280,50 290,46 295,33 286,41 278,42 270,37" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="19" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="40" y1="97" x2="42" y2="91" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="42,93 50,90 49,97" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="31" cy="100" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="37" cy="100" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="43" cy="100" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="49" cy="100" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="34" cy="106" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="40" cy="106" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="46" cy="106" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="37" cy="112" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="43" cy="112" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="40" cy="117" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="79" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="100" cy="108" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<polygon points="100,98 109,90 110,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<rect x="139" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="145,100 150,111 160,116 170,112 175,99 166,107 158,108 150,103" fill="#FDD835" stroke="#212121" stroke-width="2"/>
+<rect x="199" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="220" cy="108" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<polygon points="220,98 229,90 230,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<rect x="259" y="77" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="280" cy="108" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<polygon points="280,98 289,90 290,98" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<rect x="19" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<circle cx="40" cy="174" r="11" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<polygon points="40,164 49,156 50,164" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<rect x="79" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="100" y1="163" x2="102" y2="157" stroke="#212121" stroke-width="2" stroke-linecap="round"/>
+<polygon points="102,159 110,156 109,163" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="91" cy="166" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="97" cy="166" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="103" cy="166" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="109" cy="166" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="94" cy="172" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="100" cy="172" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="106" cy="172" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="97" cy="178" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="103" cy="178" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<circle cx="100" cy="183" r="4" fill="#8E24AA" stroke="#212121" stroke-width="1"/>
+<rect x="139" y="143" width="42" height="56" rx="5" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<polygon points="145,165 175,165 171,175 164,181 156,181 149,175" fill="#43A047" stroke="#212121" stroke-width="2"/>
+<polygon points="149,165 171,165 167,173 160,177 153,173" fill="#C62828" stroke="#212121" stroke-width="2"/>
+<circle cx="156" cy="169" r="1.5" fill="#424242"/>
+<circle cx="160" cy="169" r="1.5" fill="#424242"/>
+<circle cx="164" cy="169" r="1.5" fill="#424242"/>
+</svg>

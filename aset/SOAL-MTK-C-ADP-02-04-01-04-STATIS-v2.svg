@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 284" font-family="sans-serif">
+<title>SOAL-MTK-C-ADP-02-04-01-04</title>
+<desc>Gambar data berjudul "Buah yang Jatuh di Kebun" dengan 5 baris: Mangga, Jeruk, Apel, Pisang, dan Pir. Setiap baris berisi deretan gambar.</desc>
+<rect x="0" y="0" width="320" height="284" fill="#FFFFFF"/>
+<text x="160" y="23" text-anchor="middle" font-size="18" fill="#212121">Buah yang Jatuh di Kebun</text>
+<rect x="4" y="34" width="312" height="240" fill="#FFFFFF" stroke="#212121" stroke-width="2"/>
+<line x1="4" y1="82" x2="316" y2="82" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="130" x2="316" y2="130" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="178" x2="316" y2="178" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="4" y1="226" x2="316" y2="226" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="88" y1="34" x2="88" y2="274" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="64" text-anchor="start" font-size="16" fill="#212121">Mangga</text>
+<polygon points="107,52 113,48 114,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="104,52 110,52 114,56 113,62 108,66 102,66 98,62 98,58 100,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="131,52 137,48 138,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="128,52 134,52 138,56 137,62 132,66 126,66 122,62 122,58 124,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="155,52 161,48 162,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="152,52 158,52 162,56 161,62 156,66 150,66 146,62 146,58 148,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="179,52 185,48 186,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="176,52 182,52 186,56 185,62 180,66 174,66 170,62 170,58 172,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="203,52 209,48 210,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="200,52 206,52 210,56 209,62 204,66 198,66 194,62 194,58 196,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="227,52 233,48 234,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="224,52 230,52 234,56 233,62 228,66 222,66 218,62 218,58 220,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="251,52 257,48 258,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="248,52 254,52 258,56 257,62 252,66 246,66 242,62 242,58 244,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="275,52 281,48 282,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="272,52 278,52 282,56 281,62 276,66 270,66 266,62 266,58 268,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="299,52 305,48 306,54" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<polygon points="296,52 302,52 306,56 305,62 300,66 294,66 290,62 290,58 292,54" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<text x="12" y="112" text-anchor="start" font-size="16" fill="#212121">Jeruk</text>
+<circle cx="106" cy="106" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="106" cy="106" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="100" y1="106" x2="112" y2="106" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="103" y1="101" x2="109" y2="111" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="103" y1="111" x2="109" y2="101" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="130" cy="106" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="130" cy="106" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="124" y1="106" x2="136" y2="106" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="127" y1="101" x2="133" y2="111" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="127" y1="111" x2="133" y2="101" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="154" cy="106" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="154" cy="106" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="148" y1="106" x2="160" y2="106" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="151" y1="101" x2="157" y2="111" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="151" y1="111" x2="157" y2="101" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<circle cx="178" cy="106" r="9" fill="#FB8C00" stroke="#212121" stroke-width="1"/>
+<circle cx="178" cy="106" r="6" fill="#FFE0B2" stroke="#212121" stroke-width="1"/>
+<line x1="172" y1="106" x2="184" y2="106" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="175" y1="101" x2="181" y2="111" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<line x1="175" y1="111" x2="181" y2="101" stroke="#212121" stroke-width="1" stroke-linecap="round"/>
+<text x="12" y="160" text-anchor="start" font-size="16" fill="#212121">Apel</text>
+<circle cx="106" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="106,150 112,144 112,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="130" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="130,150 136,144 136,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="154" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="154,150 160,144 160,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="178" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="178,150 184,144 184,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="202" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="202,150 208,144 208,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="226" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="226,150 232,144 232,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<circle cx="250" cy="156" r="7" fill="#C62828" stroke="#212121" stroke-width="1"/>
+<polygon points="250,150 256,144 256,150" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<text x="12" y="208" text-anchor="start" font-size="16" fill="#212121">Pisang</text>
+<polygon points="96,199 100,206 106,209 112,206 116,198 110,203 104,204 100,200" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="120,199 124,206 130,209 136,206 140,198 134,203 128,204 124,200" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="144,199 148,206 154,209 160,206 164,198 158,203 152,204 148,200" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="168,199 172,206 178,209 184,206 188,198 182,203 176,204 172,200" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<polygon points="192,199 196,206 202,209 208,206 212,198 206,203 200,204 196,200" fill="#FDD835" stroke="#212121" stroke-width="1"/>
+<text x="12" y="256" text-anchor="start" font-size="16" fill="#212121">Pir</text>
+<polygon points="106,242 112,237 113,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 106 241 C 110 241 110 246 112 250 C 117 258 110 260 106 260 C 102 260 95 258 100 250 C 102 246 102 241 106 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="130,242 136,237 137,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 130 241 C 134 241 134 246 136 250 C 141 258 134 260 130 260 C 126 260 119 258 124 250 C 126 246 126 241 130 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="154,242 160,237 161,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 154 241 C 158 241 158 246 160 250 C 165 258 158 260 154 260 C 150 260 143 258 148 250 C 150 246 150 241 154 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="178,242 184,237 185,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 178 241 C 182 241 182 246 184 250 C 189 258 182 260 178 260 C 174 260 167 258 172 250 C 174 246 174 241 178 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="202,242 208,237 209,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 202 241 C 206 241 206 246 208 250 C 213 258 206 260 202 260 C 198 260 191 258 196 250 C 198 246 198 241 202 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="226,242 232,237 233,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 226 241 C 230 241 230 246 232 250 C 237 258 230 260 226 260 C 222 260 215 258 220 250 C 222 246 222 241 226 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="250,242 256,237 257,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 250 241 C 254 241 254 246 256 250 C 261 258 254 260 250 260 C 246 260 239 258 244 250 C 246 246 246 241 250 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+<polygon points="274,242 280,237 281,242" fill="#43A047" stroke="#212121" stroke-width="1"/>
+<path d="M 274 241 C 278 241 278 246 280 250 C 285 258 278 260 274 260 C 270 260 263 258 268 250 C 270 246 270 241 274 241 Z" fill="#9CCC65" stroke="#212121" stroke-width="1"/>
+</svg>
