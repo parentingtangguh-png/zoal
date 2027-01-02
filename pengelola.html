@@ -22,43 +22,69 @@
     </section>
     <div id="alat" hidden>
       <section>
-        <h2>Buat kode aktivasi</h2>
+        <h2>Kirim kode ke pembeli</h2>
         <form id="buat-kode">
-          <label class="isian">Banyak kode <input type="number" name="banyak" min="1" max="200" value="1" required></label>
-          <label class="isian">Nama pembeli <input type="text" name="catatan" maxlength="200"></label>
+          <label class="isian">Nama pembeli <input type="text" name="catatan" maxlength="200" autocomplete="off" required></label>
+          <label class="isian">Nomor WhatsApp pembeli, boleh dikosongkan <input type="tel" name="nomor" maxlength="20" autocomplete="off"></label>
           <button type="submit">Buat kode</button>
+          <p class="pesan-gerbang" role="status"></p>
         </form>
-        <p id="ingat" hidden>Salin sekarang. Kode tidak dapat ditampilkan lagi sesudah halaman ini ditutup.</p>
-        <pre id="kode"></pre>
-        <a id="kirim" class="tombol-sekunder" target="_blank" rel="noopener" hidden>Kirim lewat WhatsApp</a>
+        <div id="siap" class="kartu-kode" tabindex="-1" hidden>
+          <div>Kode untuk <strong id="untuk"></strong></div>
+          <div id="kode"></div>
+          <div class="baris-aksi">
+            <a id="kirim" class="tombol-utama" target="_blank" rel="noopener">Kirim lewat WhatsApp</a>
+            <button type="button" id="salin" class="tombol-sekunder">Salin pesan</button>
+          </div>
+        </div>
       </section>
       <section>
-        <h2>Halaman depan</h2>
-        <form id="jual">
-          <label class="isian">Nomor WhatsApp Anda, tampil untuk umum <input type="tel" name="wa" maxlength="20"></label>
-          <label class="isian">Tulisan harga, misalnya Rp100.000 untuk satu tahun <input type="text" name="harga" maxlength="100"></label>
-          <button type="submit">Simpan</button>
-        </form>
+        <h2>Daftar pembeli</h2>
+        <p id="ringkas"></p>
+        <label class="isian">Cari nama atau email <input type="search" id="cari" autocomplete="off"></label>
+        <ul id="daftar"></ul>
+        <p id="kosong" hidden></p>
+        <div class="baris-aksi">
+          <button type="button" id="semua" class="tombol-sekunder" hidden></button>
+          <button type="button" id="muat" class="tombol-sekunder">Perbarui daftar</button>
+        </div>
+        <p class="pesan-gerbang" id="pesan-daftar" role="status"></p>
       </section>
       <section>
-        <h2>Cari pelanggan</h2>
-        <form id="cari">
-          <label class="isian">Email <input type="email" name="email" required></label>
-          <button type="submit">Cari</button>
-        </form>
-        <p id="pelanggan"></p>
-        <button type="button" id="ubah" class="tombol-peringatan" hidden></button>
-      </section>
-      <section>
-        <h2>Unggah bank soal</h2>
-        <p>Pilih folder yang memuat <strong>data</strong> dan <strong>aset</strong>. Hanya berkas yang berubah yang dikirim.</p>
-        <form id="unggah">
-          <label class="isian">Folder <input type="file" name="folder" webkitdirectory required></label>
-          <button type="submit">Unggah</button>
-        </form>
-        <progress id="batang" value="0" max="1" hidden></progress>
+        <h2>Jarang dipakai</h2>
+        <details class="lipat">
+          <summary>Ubah harga dan nomor WhatsApp</summary>
+          <form id="jual">
+            <label class="isian">Nomor WhatsApp Anda, tampil untuk umum <input type="tel" name="wa" maxlength="20"></label>
+            <label class="isian">Harga, misalnya Rp129.000 untuk satu tahun <input type="text" name="harga" maxlength="100"></label>
+            <button type="submit">Simpan</button>
+            <p class="pesan-gerbang" role="status"></p>
+          </form>
+        </details>
+        <details class="lipat">
+          <summary>Unggah bank soal</summary>
+          <form id="unggah">
+            <p>Hanya perlu jika isi soal berubah. Pilih folder yang memuat <strong>data</strong> dan <strong>aset</strong>. Hanya berkas yang berubah yang dikirim.</p>
+            <label class="isian">Folder <input type="file" name="folder" webkitdirectory required></label>
+            <button type="submit">Unggah</button>
+            <progress id="batang" value="0" max="1" hidden></progress>
+            <p class="pesan-gerbang" role="status"></p>
+          </form>
+        </details>
       </section>
     </div>
+    <template id="tpl-pembeli">
+      <li>
+        <strong data-isi="nama"></strong>
+        <span data-isi="status"></span>
+        <span data-isi="email"></span>
+        <div class="baris-aksi">
+          <a class="tombol-sekunder" target="_blank" rel="noopener" data-isi="kirim" hidden>Kirim ulang kode</a>
+          <button type="button" class="tombol-sekunder" data-aksi="salin" hidden>Salin pesan</button>
+          <button type="button" class="tombol-peringatan" data-aksi="ubah" hidden></button>
+        </div>
+      </li>
+    </template>
   </main>
 </body>
 </html>

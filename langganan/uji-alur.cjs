@@ -36,17 +36,16 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   uji("ID akun tampil", await r.textContent("#uid"), localId);
   await ubah("pengelola/" + localId, { ya: { booleanValue: true } });
   await r.reload(); await r.waitForSelector("#alat:not([hidden])");
-  const mulai = Date.now(); await r.setInputFiles("[name=folder]", bank); await r.click("#unggah button");
-  await r.waitForFunction(() => /^(Selesai|Gagal)/.test(document.getElementById("status").textContent), null, { timeout: 90000 });
-  console.log("unggah:", await r.textContent("#status"), Math.round((Date.now() - mulai) / 1000) + " detik");
-  await r.click("#unggah button"); await r.waitForFunction(() => /^Selesai\. 0 berkas/.test(document.getElementById("status").textContent), null, { timeout: 30000 });
-  await r.fill("[name=banyak]", "3"); await r.click("#buat-kode button"); await r.waitForSelector("#ingat:not([hidden])");
-  uji("tombol kirim hanya untuk satu kode", await r.isHidden("#kirim"));
-  const kode = (await r.textContent("#kode")).split("\n"); uji("tiga kode", kode.length, 3); await potret(r, "4-pengelola");
+  await r.click("#unggah >> xpath=ancestor::details/summary"); const mulai = Date.now(); await r.setInputFiles("[name=folder]", bank); await r.click("#unggah button");
+  await r.waitForFunction(() => /^(Selesai|Gagal)/.test(document.querySelector("#unggah [role=status]").textContent), null, { timeout: 90000 });
+  console.log("unggah:", await r.textContent("#unggah [role=status]"), Math.round((Date.now() - mulai) / 1000) + " detik");
+  await r.click("#unggah button"); await r.waitForFunction(() => /^Selesai\. 0 berkas/.test(document.querySelector("#unggah [role=status]").textContent), null, { timeout: 30000 });
+  const buatKode = async (nama, nomor = "") => { const lama = await r.textContent("#kode"); await r.fill("[name=catatan]", nama); await r.fill("[name=nomor]", nomor); await r.click("#buat-kode button"); await r.waitForFunction(x => document.getElementById("kode").textContent !== x, lama); await r.waitForSelector("#buat-kode button:enabled"); return r.textContent("#kode"); };
+  const kode = ["", await buatKode("Ibu Kedua"), await buatKode("Ibu Ketiga")]; uji("tanpa nomor, penerima dipilih di WhatsApp", /^https:\/\/wa\.me\/\?text=/.test(await r.getAttribute("#kirim", "href"))); await potret(r, "4-pengelola");
+  await r.click("#jual >> xpath=ancestor::details/summary");
 
-  await r.fill("#jual [name=harga]", "Rp129.000 untuk satu tahun"); await r.fill("#jual [name=wa]", "0812-3456-789"); await r.click("#jual button"); await r.waitForFunction(() => /diperbarui/.test(document.getElementById("status").textContent));
-  await r.fill("[name=banyak]", "1"); await r.fill("[name=catatan]", "Ibu Contoh"); await r.click("#buat-kode button"); await r.waitForSelector("#kirim:not([hidden])"); await potret(r, "4b-pengelola");
-  const terkirim = await r.textContent("#kode"); uji("pesan memuat kode", decodeURIComponent(await r.getAttribute("#kirim", "href")).includes(terkirim));
+  await r.fill("#jual [name=harga]", "Rp129.000 untuk satu tahun"); await r.fill("#jual [name=wa]", "0812-3456-789"); await r.click("#jual button"); await r.waitForFunction(() => /diperbarui/.test(document.querySelector("#jual [role=status]").textContent));
+  const terkirim = await buatKode("Ibu Contoh", "0813 1111 2222"); await potret(r, "4b-pengelola"); uji("nomor pembeli dipakai", (await r.getAttribute("#kirim", "href")).startsWith("https://wa.me/6281311112222?")); uji("kode baru langsung di daftar", await r.textContent("#daftar li:first-child [data-isi=nama]"), "Ibu Contoh"); uji("pesan memuat kode", decodeURIComponent(await r.getAttribute("#kirim", "href")).includes(terkirim));
   const [, t] = await buka(); await t.goto(S.U); await t.waitForSelector("[data-isi=wa]:not([hidden])"); uji("nomor WhatsApp", /^https:\/\/wa\.me\/628123456789\?/.test(await t.getAttribute("[data-isi=wa]", "href")));
   uji("harga tampil", await t.textContent("[data-isi=harga]"), "Rp129.000"); uji("harga per hari", await t.textContent("[data-isi=harga-harian]"), "Kurang dari Rp400 sehari, untuk semua anak di rumah."); uji("tulisan tanya harga hilang", await t.isHidden(".jual-tanpa-harga"));
   uji("semua gambar termuat", await t.evaluate(async () => { const g = [...document.querySelectorAll("#isi img")]; g.forEach(x => { x.loading = "eager"; }); await Promise.all(g.map(x => x.decode())); return g.length > 4 && g.every(x => x.naturalWidth > 0); }));
@@ -77,7 +76,9 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   await p.fill("[name=kode]", kode[1]); await p.click(".kode-aktivasi:has([name=kode]) button"); await p.waitForFunction(() => /tidak berlaku/.test(document.querySelector(".kode-aktivasi:has([name=kode]) [data-isi=pesan]").textContent));
   await p.fill("[name=kode]", kode[2]); await p.click(".kode-aktivasi:has([name=kode]) button"); await judul(p, "Untuk orang tua");
 
-  await r.fill("#cari [name=email]", "ibu@contoh.id"); await r.click("#cari button"); await r.waitForSelector("#ubah:not([hidden])"); await r.click("#ubah"); await r.waitForFunction(() => /dihentikan/.test(document.getElementById("pelanggan").textContent));
+  await r.click("#muat"); await r.waitForSelector("#daftar [data-status=aktif]"); await potret(r, "8-daftar"); uji("satu baris per pembeli", await r.locator("#daftar [data-status=aktif]").count(), 1);
+  await r.fill("#cari", "tidak ada"); uji("pencarian kosong", await r.isVisible("#kosong")); await r.fill("#cari", "IBU@contoh"); uji("cari lewat email", await r.locator("#daftar li").count(), 1);
+  await r.click("#daftar [data-aksi=ubah]"); uji("menghentikan perlu dua ketukan", await r.locator("#daftar [data-status=aktif]").count(), 1); await r.click("#daftar [data-aksi=ubah]"); await r.waitForSelector("#daftar [data-status=henti]");
   await p.reload(); await judul(p, "Akses dihentikan");
   await p.click("[data-aksi=keluar]"); await judul(p, "Temukan yang belum dikuasai anak, lalu latih sampai bisa");
   for (const [n, h] of [["pelanggan", p], ["pengelola", r]]) uji("tidak melebar " + n, await h.evaluate(() => document.documentElement.scrollWidth <= innerWidth));

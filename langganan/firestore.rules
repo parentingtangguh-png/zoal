@@ -32,8 +32,9 @@ service cloud.firestore {
         && request.resource.data.setuju_pada == request.time;
     }
     match /kode/{k} {
+      allow read: if pengelola();
       allow create: if pengelola()
-        && request.resource.data.keys().hasOnly(['hari', 'catatan', 'dibuat_pada', 'dipakai_oleh', 'dipakai_pada'])
+        && request.resource.data.keys().hasOnly(['kode', 'hari', 'catatan', 'dibuat_pada', 'dipakai_oleh', 'dipakai_pada'])
         && request.resource.data.hari == 365
         && request.resource.data.dipakai_oleh == null && request.resource.data.dipakai_pada == null;
       allow update: if masuk() && resource.data.dipakai_oleh == null
@@ -49,6 +50,7 @@ service cloud.firestore {
     }
     match /langganan/{uid} {
       allow get: if masuk() && request.auth.uid == uid || pengelola();
+      allow list: if pengelola();
       allow create: if masuk() && request.auth.uid == uid
         && exists(jalur('pengguna', uid))
         && request.resource.data.keys().hasOnly(['mulai', 'hari', 'kode', 'dibatalkan'])

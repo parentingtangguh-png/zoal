@@ -42,9 +42,13 @@ await cek('dibatalkan ditolak',false,async()=>{await admin(d=>updateDoc(doc(d,'l
 await cek('dua akun berebut satu kode: hanya satu menang',true,async()=>{const d=akun('d'); await setuju(d,'d'); const r=await Promise.allSettled([aktif(b,'b','K4'),aktif(d,'d','K4')]); if(r.filter(x=>x.status==='fulfilled').length!==1) throw Error('menang '+JSON.stringify(r.map(x=>x.status)))});
 // Pengelola
 await admin(d=>setDoc(doc(d,'pengelola','romo'),{ya:true}));
-const r=akun('romo'), isiKode={hari:365,catatan:'',dibuat_pada:serverTimestamp(),dipakai_oleh:null,dipakai_pada:null};
+const r=akun('romo'), isiKode={hari:365,catatan:'',dibuat_pada:serverTimestamp(),dipakai_oleh:null,dipakai_pada:null,kode:'ABCD'};
 await cek('pengelola membuat kode',true,()=>setDoc(doc(r,'kode','B1'),isiKode));
 await cek('pelanggan membuat kode ditolak',false,()=>setDoc(doc(b,'kode','B2'),isiKode));
+await cek('pengelola mendaftar kode dan langganan',true,async()=>{await getDocs(collection(r,'kode')); await getDocs(collection(r,'langganan'))});
+await cek('pelanggan mendaftar kode ditolak',false,()=>getDocs(collection(b,'kode')));
+await cek('pelanggan membaca kode yang dipakainya ditolak',false,()=>getDoc(doc(a,'kode','K3')));
+await cek('pelanggan mendaftar langganan ditolak',false,()=>getDocs(collection(b,'langganan')));
 await cek('pelanggan mengangkat diri jadi pengelola ditolak',false,()=>setDoc(doc(b,'pengelola','b'),{ya:true}));
 await cek('pengelola menulis berkas',true,()=>setDoc(doc(r,'berkas','y'),{isi:1}));
 await cek('pelanggan menulis berkas ditolak',false,()=>setDoc(doc(b,'berkas','y'),{isi:2}));

@@ -984,4 +984,18 @@ dialog[open] { animation: menyala .25s ease-out; }
 .akun .kode-aktivasi { padding: var(--jarak); margin: 0; }
 .harga { font-size: var(--teks-bagian); font-weight: var(--tebal); color: var(--kuning); }
 .gerbang ol { margin-block-end: var(--jarak-besar); }
-#alat > section { margin-block-end: var(--jarak-besar); }
+#alat > section { margin-block-end: calc(var(--jarak-besar) * 1.5); }
+#status { margin-block-end: var(--jarak); }
+#alat .lipat { margin-block-end: var(--jarak); }
+#alat .lipat form { margin: var(--jarak); }
+.kartu-kode { border: 2px solid var(--hijau); border-radius: var(--sudut); padding: var(--jarak); background: var(--putih); }
+#kode { font-size: min(var(--teks-bagian), 5.4vw); font-weight: var(--judul); margin-block: var(--jarak-kecil) var(--jarak); }
+#alat #daftar { list-style: none; padding: 0; margin-block: var(--jarak); display: grid; gap: var(--jarak-kecil); }
+#daftar li { display: grid; gap: .2rem; padding: var(--jarak); border: 2px solid var(--garis); border-radius: var(--sudut); background: var(--putih); overflow-wrap: anywhere; }
+#daftar [data-isi="email"]:empty { display: none; }
+#daftar [data-isi="email"] { color: var(--tinta-lembut); }
+#daftar [data-status="aktif"] [data-isi="status"] { color: var(--hijau); }
+#daftar [data-status="tunggu"] [data-isi="status"] { color: var(--kuning); }
+#daftar [data-status="henti"] [data-isi="status"] { color: var(--jingga); }
+#daftar .baris-aksi { margin-block-start: var(--jarak-kecil); }
+#daftar .baris-aksi:not(:has(> :not([hidden]))) { display: none; }
