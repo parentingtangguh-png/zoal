@@ -34,8 +34,31 @@
 
   <template id="tpl-gerbang-masuk">
     <section class="gerbang">
-      <h1>Masuk untuk mulai berlatih</h1>
-      <p>Akun ini milik orang tua. Satu akun membuka semua mata pelajaran kelas I sampai VI selama masa aksesnya berjalan.</p>
+      <h1>Latihan soal SD kelas I sampai VI</h1>
+      <p>6.478 soal dari enam mata pelajaran, dengan kunci dan pembahasan. Anak berlatih di ponsel atau komputer, didampingi orang tua.</p>
+      <p class="harga" data-isi="harga" hidden></p>
+      <div class="baris-aksi">
+        <a class="tombol-utama" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a>
+        <button type="button" class="tombol-sekunder" data-aksi="ke-masuk">Masuk atau pakai kode</button>
+      </div>
+      <img class="contoh-soal" src="ikon/contoh-soal.jpg" width="376" height="760" alt="Contoh soal Pendidikan Pancasila kelas I bergambar, dengan pilihan jawaban.">
+      <h2>Yang Anda dapat</h2>
+      <ul>
+        <li>Matematika, Bahasa Indonesia, Pendidikan Agama Islam, dan Pendidikan Pancasila untuk kelas I sampai VI.</li>
+        <li>IPAS dan Bahasa Inggris untuk kelas III sampai VI.</li>
+        <li>Soal bergambar, alat interaktif, dan suara untuk latihan menyimak Bahasa Inggris.</li>
+        <li>Laporan kemampuan anak untuk orang tua.</li>
+        <li>Akses 365 hari ke semua mata pelajaran dengan satu akun orang tua.</li>
+      </ul>
+      <h2>Cara membeli</h2>
+      <ol>
+        <li>Ketuk Beli lewat WhatsApp, lalu kirim pesannya.</li>
+        <li>Anda menerima kode aktivasi setelah pembayaran.</li>
+        <li>Masuk di halaman ini dengan Google atau email.</li>
+        <li>Masukkan kode, dan semua soal terbuka.</li>
+      </ol>
+      <h2 tabindex="-1" data-bagian="masuk">Masuk</h2>
+      <p>Akun ini milik orang tua. Belum punya akun? Ketuk Masuk dengan Google, atau isi email lalu ketuk Buat akun baru.</p>
       <button type="button" data-aksi="google">Masuk dengan Google</button>
       <p class="atau">atau dengan email</p>
       <form data-aksi="email">
@@ -88,8 +111,8 @@
       <p data-isi="keterangan"></p>
       <p>Anda masuk sebagai <strong data-isi="email"></strong>.</p>
       <div data-wadah="kode"></div>
-      <details class="lipat" data-bagian="belum-punya"><summary>Saya belum punya kode</summary><div data-wadah="permintaan"></div></details>
       <div class="baris-aksi">
+        <a class="tombol-sekunder" target="_blank" rel="noopener" data-isi="wa" hidden>Beli kode lewat WhatsApp</a>
         <button type="button" class="tombol-sekunder" data-aksi="periksa">Periksa lagi</button>
         <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
       </div>
@@ -108,31 +131,6 @@
     </section>
   </template>
 
-  <template id="tpl-permintaan">
-    <div class="permintaan">
-      <div data-bagian="petunjuk" hidden>
-        <h2>Cara membayar</h2>
-        <p class="petunjuk-bayar" data-isi="petunjuk"></p>
-      </div>
-      <form class="kode-aktivasi" data-bagian="baru" hidden>
-        <label class="isian">Nama pengirim uang <input type="text" name="nama" maxlength="100" autocomplete="name" required></label>
-        <button type="submit">Saya sudah membayar, minta akses</button>
-      </form>
-      <div data-bagian="menunggu" hidden>
-        <p><strong>Permintaan terkirim.</strong> Dikirim pada <span data-isi="pada"></span>. Kode muncul di sini setelah pembayaran disetujui.</p>
-        <div class="baris-aksi">
-          <button type="button" data-aksi="cek">Periksa persetujuan</button>
-          <a class="tombol-sekunder" target="_blank" rel="noopener" data-isi="wa" hidden>Beri tahu lewat WhatsApp</a>
-        </div>
-      </div>
-      <div data-bagian="disetujui" hidden>
-        <p>Pembayaran disetujui. Kode Anda: <strong data-isi="kode"></strong></p>
-        <button type="button" data-aksi="pakai">Pakai kode ini</button>
-      </div>
-      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
-    </div>
-  </template>
-
   <template id="tpl-kode-aktivasi">
     <form class="kode-aktivasi">
       <label class="isian">Kode aktivasi <input type="text" name="kode" autocomplete="off" autocapitalize="characters" spellcheck="false" required></label>
@@ -147,9 +145,11 @@
       <p>Anda masuk sebagai <strong data-isi="email"></strong>. Akses berlaku sampai <strong data-isi="berakhir"></strong>.</p>
       <p class="tuntas" data-status="besok" data-isi="pengingat" hidden></p>
       <details class="lipat" data-bagian="kode-baru"><summary>Perpanjang dengan kode baru</summary><div data-wadah="kode"></div></details>
-      <details class="lipat" data-bagian="perpanjang"><summary>Saya belum punya kode baru</summary><div data-wadah="permintaan"></div></details>
-      <a class="tombol-sekunder" href="pengelola.html" data-isi="pengelola" hidden>Buka halaman pengelola</a>
-      <button type="button" class="tombol-sekunder" data-aksi="keluar">Keluar dari akun</button>
+      <div class="baris-aksi">
+        <a class="tombol-sekunder" target="_blank" rel="noopener" data-isi="wa" hidden>Beli kode baru lewat WhatsApp</a>
+        <a class="tombol-sekunder" href="pengelola.html" data-isi="pengelola" hidden>Buka halaman pengelola</a>
+        <button type="button" class="tombol-sekunder" data-aksi="keluar">Keluar dari akun</button>
+      </div>
     </section>
   </template>
 

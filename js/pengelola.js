@@ -34,40 +34,13 @@ function saatKirim(id, pekerjaan) {
 
 const kodeDoc = catatan => ({ hari: 365, catatan, dibuat_pada: serverTimestamp(), dipakai_oleh: null, dipakai_pada: null });
 
-async function muatPermintaan() {
-  const hasil = (await getDocs(query(collection(db, "permintaan"), where("kode", "==", null)))).docs
-    .map(d => ({ uid: d.id, ...d.data() })).sort((a, b) => a.pada.toMillis() - b.pada.toMillis());
-  u("kosong").hidden = hasil.length > 0;
-  u("permintaan").replaceChildren(...hasil.map(x => {
-    const butir = document.createElement("li"), isi = document.createElement("p"), aksi = document.createElement("div");
-    isi.textContent = `${x.nama}, ${x.email}, ${x.pada.toDate().toLocaleString("id-ID", { dateStyle: "medium", timeStyle: "short" })}`;
-    aksi.className = "baris-aksi";
-    const tombol = (teks, kelas, pekerjaan) => {
-      const t = document.createElement("button");
-      Object.assign(t, { type: "button", textContent: teks, className: kelas });
-      t.addEventListener("click", () => kerjakan(null, async () => { const pesan = await pekerjaan(); await muatPermintaan(); return pesan; }));
-      aksi.append(t);
-    };
-    tombol("Setujui", "", async () => {
-      const kode = kodeBaru(), kumpulan = writeBatch(db);
-      kumpulan.set(doc(db, "kode", await sidikKode(kode)), kodeDoc(x.email));
-      kumpulan.update(doc(db, "permintaan", x.uid), { kode });
-      await kumpulan.commit();
-      return `${x.email} disetujui.`;
-    });
-    tombol("Tolak", "tombol-sekunder", async () => { await deleteDoc(doc(db, "permintaan", x.uid)); return `Permintaan ${x.email} ditolak.`; });
-    butir.append(isi, aksi);
-    return butir;
-  }));
-}
-u("segarkan").addEventListener("click", () => kerjakan(null, muatPermintaan));
-const tempatBayar = doc(db, "pengaturan", "pembayaran");
-saatKirim("bayar", async ({ petunjuk, wa }) => {
+const tempatJual = doc(db, "pengaturan", "penjualan");
+saatKirim("jual", async ({ harga, wa }) => {
   // wa.me memerlukan kode negara tanpa nol di depan.
   const nomor = wa.value.replace(/\D/g, "").replace(/^0/, "62");
-  await setDoc(tempatBayar, { petunjuk: petunjuk.value.trim(), wa: nomor });
+  await setDoc(tempatJual, { harga: harga.value.trim(), wa: nomor });
   wa.value = nomor;
-  return "Cara membayar tersimpan.";
+  return nomor ? "Halaman depan sudah diperbarui." : "Tersimpan. Tombol WhatsApp disembunyikan karena nomornya kosong.";
 });
 
 saatKirim("buat-kode", async ({ banyak, catatan }) => {
@@ -169,11 +142,10 @@ async function tampil() {
   u("alat").hidden = !boleh;
   tulis(boleh ? `Masuk sebagai ${orang.email}.` : "");
   if (boleh) try {
-    const bayar = (await getDoc(tempatBayar)).data(), form = u("bayar").elements;
-    form.petunjuk.value = bayar?.petunjuk ?? "";
-    form.wa.value = bayar?.wa ?? "";
-    await muatPermintaan();
-  } catch (galat) { console.error(galat); tulis("Daftar permintaan belum dapat dimuat. Ketuk Muat ulang daftar."); }
+    const jual = (await getDoc(tempatJual)).data(), form = u("jual").elements;
+    form.harga.value = jual?.harga ?? "";
+    form.wa.value = jual?.wa ?? "";
+  } catch (galat) { console.error(galat); tulis("Harga dan nomor WhatsApp belum dapat dimuat. Muat ulang halaman."); }
 }
 u("masuk").addEventListener("click", () => kerjakan(null, akses.masukGoogle));
 akses.pantau(tampil);

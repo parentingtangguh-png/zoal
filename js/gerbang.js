@@ -50,46 +50,30 @@ function buatKode() {
   return form;
 }
 
-// Pembeli meminta akses, menunggu persetujuan, lalu memakai kodenya dengan satu ketukan.
-function buatPermintaan() {
-  const unsur = salin("tpl-permintaan"), bagian = nama => cari(unsur, "bagian", nama), form = bagian("baru");
-  let tahap = null, kode = "", pernahTampil = false;
-  async function segarkan() {
-    const hasil = await akses.bacaPermintaan();
-    ({ tahap, kode } = hasil);
-    // Permintaan yang sedang berjalan langsung terlihat.
-    const lipat = unsur.closest("details");
-    if (lipat && tahap !== "baru") lipat.open = true;
-    for (const nama of ["baru", "menunggu", "disetujui"]) bagian(nama).hidden = nama !== tahap;
-    cari(unsur, "isi", "petunjuk").textContent = hasil.petunjuk;
-    bagian("petunjuk").hidden = !hasil.petunjuk || tahap === "disetujui";
-    if (tahap === "menunggu") cari(unsur, "isi", "pada").textContent = new Intl.DateTimeFormat("id-ID", { dateStyle: "long", timeStyle: "short" }).format(hasil.pada);
-    if (tahap === "disetujui") cari(unsur, "isi", "kode").textContent = kode;
-    const wa = cari(unsur, "isi", "wa");
-    wa.hidden = !hasil.wa;
-    wa.href = `https://wa.me/${hasil.wa}?text=${encodeURIComponent(`Saya sudah meminta akses Latihan SD dengan email ${akses.keadaan().email}.`)}`;
+// Tombol WhatsApp hanya tampil setelah penjual mengisi nomornya.
+async function pasangPenjualan(unsur, pesan) {
+  const { wa, harga } = await akses.bacaPenjualan();
+  if (wa) {
+    const tautan = cari(unsur, "isi", "wa");
+    tautan.href = `https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`;
+    tautan.hidden = false;
   }
-  form.addEventListener("submit", peristiwa => {
-    peristiwa.preventDefault();
-    kerjakan(unsur, async () => { await akses.mintaAkses(form.elements.nama.value.trim()); await segarkan(); });
-  });
-  pasang(unsur, {
-    cek: () => kerjakan(unsur, segarkan),
-    pakai: () => kerjakan(unsur, () => akses.aktifkan(kode)),
-  });
-  kerjakan(unsur, segarkan);
-  // Selama menunggu dan halaman terlihat, persetujuan diperiksa sendiri.
-  const jam = setInterval(() => {
-    if (unsur.isConnected) pernahTampil = true;
-    else if (pernahTampil) { clearInterval(jam); return; }
-    if (tahap === "menunggu" && document.visibilityState === "visible") segarkan().catch(() => {});
-  }, 20000);
-  return unsur;
+  return harga;
 }
 
 function halamanMasuk() {
   const unsur = salin("tpl-gerbang-masuk"), form = cari(unsur, "aksi", "email");
+  pasangPenjualan(unsur, "Halo, saya ingin membeli akses Latihan SD selama satu tahun.").then(harga => {
+    const tempat = cari(unsur, "isi", "harga");
+    tempat.textContent = harga ?? "";
+    tempat.hidden = !harga;
+  });
   pasang(unsur, {
+    "ke-masuk"() {
+      const judul = cari(unsur, "bagian", "masuk");
+      judul.scrollIntoView();
+      judul.focus({ preventScroll: true });
+    },
     google: () => kerjakan(unsur, akses.masukGoogle),
     lupa() {
       const { email } = form.elements;
@@ -102,7 +86,7 @@ function halamanMasuk() {
     const email = form.elements.email.value.trim(), sandi = form.elements.sandi.value;
     kerjakan(unsur, () => peristiwa.submitter?.value === "daftar" ? akses.daftarEmail(email, sandi) : akses.masukEmail(email, sandi));
   });
-  return { unsur, judul: "Masuk" };
+  return { unsur, judul: "Latihan soal SD kelas I sampai VI" };
 }
 
 function halamanVerifikasi({ email }) {
@@ -125,18 +109,17 @@ function halamanSyarat() {
 function halamanAktivasi({ email, sebab, berakhir }) {
   const unsur = salin("tpl-gerbang-aktivasi");
   cari(unsur, "isi", "email").textContent = email;
-  const judul = cari(unsur, "isi", "judul"), keterangan = cari(unsur, "isi", "keterangan"), wadah = cari(unsur, "wadah", "permintaan");
+  const judul = cari(unsur, "isi", "judul"), keterangan = cari(unsur, "isi", "keterangan");
   if (sebab === "dibatalkan") {
     judul.textContent = "Akses dihentikan";
     keterangan.textContent = "Akses akun ini dihentikan pengelola. Hubungi penjual kode Anda.";
     cari(unsur, "wadah", "kode").remove();
-    cari(unsur, "bagian", "belum-punya").remove();
   } else {
     if (sebab === "habis") judul.textContent = "Masa akses sudah habis";
     keterangan.textContent = sebab === "habis"
       ? `Akses berakhir pada ${tanggal(berakhir)}. Masukkan kode baru untuk melanjutkan. Catatan kemajuan anak tetap tersimpan. Jika tanggal itu belum lewat, periksa tanggal di perangkat ini.`
       : "Kode diberikan penjual setelah pembayaran. Akses berlaku 365 hari sejak kode diaktifkan.";
-    wadah.replaceWith(buatPermintaan());
+    pasangPenjualan(unsur, `Halo, saya ingin membeli kode aktivasi Latihan SD untuk akun ${email}.`);
     cari(unsur, "wadah", "kode").replaceWith(buatKode());
   }
   pasang(unsur, { periksa: akses.periksa, keluar: akses.keluar });
@@ -167,8 +150,7 @@ export function buatAkun() {
     pengingat.textContent = `Sisa ${sisa} hari. Jika diperpanjang sekarang, sisa hari ini tidak hilang.`;
     pengingat.hidden = false;
   }
-  const perpanjang = cari(unsur, "bagian", "perpanjang");
-  perpanjang.addEventListener("toggle", () => cari(unsur, "wadah", "permintaan").replaceWith(buatPermintaan()), { once: true });
+  pasangPenjualan(unsur, `Halo, saya ingin memperpanjang akses Latihan SD untuk akun ${email}.`);
   cari(unsur, "wadah", "kode").replaceWith(buatKode());
   pasang(unsur, { keluar: akses.keluar });
   akses.pengelola().then(ya => { cari(unsur, "isi", "pengelola").hidden = !ya; });
