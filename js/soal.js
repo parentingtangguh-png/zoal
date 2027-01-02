@@ -15,7 +15,7 @@ import { buatKetikan } from "./ketikan.js";
 // Formulir laporan soal keliru (Google Form). Kosong berarti tombol lapor belum aktif.
 // Isi dengan tautan pra-isi dari Google Form, dengan jawaban ISI_ID, ISI_VERSI, ISI_DATA,
 // ISI_MAPEL, dan ISI_KELAS pada isian yang sesuai. Sesudah diubah, perbarui sidik js/soal.js di sw.js.
-const FORMULIR_LAPOR = "";
+const FORMULIR_LAPOR = "https://docs.google.com/forms/d/e/1FAIpQLSfInz4yXXYTZwtJRWc_WrIjfoROkU1JXT9TKDWk037KXJzofg/viewform?usp=pp_url&entry.1565487831=ISI_ID";
 
 // Hanya tautan Google Form yang dipakai. Jawaban penanda diganti data soal; nama dan jawaban anak tidak ikut.
 function alamatLapor(isi) {
