@@ -79,3 +79,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 1rem; }
   .tanya { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* Seperti di #isi pada gaya.css: tulisan di atas langit menutup bintang di belakangnya. */
+.beli main :is(h1, h2, h3, p, dt, dd, legend):not(:is(.soal, .harga, .lipat, figure) *, .aksi) { inline-size: fit-content; max-inline-size: 100%; background-color: var(--malam); box-shadow: 0 0 0 .2rem var(--malam); }
+/* Isi halaman ini lebih lebar, jadi bulan dan planet merah hanya tampil jika tidak menyentuh tulisan. */
+@media (min-width: 1180px) and (max-width: 1459px) {
+  .beli::after { background-image: url("ikon/planet-cincin.svg"), url("ikon/cakrawala.svg"); background-size: clamp(12rem, 24vw, 24rem) auto, 100% 7rem; background-position: right 3vw top 5rem, center bottom; }
+}
