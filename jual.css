@@ -1,0 +1,112 @@
+/* Halaman penjualan untuk pengunjung yang belum masuk. Dasarnya gaya.css. --langit mengisi latar tulisan di atas bintang. */
+#isi:has(.jual) { max-width: none; padding: 0; overflow-x: clip; }
+#isi:has(.jual)::before { display: none; }
+.jual .pita { max-width: 1160px; margin-inline: auto; padding: clamp(2.75rem, 7vw, 5.5rem) clamp(16px, 3vw, 1.5rem); }
+.jual h1 { font-size: clamp(2rem, 1.2rem + 3.2vw, 3.3rem); line-height: 1.07; text-wrap: balance; margin-block-end: var(--jarak); }
+.jual h2 { font-size: clamp(1.55rem, 1.1rem + 1.9vw, 2.3rem); line-height: 1.14; text-wrap: balance; margin-block-end: var(--jarak); }
+.jual h3 { font-size: var(--teks-kartu); }
+.jual img { max-width: 100%; height: auto; }
+.jual .jual-kecil { font-size: var(--teks-kecil); color: var(--tinta-lembut); }
+.jual .tombol-beli { min-height: 3.5rem; padding-inline: 1.6rem; font-size: var(--teks-kartu); }
+.jual .jual-tautan { min-height: 2.75rem; padding: 0 .2rem; border: 0; background: none; box-shadow: none; color: var(--biru); text-decoration: underline; text-underline-offset: .2em; }
+
+.jual-pembuka { display: grid; gap: 2.5rem; padding-block-start: clamp(1.75rem, 4vw, 3.5rem) !important; }
+.jual .jual-utama { max-width: 33rem; font-size: var(--teks-kartu); margin-block-end: var(--jarak-besar); }
+.jual-pembuka .baris-aksi { margin-block-end: var(--jarak-besar); gap: var(--jarak); }
+.jual-pembuka .baris-aksi > * { min-height: 3.5rem; }
+.jual-layar { position: relative; padding-block-end: 12%; padding-inline-end: 9%; align-self: center; }
+.jual-laptop { display: block; inline-size: 100%; border: .55rem solid #2A2770; border-block-end-width: 1.3rem; border-radius: 1rem; box-shadow: 0 0 0 2px var(--bingkai), 0 1.5rem 4rem rgb(0 0 0 / .55); }
+.jual-hp { border: .45rem solid #2A2770; border-radius: 1.6rem; box-shadow: 0 0 0 2px var(--bingkai), 0 1.5rem 3rem rgb(0 0 0 / .55); }
+.jual-layar .jual-hp { position: absolute; inset-inline-end: 0; inset-block-end: 0; inline-size: 33%; }
+
+.jual-angka { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 1.4rem clamp(16px, 3vw, 1.5rem); list-style: none; background: var(--kuning); color: var(--malam); }
+.jual-angka li { margin: 0; text-align: center; font-weight: var(--tebal); line-height: 1.3; }
+.jual-angka strong { display: block; font: var(--judul) clamp(1.7rem, 1.2rem + 1.8vw, 2.5rem)/1.1 var(--huruf-judul); }
+
+.jual-masalah { display: grid; gap: var(--jarak-besar) clamp(1.5rem, 3vw, 2.5rem); margin-block: var(--jarak-besar) 0; }
+.jual-masalah > div { display: grid; grid-template-rows: auto 1fr; border-radius: var(--sudut-besar); background: var(--putih); }
+.jual-masalah dt { margin: 0; padding: 1.25rem; font-size: var(--teks-kartu); font-weight: var(--judul); line-height: 1.35; color: var(--jingga); }
+.jual-masalah dd { margin: 0; padding: 1.1rem 1.25rem 1.4rem; border-radius: 0 0 var(--sudut-besar) var(--sudut-besar); background: #2D2788; }
+
+.jual-coba { --langit: #3A2FA0; display: grid; gap: 2rem clamp(2rem, 5vw, 4rem); position: relative; isolation: isolate; outline: none; }
+.jual-coba::before { content: ""; position: absolute; z-index: -1; inset-block: 0; inset-inline: -50vw; background: var(--langit); }
+.jual-coba .soal { padding: clamp(1rem, 2.5vw, 1.75rem); }
+.jual-coba .soal img { display: block; width: 100%; max-height: 13rem; object-fit: contain; margin-block-end: var(--jarak-kecil); }
+.jual-coba .soal .pertanyaan { font-size: var(--teks-kartu); }
+.jual-coba .soal .teks-panjang { margin-block-end: var(--jarak-kecil); }
+.jual-coba .hasil { margin-block: var(--jarak) 0; }
+.jual-coba .hasil h3 { margin-block-start: 0; }
+.jual-coba .hasil .tombol-beli { font-size: var(--teks-isi); margin-block-end: var(--timbul); }
+
+.jual-fitur { display: grid; gap: 1.75rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.jual-fitur + .jual-fitur { padding-block-start: 0 !important; }
+.jual-fitur > div > p:not(.jual-kecil) { font-size: var(--teks-kartu); color: var(--tinta-lembut); }
+.jual-fitur > img { justify-self: center; }
+.jual-fitur > img:not(.jual-hp) { inline-size: 100%; max-inline-size: 30rem; max-height: 41rem; object-fit: cover; object-position: top; border-radius: var(--sudut-besar); box-shadow: 0 1.5rem 3rem rgb(0 0 0 / .45); }
+.jual-fitur > .jual-hp { inline-size: min(17rem, 78%); max-height: 33rem; object-fit: cover; object-position: top; }
+.jual-fitur figure { margin: 0; overflow: hidden; border-radius: var(--sudut-besar); background: #fff; color: #17153F; }
+.jual-fitur figure img { display: block; }
+.jual-fitur figcaption { padding: 1rem 1.25rem 1.25rem; }
+.jual-fitur figcaption strong { display: block; }
+
+.jual-kelas { --langit: #4DE8D5; --tinta: #100E33; --tinta-lembut: #100E33; --biru: #100E33; --biru-sorot: #2D2788; --biru-tepi: #3A2FA0; --di-biru: #FFFFFF; --putih: #FFFFFF; --bingkai: #100E33; --jalur: #A6F4EA; background: var(--langit); color: var(--tinta); }
+.jual-kelas .pita { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.jual-kelas .pilihan-kelas { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); max-width: 26rem; }
+.jual-kelas .pilihan-kelas label { padding-inline: .2rem; min-width: 0; }
+.jual-jumlah { margin-block: var(--jarak-besar); max-width: 26rem; font-size: var(--teks-kartu); }
+.jual-jumlah strong { display: block; font: var(--judul) clamp(2.6rem, 2rem + 3vw, 4rem)/1.1 var(--huruf-judul); }
+.jual-kelas ul { display: grid; gap: var(--jarak); margin: 0; padding: 0; list-style: none; }
+.jual-kelas li { display: grid; grid-template-columns: minmax(0, 1fr) auto; margin: 0; font-weight: var(--tebal); }
+.jual-kelas progress { grid-column: 1 / -1; }
+
+.jual-langkah { display: grid; gap: var(--jarak-besar); padding: 0; margin-block-start: var(--jarak-besar); list-style: none; counter-reset: langkah; }
+.jual-langkah li { position: relative; margin: 0; padding-inline-start: 4rem; counter-increment: langkah; }
+.jual-langkah li::before { content: counter(langkah); position: absolute; z-index: 1; inset-block-start: 0; inset-inline-start: 0; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 50%; background: var(--kuning); color: var(--malam); font: var(--judul) var(--teks-kartu) var(--huruf-judul); }
+.jual-langkah li:not(:last-child)::after { content: ""; position: absolute; inset-block: 2.75rem calc(-1 * var(--jarak-besar)); inset-inline-start: 1.3rem; border-inline-start: 2px dashed var(--bingkai); }
+.jual-langkah h3 { margin-block-end: .2rem; }
+.jual-langkah p { margin: 0; color: var(--tinta-lembut); }
+
+.jual-tawaran { --langit: #3A2FA0; position: relative; overflow: hidden; background: var(--langit); }
+.jual-tawaran::before { content: ""; position: absolute; inset-block-end: -5rem; inset-inline-start: -5rem; inline-size: 20rem; aspect-ratio: 1; background: url("ikon/planet-merah.svg") center / contain no-repeat; opacity: .35; }
+.jual-tawaran .pita { position: relative; display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.jual-tawaran ul { display: grid; gap: .7rem; padding: 0; list-style: none; }
+.jual-tawaran li { position: relative; margin: 0; padding-inline-start: 2rem; }
+.jual-tawaran li::before { content: ""; position: absolute; inset-block-start: .25rem; inset-inline-start: .35rem; inline-size: .55rem; block-size: 1rem; border: solid var(--kuning); border-width: 0 .2rem .2rem 0; transform: rotate(42deg); }
+.jual-karcis { --langit: #FFFFFF; --tinta-lembut: #504E7C; --biru: #3A35D6; --biru-sorot: #2A25B4; --biru-tepi: #17153F; --di-biru: #FFFFFF; padding: clamp(1.5rem, 4vw, 2.25rem); border-radius: var(--sudut-besar); background: #fff; color: #17153F; box-shadow: 0 1.5rem 3rem rgb(0 0 0 / .4); }
+.jual-karcis > p:first-child { margin: 0; font-weight: var(--tebal); }
+.jual-karcis :is(.harga, .jual-tanpa-harga) { margin-block: .25rem var(--jarak-besar); color: #17153F; font: var(--judul) clamp(1.5rem, 1.1rem + 2vw, 2.1rem)/1.15 var(--huruf-judul); text-wrap: balance; }
+.jual-karcis .harga { font-size: clamp(2.2rem, 1.6rem + 3vw, 3.2rem); }
+.jual-karcis .harga:not([hidden]) + .jual-tanpa-harga { display: none; }
+.jual-karcis .tombol-utama { width: 100%; }
+.jual-karcis .jual-kecil { margin-block: 1.25rem 0; }
+
+.jual-tanya > div { display: grid; gap: var(--jarak); align-content: start; }
+.jual-tanya .lipat > summary { justify-content: space-between; flex-wrap: nowrap; }
+.jual-tanya summary::after { content: ""; flex: 0 0 auto; inline-size: .6rem; block-size: .6rem; border: solid var(--biru); border-width: 0 .16rem .16rem 0; transform: translateY(-.15rem) rotate(45deg); transition: transform .25s; }
+.jual-tanya .lipat[open] summary::after { transform: translateY(.12rem) rotate(225deg); }
+.jual-tanya .lipat > p { margin-block: var(--jarak); }
+.jual .jual-masuk { max-width: calc(34rem + 3rem); padding-block-start: 0; }
+.jual-masuk h2 { scroll-margin-top: 1.5rem; }
+.jual-lekat { position: fixed; z-index: 3; inset-inline: 0; inset-block-end: 0; max-inline-size: none !important; inline-size: 100% !important; margin: 0; padding: .7rem 16px calc(.7rem + var(--timbul) + env(safe-area-inset-bottom, 0px)); background: var(--malam); border-block-start: 2px solid var(--garis); }
+.jual-lekat a { width: 100%; }
+
+@media (min-width: 720px) {
+  .jual-lekat { display: none; }
+  .jual-angka { grid-template-columns: repeat(4, minmax(0, 1fr)); padding-inline: max(1.5rem, calc((100% - 1160px) / 2)); }
+  .jual-masalah { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .jual-fitur { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jual-balik > div { order: 1; }
+  .jual-langkah { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .jual-langkah li { padding: 3.75rem 0 0; }
+  .jual-langkah li:not(:last-child)::after { inset-block: 1.3rem auto; inset-inline: 2.75rem calc(-1 * var(--jarak-besar)); border-inline-start: 0; border-block-start: 2px dashed var(--bingkai); }
+}
+@media (min-width: 860px) {
+  .jual-pembuka { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; }
+  .jual-coba { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
+  .jual-coba .jawaban { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jual-kelas .pita, .jual-tawaran .pita { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .jual-tanya { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 2rem; }
+}
+/* Bulan dan planet merah menabrak tulisan pada halaman yang lebih lebar ini. */
+body:has(.jual)::after { background-image: url("ikon/planet-cincin.svg"), url("ikon/cakrawala.svg"); background-size: clamp(9rem, 24vw, 24rem) auto, max(100%, 46rem) 7rem; background-position: right 3vw top 5rem, center bottom; }
+@media (prefers-reduced-motion: no-preference) { html:has(.jual) { scroll-behavior: smooth; } }

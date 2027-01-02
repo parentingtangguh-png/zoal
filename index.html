@@ -13,6 +13,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="ikon/ikon-180.png">
   <link rel="preload" href="huruf/nunito.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="gaya.css">
+  <link rel="stylesheet" href="jual.css">
   <script type="module" src="js/utama.js"></script>
 </head>
 <body>
@@ -33,46 +34,144 @@
   <footer>Kemajuan latihan disimpan di perangkat ini saja.</footer>
 
   <template id="tpl-gerbang-masuk">
-    <section class="gerbang">
-      <h1>Latihan soal SD kelas I sampai VI</h1>
-      <p>6.478 soal dari enam mata pelajaran, dengan kunci dan pembahasan. Anak berlatih di ponsel atau komputer, didampingi orang tua.</p>
-      <p class="harga" data-isi="harga" hidden></p>
-      <div class="baris-aksi">
-        <a class="tombol-utama" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a>
-        <button type="button" class="tombol-sekunder" data-aksi="ke-masuk">Masuk atau pakai kode</button>
-      </div>
-      <img class="contoh-soal" src="ikon/contoh-soal.jpg" width="376" height="760" alt="Contoh soal Pendidikan Pancasila kelas I bergambar, dengan pilihan jawaban.">
-      <h2>Yang Anda dapat</h2>
-      <ul>
-        <li>Matematika, Bahasa Indonesia, Pendidikan Agama Islam, dan Pendidikan Pancasila untuk kelas I sampai VI.</li>
-        <li>IPAS dan Bahasa Inggris untuk kelas III sampai VI.</li>
-        <li>Soal bergambar, alat interaktif, dan suara untuk latihan menyimak Bahasa Inggris.</li>
-        <li>Laporan kemampuan anak untuk orang tua.</li>
-        <li>Akses 365 hari ke semua mata pelajaran dengan satu akun orang tua.</li>
-      </ul>
-      <h2>Cara membeli</h2>
-      <ol>
-        <li>Ketuk Beli lewat WhatsApp, lalu kirim pesannya.</li>
-        <li>Anda menerima kode aktivasi setelah pembayaran.</li>
-        <li>Masuk di halaman ini dengan Google atau email.</li>
-        <li>Masukkan kode, dan semua soal terbuka.</li>
-      </ol>
-      <h2 tabindex="-1" data-bagian="masuk">Masuk</h2>
-      <p>Akun ini milik orang tua. Belum punya akun? Ketuk Masuk dengan Google, atau isi email lalu ketuk Buat akun baru.</p>
-      <button type="button" data-aksi="google">Masuk dengan Google</button>
-      <p class="atau">atau dengan email</p>
-      <form data-aksi="email">
-        <label class="isian">Email <input type="email" name="email" autocomplete="email" required></label>
-        <label class="isian">Kata sandi, paling sedikit 8 huruf atau angka <input type="password" name="sandi" autocomplete="current-password" minlength="8" required></label>
-        <div class="baris-aksi">
-          <button type="submit" value="masuk">Masuk</button>
-          <button type="submit" value="daftar" class="tombol-sekunder">Buat akun baru</button>
+    <div class="jual">
+      <section class="pita jual-pembuka">
+        <div>
+          <h1>Temukan yang belum dikuasai anak, lalu latih sampai bisa</h1>
+          <p class="jual-utama">6.478 soal SD kelas I sampai VI dengan pembahasan, panduan mendampingi, dan laporan kemampuan. Enam mata pelajaran dalam satu akses selama 1 tahun.</p>
+          <div class="baris-aksi">
+            <a class="tombol-utama tombol-beli" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a>
+            <button type="button" class="tombol-sekunder" data-aksi="ke-coba">Coba soalnya dulu</button>
+          </div>
+          <p class="jual-kecil">Sudah punya kode? <button type="button" class="jual-tautan" data-aksi="ke-masuk">Masuk dan aktifkan</button></p>
         </div>
-      </form>
-      <button type="button" class="tombol-sekunder" data-aksi="lupa">Lupa kata sandi</button>
-      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
-      <p>Belum punya kode? <a href="beli.html">Lihat isi dan cara membeli</a></p>
-    </section>
+        <div class="jual-layar">
+          <img class="jual-laptop" src="jual/laptop.jpg" width="1400" height="964" alt="Halaman Kemajuan di laptop: batang kemajuan dan lencana untuk Bilangan, Pengukuran, Geometri, serta Analisis Data dan Peluang.">
+          <img class="jual-hp" src="jual/hp.jpg" width="640" height="1312" alt="Soal di ponsel: anak mengurutkan gambar ayam, telur, dan anak ayam.">
+        </div>
+      </section>
+
+      <ul class="jual-angka">
+        <li><strong>6.478</strong> soal dengan pembahasan</li>
+        <li><strong>1.272</strong> di antaranya interaktif</li>
+        <li><strong>6</strong> mata pelajaran</li>
+        <li><strong>365</strong> hari akses</li>
+      </ul>
+
+      <section class="pita">
+        <h2>Mendampingi anak belajar tidak harus menebak-nebak</h2>
+        <dl class="jual-masalah">
+          <div><dt>“Nilainya turun, tetapi saya tidak tahu di bagian mana.”</dt><dd>Laporan memisahkan kemampuan yang sudah dikuasai dari yang perlu dibantu, sampai ke nomor soal yang salah.</dd></div>
+          <div><dt>“Saya bingung cara menjelaskannya.”</dt><dd>Setiap soal punya pembahasan untuk anak dan panduan untuk Anda.</dd></div>
+          <div><dt>“Baru dua soal, anak sudah bosan.”</dt><dd>Anak menggeser kartu, mencocokkan gambar, mendengarkan cerita, dan mengumpulkan lencana.</dd></div>
+        </dl>
+      </section>
+
+      <section class="pita jual-coba" tabindex="-1" data-bagian="coba">
+        <div>
+          <h2>Coba dulu soalnya, tanpa mendaftar</h2>
+          <p>Ajak anak menjawab sekarang. Soal ini diambil langsung dari bank soal, lengkap dengan pembahasannya.</p>
+          <fieldset><legend>Pilih contoh</legend><div class="pilihan-kelas" data-wadah="contoh-pilihan"></div></fieldset>
+        </div>
+        <div class="soal" aria-live="polite" data-wadah="contoh"></div>
+      </section>
+
+      <section class="pita jual-fitur">
+        <div>
+          <h2>Laporan yang langsung menunjuk masalahnya</h2>
+          <p>Bukan sekadar nilai 70. Anda melihat “mengurutkan pecahan” perlu dibantu, sedangkan “bilangan cacah” sudah dikuasai. Satu ketukan membuka soal latihan berikutnya.</p>
+          <p class="jual-kecil">Gambar memakai data contoh.</p>
+        </div>
+        <img src="jual/laporan.jpg" width="1100" height="1462" loading="lazy" alt="Laporan Bilangan: dua kemampuan tentang pecahan berstatus Sedang belajar dan Perlu dibantu, dengan nomor soal yang salah.">
+      </section>
+      <section class="pita jual-fitur jual-balik">
+        <div>
+          <h2>Anak mengerjakan dengan tangan, bukan hanya memilih A, B, C</h2>
+          <p>Mengurutkan daur hidup ayam, memasangkan simbol dengan bunyi sila, mengelompokkan hewan. Kalau jawabannya belum tepat, anak diajak mencoba lagi sebelum kuncinya dibuka.</p>
+        </div>
+        <img class="jual-hp" src="jual/hp2.jpg" width="640" height="1312" loading="lazy" alt="Soal di ponsel: memasangkan gambar pohon beringin, bintang, dan rantai dengan bunyi sila.">
+      </section>
+      <section class="pita jual-fitur">
+        <div>
+          <h2>Anda selalu tahu harus berkata apa</h2>
+          <p>Panduan di setiap soal menjelaskan apa yang boleh dibacakan, apa yang jangan diberitahukan dahulu, dan apa yang dibicarakan sesudahnya.</p>
+        </div>
+        <figure>
+          <img src="jual/kue.jpg" width="900" height="600" loading="lazy" alt="Kakak dan adik duduk berhadapan dengan empat kue di antara mereka.">
+          <figcaption><strong>Panduan untuk soal ini</strong> “Ajak anak mengamati gambarnya lebih dahulu. … Sesudah selesai, tanyakan perilaku serupa yang pernah dilihat anak di rumah.”</figcaption>
+        </figure>
+      </section>
+
+      <section class="jual-kelas"><div class="pita">
+        <div>
+          <h2>Berapa soal untuk anak Anda?</h2>
+          <fieldset><legend>Anak saya kelas</legend><div class="pilihan-kelas" data-wadah="kelas-pilihan"></div></fieldset>
+          <p class="jual-jumlah" role="status"><strong data-isi="kelas-jumlah"></strong> <span data-isi="kelas-hari"></span></p>
+          <a class="tombol-utama tombol-beli" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a>
+        </div>
+        <ul data-wadah="kelas-mapel"></ul>
+      </div></section>
+
+      <section class="pita">
+        <h2>Mulai dalam empat langkah</h2>
+        <ol class="jual-langkah">
+          <li><h3>Kirim pesan</h3><p>Ketuk tombol WhatsApp. Pesannya sudah tertulis.</p></li>
+          <li><h3>Bayar</h3><p>Kami membalas dengan cara membayar.</p></li>
+          <li><h3>Terima kode</h3><p>Setelah pembayaran diperiksa, kode aktivasi dikirim ke WhatsApp Anda.</p></li>
+          <li><h3>Mulai berlatih</h3><p>Masuk, masukkan kode, dan semua soal terbuka.</p></li>
+        </ol>
+      </section>
+
+      <section class="jual-tawaran"><div class="pita">
+        <div>
+          <h2>Satu akses, semua kelas, semua mata pelajaran</h2>
+          <ul>
+            <li>6.478 soal: Matematika, Bahasa Indonesia, Pendidikan Agama Islam, Pendidikan Pancasila, IPAS, dan Bahasa Inggris</li>
+            <li>Kakak dan adik di kelas berbeda tidak perlu membeli lagi</li>
+            <li>Pembahasan dan panduan orang tua di setiap soal</li>
+            <li>Laporan kemampuan dan lencana kemajuan</li>
+            <li>Dibuka di ponsel maupun laptop, tanpa memasang aplikasi</li>
+          </ul>
+        </div>
+        <div class="jual-karcis">
+          <p>Akses 1 tahun</p>
+          <p class="harga" data-isi="harga" hidden></p>
+          <p class="jual-tanpa-harga">Tanyakan harganya lewat WhatsApp</p>
+          <a class="tombol-utama tombol-beli" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a>
+          <p class="jual-kecil">Sekali bayar. Tidak ada tagihan otomatis. 365 hari dihitung sejak kode diaktifkan, bukan sejak dibayar.</p>
+        </div>
+      </div></section>
+
+      <section class="pita jual-tanya">
+        <h2>Masih ragu? Ini yang sering perlu dipastikan</h2>
+        <div>
+          <details class="lipat tenang"><summary>Anak saya kelas I atau II. Apakah semua mata pelajaran ada?</summary><p>Ada empat: Matematika, Bahasa Indonesia, Pendidikan Agama Islam, dan Pendidikan Pancasila. IPAS dan Bahasa Inggris dimulai dari kelas III.</p></details>
+          <details class="lipat tenang"><summary>Apakah ada pelajaran agama selain Islam?</summary><p>Belum ada. Lima mata pelajaran lainnya dapat dipakai semua anak.</p></details>
+          <details class="lipat tenang"><summary>Apakah bisa dipakai di ponsel dan laptop?</summary><p>Bisa, dengan akun yang sama. Catatan kemajuan anak tersimpan di perangkat yang dipakai dan tidak berpindah ke perangkat lain. Jika dua anak memakai perangkat yang sama, catatannya tercampur.</p></details>
+          <details class="lipat tenang"><summary>Apakah perlu internet?</summary><p>Ya, untuk masuk dan membuka soal baru.</p></details>
+          <details class="lipat tenang"><summary>Apa yang terjadi setelah 1 tahun?</summary><p>Aksesnya berhenti sendiri. Kalau ingin lanjut, beli kode baru. Jika diperpanjang sebelum habis, sisa harinya ditambahkan. Catatan kemajuan anak tidak dihapus.</p></details>
+          <details class="lipat tenang"><summary>Bagaimana kalau ada soal yang keliru?</summary><p>Setiap soal punya tombol untuk melaporkannya. Laporan hanya memuat nomor soal, tanpa nama dan jawaban anak.</p></details>
+        </div>
+      </section>
+
+      <section class="pita gerbang jual-masuk">
+        <h2 tabindex="-1" data-bagian="masuk">Masuk atau aktifkan kode</h2>
+        <p>Akun ini milik orang tua. Belum punya akun? Ketuk Masuk dengan Google, atau isi email lalu ketuk Buat akun baru.</p>
+        <button type="button" data-aksi="google">Masuk dengan Google</button>
+        <p class="atau">atau dengan email</p>
+        <form data-aksi="email">
+          <label class="isian">Email <input type="email" name="email" autocomplete="email" required></label>
+          <label class="isian">Kata sandi, paling sedikit 8 huruf atau angka <input type="password" name="sandi" autocomplete="current-password" minlength="8" required></label>
+          <div class="baris-aksi">
+            <button type="submit" value="masuk">Masuk</button>
+            <button type="submit" value="daftar" class="tombol-sekunder">Buat akun baru</button>
+          </div>
+        </form>
+        <button type="button" class="tombol-sekunder" data-aksi="lupa">Lupa kata sandi</button>
+        <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+      </section>
+      <p class="jual-lekat" data-bagian="lekat" hidden><a class="tombol-utama" target="_blank" rel="noopener" data-isi="wa" hidden>Beli lewat WhatsApp</a></p>
+    </div>
   </template>
 
   <template id="tpl-gerbang-verifikasi">

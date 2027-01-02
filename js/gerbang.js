@@ -1,5 +1,6 @@
 import { salin, cari } from "./bantu.js";
 import { akses } from "./akses.js";
+import { pasangJual } from "./jual.js";
 
 const HARI = 86400000;
 const PESAN = {
@@ -54,15 +55,16 @@ function buatKode() {
 async function pasangPenjualan(unsur, pesan) {
   const { wa, harga } = await akses.bacaPenjualan();
   if (wa) {
-    const tautan = cari(unsur, "isi", "wa");
-    tautan.href = `https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`;
-    tautan.hidden = false;
+    for (const tautan of unsur.querySelectorAll('[data-isi="wa"]')) {
+      tautan.href = `https://wa.me/${wa}?text=${encodeURIComponent(pesan)}`;
+      tautan.hidden = false;
+    }
   }
   return harga;
 }
 
 function halamanMasuk() {
-  const unsur = salin("tpl-gerbang-masuk"), form = cari(unsur, "aksi", "email");
+  const unsur = salin("tpl-gerbang-masuk"), form = cari(unsur, "aksi", "email"), selesai = pasangJual(unsur);
   pasangPenjualan(unsur, "Halo, saya ingin membeli akses Latihan SD selama satu tahun.").then(harga => {
     const tempat = cari(unsur, "isi", "harga");
     tempat.textContent = harga ?? "";
@@ -86,7 +88,7 @@ function halamanMasuk() {
     const email = form.elements.email.value.trim(), sandi = form.elements.sandi.value;
     kerjakan(unsur, () => peristiwa.submitter?.value === "daftar" ? akses.daftarEmail(email, sandi) : akses.masukEmail(email, sandi));
   });
-  return { unsur, judul: "Latihan soal SD kelas I sampai VI" };
+  return { unsur, judul: "Latihan soal SD kelas I sampai VI", selesai };
 }
 
 function halamanVerifikasi({ email }) {
