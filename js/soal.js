@@ -12,6 +12,22 @@ import { ingatMapel } from "./mapel.js";
 import { pengaturanMapel } from "./pengaturan-mapel.js";
 import { buatKetikan } from "./ketikan.js";
 
+// Formulir laporan soal keliru (Google Form). Kosong berarti tombol lapor belum aktif.
+// Isi dengan tautan pra-isi dari Google Form, dengan jawaban ISI_ID, ISI_VERSI, ISI_DATA,
+// ISI_MAPEL, dan ISI_KELAS pada isian yang sesuai. Sesudah diubah, perbarui sidik js/soal.js di sw.js.
+const FORMULIR_LAPOR = "https://docs.google.com/forms/d/e/1FAIpQLSfInz4yXXYTZwtJRWc_WrIjfoROkU1JXT9TKDWk037KXJzofg/viewform?usp=pp_url&entry.1565487831=ISI_ID";
+
+// Hanya tautan Google Form yang dipakai. Jawaban penanda diganti data soal; nama dan jawaban anak tidak ikut.
+function alamatLapor(isi) {
+  let url;
+  try { url = new URL(FORMULIR_LAPOR); } catch { return null; }
+  if (url.protocol !== "https:" || url.hostname !== "docs.google.com" || !url.pathname.startsWith("/forms/")) return null;
+  for (const [kunci, nilai] of [...url.searchParams]) {
+    if (Object.hasOwn(isi, nilai)) url.searchParams.set(kunci, isi[nilai]);
+  }
+  return url.href;
+}
+
 function isiPendampingan(wadah, kode, templat) {
   const panduan = salin(templat);
   const penjelasan = new Map([...panduan.querySelectorAll("dt")].map(dt =>
@@ -103,6 +119,13 @@ export async function siapkan({ parameter, sinyal, pemuat, simpanan, percobaan }
     tampilkanPenjelasan(!tampilan.penjelasanSesudahMenjawab);
   } else cari(unsur, "wadah", "penjelasan-materi").remove();
   isiPendampingan(cari(unsur, "wadah", "pendampingan"), soal.pendampingan, tampilan.templatPendampingan);
+  // ID soal selalu tampil, supaya orang tua tetap dapat melapor lewat potret layar saat luring atau sebelum formulir tersedia.
+  cari(unsur, "isi", "id-lapor").textContent = soal.id;
+  const lapor = alamatLapor({ ISI_ID: soal.id, ISI_VERSI: String(soal.versi), ISI_DATA: indeks.versi_data, ISI_MAPEL: mapel, ISI_KELAS: soal.kelas });
+  if (lapor) {
+    cari(unsur, "aksi", "lapor").setAttribute("href", lapor);
+    cari(unsur, "isi", "lapor-nonaktif").remove();
+  } else cari(unsur, "isi", "lapor-aktif").remove();
   const kelas = simpanan.kelas();
   cari(unsur, "aksi", "kembali").setAttribute("href", `#/materi/${fase}/${elemen.kode}${kelas ? `?kelas=${encodeURIComponent(soal.kelas)}` : ""}`);
   // Sesudah kelas dipilih, tautan ini tidak boleh membawa anak ke soal kelas lain.
