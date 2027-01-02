@@ -57,6 +57,9 @@ function buatPermintaan() {
   async function segarkan() {
     const hasil = await akses.bacaPermintaan();
     ({ tahap, kode } = hasil);
+    // Permintaan yang sedang berjalan langsung terlihat.
+    const lipat = unsur.closest("details");
+    if (lipat && tahap !== "baru") lipat.open = true;
     for (const nama of ["baru", "menunggu", "disetujui"]) bagian(nama).hidden = nama !== tahap;
     cari(unsur, "isi", "petunjuk").textContent = hasil.petunjuk;
     bagian("petunjuk").hidden = !hasil.petunjuk || tahap === "disetujui";
@@ -126,18 +129,18 @@ function halamanAktivasi({ email, sebab, berakhir }) {
   if (sebab === "dibatalkan") {
     judul.textContent = "Akses dihentikan";
     keterangan.textContent = "Akses akun ini dihentikan pengelola. Hubungi penjual kode Anda.";
-    wadah.remove();
-    cari(unsur, "bagian", "punya-kode").remove();
+    cari(unsur, "wadah", "kode").remove();
+    cari(unsur, "bagian", "belum-punya").remove();
   } else {
     if (sebab === "habis") judul.textContent = "Masa akses sudah habis";
     keterangan.textContent = sebab === "habis"
-      ? `Akses berakhir pada ${tanggal(berakhir)}. Minta akses lagi untuk melanjutkan. Catatan kemajuan anak tetap tersimpan. Jika tanggal itu belum lewat, periksa tanggal di perangkat ini.`
-      : "Setelah pembayaran disetujui, kode Anda muncul di halaman ini. Akses berlaku 365 hari sejak kode dipakai.";
+      ? `Akses berakhir pada ${tanggal(berakhir)}. Masukkan kode baru untuk melanjutkan. Catatan kemajuan anak tetap tersimpan. Jika tanggal itu belum lewat, periksa tanggal di perangkat ini.`
+      : "Kode diberikan penjual setelah pembayaran. Akses berlaku 365 hari sejak kode diaktifkan.";
     wadah.replaceWith(buatPermintaan());
     cari(unsur, "wadah", "kode").replaceWith(buatKode());
   }
   pasang(unsur, { periksa: akses.periksa, keluar: akses.keluar });
-  return { unsur, judul: "Minta akses" };
+  return { unsur, judul: "Aktivasi" };
 }
 
 function halamanLuring() {

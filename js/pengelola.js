@@ -77,6 +77,9 @@ saatKirim("buat-kode", async ({ banyak, catatan }) => {
   await kumpulan.commit();
   u("kode").textContent = kode.join("\n");
   u("ingat").hidden = false;
+  // Satu kode untuk satu pembeli dapat langsung dikirim. Penerimanya dipilih di WhatsApp.
+  u("kirim").hidden = kode.length > 1;
+  u("kirim").href = `https://wa.me/?text=${encodeURIComponent(`Kode aktivasi Latihan SD Anda: ${kode[0]}\n\nBuka ${new URL("./", location.href).href}, masuk dengan Google atau email, lalu masukkan kode ini. Akses berlaku 365 hari sejak kode diaktifkan.`)}`;
   return `${kode.length} kode siap dipakai.`;
 });
 

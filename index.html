@@ -84,11 +84,11 @@
 
   <template id="tpl-gerbang-aktivasi">
     <section class="gerbang">
-      <h1 data-isi="judul">Minta akses</h1>
+      <h1 data-isi="judul">Masukkan kode aktivasi</h1>
       <p data-isi="keterangan"></p>
       <p>Anda masuk sebagai <strong data-isi="email"></strong>.</p>
-      <div data-wadah="permintaan"></div>
-      <details class="lipat" data-bagian="punya-kode"><summary>Saya sudah punya kode</summary><div data-wadah="kode"></div></details>
+      <div data-wadah="kode"></div>
+      <details class="lipat" data-bagian="belum-punya"><summary>Saya belum punya kode</summary><div data-wadah="permintaan"></div></details>
       <div class="baris-aksi">
         <button type="button" class="tombol-sekunder" data-aksi="periksa">Periksa lagi</button>
         <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
@@ -146,8 +146,8 @@
       <h2>Akun dan masa akses</h2>
       <p>Anda masuk sebagai <strong data-isi="email"></strong>. Akses berlaku sampai <strong data-isi="berakhir"></strong>.</p>
       <p class="tuntas" data-status="besok" data-isi="pengingat" hidden></p>
-      <details class="lipat" data-bagian="perpanjang"><summary>Perpanjang akses</summary><div data-wadah="permintaan"></div></details>
-      <details class="lipat"><summary>Saya sudah punya kode</summary><div data-wadah="kode"></div></details>
+      <details class="lipat" data-bagian="kode-baru"><summary>Perpanjang dengan kode baru</summary><div data-wadah="kode"></div></details>
+      <details class="lipat" data-bagian="perpanjang"><summary>Saya belum punya kode baru</summary><div data-wadah="permintaan"></div></details>
       <a class="tombol-sekunder" href="pengelola.html" data-isi="pengelola" hidden>Buka halaman pengelola</a>
       <button type="button" class="tombol-sekunder" data-aksi="keluar">Keluar dari akun</button>
     </section>

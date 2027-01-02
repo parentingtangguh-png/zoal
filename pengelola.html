@@ -22,6 +22,17 @@
     </section>
     <div id="alat" hidden>
       <section>
+        <h2>Buat kode aktivasi</h2>
+        <form id="buat-kode">
+          <label class="isian">Banyak kode <input type="number" name="banyak" min="1" max="200" value="1" required></label>
+          <label class="isian">Nama pembeli <input type="text" name="catatan" maxlength="200"></label>
+          <button type="submit">Buat kode</button>
+        </form>
+        <p id="ingat" hidden>Salin sekarang. Kode tidak dapat ditampilkan lagi sesudah halaman ini ditutup.</p>
+        <pre id="kode"></pre>
+        <a id="kirim" class="tombol-sekunder" target="_blank" rel="noopener" hidden>Kirim lewat WhatsApp</a>
+      </section>
+      <section>
         <h2>Permintaan akses</h2>
         <p id="kosong" hidden>Tidak ada permintaan yang menunggu.</p>
         <ul id="permintaan" class="daftar-permintaan"></ul>
@@ -34,16 +45,6 @@
           <label class="isian">Nomor WhatsApp Anda, boleh dikosongkan <input type="tel" name="wa" maxlength="20"></label>
           <button type="submit">Simpan</button>
         </form>
-      </section>
-      <section>
-        <h2>Buat kode aktivasi</h2>
-        <form id="buat-kode">
-          <label class="isian">Banyak kode <input type="number" name="banyak" min="1" max="200" value="1" required></label>
-          <label class="isian">Catatan, misalnya nomor pesanan <input type="text" name="catatan" maxlength="200"></label>
-          <button type="submit">Buat kode</button>
-        </form>
-        <p id="ingat" hidden>Salin sekarang. Kode tidak dapat ditampilkan lagi sesudah halaman ini ditutup.</p>
-        <pre id="kode"></pre>
       </section>
       <section>
         <h2>Cari pelanggan</h2>
