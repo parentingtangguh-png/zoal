@@ -93,7 +93,7 @@ async function muatDaftar() {
   tampilkanDaftar();
 }
 function keadaan(p) {
-  if (!p.uid) return ["tunggu", `Kode belum dipakai, dibuat ${tanggal(p.waktu)}`];
+  if (!p.uid) return ["tunggu", `Kode belum dipakai, dibuat ${tanggal(p.waktu)}${p.kode ? "" : ". Kode lama, tidak bisa dikirim ulang. Buat kode baru jika pembeli masih perlu"}`];
   if (!p.akses) return ["tunggu", "Sudah punya akun, belum memakai kode"];
   const akhir = p.akses.mulai.toMillis() + p.akses.hari * HARI;
   if (p.akses.dibatalkan) return ["henti", "Aksesnya dihentikan"];
