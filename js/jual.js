@@ -49,6 +49,22 @@ function pilihan(nama, daftar, awal, saatPilih) {
   });
 }
 
+// Harga berupa teks dari halaman pengelola, misalnya "Rp129.000 untuk satu tahun". Angka per hari dibulatkan ke atas ke ratusan rupiah.
+export function pasangHarga(unsur, harga) {
+  const isi = { harga: harga ?? "", "harga-atas": "", "harga-harian": "" }, cocok = /^(?:Rp\s*)?(\d{1,3}(?:\.\d{3})+|\d{4,})(?![\d.])/i.exec(isi.harga.trim());
+  if (cocok) {
+    const rupiah = Number(cocok[1].replaceAll(".", "")), batas = (Math.floor(rupiah / 365 / 100) + 1) * 100;
+    isi.harga = `Rp${angka(rupiah)}`;
+    isi["harga-harian"] = `Kurang dari Rp${angka(batas)} sehari, untuk semua anak di rumah.`;
+  }
+  if (isi.harga) isi["harga-atas"] = cocok ? `${isi.harga} untuk 1 tahun, sekali bayar` : isi.harga;
+  for (const [nama, teks] of Object.entries(isi)) {
+    const tempat = cari(unsur, "isi", nama);
+    tempat.textContent = teks;
+    tempat.hidden = !teks;
+  }
+}
+
 // Menghidupkan halaman penjualan. Harga dan alamat WhatsApp dipasang oleh gerbang.js.
 export function pasangJual(unsur) {
   const wa = [...unsur.querySelectorAll('[data-isi="wa"]')], contoh = cari(unsur, "wadah", "contoh");

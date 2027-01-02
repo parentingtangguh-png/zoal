@@ -77,6 +77,9 @@
 .jual-karcis :is(.harga, .jual-tanpa-harga) { margin-block: .25rem var(--jarak-besar); color: #17153F; font: var(--judul) clamp(1.5rem, 1.1rem + 2vw, 2.1rem)/1.15 var(--huruf-judul); text-wrap: balance; }
 .jual-karcis .harga { font-size: clamp(2.2rem, 1.6rem + 3vw, 3.2rem); }
 .jual-karcis .harga:not([hidden]) + .jual-tanpa-harga { display: none; }
+.jual-karcis .harga { margin-block-end: .35rem; }
+.jual-karcis .jual-harian { margin-block-end: var(--jarak-besar); font-weight: var(--tebal); }
+.jual .jual-harga-atas { margin-block-end: var(--jarak-kecil); color: var(--kuning); font: var(--judul) var(--teks-bagian)/1.25 var(--huruf-judul); }
 .jual-karcis .tombol-utama { width: 100%; }
 .jual-karcis .jual-kecil { margin-block: 1.25rem 0; }
 

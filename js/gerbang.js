@@ -1,6 +1,6 @@
 import { salin, cari } from "./bantu.js";
 import { akses } from "./akses.js";
-import { pasangJual } from "./jual.js";
+import { pasangHarga, pasangJual } from "./jual.js";
 
 const HARI = 86400000;
 const PESAN = {
@@ -65,11 +65,7 @@ async function pasangPenjualan(unsur, pesan) {
 
 function halamanMasuk() {
   const unsur = salin("tpl-gerbang-masuk"), form = cari(unsur, "aksi", "email"), selesai = pasangJual(unsur);
-  pasangPenjualan(unsur, "Halo, saya ingin membeli akses Latihan SD selama satu tahun.").then(harga => {
-    const tempat = cari(unsur, "isi", "harga");
-    tempat.textContent = harga ?? "";
-    tempat.hidden = !harga;
-  });
+  pasangPenjualan(unsur, "Halo, saya ingin membeli akses Latihan SD selama satu tahun.").then(harga => pasangHarga(unsur, harga));
   pasang(unsur, {
     "ke-masuk"() {
       const judul = cari(unsur, "bagian", "masuk");
