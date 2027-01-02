@@ -1,13 +1,19 @@
 // Merakit situs berlangganan tanpa bank soal. Pemakaian: node langganan/rakit.mjs FOLDER_KELUARAN [--simulator]
 // Cloudflare Pages: perintah build "node langganan/rakit.mjs keluar", folder keluaran "keluar".
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const akar = join(dirname(fileURLToPath(import.meta.url)), ".."), keluar = process.argv[2];
 if (!keluar) throw new Error("Folder keluaran belum disebut.");
 if (existsSync(keluar) && readdirSync(keluar).length) throw new Error("Folder keluaran harus kosong.");
+// Alamat uji yang lama (proyek Cloudflare zoal-uji) hanya mengalihkan ke zoalzede.pages.dev. Cloudflare mengisi CF_PAGES_URL sendiri.
+if (process.env.CF_PAGES_URL?.endsWith("zoal-uji.pages.dev")) {
+  cpSync(join(akar, "langganan/alihkan"), keluar, { recursive: true });
+  console.log("Pengalihan ke zoalzede.pages.dev.");
+  process.exit();
+}
 // Hanya untuk pengujian di komputer sendiri; hasilnya tidak dapat dipakai umum.
 const simulator = process.argv[3] === "--simulator";
 let { KONFIGURASI, SIMULATOR } = await import(join(akar, "js/pengaturan-firebase.js"));
