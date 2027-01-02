@@ -983,6 +983,5 @@ dialog[open] { animation: menyala .25s ease-out; }
 .akun .lipat { margin-block-end: var(--jarak); }
 .akun .kode-aktivasi { padding: var(--jarak); margin: 0; }
 .harga { font-size: var(--teks-bagian); font-weight: var(--tebal); color: var(--kuning); }
-.contoh-soal { display: block; width: 100%; max-width: 22rem; height: auto; margin: var(--jarak) auto var(--jarak-besar); border-radius: var(--sudut); }
 .gerbang ol { margin-block-end: var(--jarak-besar); }
 #alat > section { margin-block-end: var(--jarak-besar); }

@@ -15,7 +15,7 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   const buka = async () => { const c = await b.newContext({ viewport: { width: 360, height: 760 } }), p = await c.newPage(); p.setDefaultTimeout(12000); p.on("pageerror", e => galat.push(String(e))); p.on("console", m => m.type() === "error" && galat.push(m.text())); return [c, p]; };
   const [cp, p] = await buka(), [cr, r] = await buka();
 
-  await p.goto(S.U); await judul(p, "Latihan soal SD kelas I sampai VI"); await potret(p, "1-masuk"); uji("tombol WhatsApp tersembunyi tanpa nomor", await p.isHidden("[data-isi=wa]"));
+  await p.goto(S.U); await judul(p, "Temukan yang belum dikuasai anak, lalu latih sampai bisa"); await potret(p, "1-masuk"); uji("tombol WhatsApp tersembunyi tanpa nomor", await p.isHidden("[data-isi=wa]"));
   uji("bank soal tidak ada di situs", (await fetch(S.U + "data/indeks.json")).status, 404);
   await p.fill("[name=email]", "ibu@contoh.id"); await p.fill("[name=sandi]", "rahasia123"); await p.click("button[value=daftar]");
   await judul(p, "Periksa email Anda");
@@ -28,7 +28,7 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
 
   // Jendela Google tidak dapat diuji di simulator tanpa apis.google.com, jadi pengelola uji masuk dengan email.
   const { localId } = await api(`${A}/identitytoolkit.googleapis.com/v1/projects/demo-zoal/accounts`, { method: "POST", body: JSON.stringify({ email: "romo@contoh.id", password: "rahasia123", emailVerified: true }) });
-  await r.goto(S.U); await judul(r, "Latihan soal SD kelas I sampai VI"); await r.fill("[name=email]", "romo@contoh.id"); await r.fill("[name=sandi]", "salah1234"); await r.click("button[value=masuk]");
+  await r.goto(S.U); await judul(r, "Temukan yang belum dikuasai anak, lalu latih sampai bisa"); await r.fill("[name=email]", "romo@contoh.id"); await r.fill("[name=sandi]", "salah1234"); await r.click("button[value=masuk]");
   await r.waitForFunction(() => /tidak cocok/.test(document.querySelector("[data-isi=pesan]").textContent));
   await r.fill("[name=sandi]", "rahasia123"); await r.click("button[value=masuk]"); await judul(r, "Syarat dan privasi");
   await r.goto(S.U + "pengelola.html");
@@ -44,11 +44,14 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   uji("tombol kirim hanya untuk satu kode", await r.isHidden("#kirim"));
   const kode = (await r.textContent("#kode")).split("\n"); uji("tiga kode", kode.length, 3); await potret(r, "4-pengelola");
 
-  await r.fill("#jual [name=harga]", "Rp1.000 untuk satu tahun"); await r.fill("#jual [name=wa]", "0812-3456-789"); await r.click("#jual button"); await r.waitForFunction(() => /diperbarui/.test(document.getElementById("status").textContent));
+  await r.fill("#jual [name=harga]", "Rp129.000 untuk satu tahun"); await r.fill("#jual [name=wa]", "0812-3456-789"); await r.click("#jual button"); await r.waitForFunction(() => /diperbarui/.test(document.getElementById("status").textContent));
   await r.fill("[name=banyak]", "1"); await r.fill("[name=catatan]", "Ibu Contoh"); await r.click("#buat-kode button"); await r.waitForSelector("#kirim:not([hidden])"); await potret(r, "4b-pengelola");
   const terkirim = await r.textContent("#kode"); uji("pesan memuat kode", decodeURIComponent(await r.getAttribute("#kirim", "href")).includes(terkirim));
   const [, t] = await buka(); await t.goto(S.U); await t.waitForSelector("[data-isi=wa]:not([hidden])"); uji("nomor WhatsApp", /^https:\/\/wa\.me\/628123456789\?/.test(await t.getAttribute("[data-isi=wa]", "href")));
-  uji("harga tampil", await t.textContent("[data-isi=harga]"), "Rp1.000 untuk satu tahun"); uji("contoh soal termuat", await t.evaluate(async () => { const g = document.querySelector(".contoh-soal"); await g.decode(); return g.naturalWidth > 0; })); await potret(t, "1b-depan");
+  uji("harga tampil", await t.textContent("[data-isi=harga]"), "Rp129.000"); uji("harga per hari", await t.textContent("[data-isi=harga-harian]"), "Kurang dari Rp400 sehari, untuk semua anak di rumah."); uji("tulisan tanya harga hilang", await t.isHidden(".jual-tanpa-harga"));
+  uji("semua gambar termuat", await t.evaluate(async () => { const g = [...document.querySelectorAll("#isi img")]; g.forEach(x => { x.loading = "eager"; }); await Promise.all(g.map(x => x.decode())); return g.length > 4 && g.every(x => x.naturalWidth > 0); }));
+  await t.click("[data-wadah=contoh] .pilihan:nth-child(1)"); uji("contoh salah", await t.getAttribute("#isi .hasil", "data-status"), "salah"); await t.click("[data-wadah=contoh] .pilihan:nth-child(3)"); uji("contoh benar", await t.getAttribute("#isi .hasil", "data-status"), "benar");
+  await t.click("[data-wadah=kelas-pilihan] label:nth-child(6)"); uji("semua tombol WhatsApp membawa kelas", await t.evaluate(() => { const a = [...document.querySelectorAll("#isi [data-isi=wa]")]; return a.length > 3 && a.every(x => !x.hidden && x.href.startsWith("https://wa.me/628123456789?")) && a.filter(x => x.href.endsWith("VI")).length >= 4; })); await potret(t, "1b-depan");
   await t.click("[data-aksi=ke-masuk]"); uji("menuju bagian masuk", await t.evaluate(() => document.activeElement.dataset.bagian), "masuk"); uji("tidak melebar halaman depan", await t.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   await p.reload(); await judul(p, "Masukkan kode aktivasi"); await p.waitForSelector("[data-isi=wa]:not([hidden])"); await potret(p, "3b-aktivasi");
   await p.fill("[name=kode]", terkirim.toLowerCase().replaceAll("-", " ")); await p.click(".kode-aktivasi:has([name=kode]) button"); await judul(p, "Pilih latihan"); await potret(p, "5-beranda");
@@ -76,7 +79,7 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
 
   await r.fill("#cari [name=email]", "ibu@contoh.id"); await r.click("#cari button"); await r.waitForSelector("#ubah:not([hidden])"); await r.click("#ubah"); await r.waitForFunction(() => /dihentikan/.test(document.getElementById("pelanggan").textContent));
   await p.reload(); await judul(p, "Akses dihentikan");
-  await p.click("[data-aksi=keluar]"); await judul(p, "Latihan soal SD kelas I sampai VI");
+  await p.click("[data-aksi=keluar]"); await judul(p, "Temukan yang belum dikuasai anak, lalu latih sampai bisa");
   for (const [n, h] of [["pelanggan", p], ["pengelola", r]]) uji("tidak melebar " + n, await h.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   const wajar = /ERR_INTERNET_DISCONNECTED|status of 40[034]|Could not reach|permission|apis\.google\.com|HTTP error has no status/i;
   uji("galat konsol", galat.filter(g => !wajar.test(g)).slice(0, 5), []);
