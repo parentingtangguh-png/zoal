@@ -32,10 +32,48 @@ function saatKirim(id, pekerjaan) {
   u(id).addEventListener("submit", peristiwa => { peristiwa.preventDefault(); kerjakan(u(id), pekerjaan); });
 }
 
+const kodeDoc = catatan => ({ hari: 365, catatan, dibuat_pada: serverTimestamp(), dipakai_oleh: null, dipakai_pada: null });
+
+async function muatPermintaan() {
+  const hasil = (await getDocs(query(collection(db, "permintaan"), where("kode", "==", null)))).docs
+    .map(d => ({ uid: d.id, ...d.data() })).sort((a, b) => a.pada.toMillis() - b.pada.toMillis());
+  u("kosong").hidden = hasil.length > 0;
+  u("permintaan").replaceChildren(...hasil.map(x => {
+    const butir = document.createElement("li"), isi = document.createElement("p"), aksi = document.createElement("div");
+    isi.textContent = `${x.nama}, ${x.email}, ${x.pada.toDate().toLocaleString("id-ID", { dateStyle: "medium", timeStyle: "short" })}`;
+    aksi.className = "baris-aksi";
+    const tombol = (teks, kelas, pekerjaan) => {
+      const t = document.createElement("button");
+      Object.assign(t, { type: "button", textContent: teks, className: kelas });
+      t.addEventListener("click", () => kerjakan(null, async () => { const pesan = await pekerjaan(); await muatPermintaan(); return pesan; }));
+      aksi.append(t);
+    };
+    tombol("Setujui", "", async () => {
+      const kode = kodeBaru(), kumpulan = writeBatch(db);
+      kumpulan.set(doc(db, "kode", await sidikKode(kode)), kodeDoc(x.email));
+      kumpulan.update(doc(db, "permintaan", x.uid), { kode });
+      await kumpulan.commit();
+      return `${x.email} disetujui.`;
+    });
+    tombol("Tolak", "tombol-sekunder", async () => { await deleteDoc(doc(db, "permintaan", x.uid)); return `Permintaan ${x.email} ditolak.`; });
+    butir.append(isi, aksi);
+    return butir;
+  }));
+}
+u("segarkan").addEventListener("click", () => kerjakan(null, muatPermintaan));
+const tempatBayar = doc(db, "pengaturan", "pembayaran");
+saatKirim("bayar", async ({ petunjuk, wa }) => {
+  // wa.me memerlukan kode negara tanpa nol di depan.
+  const nomor = wa.value.replace(/\D/g, "").replace(/^0/, "62");
+  await setDoc(tempatBayar, { petunjuk: petunjuk.value.trim(), wa: nomor });
+  wa.value = nomor;
+  return "Cara membayar tersimpan.";
+});
+
 saatKirim("buat-kode", async ({ banyak, catatan }) => {
   const kode = Array.from({ length: Number(banyak.value) }, kodeBaru), kumpulan = writeBatch(db);
   for (const k of kode)
-    kumpulan.set(doc(db, "kode", await sidikKode(k)), { hari: 365, catatan: catatan.value.trim(), dibuat_pada: serverTimestamp(), dipakai_oleh: null, dipakai_pada: null });
+    kumpulan.set(doc(db, "kode", await sidikKode(k)), kodeDoc(catatan.value.trim()));
   await kumpulan.commit();
   u("kode").textContent = kode.join("\n");
   u("ingat").hidden = false;
@@ -127,6 +165,12 @@ async function tampil() {
   u("uid").textContent = orang?.uid ?? "";
   u("alat").hidden = !boleh;
   tulis(boleh ? `Masuk sebagai ${orang.email}.` : "");
+  if (boleh) try {
+    const bayar = (await getDoc(tempatBayar)).data(), form = u("bayar").elements;
+    form.petunjuk.value = bayar?.petunjuk ?? "";
+    form.wa.value = bayar?.wa ?? "";
+    await muatPermintaan();
+  } catch (galat) { console.error(galat); tulis("Daftar permintaan belum dapat dimuat. Ketuk Muat ulang daftar."); }
 }
 u("masuk").addEventListener("click", () => kerjakan(null, akses.masukGoogle));
 akses.pantau(tampil);

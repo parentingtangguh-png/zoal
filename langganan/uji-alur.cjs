@@ -22,8 +22,8 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   await p.click("[data-aksi=periksa]"); await p.waitForFunction(() => document.querySelector("[data-isi=pesan]").textContent.startsWith("Tautannya belum"));
   const { oobCodes } = await api(`${A}/emulator/v1/projects/demo-zoal/oobCodes`); await fetch(oobCodes.at(-1).oobLink);
   await p.click("[data-aksi=periksa]"); await judul(p, "Syarat dan privasi"); await potret(p, "2-syarat");
-  await p.click("[data-aksi=setuju]"); await judul(p, "Masukkan kode aktivasi"); await potret(p, "3-aktivasi");
-  await p.fill("[name=kode]", "SALAH-SALAH"); await p.click(".kode-aktivasi button"); await p.waitForFunction(() => /tidak berlaku/.test(document.querySelector(".kode-aktivasi [data-isi=pesan]").textContent));
+  await p.click("[data-aksi=setuju]"); await judul(p, "Minta akses"); await potret(p, "3-aktivasi");
+  await p.click("[data-bagian=punya-kode] summary"); await p.fill("[name=kode]", "SALAH-SALAH"); await p.click(".kode-aktivasi:has([name=kode]) button"); await p.waitForFunction(() => /tidak berlaku/.test(document.querySelector(".kode-aktivasi:has([name=kode]) [data-isi=pesan]").textContent));
   console.log("daftar, verifikasi, syarat: selesai");
 
   // Jendela Google tidak dapat diuji di simulator tanpa apis.google.com, jadi pengelola uji masuk dengan email.
@@ -43,7 +43,11 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
   await r.fill("[name=banyak]", "3"); await r.click("#buat-kode button"); await r.waitForSelector("#ingat:not([hidden])");
   const kode = (await r.textContent("#kode")).split("\n"); uji("tiga kode", kode.length, 3); await potret(r, "4-pengelola");
 
-  await p.fill("[name=kode]", kode[0].toLowerCase().replaceAll("-", " ")); await p.click(".kode-aktivasi button"); await judul(p, "Pilih latihan"); await potret(p, "5-beranda");
+  await r.fill("[name=petunjuk]", "Harga Rp1.000\nTransfer ke rekening contoh"); await r.fill("[name=wa]", "0812-3456-789"); await r.click("#bayar button"); await r.waitForFunction(() => /tersimpan/.test(document.getElementById("status").textContent));
+  await p.reload(); await p.fill("[name=nama]", "Ibu Contoh"); await potret(p, "3b-minta"); await p.click("[data-bagian=baru] button"); await p.waitForSelector("[data-bagian=menunggu]:not([hidden])"); await potret(p, "3c-menunggu");
+  uji("nomor WhatsApp", /^https:\/\/wa\.me\/628123456789\?/.test(await p.getAttribute("[data-isi=wa]", "href")));
+  await r.click("#segarkan"); await r.waitForSelector("#permintaan li"); await potret(r, "4b-permintaan"); await r.click("#permintaan button >> text=Setujui"); await r.waitForSelector("#kosong:not([hidden])");
+  await p.click("[data-aksi=cek]"); await p.waitForSelector("[data-bagian=disetujui]:not([hidden])"); await potret(p, "3d-disetujui"); await p.click("[data-aksi=pakai]"); await judul(p, "Pilih latihan"); await potret(p, "5-beranda");
   const soal = [...semua(bank, "").filter(x => x.s.id.startsWith("SOAL-MTK-A-BIL-01")), ...semua(bank, "ING/")].map(x => x.s);
   const pilih = [soal[0], soal.find(s => s.gambar && !Array.isArray(s.gambar)), ...["PG", "PGK", "UR", "IS"].map(t => soal.find(s => s.id.includes("-ING-") && s.bentuk === t)), soal.find(s => s.naskah), soal.find(s => s.pilihan.some(x => x.gambar))].filter(Boolean);
   for (const s of pilih) for (const ok of [false, true]) { await ke(p, s.id); if (await p.isVisible("#isi .hasil")) await p.click("[data-aksi=lagi]"); await kerjakan(p, s, ok); uji(`${s.id} ${ok}`, await p.getAttribute("#isi .hasil", "data-status"), ok ? "benar" : "salah"); }
@@ -58,13 +62,14 @@ const mundur = hari => ({ mulai: { timestampValue: new Date(Date.now() - hari * 
 
   const uid = await p.evaluate(() => JSON.parse(localStorage["zoal.akses"]).uid);
   await ubah("langganan/" + uid, mundur(345)); await p.reload(); await judul(p, "Untuk orang tua"); uji("pengingat 20 hari", /^Sisa 20 hari/.test(await p.textContent("[data-isi=pengingat]")));
-  await p.click(".akun summary"); await p.fill("[name=kode]", kode[1]); await p.click(".kode-aktivasi button");
+  await p.click("[data-bagian=perpanjang] summary"); await p.waitForSelector("[data-bagian=baru]:not([hidden])"); uji("kode terpakai tidak ditawarkan lagi", await p.isHidden("[data-bagian=disetujui]")); await potret(p, "6b-perpanjang");
+  await p.click(".akun .lipat:nth-of-type(2) summary"); await p.fill("[name=kode]", kode[1]); await p.click(".kode-aktivasi:has([name=kode]) button");
   await p.waitForFunction(() => document.querySelector("[data-isi=pengingat]")?.hidden); uji("perpanjang menyambung", (await api(`${F}/langganan/${uid}`)).fields.hari.integerValue, "730");
   await ubah("langganan/" + uid, mundur(731)); await p.reload(); await judul(p, "Masa akses sudah habis"); await potret(p, "7-habis");
   uji("simpanan soal dihapus", await p.evaluate(() => caches.has("zoal-soal")), false);
   uji("kemajuan tetap ada", await p.evaluate(() => Boolean(localStorage["zoal.kemajuan.ING"])));
-  await p.fill("[name=kode]", kode[1]); await p.click(".kode-aktivasi button"); await p.waitForFunction(() => /tidak berlaku/.test(document.querySelector(".kode-aktivasi [data-isi=pesan]").textContent));
-  await p.fill("[name=kode]", kode[2]); await p.click(".kode-aktivasi button"); await judul(p, "Untuk orang tua");
+  await p.click("[data-bagian=punya-kode] summary"); await p.fill("[name=kode]", kode[1]); await p.click(".kode-aktivasi:has([name=kode]) button"); await p.waitForFunction(() => /tidak berlaku/.test(document.querySelector(".kode-aktivasi:has([name=kode]) [data-isi=pesan]").textContent));
+  await p.fill("[name=kode]", kode[2]); await p.click(".kode-aktivasi:has([name=kode]) button"); await judul(p, "Untuk orang tua");
 
   await r.fill("#cari [name=email]", "ibu@contoh.id"); await r.click("#cari button"); await r.waitForSelector("#ubah:not([hidden])"); await r.click("#ubah"); await r.waitForFunction(() => /dihentikan/.test(document.getElementById("pelanggan").textContent));
   await p.reload(); await judul(p, "Akses dihentikan");
