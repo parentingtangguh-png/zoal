@@ -1,4 +1,5 @@
 import { salin, cari } from "./bantu.js";
+import { ambilIsi } from "./akses.js";
 
 // Audio diambil utuh lebih dahulu, supaya dapat diputar tanpa internet dan langsung berbunyi saat diketuk.
 export function buatSuara(alamat) {
@@ -10,7 +11,7 @@ export function buatSuara(alamat) {
 
   function ambil() {
     permintaan ??= (async () => {
-      const respons = await fetch(alamat);
+      const respons = await ambilIsi(alamat);
       if (!respons.ok) throw new Error("Suara tidak dapat dimuat.");
       const isi = await respons.blob();
       if (selesai) return;

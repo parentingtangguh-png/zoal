@@ -1,4 +1,5 @@
 import { salin, cari } from "./bantu.js";
+import { ambilIsi } from "./akses.js";
 
 const alamatBingkai = new URL("../bingkai.html", import.meta.url).href;
 
@@ -75,7 +76,7 @@ export function buatAlat(soal, { pemuat, sinyal, terimaJawaban }) {
       else {
         const opsi = { signal: p.pengendali.signal };
         if (percobaan > 1) opsi.cache = "reload";
-        const respons = await fetch(alamat, opsi);
+        const respons = await ambilIsi(alamat, opsi);
         if (respons.status !== 200) throw new Error("Alat tidak tersedia.");
         p.teks = await respons.text();
         if (!p.teks.includes("tinggi_alat")) throw new Error("Penanda alat tidak ada.");

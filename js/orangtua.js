@@ -1,11 +1,13 @@
 import { salin, cari } from "./bantu.js";
 import { buatLaporan, laporanTidakTersedia } from "./laporan.js";
 import { buatBagianMapel } from "./mapel.js";
+import { buatAkun } from "./gerbang.js";
 
 export async function siapkan({ sinyal, pemuat, simpanan, percobaan }) {
   const unsur = salin("tpl-orang-tua");
   const bagian = await buatBagianMapel({ sinyal, pemuat, buatIsi: pilihan => buatIsi({ ...pilihan, sinyal, simpanan, percobaan }) });
   cari(unsur, "wadah", "mapel").replaceWith(bagian.unsur);
+  cari(unsur, "wadah", "akun").replaceWith(buatAkun());
   return { unsur, judul: "Untuk orang tua", selesai: bagian.selesai };
 }
 

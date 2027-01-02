@@ -1,3 +1,4 @@
+import { ambilIsi } from "./akses.js";
 import { PENGATURAN_MAPEL, MAPEL_UTAMA, polaSoal } from "./pengaturan-mapel.js";
 
 const FASE = ["A", "B", "C"];
@@ -693,4 +694,4 @@ export function buatPemuat(opsi = {}) {
   return { ambilIndeks, ambilTp, ambilSoal, alamatAset, alamatSuara, alamatTp, muatUlang };
 }
 
-export const pemuat = buatPemuat();
+export const pemuat = buatPemuat({ ambil: ambilIsi });

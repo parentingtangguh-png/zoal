@@ -970,3 +970,15 @@ dialog[open] { animation: menyala .25s ease-out; }
   .lencana-diraih { flex-direction: column; align-items: flex-start; }
   .lencana-diraih::before { margin-block: 0 auto; }
 }
+/* Halaman masuk, aktivasi, dan bagian akun. */
+.gerbang { max-width: 34rem; }
+.gerbang > button { width: 100%; margin-block-end: calc(var(--jarak) + var(--timbul)); }
+.gerbang form, .kode-aktivasi { display: grid; gap: var(--jarak); margin-block-end: calc(var(--jarak) + var(--timbul)); }
+.gerbang .isian input, .kode-aktivasi .isian input { font-size: var(--teks-isi); font-weight: var(--biasa); min-height: var(--ketuk); }
+.gerbang ul { margin-block-end: var(--jarak); }
+.atau { color: var(--tinta-lembut); text-align: center; }
+.pesan-gerbang { margin: 0; color: var(--jingga); font-weight: var(--tebal); }
+.pesan-gerbang:empty { display: none; }
+.akun { margin-block-end: var(--jarak-besar); }
+.akun .lipat { margin-block-end: var(--jarak); }
+.akun .kode-aktivasi { padding: var(--jarak); margin: 0; }

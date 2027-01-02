@@ -1,4 +1,5 @@
 import { salin, cari } from "./bantu.js";
+import { ambilIsi } from "./akses.js";
 
 export function buatGambar(data, { pemuat, sinyal }) {
   const unsur = salin("tpl-gambar");
@@ -61,7 +62,16 @@ export function buatGambar(data, { pemuat, sinyal }) {
       saatIni.removeEventListener("load", tampil);
       saatIni.removeEventListener("error", rusak);
     };
-    gambar.src = alamat;
+    // Gambar diambil dengan tanda masuk, jadi tidak dapat langsung memakai alamatnya.
+    (async () => {
+      const respons = await ambilIsi(alamat);
+      if (!respons.ok) throw new Error("Gambar tidak tersedia.");
+      const isi = URL.createObjectURL(await respons.blob());
+      const lepasIsi = () => URL.revokeObjectURL(isi);
+      saatIni.addEventListener("load", lepasIsi, { once: true });
+      saatIni.addEventListener("error", lepasIsi, { once: true });
+      saatIni.src = isi;
+    })().catch(() => { if (saatIni === gambar) rusak(); });
   }
 
   function mulai() {

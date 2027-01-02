@@ -1,3 +1,5 @@
+import { ambilIsi } from "./akses.js";
+
 let pendaftaran;
 let terakhir = 0;
 
@@ -19,10 +21,7 @@ export function mulaiPendaftaran() {
   })();
 }
 
+// Setiap isi yang diambil otomatis tersimpan di perangkat; yang gagal dicoba lagi saat soalnya dibuka.
 export async function simpanUntukLuring(alamat) {
-  try {
-    if (!pendaftaran || !await pendaftaran) return;
-    const reg = await navigator.serviceWorker.ready;
-    reg.active?.postMessage({ jenis: "simpan", alamat });
-  } catch {}
+  await Promise.allSettled(alamat.map(satu => ambilIsi(satu)));
 }

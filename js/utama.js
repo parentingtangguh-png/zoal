@@ -9,6 +9,8 @@ import * as soal from "./soal.js";
 import * as orangtua from "./orangtua.js";
 import * as kemajuan from "./kemajuan.js";
 import { mulaiPendaftaran } from "./luring.js";
+import { akses } from "./akses.js";
+import * as gerbang from "./gerbang.js";
 
 // Satu baris rute untuk setiap modul halaman.
 const RUTE = [
@@ -145,7 +147,9 @@ async function jalankan(id, letak, pertama = false, sudahOtomatis = false) {
     return;
   }
   try {
-    halaman.hasil = await rute.halaman.siapkan({
+    const { tahap } = await akses.siap();
+    if (aktif !== halaman) return;
+    halaman.hasil = await (tahap === "aktif" ? rute.halaman : gerbang).siapkan({
       parameter, saringan, sinyal: halaman.pengendali.signal, pemuat, simpanan, percobaan
     });
     // Hasil terlambat tetap perlu dibersihkan, tetapi tidak boleh dipasang.
@@ -197,5 +201,10 @@ function perbaruiPemberitahuan() {
 
 simpanan.pantau(perbaruiPemberitahuan);
 perbaruiPemberitahuan();
+akses.pantau(() => {
+  // Isi yang sudah dimuat untuk akun atau masa akses sebelumnya tidak dipakai lagi.
+  pemuat.muatUlang();
+  if (aktif) jalankan(aktif.id, { x: 0, y: 0 });
+});
 mulaiPendaftaran();
 pindah();

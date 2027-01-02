@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src blob:; font-src 'self'; frame-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com; style-src 'self'; img-src 'self' blob:; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; media-src blob:; font-src 'self'; frame-src 'self' https://@@AUTH_DOMAIN@@; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Latihan SD</title>
   <meta name="description" content="Latihan Matematika, Bahasa Indonesia, Pendidikan Agama Islam, IPAS, Bahasa Inggris, dan Pendidikan Pancasila untuk anak sekolah dasar bersama orang tua.">
   <meta name="theme-color" content="#100E33">
@@ -31,6 +31,99 @@
   <main id="isi" tabindex="-1"><p class="memuat">Sedang memuat... Jika tulisan ini tidak hilang, muat ulang halaman. Jika masih sama, perbarui peramban atau buka dari perangkat lain.</p></main>
   <noscript>Situs ini memerlukan JavaScript. Nyalakan JavaScript di peramban, lalu muat ulang halaman.</noscript>
   <footer>Kemajuan latihan disimpan di perangkat ini saja.</footer>
+
+  <template id="tpl-gerbang-masuk">
+    <section class="gerbang">
+      <h1>Masuk untuk mulai berlatih</h1>
+      <p>Akun ini milik orang tua. Satu akun membuka semua mata pelajaran kelas I sampai VI selama masa aksesnya berjalan.</p>
+      <button type="button" data-aksi="google">Masuk dengan Google</button>
+      <p class="atau">atau dengan email</p>
+      <form data-aksi="email">
+        <label class="isian">Email <input type="email" name="email" autocomplete="email" required></label>
+        <label class="isian">Kata sandi, paling sedikit 8 huruf atau angka <input type="password" name="sandi" autocomplete="current-password" minlength="8" required></label>
+        <div class="baris-aksi">
+          <button type="submit" value="masuk">Masuk</button>
+          <button type="submit" value="daftar" class="tombol-sekunder">Buat akun baru</button>
+        </div>
+      </form>
+      <button type="button" class="tombol-sekunder" data-aksi="lupa">Lupa kata sandi</button>
+      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+    </section>
+  </template>
+
+  <template id="tpl-gerbang-verifikasi">
+    <section class="gerbang">
+      <h1>Periksa email Anda</h1>
+      <p>Kami mengirim tautan ke <strong data-isi="email"></strong>. Buka tautan itu, lalu kembali ke halaman ini. Jika tidak ada, periksa folder spam.</p>
+      <div class="baris-aksi">
+        <button type="button" data-aksi="periksa">Sudah saya buka</button>
+        <button type="button" class="tombol-sekunder" data-aksi="kirim">Kirim ulang</button>
+        <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
+      </div>
+      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+    </section>
+  </template>
+
+  <template id="tpl-gerbang-syarat">
+    <section class="gerbang">
+      <h1>Syarat dan privasi</h1>
+      <p><strong>Rancangan, belum disahkan.</strong></p>
+      <ul>
+        <li>Akses berlaku 365 hari sejak kode diaktifkan, untuk satu keluarga.</li>
+        <li>Soal, gambar, dan audio tidak boleh disebarkan atau dijual lagi.</li>
+        <li>Kami menyimpan email, waktu persetujuan, dan masa akses Anda.</li>
+        <li>Jawaban dan kemajuan anak hanya tersimpan di perangkat ini.</li>
+      </ul>
+      <div class="baris-aksi">
+        <button type="button" data-aksi="setuju">Saya setuju</button>
+        <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
+      </div>
+      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+    </section>
+  </template>
+
+  <template id="tpl-gerbang-aktivasi">
+    <section class="gerbang">
+      <h1 data-isi="judul">Masukkan kode aktivasi</h1>
+      <p data-isi="keterangan"></p>
+      <p>Anda masuk sebagai <strong data-isi="email"></strong>.</p>
+      <div data-wadah="kode"></div>
+      <div class="baris-aksi">
+        <button type="button" class="tombol-sekunder" data-aksi="periksa">Periksa lagi</button>
+        <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="tpl-gerbang-luring">
+    <section class="gerbang">
+      <h1>Perlu internet sebentar</h1>
+      <p>Masa akses perlu diperiksa paling lama setiap 7 hari. Sambungkan perangkat ke internet, lalu ketuk Periksa lagi.</p>
+      <div class="baris-aksi">
+        <button type="button" data-aksi="periksa">Periksa lagi</button>
+        <button type="button" class="tombol-sekunder" data-aksi="keluar">Ganti akun</button>
+      </div>
+      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+    </section>
+  </template>
+
+  <template id="tpl-kode-aktivasi">
+    <form class="kode-aktivasi">
+      <label class="isian">Kode aktivasi <input type="text" name="kode" autocomplete="off" autocapitalize="characters" spellcheck="false" required></label>
+      <button type="submit">Aktifkan</button>
+      <p class="pesan-gerbang" role="status" data-isi="pesan"></p>
+    </form>
+  </template>
+
+  <template id="tpl-akun">
+    <section class="akun">
+      <h2>Akun dan masa akses</h2>
+      <p>Anda masuk sebagai <strong data-isi="email"></strong>. Akses berlaku sampai <strong data-isi="berakhir"></strong>.</p>
+      <p class="tuntas" data-status="besok" data-isi="pengingat" hidden></p>
+      <details class="lipat"><summary>Perpanjang dengan kode baru</summary><div data-wadah="kode"></div></details>
+      <button type="button" class="tombol-sekunder" data-aksi="keluar">Keluar dari akun</button>
+    </section>
+  </template>
 
   <template id="tpl-memuat">
     <p class="memuat" role="status">Sedang memuat...</p>
@@ -481,6 +574,7 @@
   <template id="tpl-orang-tua">
     <section class="orang-tua">
       <h1>Untuk orang tua</h1>
+      <div data-wadah="akun"></div>
       <div data-wadah="mapel"></div>
     </section>
   </template>

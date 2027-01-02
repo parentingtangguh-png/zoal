@@ -1,0 +1,73 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function masuk() { return request.auth != null && request.auth.token.email_verified == true; }
+    // Pengelola didaftarkan Romo langsung di Firebase Console, tidak dapat lewat situs.
+    function pengelola() { return masuk() && exists(/databases/$(db)/documents/pengelola/$(request.auth.uid)); }
+    function jalur(k, id) { return /databases/$(db)/documents/$(k)/$(id); }
+    // "mulai" selalu waktu peladen saat aktivasi, jadi tidak perlu dibandingkan lagi.
+    function berjalan(l) {
+      return l.dibatalkan == false
+        && request.time < l.mulai + duration.value(l.hari, 'd');
+    }
+    // Kode belum terpakai sebelum permintaan ini, dan menjadi milik pemohon sesudahnya.
+    function kodeSah(k) {
+      return get(jalur('kode', k)).data.dipakai_oleh == null
+        && getAfter(jalur('kode', k)).data.dipakai_oleh == request.auth.uid;
+    }
+    function lama(k) { return get(jalur('kode', k)).data.hari; }
+
+    match /pengelola/{uid} {
+      allow get: if masuk() && request.auth.uid == uid;
+    }
+    match /catatan/{id} {
+      allow get, create, update: if pengelola();
+    }
+    match /pengguna/{uid} {
+      allow get: if masuk() && request.auth.uid == uid;
+      allow list: if pengelola();
+      allow create: if masuk() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['email', 'versi_syarat', 'setuju_pada'])
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.setuju_pada == request.time;
+    }
+    match /kode/{k} {
+      allow create: if pengelola()
+        && request.resource.data.keys().hasOnly(['hari', 'catatan', 'dibuat_pada', 'dipakai_oleh', 'dipakai_pada'])
+        && request.resource.data.hari == 365
+        && request.resource.data.dipakai_oleh == null && request.resource.data.dipakai_pada == null;
+      allow update: if masuk() && resource.data.dipakai_oleh == null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['dipakai_oleh', 'dipakai_pada'])
+        && request.resource.data.dipakai_oleh == request.auth.uid
+        && request.resource.data.dipakai_pada == request.time
+        && getAfter(jalur('langganan', request.auth.uid)).data.kode == k;
+    }
+    match /langganan/{uid} {
+      allow get: if masuk() && request.auth.uid == uid || pengelola();
+      allow create: if masuk() && request.auth.uid == uid
+        && exists(jalur('pengguna', uid))
+        && request.resource.data.keys().hasOnly(['mulai', 'hari', 'kode', 'dibatalkan'])
+        && request.resource.data.dibatalkan == false
+        && kodeSah(request.resource.data.kode)
+        && request.resource.data.mulai == request.time
+        && request.resource.data.hari == lama(request.resource.data.kode);
+      allow update: if pengelola()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['dibatalkan'])
+          && request.resource.data.dibatalkan is bool
+        || masuk() && request.auth.uid == uid
+        && resource.data.dibatalkan == false
+        && request.resource.data.keys().hasOnly(['mulai', 'hari', 'kode', 'dibatalkan'])
+        && request.resource.data.dibatalkan == false
+        && kodeSah(request.resource.data.kode)
+        && (berjalan(resource.data)
+          ? request.resource.data.mulai == resource.data.mulai
+            && request.resource.data.hari == resource.data.hari + lama(request.resource.data.kode)
+          : request.resource.data.mulai == request.time
+            && request.resource.data.hari == lama(request.resource.data.kode));
+    }
+    match /berkas/{id} {
+      allow create, update, delete: if pengelola();
+      allow get: if masuk() && berjalan(get(jalur('langganan', request.auth.uid)).data);
+    }
+  }
+}

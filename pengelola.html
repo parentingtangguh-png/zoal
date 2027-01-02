@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://apis.google.com; style-src 'self'; img-src 'self'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firestore.googleapis.com; font-src 'self'; frame-src https://@@AUTH_DOMAIN@@; base-uri 'none'; form-action 'none'">
+  <title>Pengelola | Latihan SD</title>
+  <link rel="icon" type="image/svg+xml" href="ikon/ikon.svg">
+  <link rel="stylesheet" href="gaya.css">
+  <script type="module" src="js/pengelola.js"></script>
+</head>
+<body>
+  <header class="kepala"><div class="kepala-dalam"><a class="nama-situs" href="./">Latihan SD</a></div></header>
+  <main id="isi" class="gerbang">
+    <h1>Pengelola</h1>
+    <p id="status" class="pesan-gerbang" role="status">Sedang memuat...</p>
+    <button type="button" id="masuk" hidden>Masuk dengan Google</button>
+    <section id="bukan" hidden>
+      <p>Akun ini belum terdaftar sebagai pengelola. Di Firebase Console, buka Firestore, buat koleksi <strong>pengelola</strong>, lalu buat dokumen dengan ID berikut. Dokumennya boleh berisi satu isian apa saja.</p>
+      <p><strong id="uid"></strong></p>
+    </section>
+    <div id="alat" hidden>
+      <section>
+        <h2>Buat kode aktivasi</h2>
+        <form id="buat-kode">
+          <label class="isian">Banyak kode <input type="number" name="banyak" min="1" max="200" value="1" required></label>
+          <label class="isian">Catatan, misalnya nomor pesanan <input type="text" name="catatan" maxlength="200"></label>
+          <button type="submit">Buat kode</button>
+        </form>
+        <p id="ingat" hidden>Salin sekarang. Kode tidak dapat ditampilkan lagi sesudah halaman ini ditutup.</p>
+        <pre id="kode"></pre>
+      </section>
+      <section>
+        <h2>Cari pelanggan</h2>
+        <form id="cari">
+          <label class="isian">Email <input type="email" name="email" required></label>
+          <button type="submit">Cari</button>
+        </form>
+        <p id="pelanggan"></p>
+        <button type="button" id="ubah" class="tombol-peringatan" hidden></button>
+      </section>
+      <section>
+        <h2>Unggah bank soal</h2>
+        <p>Pilih folder yang memuat <strong>data</strong> dan <strong>aset</strong>. Hanya berkas yang berubah yang dikirim.</p>
+        <form id="unggah">
+          <label class="isian">Folder <input type="file" name="folder" webkitdirectory required></label>
+          <button type="submit">Unggah</button>
+        </form>
+        <progress id="batang" value="0" max="1" hidden></progress>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
