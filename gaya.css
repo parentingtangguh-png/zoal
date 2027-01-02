@@ -982,9 +982,9 @@ dialog[open] { animation: menyala .25s ease-out; }
 .akun { margin-block-end: var(--jarak-besar); }
 .akun .lipat { margin-block-end: var(--jarak); }
 .akun .kode-aktivasi, .gerbang .lipat .kode-aktivasi { padding: var(--jarak); margin: 0; }
-.akun .permintaan { padding: var(--jarak); }
+.lipat .permintaan { padding: var(--jarak); }
 .gerbang .lipat { margin-block-end: var(--jarak); }
-.permintaan { margin-block-end: var(--jarak); }
+
 .petunjuk-bayar { white-space: pre-line; }
 .gerbang textarea { font: inherit; color: var(--tinta); background: var(--putih); border: 2px solid var(--garis); border-radius: .6rem; padding: .6rem; min-height: 7rem; width: 100%; box-sizing: border-box; }
 .daftar-permintaan { list-style: none; padding: 0; }
