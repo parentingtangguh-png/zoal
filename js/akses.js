@@ -5,7 +5,7 @@ import {
   sendEmailVerification, sendPasswordResetEmail, signOut, getFirestore, connectFirestoreEmulator, doc, getDoc, setDoc, writeBatch, serverTimestamp,
 } from "./pustaka-firebase.js";
 
-export const VERSI_SYARAT = "rancangan-1";
+export const VERSI_SYARAT = "2027-01-02";
 const HARI = 86400000;
 const BATAS_LURING = 7 * HARI;
 const TUNGGU_INDEKS = 4000;
