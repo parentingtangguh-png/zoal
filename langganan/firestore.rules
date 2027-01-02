@@ -42,22 +42,9 @@ service cloud.firestore {
         && request.resource.data.dipakai_pada == request.time
         && getAfter(jalur('langganan', request.auth.uid)).data.kode == k;
     }
-    // Pembeli meminta akses. Kode hanya diisi pengelola saat menyetujui.
-    match /permintaan/{uid} {
-      allow get: if masuk() && request.auth.uid == uid;
-      allow list, delete: if pengelola();
-      allow create, update: if masuk() && request.auth.uid == uid
-        && exists(jalur('pengguna', uid))
-        && request.resource.data.keys().hasOnly(['email', 'nama', 'pada', 'kode'])
-        && request.resource.data.email == request.auth.token.email
-        && request.resource.data.nama is string && request.resource.data.nama.size() <= 100
-        && request.resource.data.pada == request.time
-        && request.resource.data.kode == null;
-      allow update: if pengelola()
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['kode']);
-    }
+    // Harga dan nomor WhatsApp untuk halaman depan, memang terbuka untuk umum.
     match /pengaturan/{id} {
-      allow get: if masuk();
+      allow get: if true;
       allow create, update: if pengelola();
     }
     match /langganan/{uid} {

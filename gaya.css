@@ -981,12 +981,8 @@ dialog[open] { animation: menyala .25s ease-out; }
 .pesan-gerbang:empty { display: none; }
 .akun { margin-block-end: var(--jarak-besar); }
 .akun .lipat { margin-block-end: var(--jarak); }
-.akun .kode-aktivasi, .gerbang .lipat .kode-aktivasi { padding: var(--jarak); margin: 0; }
-.lipat .permintaan { padding: var(--jarak); }
-.gerbang .lipat { margin-block-end: var(--jarak); }
-
-.petunjuk-bayar { white-space: pre-line; }
-.gerbang textarea { font: inherit; color: var(--tinta); background: var(--putih); border: 2px solid var(--garis); border-radius: .6rem; padding: .6rem; min-height: 7rem; width: 100%; box-sizing: border-box; }
-.daftar-permintaan { list-style: none; padding: 0; }
-.daftar-permintaan li { border-block-end: 1px solid var(--garis); padding-block: var(--jarak); }
+.akun .kode-aktivasi { padding: var(--jarak); margin: 0; }
+.harga { font-size: var(--teks-bagian); font-weight: var(--tebal); color: var(--kuning); }
+.contoh-soal { display: block; width: 100%; max-width: 22rem; height: auto; margin: var(--jarak) auto var(--jarak-besar); border-radius: var(--sudut); }
+.gerbang ol { margin-block-end: var(--jarak-besar); }
 #alat > section { margin-block-end: var(--jarak-besar); }

@@ -53,23 +53,9 @@ await cek('pengelola tidak dapat mengubah hari',false,()=>updateDoc(doc(r,'langg
 await cek('pengelola mencari pelanggan',true,()=>getDocs(collection(r,'pengguna')));
 await cek('pelanggan mendaftar pengguna ditolak',false,()=>getDocs(collection(b,'pengguna')));
 await cek('pelanggan mencatut email lain ditolak',false,()=>setDoc(doc(akun('e'),'pengguna','e'),{email:'a@x.id',versi_syarat:'1',setuju_pada:serverTimestamp()}));
-// Permintaan akses
-const minta=(d,u,l)=>setDoc(doc(d,'permintaan',u),{email:u+'@x.id',nama:'Ibu',pada:serverTimestamp(),kode:null,...l});
-const g=akun('g');
-await cek('minta sebelum setuju syarat ditolak',false,()=>minta(g,'g')); await setuju(g,'g');
-await cek('minta dengan kode isian sendiri ditolak',false,()=>minta(g,'g',{kode:'X'}));
-await cek('minta atas nama akun lain ditolak',false,()=>minta(g,'b',{email:'g@x.id'}));
-await cek('minta dengan email lain ditolak',false,()=>minta(g,'g',{email:'b@x.id'}));
-await cek('minta akses',true,()=>minta(g,'g'));
-await cek('pelanggan menyetujui sendiri ditolak',false,()=>updateDoc(doc(g,'permintaan','g'),{kode:'X'}));
-await cek('pelanggan melihat permintaan lain ditolak',false,()=>getDoc(doc(b,'permintaan','g')));
-await cek('pelanggan mendaftar permintaan ditolak',false,()=>getDocs(collection(b,'permintaan')));
-await cek('pengelola mendaftar permintaan',true,()=>getDocs(collection(r,'permintaan')));
-await cek('pengelola menyetujui',true,()=>{const w=writeBatch(r); w.set(doc(r,'kode','G1'),isiKode); w.update(doc(r,'permintaan','g'),{kode:'G1'}); return w.commit()});
-await cek('pengelola mengubah email permintaan ditolak',false,()=>updateDoc(doc(r,'permintaan','g'),{email:'z@x.id'}));
-await cek('pembeli membaca kodenya',true,()=>getDoc(doc(g,'permintaan','g')));
-await cek('pembeli memakai kodenya',true,()=>aktif(g,'g','G1'));
-await cek('pelanggan mengubah cara membayar ditolak',false,()=>setDoc(doc(g,'pengaturan','pembayaran'),{petunjuk:'x',wa:''}));
-await cek('pengelola mengubah cara membayar',true,()=>setDoc(doc(r,'pengaturan','pembayaran'),{petunjuk:'x',wa:''}));
-await cek('pelanggan membaca cara membayar',true,()=>getDoc(doc(g,'pengaturan','pembayaran')));
+// Halaman depan
+await cek('pelanggan mengubah halaman depan ditolak',false,()=>setDoc(doc(b,'pengaturan','penjualan'),{harga:'x',wa:''}));
+await cek('pengelola mengubah halaman depan',true,()=>setDoc(doc(r,'pengaturan','penjualan'),{harga:'x',wa:''}));
+await cek('pengunjung membaca harga dan nomor',true,()=>getDoc(doc(anon,'pengaturan','penjualan')));
+await cek('pengunjung mendaftar pengaturan ditolak',false,()=>getDocs(collection(anon,'pengaturan')));
 console.log('gagal:',salah); await env.cleanup(); process.exit(salah?1:0);

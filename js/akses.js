@@ -126,13 +126,9 @@ async function aktifkan(kode) {
   return perbarui();
 }
 
-// Permintaan akses milik akun ini: belum ada, menunggu, atau disetujui dengan kode yang belum dipakai.
-async function bacaPermintaan() {
-  const { uid } = auth.currentUser;
-  const [minta, langganan, bayar] = (await Promise.all([["permintaan", uid], ["langganan", uid], ["pengaturan", "pembayaran"]]
-    .map(jalur => getDoc(doc(db, ...jalur))))).map(x => x.data());
-  const terpakai = minta?.kode && langganan?.kode === await sidikKode(minta.kode);
-  return { tahap: !minta || terpakai ? "baru" : minta.kode ? "disetujui" : "menunggu", kode: minta?.kode, pada: minta?.pada.toMillis(), petunjuk: bayar?.petunjuk ?? "", wa: bayar?.wa ?? "" };
+// Harga dan nomor WhatsApp penjual, diisi di halaman pengelola. Terbaca sebelum masuk.
+async function bacaPenjualan() {
+  try { return (await getDoc(doc(db, "pengaturan", "penjualan"))).data() ?? {}; } catch { return {}; }
 }
 
 export const akses = {
@@ -163,11 +159,7 @@ export const akses = {
     return perbarui();
   },
   aktifkan,
-  bacaPermintaan,
-  async mintaAkses(nama) {
-    const { uid, email } = auth.currentUser;
-    await setDoc(doc(db, "permintaan", uid), { email, nama, pada: serverTimestamp(), kode: null });
-  },
+  bacaPenjualan,
   async pengelola() {
     try { return (await getDoc(doc(db, "pengelola", auth.currentUser.uid))).exists(); } catch { return false; }
   },
